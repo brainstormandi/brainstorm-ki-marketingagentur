@@ -2,7 +2,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Linkedin, Facebook, Mail, Phone, MapPin, ArrowRight } from 'lucide-react';
+import { Linkedin, Facebook, Mail, Phone, MapPin } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 
 // ally.co Footer: headshot CTA + nav columns + copyright
@@ -69,13 +69,13 @@ const Footer = () => {
                             <h4 className="font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/35 mb-4">Regionen</h4>
                             <ul className="space-y-2.5">
                                 {[
-                                    { name: 'Amstetten & Mostviertel', href: '/werbeagentur-amstetten' },
-                                    { name: 'Steyr & Ennstal', href: '/werbeagentur-steyr' },
-                                    { name: 'Linz & Zentralraum OÖ', href: '/werbeagentur-linz' },
-                                    { name: 'Salzburg & Umland', href: '/werbeagentur-salzburg' },
-                                    { name: 'Perg & Machland', href: '/werbeagentur-perg' },
-                                    { name: 'St. Pölten & NÖ Mitte', href: '/werbeagentur-st-poelten' },
-                                    { name: 'Wien & Umgebung', href: '/werbeagentur-wien' }
+                                    { name: 'Webdesign & Werbeagentur Amstetten', href: '/werbeagentur-amstetten' },
+                                    { name: 'Webdesign Steyr', href: '/werbeagentur-steyr' },
+                                    { name: 'SEO & Werbeagentur Linz', href: '/werbeagentur-linz' },
+                                    { name: 'Webdesign Salzburg', href: '/werbeagentur-salzburg' },
+                                    { name: 'Werbeagentur Perg', href: '/werbeagentur-perg' },
+                                    { name: 'SEO & Webdesign St. Pölten', href: '/werbeagentur-st-poelten' },
+                                    { name: 'Werbeagentur Wien', href: '/werbeagentur-wien' }
                                 ].map((r) => (
                                     <li key={r.name}>
                                         <Link href={r.href} className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/55 hover:text-[#1C1C1C] font-medium transition-colors">

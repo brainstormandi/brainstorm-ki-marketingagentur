@@ -2,11 +2,10 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Metadata } from 'next';
-import { FAQS } from '../constants';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { blogPosts } from '../data/blogData';
-import { ArrowRight, Calendar } from 'lucide-react';
+import { ArrowRight, Calendar, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Blog | BrainStorm KI Werbeagentur – Insights zu KI, Social Recruiting & Webdesign',
@@ -84,8 +83,16 @@ export default function BlogIndex() {
               <span className="block">BrainStorm</span>
               <span className="block text-[#F7C429] pb-2 sm:pb-4">Blog.</span>
             </h1>
-            <p className="text-xl text-[#1C1C1C]/70 font-[var(--font-inter)]">
-              Insights, Strategien & Expertenwissen für deinen digitalen Vorsprung durch KI.
+            <p className="text-xl text-[#1C1C1C]/70 font-[var(--font-inter)] leading-relaxed">
+              Praxiswissen zu{' '}
+              <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">
+                Webdesign, SEO &amp; KI-Marketing
+              </Link>{' '}
+              für deinen digitalen Vorsprung – oder starte direkt mit unserem{' '}
+              <Link href="/#gratis-check" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">
+                kostenlosen Webseiten-Check
+              </Link>
+              .
             </p>
           </div>
 
@@ -129,6 +136,47 @@ export default function BlogIndex() {
               </Link>
             ))}
           </div>
+
+          {/* Interne Verlinkung zurück zur Startseite & allen 7 regionalen Landingpages */}
+          <section className="mt-20 pt-12 border-t border-[#1C1C1C]/10">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+              <div>
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-2">
+                  <MapPin className="w-4 h-4 text-[#F7C429]" />
+                  Regionale Standorte &amp; Leistungen
+                </div>
+                <h2 className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-semibold text-[#1C1C1C]">
+                  Webdesign, SEO &amp; KI-Marketing in deiner Region
+                </h2>
+              </div>
+              <Link
+                href="/"
+                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors shrink-0"
+              >
+                Zur Startseite (KI-Werbeagentur)
+                <ArrowRight className="w-4 h-4 text-[#F7C429]" />
+              </Link>
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              {[
+                { label: 'Webdesign Amstetten', href: '/werbeagentur-amstetten' },
+                { label: 'SEO & Werbeagentur Linz', href: '/werbeagentur-linz' },
+                { label: 'Webdesign Steyr', href: '/werbeagentur-steyr' },
+                { label: 'Werbeagentur Perg', href: '/werbeagentur-perg' },
+                { label: 'SEO & Webdesign St. Pölten', href: '/werbeagentur-st-poelten' },
+                { label: 'Webdesign Salzburg', href: '/werbeagentur-salzburg' },
+                { label: 'Werbeagentur & SEO Wien', href: '/werbeagentur-wien' },
+              ].map((region) => (
+                <Link
+                  key={region.href}
+                  href={region.href}
+                  className="px-4 py-2 rounded-full bg-white border border-[#1C1C1C]/10 text-sm font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors"
+                >
+                  {region.label}
+                </Link>
+              ))}
+            </div>
+          </section>
         </div>
       </main>
 

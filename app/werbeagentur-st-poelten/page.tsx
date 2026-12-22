@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -323,8 +325,8 @@ export default function WerbeagenturStPoelten() {
                             NÖ Landeshauptstadt
                         </div>
                         <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            dein Partner für <br className="hidden sm:block" />
-                            <span className="text-transparent text-[#1C1C1C]">Webdesign in St. Pölten</span>
+                            Dein Partner für <br className="hidden sm:block" />
+                            <span className="text-[#1C1C1C]">Webdesign in St. Pölten</span>
                         </h2>
                         <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
                             Wir bringen Metropol-Qualität direkt ins Herz von Niederösterreich. Premium Webdesign, psychologisch optimiert für deine Zielgruppe in St. Pölten.
@@ -356,14 +358,13 @@ export default function WerbeagenturStPoelten() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Digital in der </span>
-<span className="font-sans block text-transparent text-[#1C1C1C] pb-2">Landeshauptstadt</span>
+<span className="font-sans block text-[#1C1C1C] pb-2">Landeshauptstadt</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     St. Pölten ist das vitale Zentrum Niederösterreichs. Vom Veranstaltungszentrum (VAZ) bis in die florierenden Gewerbeparks – wer als Unternehmen wachsen will, braucht hier einen makellosen digitalen Auftritt. Wir bauen Webseiten, die sich wie professionelle Vertriebsmitarbeiter verhalten.
+                     St. Pölten ist das vitale Zentrum Niederösterreichs. Vom Veranstaltungszentrum (VAZ) bis in die florierenden Gewerbeparks – wer als Unternehmen wachsen will, braucht hier einen makellosen, <Link href="/blog/web-barrierefreiheit-eaa-2025" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">barrierefreien Webauftritt</Link>. Wir bauen <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Webseiten &amp; Landingpages</Link>, die sich wie professionelle Vertriebsmitarbeiter verhalten.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Von unserem nahegelegenen Agentur-Sitz aus betreuen wir dich hybrid: Schnelle, ressourcenschonende Absprache per Video-Call und persönliche Workshop-Sessions direkt bei dir in St. Pölten oder dem Traisental. 
-                     profitierst du von KI-gestütztem Marketing, das deinem Unternehmen in NÖ einen massiven Vorsprung sichert.
+                     Von unserem nahegelegenen Agentur-Sitz aus betreuen wir dich hybrid: Schnelle, ressourcenschonende Absprache per Video-Call und persönliche Workshop-Sessions direkt bei dir in St. Pölten oder dem Traisental. So profitierst du von KI-gestütztem Marketing nach den aktuellen <Link href="/blog/ai-act-eu-transparenzregeln-kmu" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">EU AI Act Regeln</Link>, das deinem Unternehmen in NÖ einen klaren Vorsprung sichert.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -424,6 +425,23 @@ export default function WerbeagenturStPoelten() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="St. Pölten & NÖ Mitte"
+          regionSubtitle="Leitfäden zu BaFG-Barrierefreiheit, EU AI Act, KMU-Webseiten und Recruiting für St. Pölten und das Traisental."
+          homeAnchor="Suchmaschinenoptimierung (SEO) & Webdesign Agentur Österreich"
+          guideSlugs={[
+            'web-barrierefreiheit-eaa-2025',
+            'ai-act-eu-transparenzregeln-kmu',
+            'ultimativer-guide-kmu-webseiten-oesterreich',
+            'die-webseite-als-recruiting-maschine',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
+            { href: '/werbeagentur-wien', label: 'Werbeagentur & SEO Wien' },
+            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+          ]}
+        />
 
         <Services />
         <StPoeltenFAQ />

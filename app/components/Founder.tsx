@@ -69,10 +69,10 @@ const Founder = () => {
                                     Gründer &amp; Visionär
                                 </p>
                                 <p className="font-[var(--font-inter)] text-[#1C1C1C] text-base leading-relaxed mb-6">
-                                    Hallo, ich bin Andi Sturm. Seit über 32 Jahren begleite ich Betriebe in Österreich dabei, sichtbarer und erfolgreicher zu werden.
+                                    Hallo, ich bin Andi Sturm. Seit über 32 Jahren begleite ich <Link href="/#standorte" className="font-semibold text-[#1C1C1C] underline decoration-[#1C1C1C]/40 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Betriebe in Österreich</Link> dabei, sichtbarer und erfolgreicher zu werden.
                                 </p>
                                 <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-8">
-                                    KI kann Code und Text generieren. Aber KI versteht <strong className="font-bold text-[#1C1C1C]">weder den regionalen Markt noch deine Kunden</strong>. Ich verbinde die <strong className="font-bold text-[#1C1C1C]">Schnelligkeit modernster KI-Tools</strong> mit über drei Jahrzehnten <strong className="font-bold text-[#1C1C1C]">echter Unternehmer- und Marketingerfahrung</strong>.
+                                    KI kann Code und Text generieren. Aber KI versteht <strong className="font-bold text-[#1C1C1C]">weder den regionalen Markt noch deine Kunden</strong>. Ich verbinde die <Link href="/blog/warum-ki-im-marketing-dich-nicht-ersetzt" className="font-bold text-[#1C1C1C] underline decoration-[#1C1C1C]/40 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Schnelligkeit modernster KI-Tools</Link> mit über drei Jahrzehnten <strong className="font-bold text-[#1C1C1C]">echter Unternehmer- und Marketingerfahrung</strong>.
                                 </p>
                             </div>
                             <Link href="/#kontakt" className="btn-dark text-[15px] xl:text-[17px] py-2.5 px-6 w-max">

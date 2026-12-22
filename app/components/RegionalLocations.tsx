@@ -1,51 +1,58 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { MapPin, ArrowRight, Building, Sparkles } from 'lucide-react';
+import { MapPin, ArrowRight, Sparkles } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 
 const REGIONS = [
   {
     city: "Amstetten & Mostviertel",
     href: "/werbeagentur-amstetten",
-    title: "Werbeagentur Amstetten",
-    desc: "Moderne Webseiten, High-End Webdesign & Social Recruiting für KMUs und Handwerk im Bezirk Amstetten.",
+    title: "Werbeagentur & Webdesign Amstetten",
+    desc: "Moderne Webseiten, High-End Webdesign, Suchmaschinenoptimierung (SEO) & Social Recruiting für KMUs und Handwerk im Bezirk Amstetten.",
     isPrimary: true,
-    tag: "Vor-Ort-Service"
+    tag: "Vor-Ort-Service · 15 Min."
   },
   {
     city: "Steyr & Ennstal",
     href: "/werbeagentur-steyr",
-    title: "Werbeagentur Steyr",
-    desc: "Verkaufsstarke Firmen-Homepages & KI-Marketing für erfolgreiche Betriebe im Raum Steyr und Ennstal.",
+    title: "Werbeagentur & Webdesign Steyr",
+    desc: "Verkaufsstarke Firmen-Homepages, Webdesign & SEO für erfolgreiche Betriebe im Raum Steyr und Ennstal.",
     tag: "Region Steyr"
   },
   {
     city: "Linz & Zentralraum OÖ",
     href: "/werbeagentur-linz",
-    title: "Werbeagentur Linz",
-    desc: "Sprint-Webseiten in 7 Tagen, SEO Platz 1 & Lead-Automatisierung für Unternehmen im Großraum Linz.",
+    title: "Werbeagentur & SEO Linz",
+    desc: "Sprint-Webseiten in 7 Tagen, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing für den Großraum Linz.",
     tag: "Zentralraum OÖ"
-  },
-  {
-    city: "St. Pölten & NÖ Mitte",
-    href: "/werbeagentur-st-poelten",
-    title: "Werbeagentur St. Pölten",
-    desc: "Digitale Vertriebsmaschinen, barrierefreie Webauftritte und Mitarbeitergewinnung in der Landeshauptstadt.",
-    tag: "NÖ Mitte"
   },
   {
     city: "Perg & Machland",
     href: "/werbeagentur-perg",
-    title: "Werbeagentur Perg",
-    desc: "Maßgeschneiderte Homepages und regionale Sichtbarkeit bei Google für Gewerbe und Mittelstand.",
+    title: "Werbeagentur & Webdesign Perg",
+    desc: "Maßgeschneiderte Homepages, Webdesign und regionale Google-Sichtbarkeit für Gewerbe und Mittelstand.",
     tag: "Machland"
+  },
+  {
+    city: "St. Pölten & NÖ Mitte",
+    href: "/werbeagentur-st-poelten",
+    title: "Werbeagentur & SEO St. Pölten",
+    desc: "Digitale Vertriebsmaschinen, barrierefreies Webdesign, SEO und Mitarbeitergewinnung in der Landeshauptstadt.",
+    tag: "NÖ Mitte"
+  },
+  {
+    city: "Salzburg & Salzburger Land",
+    href: "/werbeagentur-salzburg",
+    title: "Werbeagentur & Webdesign Salzburg",
+    desc: "High-End Webdesign, Landingpages, SEO, GEO & KI-Marketing für Salzburger Traditions- und Innovationsbetriebe.",
+    tag: "Salzburger Land"
   },
   {
     city: "Wien & Umgebung",
     href: "/werbeagentur-wien",
-    title: "Werbeagentur Wien",
-    desc: "High-Performance Webentwicklung, GEO-Optimierung für KI-Assistenten und strategisches Marketing.",
+    title: "Werbeagentur & SEO Wien",
+    desc: "High-Performance Webentwicklung, SEO/GEO-Optimierung für KI-Assistenten und strategisches KI-Marketing.",
     tag: "Metropolregion"
   }
 ];
@@ -77,12 +84,17 @@ export default function RegionalLocations() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {REGIONS.map((region, idx) => (
-            <ScrollReveal key={region.href} animation="reveal-up" delay={idx * 40}>
+            <ScrollReveal
+              key={region.href}
+              animation="reveal-up"
+              delay={idx * 40}
+              className={region.isPrimary ? 'md:col-span-2 lg:col-span-3' : undefined}
+            >
               <Link
                 href={region.href}
                 className={`group block p-6 rounded-2xl border transition-all duration-300 no-underline h-full flex flex-col justify-between ${
                   region.isPrimary
-                    ? 'bg-white border-[#F7C429]/60 shadow-md ring-2 ring-[#F7C429]/20 hover:border-[#F7C429] hover:shadow-lg'
+                    ? 'bg-white border-[#F7C429]/60 shadow-md ring-2 ring-[#F7C429]/20 hover:border-[#F7C429] hover:shadow-lg sm:p-7'
                     : 'bg-white/80 border-[#1C1C1C]/10 hover:bg-white hover:border-[#1C1C1C]/25 hover:shadow-sm'
                 }`}
               >
@@ -105,7 +117,7 @@ export default function RegionalLocations() {
                   </p>
                 </div>
                 <div className="pt-3 border-t border-[#1C1C1C]/5 flex items-center justify-between text-xs font-bold text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors">
-                  <span>Webseite &amp; Leistungen ansehen</span>
+                  <span>Webdesign, SEO &amp; Leistungen ansehen</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>
               </Link>

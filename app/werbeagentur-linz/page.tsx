@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap, Sparkles } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -359,10 +360,10 @@ export default function WerbeagenturLinz() {
 <span className="font-sans block text-[#1C1C1C] pb-2">in der Stahlstadt</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Linz ist ein Knotenpunkt für Innovation und Technologie. Sich hier digital zu behaupten, erfordert mehr als nette Bilder. Es erfordert eine intelligente, zielgerichtete Web-Infrastruktur, die aus puren Webseitenbesuchern tatsächliche Anfragen macht.
+                     Linz ist ein Knotenpunkt für Innovation und Technologie. Sich hier digital zu behaupten, erfordert mehr als nette Bilder. Es erfordert eine intelligente, zielgerichtete Web-Infrastruktur mit <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">SEO- &amp; GEO-Strategie</Link>, die aus Besuchern tatsächliche Anfragen macht.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Über die A1 sind wir rasch in Linz vor Ort. Wir wissen, was der oberösterreichische Zentralraum braucht: Verlässlichkeit, Schnelligkeit und ein digitales Branding, das Vertrauen ausstrahlt. Ob KI-Integrationen, Recruiting-Landingpages oder der komplette Relaunch deiner Unternehmenswebsite – wir sind dein starker Umsetzungspartner.
+                     Über die A1 sind wir rasch in Linz vor Ort. Als erfahrene <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> wissen wir, was der oberösterreichische Zentralraum braucht: Verlässlichkeit, Schnelligkeit und starkes digitales Branding. Ob <Link href="/blog/ki-marketing-grundlagen-chancen-kmu" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Integrationen</Link>, Recruiting-Landingpages oder der komplette Relaunch deiner Unternehmenswebsite – wir sind dein Umsetzungspartner.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -504,79 +505,22 @@ export default function WerbeagenturLinz() {
           </div>
         </section>
 
-        {/* ── PRAXIS-GUIDES FÜR LINZ & OÖ ── */}
-        <section className="py-20 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
-              <div>
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/50 block mb-2">
-                  Wissen &amp; Ratgeber
-                </span>
-                <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
-                  Praxis-Guides für Unternehmen in Linz &amp; OÖ
-                </h2>
-              </div>
-              <Link
-                href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors"
-              >
-                Zum gesamten Blog
-                <ArrowRight className="w-4 h-4 text-[#F7C429]" />
-              </Link>
-            </div>
-
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-              {[
-                {
-                  href: '/blog/wie-viel-kostet-seo-oesterreich',
-                  category: 'SEO & GEO',
-                  title: 'Wie viel SEO in Österreich wirklich kostet',
-                  desc: 'Realistische Monatsbudgets für den Raum Linz, ROI-Rechnung und Warnsignale.'
-                },
-                {
-                  href: '/blog/lokale-dominanz-google-maps',
-                  category: 'Local SEO',
-                  title: 'Lokale Dominanz mit Google Maps',
-                  desc: 'So sicherst du dir im Local Pack von Linz und Linz-Land die ersten Plätze.'
-                },
-                {
-                  href: '/blog/ki-marketing-grundlagen-chancen-kmu',
-                  category: 'KI-Marketing',
-                  title: 'KI im Marketing: 30-Tage-Plan für KMU',
-                  desc: 'Wie Betriebe Automatisierung und GEO pragmatisch im Alltag umsetzen.'
-                },
-                {
-                  href: '/blog/social-recruiting-fachkraefte-handwerk-kmu',
-                  category: 'Social Recruiting',
-                  title: 'Fachkräfte gewinnen ohne AMS & Willhaben',
-                  desc: 'Warum passive Kandidaten in OÖ am Smartphone erreicht werden.'
-                }
-              ].map((guide) => (
-                <Link
-                  key={guide.href}
-                  href={guide.href}
-                  className="group bg-white rounded-2xl p-6 border border-[#1C1C1C]/10 hover:border-[#F7C429] transition-all flex flex-col justify-between shadow-sm"
-                >
-                  <div>
-                    <span className="inline-block text-[10px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-3">
-                      {guide.category}
-                    </span>
-                    <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-lg leading-snug mb-2 group-hover:text-[#1C1C1C]/80">
-                      {guide.title}
-                    </h3>
-                    <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 leading-relaxed mb-4">
-                      {guide.desc}
-                    </p>
-                  </div>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors mt-auto">
-                    Artikel lesen
-                    <ArrowRight className="w-3.5 h-3.5 text-[#F7C429]" />
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <RegionalInternalLinks
+          cityName="Linz & OÖ"
+          regionSubtitle="Ratgeber zu SEO-Kosten, Google Maps, KI-Marketing und Fachkräftegewinnung für den oberösterreichischen Zentralraum."
+          homeAnchor="KI-Werbeagentur für Webdesign, SEO & GEO in Österreich"
+          guideSlugs={[
+            'wie-viel-kostet-seo-oesterreich',
+            'lokale-dominanz-google-maps',
+            'ki-marketing-grundlagen-chancen-kmu',
+            'social-recruiting-fachkraefte-handwerk-kmu',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
+            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+            { href: '/werbeagentur-salzburg', label: 'Webdesign Salzburg' },
+          ]}
+        />
 
         <Services />
         <LinzFAQ />

@@ -11,6 +11,11 @@ const Process = () => {
         <Sparkles key="2" className="w-5.5 h-5.5 text-[#F7C429]" />,
         <TrendingUp key="3" className="w-5.5 h-5.5 text-[#F7C429]" />
     ];
+    const packageGuides = [
+        { href: '/blog/mythos-billig-website-foerderung-kostenfalle-kmu', label: 'Webdesign-Fixpreise vs. Förderung' },
+        { href: '/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen', label: 'Storytelling & Social Media Marketing' },
+        { href: '/blog/ki-marketing-grundlagen-chancen-kmu', label: 'KI-Marketing & Automatisierung' }
+    ];
 
     return (
         <section id="angebote" className="scroll-mt-20 bg-[#F5EFE6] py-24 md:py-32">
@@ -96,7 +101,16 @@ const Process = () => {
                                         </div>
 
                                         {/* CTA Button */}
-                                        <div className="pt-2">
+                                        <div className="pt-2 flex flex-col gap-3">
+                                            {packageGuides[index] && (
+                                                <Link
+                                                    href={packageGuides[index].href}
+                                                    className="inline-flex items-center justify-center gap-1.5 text-xs font-[var(--font-inter)] font-semibold text-[#1C1C1C]/65 hover:text-[#1C1C1C] underline decoration-[#F7C429]/60 underline-offset-4 transition-colors"
+                                                >
+                                                    <span>{packageGuides[index].label}</span>
+                                                    <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] shrink-0" />
+                                                </Link>
+                                            )}
                                             <Link 
                                                 href="/#kontakt" 
                                                 className={`w-full py-3.5 px-3 sm:px-4 rounded-xl text-center text-[13px] sm:text-sm font-bold flex items-center justify-center gap-2 whitespace-nowrap !whitespace-nowrap transition-all duration-200 cursor-pointer shadow-sm hover:-translate-y-0.5 ${

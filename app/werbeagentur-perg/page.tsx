@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -328,8 +330,8 @@ export default function WerbeagenturPerg() {
                             Regionale Sichtbarkeit
                         </div>
                         <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            dein Partner für <br className="hidden sm:block" />
-                            <span className="text-transparent text-[#1C1C1C]">Webseiten im Machland</span>
+                            Dein Partner für <br className="hidden sm:block" />
+                            <span className="text-[#1C1C1C]">Webseiten im Machland</span>
                         </h2>
                         <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
                             Wir fokussieren uns auf Premium Homepages und performante Landingpages für den Mittelstand im Bezirk Perg.
@@ -361,13 +363,13 @@ export default function WerbeagenturPerg() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Digital in der </span>
-<span className="font-sans block text-transparent text-[#1C1C1C] pb-2">Bezirkshauptstadt</span>
+<span className="font-sans block text-[#1C1C1C] pb-2">Bezirkshauptstadt</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Der Bezirk Perg ist wirtschaftlich florierend und enorm wettbewerbsintensiv. Egal ob du Handwerker aus Schwertberg, Dienstleister am Perger Hauptplatz oder ein Industriezulieferer aus Grein sind – deine digitale Visitenkarte muss makellos sitzen.
+                     Der Bezirk Perg ist wirtschaftlich florierend und enorm wettbewerbsintensiv. Egal ob du Handwerker aus Schwertberg, Dienstleister am Perger Hauptplatz oder ein Industriezulieferer aus Grein bist – deine <Link href="/blog/warum-ladezeit-wichtig-ist" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">blitzschnelle, DSGVO-sichere Webseite</Link> muss makellos sitzen.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Ob bei einem Vor-Ort-Termin direkt im Raum Perg, oder völlig flexibel via Video-Call – wir widmen uns deinem Web-Projekt mit Herzblut und KI-Unterstützung. dein Webdesign muss heute nicht nur ästhetisch glänzen, es muss in erster Linie Kunden und Bewerber generieren. Dafür sorgen wir.
+                     Ob bei einem Vor-Ort-Termin direkt im Raum Perg oder völlig flexibel via Video-Call – als spezialisierte <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> sorgen wir dafür, dass dein Webauftritt nicht nur ästhetisch glänzt, sondern durch <Link href="/blog/lokale-dominanz-google-maps" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Google Maps &amp; Local SEO</Link> Kunden und Bewerber generiert.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -428,6 +430,23 @@ export default function WerbeagenturPerg() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="Perg & Machland"
+          regionSubtitle="Praxiswissen zu Ladezeit, Datenschutz, Storytelling und lokaler Sichtbarkeit für den Bezirk Perg."
+          homeAnchor="BrainStorm KI Werbeagentur für Webdesign & SEO"
+          guideSlugs={[
+            'warum-ladezeit-wichtig-ist',
+            'schluss-mit-abmahn-angst-datenschutz-kmu',
+            'emotionale-geschichten-schluessel-zu-mehr-kaeufen',
+            'lokale-dominanz-google-maps',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
+            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+          ]}
+        />
 
         <Services />
         <PergFAQ />

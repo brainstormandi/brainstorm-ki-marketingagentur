@@ -3,7 +3,7 @@
 /* ──────────────────────────────────────────────
    ALLY.CO DESIGN SYSTEM — BRAINSTORM KI EDITION
    Colors: Cream #F5EFE6 · Dark #1C1C1C · Yellow #F7C429
-   Font: Vollkorn (display) · Inter (body)
+   Font: Geist (self-hosted)
 ────────────────────────────────────────────── */
 
 @theme {
@@ -12,8 +12,9 @@
   --color-yellow: #F7C429;
   --color-sand:   #EDE7DB;
   --color-border: #D6CFC5;
-  --font-display: var(--font-vollkorn), Georgia, serif;
-  --font-body:    var(--font-inter), system-ui, sans-serif;
+  --font-sans:    var(--font-geist), system-ui, sans-serif;
+  --font-display: var(--font-geist), system-ui, sans-serif;
+  --font-body:    var(--font-geist), system-ui, sans-serif;
 }
 
 /* ── GLOBAL BASE ── */
@@ -26,8 +27,16 @@
 html, body {
   background-color: #F5EFE6 !important;
   color: #1C1C1C !important;
+  font-family: var(--font-geist), system-ui, sans-serif;
   overflow-x: hidden;
   max-width: 100%;
+}
+
+/* Map legacy font variables cleanly to self-hosted Geist */
+body {
+  --font-inter: var(--font-geist);
+  --font-vollkorn: var(--font-geist);
+  --font-playfair: var(--font-geist);
 }
 
 /* ── SECTION BACKGROUNDS ── */
@@ -47,7 +56,7 @@ html, body {
   background-color: #F7C429;
   color: #1C1C1C;
   border-radius: 1rem;
-  font-family: var(--font-inter), sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
   @media (min-width: 1280px) {
@@ -75,7 +84,7 @@ html, body {
   background-color: transparent;
   color: #1C1C1C;
   border-radius: 1rem;
-  font-family: var(--font-inter), sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
   @media (min-width: 1280px) {
@@ -101,7 +110,7 @@ html, body {
   background-color: transparent;
   color: #fff;
   border-radius: 1rem;
-  font-family: var(--font-inter), sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
   @media (min-width: 1280px) {
@@ -127,7 +136,7 @@ html, body {
   background-color: #1C1C1C;
   color: #fff;
   border-radius: 1rem;
-  font-family: var(--font-inter), sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
   @media (min-width: 1280px) {
@@ -152,7 +161,7 @@ html, body {
   background-color: #F7C429;
   color: #1C1C1C;
   border-radius: 1rem;
-  font-family: var(--font-inter), sans-serif;
+  font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
   @media (min-width: 1280px) {
@@ -172,10 +181,10 @@ html, body {
 
 /* ── TYPOGRAPHY UTILITIES ── */
 .font-display {
-  font-family: var(--font-vollkorn), Georgia, serif !important;
+  font-family: var(--font-geist), system-ui, sans-serif !important;
 }
 .font-body {
-  font-family: var(--font-inter), system-ui, sans-serif !important;
+  font-family: var(--font-geist), system-ui, sans-serif !important;
 }
 
 /* Yellow underline on accent words (ally.co style) */

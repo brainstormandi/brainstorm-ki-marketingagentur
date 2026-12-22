@@ -14,6 +14,7 @@ import LeadMagnet from './components/LeadMagnet';
 import TestimonialSlider from './components/TestimonialSlider';
 import FAQ from './components/FAQ';
 import Blog from './components/Blog';
+import RegionalLocations from './components/RegionalLocations';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollReveal from './components/ScrollReveal';
@@ -109,6 +110,7 @@ export default function Home() {
         <LeadMagnet />
         <FAQ />
         <Blog />
+        <RegionalLocations />
         <Contact />
         <IndustryMarquee />
       </main>

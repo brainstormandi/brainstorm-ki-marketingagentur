@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Sparkles, CheckCircle2 } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -358,13 +360,13 @@ export default function WerbeagenturAmstetten() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
                      <span className="font-sans block">Webseite in Amstetten erstellen lassen:</span>
-                     <span className="font-sans block text-transparent text-[#1C1C1C] pb-2">Dein Partner im Mostviertel</span>
+                     <span className="font-sans block text-[#1C1C1C] pb-2">Dein Partner im Mostviertel</span>
                   </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Amstetten ist mit dem Wirtschaftspark, dem CCA und seiner starken Industrie der pulsierende Knotenpunkt im Herzen des Mostviertels. Für erfolgreiche Unternehmen vor Ort reicht eine einfache Visitenkarte im Netz schon lange nicht mehr aus. Es bedarf einer hochkonvertierenden Webseite und starken Homepage-Infrastruktur, um Mitarbeiter zu gewinnen und Kunden zu überzeugen.
+                     Amstetten ist mit dem Wirtschaftspark, dem CCA und seiner starken Industrie der pulsierende Knotenpunkt im Herzen des Mostviertels. Für erfolgreiche Unternehmen vor Ort reicht eine einfache Visitenkarte im Netz schon lange nicht mehr aus. Es bedarf einer <Link href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">hochkonvertierenden Webseite</Link> und starken Homepage-Infrastruktur, um <Link href="/blog/social-recruiting-fachkraefte-handwerk-kmu" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Mitarbeiter zu gewinnen</Link> und Kunden zu überzeugen.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Als deine regionale Werbeagentur sitzen wir direkt nebenan in Seitenstetten im Bezirk Amstetten. Ob bei einem strategischen Vor-Ort-Termin rund um Amstetten, das Ybbstal und Mauthausen oder zeitsparend und unkompliziert per Video-Call – wir richten uns flexibel nach deinem Kalender, um deine neue Website gemeinsam zu planen und erfolgreich umzusetzen.
+                     Als deine regionale <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Webdesign &amp; KI-Werbeagentur</Link> sitzen wir direkt nebenan in Seitenstetten im Bezirk Amstetten. Ob bei einem strategischen Vor-Ort-Termin rund um Amstetten, das Ybbstal und Mauthausen oder zeitsparend und unkompliziert per Video-Call – wir richten uns flexibel nach deinem Kalender, um deine neue Website gemeinsam zu planen und erfolgreich umzusetzen.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -513,6 +515,23 @@ export default function WerbeagenturAmstetten() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="Amstetten & Mostviertel"
+          regionSubtitle="Tipps zu Webdesign, Fixpreisen, Local SEO und Fachkräftegewinnung für Betriebe im Bezirk Amstetten."
+          homeAnchor="KI-Werbeagentur für Webdesign, SEO & GEO in Österreich"
+          guideSlugs={[
+            'ultimativer-guide-kmu-webseiten-oesterreich',
+            'social-recruiting-fachkraefte-handwerk-kmu',
+            'mythos-billig-website-foerderung-kostenfalle-kmu',
+            'lokale-dominanz-google-maps',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+            { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
+            { href: '/werbeagentur-st-poelten', label: 'SEO & Webdesign St. Pölten' },
+          ]}
+        />
 
         {/* SERVICES & LEISTUNGEN */}
         <Services />

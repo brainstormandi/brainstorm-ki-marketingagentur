@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from 'react';
-import { ChevronDown, HelpCircle } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, ChevronDown } from 'lucide-react';
 import { FAQS } from '../constants';
 import ScrollReveal from './ScrollReveal';
 
@@ -63,7 +64,22 @@ const FAQ = () => {
                 >
                     <div className="overflow-hidden">
                         <div className="px-5 sm:px-6 pb-5 pt-1 font-[var(--font-inter)] text-[#1C1C1C]/75 text-[14px] sm:text-[15px] leading-relaxed border-t border-[#1C1C1C]/5">
-                            {faq.answer}
+                            <p>{faq.answer}</p>
+                            {faq.links && faq.links.length > 0 && (
+                                <div className="mt-3 pt-3 border-t border-[#1C1C1C]/5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-[13px]">
+                                    <span className="font-bold uppercase tracking-wider text-[#1C1C1C]/45">Vertiefend:</span>
+                                    {faq.links.map((item) => (
+                                        <Link
+                                            key={item.href}
+                                            href={item.href}
+                                            className="inline-flex items-center gap-1 font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:text-[#1C1C1C]/75 hover:decoration-[#1C1C1C] transition-colors"
+                                        >
+                                            <span>{item.label}</span>
+                                            <ArrowRight className="w-3 h-3 text-[#F7C429] shrink-0" />
+                                        </Link>
+                                    ))}
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>

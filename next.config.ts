@@ -3,9 +3,9 @@ import type { NextConfig } from "next";
 const cspHeader = [
   "default-src 'self'",
   "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "style-src 'self' 'unsafe-inline'",
   "img-src 'self' blob: data: https://images.unsplash.com https://ki-marketingagentur.jetzt",
-  "font-src 'self' data: https://fonts.gstatic.com",
+  "font-src 'self' data:",
   "media-src 'self' blob: data:",
   "connect-src 'self' https://generativelanguage.googleapis.com wss://generativelanguage.googleapis.com",
   "frame-src 'self' https://calendly.com",

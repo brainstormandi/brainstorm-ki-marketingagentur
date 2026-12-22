@@ -1,5 +1,7 @@
 "use client";
 import React from 'react';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { SERVICES } from '../constants';
 import ScrollReveal from './ScrollReveal';
 
@@ -95,6 +97,15 @@ const Services = () => {
                                             <span className={`font-[var(--font-inter)] text-xs sm:text-sm font-bold uppercase tracking-wider block mt-1 ${isHighlighted ? 'text-white/60' : 'text-white/50'}`}>
                                                 {service.stat.label}
                                             </span>
+                                            {service.guideLink && (
+                                                <Link
+                                                    href={service.guideLink.href}
+                                                    className="inline-flex items-center gap-1.5 mt-3 text-[12px] font-[var(--font-inter)] font-semibold text-[#F7C429] hover:text-white transition-colors group"
+                                                >
+                                                    <span>{service.guideLink.label}</span>
+                                                    <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-1" />
+                                                </Link>
+                                            )}
                                         </div>
                                     )}
                                 </div>

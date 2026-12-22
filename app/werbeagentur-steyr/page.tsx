@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -322,8 +324,8 @@ export default function WerbeagenturSteyr() {
                             Regionale Expertise
                         </div>
                         <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            dein Partner für <br className="hidden sm:block" />
-                            <span className="text-transparent text-[#1C1C1C]">Webdesign in Steyr</span>
+                            Dein Partner für <br className="hidden sm:block" />
+                            <span className="text-[#1C1C1C]">Webdesign in Steyr</span>
                         </h2>
                         <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
                             Agentur-Expertise, die vor Ort ist. Wir konzipieren deine hochmoderne Website – präzise zugeschnitten auf den Markt in und um Steyr.
@@ -355,13 +357,13 @@ export default function WerbeagenturSteyr() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Erfolg rund um</span>
-<span className="font-sans block text-transparent text-[#1C1C1C] pb-2">die Eisenstadt</span>
+<span className="font-sans block text-[#1C1C1C] pb-2">die Eisenstadt</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Steyr ist ein traditionsreiches Wirtschaftszentrum. Vom Stadtplatz bis nach Garsten spürt man die hohe Innovationskraft dieser Region. Mit uns hast du nicht einfach "nur" eine Agentur, die schönen Code schreibt – sondern einen Partner, der Homepages kreiert, die Besucher magisch anziehen und in treue Kunden verwandeln.
+                     Steyr ist ein traditionsreiches Wirtschaftszentrum. Vom Stadtplatz bis nach Garsten spürt man die hohe Innovationskraft dieser Region. Als erfahrene <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Webdesign &amp; KI-Werbeagentur</Link> schreiben wir nicht nur schönen Code – wir kreieren Homepages, die Besucher anziehen und in Kunden sowie <Link href="/blog/die-webseite-als-recruiting-maschine" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">qualifizierte Bewerber</Link> verwandeln.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Wir setzen uns bei einem Video-Call, Web-Konferenz oder direkt bei dir im Raum Steyr zusammen. Ganz flexibel nach deinem Kalender besprechen wir, was eine professionell erstellte Firmenwebseite heute wirklich liefern muss: Sichtbarkeit in Google, Top-Performance auf dem Smartphone und kristallklare Botschaften.
+                     Wir setzen uns bei einem Video-Call, Web-Konferenz oder direkt bei dir im Raum Steyr zusammen. Ganz flexibel nach deinem Kalender besprechen wir, was eine professionell erstellte Firmenwebseite heute wirklich liefern muss: Sichtbarkeit in Google, <Link href="/blog/mobile-first-design-kmu" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Mobile-First Performance</Link> auf dem Smartphone und kristallklare Botschaften.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -422,6 +424,23 @@ export default function WerbeagenturSteyr() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="Steyr & Ennstal"
+          regionSubtitle="Ratgeber zu Mobile-First Webdesign, Karriereseiten, Fixpreisen und Local SEO für Betriebe in Steyr und Steyr-Land."
+          homeAnchor="KI-Werbeagentur für Webseiten, Landingpages & SEO"
+          guideSlugs={[
+            'die-webseite-als-recruiting-maschine',
+            'mobile-first-design-kmu',
+            'mythos-billig-website-foerderung-kostenfalle-kmu',
+            'lokale-dominanz-google-maps',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
+            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
+          ]}
+        />
 
         <Services />
         <SteyrFAQ />

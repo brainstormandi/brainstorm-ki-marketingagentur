@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -317,8 +319,8 @@ export default function WerbeagenturWien() {
                             Local Expertise
                         </div>
                         <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            dein Webdesign-Partner <br className="hidden sm:block" />
-                            <span className="text-transparent text-[#1C1C1C]">für den Standort Wien</span>
+                            Dein Webdesign-Partner <br className="hidden sm:block" />
+                            <span className="text-[#1C1C1C]">für den Standort Wien</span>
                         </h2>
                         <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
                             Wir kombinieren Agentur-Expertise auf Metropol-Niveau mit der Effizienz moderner KI-Prozesse. Das Ergebnis: Webseiten, die in Wien wirklich herausstechen.
@@ -350,13 +352,13 @@ export default function WerbeagenturWien() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Digital erfolgreich</span>
-<span className="font-sans block text-transparent text-[#1C1C1C] pb-2">im Großraum Wien</span>
+<span className="font-sans block text-[#1C1C1C] pb-2">im Großraum Wien</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Egal ob in der Stadt selber, oder dem vitalen Speckgürtel im Wiener Becken: du konkurrierst digital um die besten Fachkräfte und die lukrativsten Kundenaufträge. Eine gewöhnliche Firmenwebseite fällt hier sofort durchs Raster.
+                     Egal ob in der Stadt selbst oder im vitalen Speckgürtel im Wiener Becken: Du konkurrierst digital um die besten Fachkräfte und die lukrativsten Kundenaufträge. Eine gewöhnliche Firmenwebseite ohne <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">SEO- und GEO-Strategie</Link> fällt hier sofort durchs Raster.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Als schlagkräftige, KI-getriebene Werbeagentur haben wir perfekten Service digitalisiert. Von der Planung in Videocalls bis zum messerscharfen Design – wir sorgen dafür, dass dein Unternehmen im Großraum Wien durch atemberaubende Websites und smarte Landingpages sofort ins Auge sticht.
+                     Als schlagkräftige <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> haben wir unseren Service digitalisiert. Von der Planung in Videocalls bis zu <Link href="/blog/warum-ladezeit-wichtig-ist" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">blitzschnellen Landingpages</Link> – wir sorgen dafür, dass dein Unternehmen im Großraum Wien sofort gefunden wird und überzeugt.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -417,6 +419,23 @@ export default function WerbeagenturWien() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="Wien & Umgebung"
+          regionSubtitle="Strategien zu SEO-Kosten, EU AI Act, KI-Automatisierung und Ladezeit für Unternehmen im Großraum Wien."
+          homeAnchor="Webseite & Landingpage Agentur Österreich"
+          guideSlugs={[
+            'wie-viel-kostet-seo-oesterreich',
+            'ai-act-eu-transparenzregeln-kmu',
+            'ki-marketing-grundlagen-chancen-kmu',
+            'warum-ladezeit-wichtig-ist',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-st-poelten', label: 'SEO & Webdesign St. Pölten' },
+            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-salzburg', label: 'Webdesign Salzburg' },
+          ]}
+        />
 
         <Services />
         <WienFAQ />

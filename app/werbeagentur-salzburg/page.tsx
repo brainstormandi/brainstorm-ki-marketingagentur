@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalInternalLinks from '../components/RegionalInternalLinks';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -322,8 +324,8 @@ export default function WerbeagenturSalzburg() {
                             Innovationsstandort Salzburg
                         </div>
                         <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            dein Partner für <br className="hidden sm:block" />
-                            <span className="text-transparent text-[#1C1C1C]">Webdesign in Salzburg</span>
+                            Dein Partner für <br className="hidden sm:block" />
+                            <span className="text-[#1C1C1C]">Webdesign in Salzburg</span>
                         </h2>
                         <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
                             Wir bringen moderne Werbeagentur-Expertise direkt in die Mozartstadt. Premium Webdesign, psychologisch optimiert für deinen Unternehmenserfolg in Salzburg.
@@ -355,13 +357,13 @@ export default function WerbeagenturSalzburg() {
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Digital erfolgreich</span>
-<span className="font-sans block text-transparent text-[#1C1C1C] pb-2">in der Festspielstadt</span>
+<span className="font-sans block text-[#1C1C1C] pb-2">in der Festspielstadt</span>
 </h2>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
-                     Salzburg steht für Weltklasse – und genau diesen Anspruch sollte auch deine digitale Präsenz widerspiegeln. In einem Markt, der Tradition und Innovation so eng verknüpft wie kaum ein anderer, benötigen du eine Webseite, die beides beherrscht: Vertrauenswürdigkeit und modernste Conversion-Technik.
+                     Salzburg steht für Weltklasse – und genau diesen Anspruch sollte auch deine digitale Präsenz widerspiegeln. In einem Markt, der Tradition und Innovation so eng verknüpft wie kaum ein anderer, benötigst du eine Webseite mit <Link href="/blog/verkaufspsychologie-conversion-rate-optimierung" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">verkaufspsychologischer Conversion-Technik</Link> und klarem Vertrauensaufbau.
                   </p>
                   <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
-                     Ob KMU am Nonntal, innovative Startups in der Science City oder etablierte Betriebe im Umland – wir sind dein Partner für den digitalen Vorsprung. Durch unseren KI-fokussierten Ansatz erstellen wir Inhalte, die nicht nur Google, sondern vor allem deine Kunden in Salzburg überzeugen. Flexibel, schnell und absolut präzise in der Umsetzung.
+                     Ob KMU im Nonntal, innovative Startups in der Science City oder etablierte Betriebe im Umland – als <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur Österreich</Link> erstellen wir Inhalte mit echtem <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">SEO- &amp; GEO-Fokus</Link>, die nicht nur Google, sondern vor allem deine Kunden in Salzburg überzeugen.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
@@ -422,6 +424,23 @@ export default function WerbeagenturSalzburg() {
             </div>
           </div>
         </section>
+
+        <RegionalInternalLinks
+          cityName="Salzburg"
+          regionSubtitle="Insights zu Verkaufspsychologie, KI-Positionierung, SEO-Kosten und Storytelling für Betriebe im Salzburger Land."
+          homeAnchor="KI-Werbeagentur für Webdesign, SEO & Landingpages"
+          guideSlugs={[
+            'verkaufspsychologie-conversion-rate-optimierung',
+            'warum-ki-im-marketing-dich-nicht-ersetzt',
+            'wie-viel-kostet-seo-oesterreich',
+            'emotionale-geschichten-schluessel-zu-mehr-kaeufen',
+          ]}
+          neighbors={[
+            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-wien', label: 'Werbeagentur & SEO Wien' },
+            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+          ]}
+        />
 
         <Services />
         <SalzburgFAQ />

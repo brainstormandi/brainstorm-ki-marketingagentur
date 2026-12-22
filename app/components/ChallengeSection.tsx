@@ -1,7 +1,7 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Users, TrendingUp, Clock, ShieldCheck } from 'lucide-react';
+import { Users, TrendingUp, Clock, ShieldCheck } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 
 // ally.co Section 2: "Because Access Matters." — massive display headline + stats
@@ -20,7 +20,8 @@ const ChallengeSection = () => {
             title: 'Fachkräftemangel',
             badge: 'Bremse',
             desc: 'Gutes Personal ist rar, teuer und schwer zu halten. Offene Stellen bremsen dein tägliches Wachstum.',
-            rule: 'Eine KI-Website arbeitet 24/7 vollautomatisch.'
+            rule: 'Eine KI-Website arbeitet 24/7 vollautomatisch.',
+            href: '/blog/die-webseite-als-recruiting-maschine'
         },
         {
             n: '2',
@@ -28,7 +29,8 @@ const ChallengeSection = () => {
             title: 'Konkurrenz im Netz',
             badge: 'Gefahr',
             desc: 'Konzerne besetzen mit riesigen Budgets die Suchergebnisse und drängen traditionelle KMUs zurück.',
-            rule: 'Modernstes GEO & SEO macht dich unübersehbar.'
+            rule: 'Modernstes GEO & SEO macht dich unübersehbar.',
+            href: '/blog/wie-viel-kostet-seo-oesterreich'
         },
         {
             n: '3',
@@ -36,7 +38,8 @@ const ChallengeSection = () => {
             title: 'Massiver Zeitmangel',
             badge: 'Verlust',
             desc: 'Du bist voll im Tagesgeschäft gefangen. Marketing bleibt auf der Strecke – und damit neue Kunden.',
-            rule: 'Automatisierte Leads kommen ganz ohne Zeitaufwand.'
+            rule: 'Automatisierte Leads kommen ganz ohne Zeitaufwand.',
+            href: '/blog/ki-marketing-grundlagen-chancen-kmu'
         }
     ];
 
@@ -110,9 +113,12 @@ const ChallengeSection = () => {
                                     {/* Footer Rule Row */}
                                     <div className="flex items-start gap-2.5">
                                         <ShieldCheck className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" />
-                                        <p className="font-[var(--font-inter)] text-[14px] text-[#1C1C1C] font-bold leading-relaxed">
+                                        <Link
+                                            href={c.href}
+                                            className="font-[var(--font-inter)] text-[14px] text-[#1C1C1C] font-bold leading-relaxed underline decoration-[#F7C429]/60 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                        >
                                             {c.rule}
-                                        </p>
+                                        </Link>
                                     </div>
                                 </div>
                             </ScrollReveal>
