@@ -5,16 +5,19 @@ import Image from 'next/image';
 import { Menu, X, ChevronDown, ArrowRight } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 import { INDUSTRIES_OVERVIEW } from '../data/industriesData';
+import { SERVICES_OVERVIEW } from '../data/servicesData';
 
 interface NavbarProps {
     theme?: 'light' | 'dark';
 }
 
+type OpenDropdown = 'leistungen' | 'branchen' | null;
+
 const Navbar = ({ theme = 'light' }: NavbarProps) => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [isScrolled, setIsScrolled] = useState(false);
-    const [isBranchenOpen, setIsBranchenOpen] = useState(false);
-    const dropdownRef = useRef<HTMLDivElement | null>(null);
+    const [openDropdown, setOpenDropdown] = useState<OpenDropdown>(null);
+    const navRef = useRef<HTMLElement | null>(null);
     const hoverTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     useEffect(() => {
@@ -27,16 +30,16 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
     }, []);
 
     useEffect(() => {
-        if (!isMobileMenuOpen && !isBranchenOpen) return;
+        if (!isMobileMenuOpen && !openDropdown) return;
         const onKeyDown = (e: KeyboardEvent) => {
             if (e.key === 'Escape') {
                 setIsMobileMenuOpen(false);
-                setIsBranchenOpen(false);
+                setOpenDropdown(null);
             }
         };
         const onClickOutside = (e: MouseEvent) => {
-            if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
-                setIsBranchenOpen(false);
+            if (navRef.current && !navRef.current.contains(e.target as Node)) {
+                setOpenDropdown(null);
             }
         };
         window.addEventListener('keydown', onKeyDown);
@@ -45,7 +48,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
             window.removeEventListener('keydown', onKeyDown);
             document.removeEventListener('mousedown', onClickOutside);
         };
-    }, [isMobileMenuOpen, isBranchenOpen]);
+    }, [isMobileMenuOpen, openDropdown]);
 
     useEffect(() => {
         return () => {
@@ -53,27 +56,16 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
         };
     }, []);
 
-    const handleDropdownEnter = () => {
+    const handleDropdownEnter = (menu: Exclude<OpenDropdown, null>) => {
         if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
-        setIsBranchenOpen(true);
+        setOpenDropdown(menu);
     };
 
     const handleDropdownLeave = () => {
         hoverTimeoutRef.current = setTimeout(() => {
-            setIsBranchenOpen(false);
+            setOpenDropdown(null);
         }, 120);
     };
-
-    const mobileMenuItems = [
-        { name: 'Leistungen', href: '/#loesungen' },
-        { name: 'Branchen', href: '/#branchen' },
-        { name: 'Angebote', href: '/#angebote' },
-        { name: 'Erfolge', href: '/#erfolge' },
-        { name: 'Über uns', href: '/#agentur' },
-        { name: 'Gratis-Check', href: '/#gratis-check' },
-        { name: 'FAQ', href: '/#faq' },
-        { name: 'Blog', href: '/blog' },
-    ];
 
     const isDark = theme === 'dark';
 
@@ -85,19 +77,23 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
             ? 'bg-[#F5EFE6]/90 backdrop-blur-md shadow-[0_10px_30px_-14px_rgba(28,28,28,0.12)] text-[#1C1C1C]'
             : 'bg-[#F5EFE6]/95 text-[#1C1C1C]';
 
+    const navLinkClass = isDark
+        ? 'font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-white hover:underline decoration-[#F7C429] decoration-2 underline-offset-8 transition-colors whitespace-nowrap no-underline cursor-pointer'
+        : 'font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-8 transition-colors whitespace-nowrap no-underline cursor-pointer';
+
     return (
         <>
             {/* ── STICKY MODERN HEADER ── */}
             <header className={`sticky top-0 z-50 w-full overflow-visible transition-all duration-300 ${headerClasses}`}>
                 <div
-                    className={`w-full px-6 md:px-12 lg:px-28 xl:px-36 flex items-center justify-between gap-4 transition-all duration-300 ${
+                    className={`max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between gap-4 transition-all duration-300 ${
                         isScrolled ? 'h-[74px] lg:h-[80px]' : 'h-[88px] lg:h-[96px]'
                     }`}
                 >
                     {/* Left: Oversized Brand Logo at top, fitting neatly inside header on scroll */}
                     <Link
                         href="/"
-                        className="relative shrink-0 z-50 flex items-center h-full w-[170px] sm:w-[205px] lg:w-[155px] xl:w-[220px] 2xl:w-[240px] no-underline group"
+                        className="relative shrink-0 z-50 flex items-center h-full w-[170px] sm:w-[205px] lg:w-[155px] xl:w-[220px] no-underline group"
                         aria-label="BrainStorm KI Werbeagentur Startseite"
                     >
                         <div
@@ -118,46 +114,115 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                         </div>
                     </Link>
 
-                    {/* Center: Modern Rounded Navigation (Desktop) */}
+                    {/* Center: Clean Open Navigation (Desktop) */}
                     <nav
+                        ref={navRef}
                         aria-label="Hauptnavigation"
-                        className="hidden lg:flex items-center gap-0.5 xl:gap-1 bg-white/80 border border-[#1C1C1C]/10 rounded-2xl px-1.5 xl:px-2 py-1.5 shadow-[0_2px_10px_-4px_rgba(28,28,28,0.06)]"
+                        className="hidden lg:flex items-center gap-6 xl:gap-7"
                     >
-                        <Link
-                            href="/#loesungen"
-                            className="px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors whitespace-nowrap no-underline"
-                        >
-                            Leistungen
-                        </Link>
-
-                        {/* Branchen Dropdown */}
+                        {/* Leistungen Dropdown */}
                         <div
-                            ref={dropdownRef}
                             className="relative"
-                            onMouseEnter={handleDropdownEnter}
+                            onMouseEnter={() => handleDropdownEnter('leistungen')}
                             onMouseLeave={handleDropdownLeave}
                         >
                             <button
                                 type="button"
-                                onClick={() => setIsBranchenOpen((prev) => !prev)}
-                                aria-expanded={isBranchenOpen}
+                                onClick={() => setOpenDropdown((prev) => (prev === 'leistungen' ? null : 'leistungen'))}
+                                aria-expanded={openDropdown === 'leistungen'}
                                 aria-haspopup="menu"
-                                className={`inline-flex items-center gap-1 px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold transition-colors whitespace-nowrap cursor-pointer ${
-                                    isBranchenOpen
-                                        ? 'bg-[#F5EFE6] text-[#1C1C1C]'
-                                        : 'text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6]'
+                                className={`inline-flex items-center gap-1 ${navLinkClass} ${
+                                    openDropdown === 'leistungen' ? 'underline' : ''
                                 }`}
                             >
-                                <span>Branchen</span>
+                                <span>Leistungen</span>
                                 <ChevronDown
                                     className={`w-4 h-4 transition-transform duration-200 ${
-                                        isBranchenOpen ? 'rotate-180 text-[#1C1C1C]' : 'text-[#1C1C1C]/60'
+                                        openDropdown === 'leistungen'
+                                            ? 'rotate-180 text-[#F7C429]'
+                                            : isDark
+                                                ? 'text-white/75'
+                                                : 'text-[#1C1C1C]/70'
                                     }`}
                                     aria-hidden="true"
                                 />
                             </button>
 
-                            {isBranchenOpen && (
+                            {openDropdown === 'leistungen' && (
+                                <div
+                                    role="menu"
+                                    aria-label="Leistungen"
+                                    className="absolute left-0 top-full pt-3 z-50 w-[400px]"
+                                >
+                                    <div className="bg-white rounded-2xl border border-[#1C1C1C]/12 shadow-[0_24px_50px_-18px_rgba(28,28,28,0.22)] p-4">
+                                        <div className="flex flex-col gap-1">
+                                            {SERVICES_OVERVIEW.map((srv) => (
+                                                <Link
+                                                    key={srv.slug}
+                                                    href={srv.href}
+                                                    role="menuitem"
+                                                    onClick={() => setOpenDropdown(null)}
+                                                    className="px-3.5 py-2.5 rounded-xl hover:bg-[#F5EFE6] transition-colors flex items-start justify-between gap-3 no-underline group/item"
+                                                >
+                                                    <div>
+                                                        <span className="font-[var(--font-inter)] text-[15px] font-semibold text-[#1C1C1C] block leading-snug">
+                                                            {srv.name}
+                                                        </span>
+                                                        <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/65 block mt-0.5 leading-snug">
+                                                            {srv.shortDesc}
+                                                        </span>
+                                                    </div>
+                                                    <ArrowRight className="w-4 h-4 text-[#F7C429] shrink-0 mt-1 opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all" />
+                                                </Link>
+                                            ))}
+                                        </div>
+                                        <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
+                                            <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60">
+                                                Aus einer Hand
+                                            </span>
+                                            <Link
+                                                href="/#loesungen"
+                                                onClick={() => setOpenDropdown(null)}
+                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-xs font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                            >
+                                                <span>Alle Leistungen auf der Startseite</span>
+                                                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                                            </Link>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
+                        </div>
+
+                        {/* Branchen Dropdown */}
+                        <div
+                            className="relative"
+                            onMouseEnter={() => handleDropdownEnter('branchen')}
+                            onMouseLeave={handleDropdownLeave}
+                        >
+                            <button
+                                type="button"
+                                onClick={() => setOpenDropdown((prev) => (prev === 'branchen' ? null : 'branchen'))}
+                                aria-expanded={openDropdown === 'branchen'}
+                                aria-haspopup="menu"
+                                className={`inline-flex items-center gap-1 ${navLinkClass} ${
+                                    openDropdown === 'branchen' ? 'underline' : ''
+                                }`}
+                            >
+                                <span>Branchen</span>
+                                <ChevronDown
+                                    className={`w-4 h-4 transition-transform duration-200 ${
+                                        openDropdown === 'branchen'
+                                            ? 'rotate-180 text-[#F7C429]'
+                                            : isDark
+                                                ? 'text-white/75'
+                                                : 'text-[#1C1C1C]/70'
+                                    }`}
+                                    aria-hidden="true"
+                                />
+                            </button>
+
+                            {openDropdown === 'branchen' && (
                                 <div
                                     role="menu"
                                     aria-label="Branchen-Lösungen"
@@ -170,7 +235,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                                     key={item.slug}
                                                     href={item.href}
                                                     role="menuitem"
-                                                    onClick={() => setIsBranchenOpen(false)}
+                                                    onClick={() => setOpenDropdown(null)}
                                                     className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
                                                 >
                                                     <span>{item.name}</span>
@@ -184,7 +249,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                             </span>
                                             <Link
                                                 href="/#branchen"
-                                                onClick={() => setIsBranchenOpen(false)}
+                                                onClick={() => setOpenDropdown(null)}
                                                 className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-xs font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
                                             >
                                                 <span>Alle 12 Branchen im Überblick</span>
@@ -196,47 +261,32 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                             )}
                         </div>
 
-                        <Link
-                            href="/#angebote"
-                            className="px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors whitespace-nowrap no-underline"
-                        >
-                            Angebote
+                        <Link href="/preise" className={navLinkClass}>
+                            Preise
                         </Link>
-                        <Link
-                            href="/#erfolge"
-                            className="px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors whitespace-nowrap no-underline"
-                        >
-                            Erfolge
-                        </Link>
-                        <Link
-                            href="/#agentur"
-                            className="px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors whitespace-nowrap no-underline"
-                        >
+                        <Link href="/ueber-uns" className={navLinkClass}>
                             Über uns
                         </Link>
-                        <Link
-                            href="/blog"
-                            className="px-2.5 xl:px-3.5 2xl:px-4 py-2 rounded-xl font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors whitespace-nowrap no-underline"
-                        >
+                        <Link href="/blog" className={navLinkClass}>
                             Blog
                         </Link>
                     </nav>
 
                     {/* Right: Actions & Mobile Hamburger */}
-                    <div className="flex items-center gap-3 2xl:gap-5 shrink-0">
+                    <div className="flex items-center gap-4 xl:gap-6 shrink-0">
                         <Link
                             href="/#gratis-check"
-                            className={`hidden 2xl:inline-flex font-[var(--font-inter)] text-[17px] font-semibold underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors whitespace-nowrap ${
+                            className={`hidden xl:inline-flex font-[var(--font-inter)] text-[17px] font-semibold underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors whitespace-nowrap ${
                                 isDark
-                                    ? 'text-white/85 hover:text-white'
-                                    : 'text-[#1C1C1C]/80 hover:text-[#1C1C1C]'
+                                    ? 'text-white hover:text-white/80'
+                                    : 'text-[#1C1C1C] hover:text-[#1C1C1C]/75'
                             }`}
                         >
                             Gratis-Check
                         </Link>
 
                         <Link
-                            href="/#kontakt"
+                            href="/kontakt"
                             className="hidden sm:inline-flex items-center gap-1.5 bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] rounded-2xl px-5 xl:px-6 py-2.5 font-[var(--font-inter)] text-base xl:text-[17px] font-bold shadow-xs transition-all whitespace-nowrap no-underline"
                         >
                             <span>Kontakt</span>
@@ -265,14 +315,12 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
             {/* ── MOBILE MENU DRAWER ── */}
             {isMobileMenuOpen && (
                 <div className="fixed inset-0 z-[60] animate-fade-in flex">
-                    {/* Backdrop */}
                     <div
                         className="fixed inset-0 bg-[#111827]/40 backdrop-blur-sm"
                         onClick={() => setIsMobileMenuOpen(false)}
                         aria-hidden="true"
                     />
 
-                    {/* Drawer Content */}
                     <div
                         id="mobile-menu-drawer"
                         role="dialog"
@@ -298,32 +346,51 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                             <button
                                 type="button"
                                 onClick={() => setIsMobileMenuOpen(false)}
-                                className="min-w-[44px] min-h-[44px] flex items-center justify-center p-2 text-[#1C1C1C] rounded-full border border-[#1C1C1C]/20 hover:bg-[#F7C429] hover:border-[#F7C429] transition-all cursor-pointer shrink-0"
+                                className="min-w-[44px] min-h-[44px] flex items-center justify-center p-2 text-[#1C1C1C] rounded-2xl border border-[#1C1C1C]/20 hover:bg-[#F7C429] hover:border-[#F7C429] transition-all cursor-pointer shrink-0"
                                 aria-label="Menü schließen"
                             >
                                 <X className="w-5 h-5" />
                             </button>
                         </div>
 
-                        {/* Middle Area: Links list */}
-                        <div className="flex flex-col gap-2 sm:gap-2.5 py-2 sm:py-4 my-auto">
-                            {mobileMenuItems.map((item) => (
-                                <Link
-                                    key={item.name}
-                                    href={item.href}
-                                    onClick={() => setIsMobileMenuOpen(false)}
-                                    className="font-[var(--font-vollkorn)] font-semibold text-[22px] sm:text-2xl tracking-tight text-[#1C1C1C] hover:text-[#1C1C1C] hover:translate-x-1 transition-all cursor-pointer leading-tight py-0.5"
-                                >
-                                    {item.name}
-                                </Link>
-                            ))}
-                            <Link
-                                href="/#kontakt"
-                                onClick={() => setIsMobileMenuOpen(false)}
-                                className="font-[var(--font-vollkorn)] font-semibold text-[22px] sm:text-2xl tracking-tight text-[#1C1C1C] hover:translate-x-1 transition-all cursor-pointer leading-tight py-0.5"
-                            >
-                                Kontakt
-                            </Link>
+                        {/* Middle Area: Links */}
+                        <div className="flex flex-col gap-5 py-4 my-auto">
+                            <div>
+                                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/60 block mb-2">
+                                    Leistungen
+                                </span>
+                                <div className="flex flex-col gap-1.5">
+                                    {SERVICES_OVERVIEW.map((srv) => (
+                                        <Link
+                                            key={srv.slug}
+                                            href={srv.href}
+                                            onClick={() => setIsMobileMenuOpen(false)}
+                                            className="font-[var(--font-inter)] font-semibold text-base text-[#1C1C1C]/85 hover:text-[#1C1C1C] py-0.5"
+                                        >
+                                            {srv.name}
+                                        </Link>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div className="pt-4 border-t border-[#1C1C1C]/10 flex flex-col gap-2">
+                                {[
+                                    { name: 'Branchen', href: '/#branchen' },
+                                    { name: 'Preise', href: '/preise' },
+                                    { name: 'Über uns', href: '/ueber-uns' },
+                                    { name: 'Blog', href: '/blog' },
+                                    { name: 'Kontakt', href: '/kontakt' },
+                                ].map((item) => (
+                                    <Link
+                                        key={item.name}
+                                        href={item.href}
+                                        onClick={() => setIsMobileMenuOpen(false)}
+                                        className="font-[var(--font-vollkorn)] font-semibold text-[22px] tracking-tight text-[#1C1C1C] hover:translate-x-1 transition-all cursor-pointer leading-tight py-0.5"
+                                    >
+                                        {item.name}
+                                    </Link>
+                                ))}
+                            </div>
                         </div>
 
                         {/* Contact Info Buttons */}

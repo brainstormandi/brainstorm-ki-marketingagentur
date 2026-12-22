@@ -73,8 +73,8 @@ export default function BlogIndex() {
       />
       <Navbar />
       
-      <main className="flex-grow pt-24 sm:pt-28 pb-24 bg-[#F5EFE6]">
-        <div className="max-w-6xl mx-auto px-6 md:px-12">
+      <main className="flex-grow pt-24 sm:pt-28 lg:pt-32 pb-24 bg-[#F5EFE6]">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="text-center max-w-[68ch] mx-auto mb-16">
             <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/70 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/20">
               Wissen & Insights

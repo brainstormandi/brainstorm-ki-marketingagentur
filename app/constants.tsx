@@ -15,6 +15,8 @@ export const SERVICES = [
         description: "Wir bauen für deinen Betrieb psychologisch optimierte Webseiten, die rund um die Uhr wie dein bester Verkäufer arbeiten. Verwandle anonyme Besucher in zahlende Kunden und hebe dich mit blitzschneller Performance und erstklassigem Design klar vom lokalen Mitbewerb ab.",
         icon: <Layout className="w-8 h-8 text-primary" />,
         stat: { value: "80%", label: "mehr Conversion" },
+        serviceHref: "/webdesign-landingpages",
+        serviceLabel: "Mehr zu Webdesign & Landingpages",
         guideLink: { href: "/blog/verkaufspsychologie-conversion-rate-optimierung", label: "Ratgeber: Webdesign & Verkaufspsychologie" }
     },
     {
@@ -22,6 +24,8 @@ export const SERVICES = [
         description: "Finde qualifizierte Fachkräfte aus deiner Region, die nicht aktiv auf Jobbörsen suchen. Durch zielgerichtetes Social Recruiting und einfache 60-Sekunden-Bewerbungen sprechen wir wechselbereite Mitarbeiter direkt an und gewinnen sie ohne Umwege für dein Team.",
         icon: <Users className="w-8 h-8 text-primary" />,
         stat: { value: "+300%", label: "mehr Bewerbungen" },
+        serviceHref: "/social-recruiting",
+        serviceLabel: "Mehr zu Social Recruiting",
         guideLink: { href: "/blog/social-recruiting-fachkraefte-handwerk-kmu", label: "Ratgeber: Social Recruiting für Handwerk & KMU" }
     },
     {
@@ -29,6 +33,8 @@ export const SERVICES = [
         description: "Wir positionieren dein Unternehmen auf den Spitzenplätzen bei Google und modernen KI-Assistenten wie ChatGPT. Durch zukunftssichere Optimierung wirst du genau dann gefunden, wenn kaufbereite Kunden in deiner Region nach deinen Leistungen und Produkten suchen.",
         icon: <Search className="w-8 h-8 text-primary" />,
         stat: { value: "Top 3", label: "KI-Rankings" },
+        serviceHref: "/seo-geo-ki-suche",
+        serviceLabel: "Mehr zu SEO & KI-Suche (GEO)",
         guideLink: { href: "/blog/wie-viel-kostet-seo-oesterreich", label: "Ratgeber: SEO & GEO Kosten in Österreich" }
     },
     {
@@ -36,6 +42,8 @@ export const SERVICES = [
         description: "Überlass deinen Kundenstrom niemals dem Zufall. Mit hochpräzisen Werbekampagnen auf Google, Instagram und Facebook erreichen wir exakt deine Wunschzielgruppe in der Region – absolut budgetsicher, transparent messbar und voll auf maximalen Neukundengewinn optimiert.",
         icon: <Target className="w-8 h-8 text-primary" />,
         stat: { value: "5x", label: "höherer ROI" },
+        serviceHref: "/social-media-werbung",
+        serviceLabel: "Mehr zu Google & Meta Ads",
         guideLink: { href: "/blog/lokale-dominanz-google-maps", label: "Ratgeber: Local SEO & Google Maps" }
     },
     {
@@ -43,6 +51,8 @@ export const SERVICES = [
         description: "Wir bringen deine Marke auf Facebook, Instagram und LinkedIn professionell zum Strahlen. Baue eine dauerhafte Verbindung zu deiner regionalen Zielgruppe auf, stärke dein Firmenimage und ziehe verlässlich Kunden an, die Qualität und echte Handwerksarbeit schätzen.",
         icon: <Megaphone className="w-8 h-8 text-primary" />,
         stat: { value: "+120%", label: "mehr Reichweite" },
+        serviceHref: "/social-media-werbung",
+        serviceLabel: "Mehr zu Social Media Marketing",
         guideLink: { href: "/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen", label: "Ratgeber: Storytelling im Marketing" }
     },
     {
@@ -50,6 +60,8 @@ export const SERVICES = [
         description: "Befreie deinen Arbeitsalltag von zeitfressenden Routineaufgaben. Wir implementieren intelligente KI-Workflows für Terminbuchungen, Anfragen und Kundenkommunikation, die fehlerfrei im Hintergrund laufen und dir und deinem Team jede Woche wertvolle Stunden zurückholen.",
         icon: <Zap className="w-8 h-8 text-primary" />,
         stat: { value: "15h", label: "Zeitersparnis pro Woche" },
+        serviceHref: "/ki-automatisierung",
+        serviceLabel: "Mehr zu KI-Automatisierung",
         guideLink: { href: "/blog/ki-marketing-grundlagen-chancen-kmu", label: "Ratgeber: KI im Marketing für KMU" }
     }
 ];

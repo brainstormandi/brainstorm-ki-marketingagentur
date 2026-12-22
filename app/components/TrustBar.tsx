@@ -5,7 +5,7 @@ import { GOOGLE_REVIEW_LINK } from '../constants';
 const TrustBar = () => {
     return (
         <section className="py-6 sm:py-8 bg-white border-y border-gray-200">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex flex-col md:flex-row items-center justify-center sm:justify-between gap-8 md:gap-12 flex-wrap">
                     
                     <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 sm:gap-6 group">

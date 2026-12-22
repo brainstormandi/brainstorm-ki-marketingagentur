@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { blogPosts } from './data/blogData';
 import { INDUSTRIES_OVERVIEW } from './data/industriesData';
+import { SERVICES_OVERVIEW } from './data/servicesData';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ki-marketingagentur.jetzt";
@@ -63,6 +64,36 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return LAST_CONTENT_UPDATE;
   };
 
+  // Core Agency & Trust Pages
+  const hubRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${baseUrl}/preise`,
+      lastModified: LAST_CONTENT_UPDATE,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/ueber-uns`,
+      lastModified: LAST_CONTENT_UPDATE,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/kontakt`,
+      lastModified: LAST_CONTENT_UPDATE,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+  ];
+
+  // 5 Service Pillar Pages (High SEO & GEO Priority)
+  const serviceRoutes: MetadataRoute.Sitemap = SERVICES_OVERVIEW.map(srv => ({
+    url: `${baseUrl}${srv.href}`,
+    lastModified: LAST_CONTENT_UPDATE,
+    changeFrequency: 'weekly',
+    priority: 0.95,
+  }));
+
   // Industry Landing Pages (all 12 live)
   const industryRoutes: MetadataRoute.Sitemap = INDUSTRIES_OVERVIEW.filter(item => item.isLive).map(item => ({
     url: `${baseUrl}${item.href}`,
@@ -95,5 +126,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   ];
 
-  return [...coreRoutes, ...regionalRoutes, ...industryRoutes, ...blogRoutes, ...legalRoutes];
+  return [...coreRoutes, ...hubRoutes, ...serviceRoutes, ...regionalRoutes, ...industryRoutes, ...blogRoutes, ...legalRoutes];
 }

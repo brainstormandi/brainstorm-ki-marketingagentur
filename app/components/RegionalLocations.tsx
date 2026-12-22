@@ -60,7 +60,7 @@ const REGIONS = [
 export default function RegionalLocations() {
   return (
     <section id="standorte" className="scroll-mt-20 py-20 md:py-28 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 relative">
-      <div className="max-w-6xl mx-auto px-6 md:px-12">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-end">
           <ScrollReveal animation="reveal-right" className="lg:col-span-7">
             <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 inline-flex items-center gap-1.5">

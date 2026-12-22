@@ -5,26 +5,23 @@ import { ArrowRight, ChevronDown } from 'lucide-react';
 import { FAQS } from '../constants';
 import ScrollReveal from './ScrollReveal';
 
-const categories = [
-    { id: 'all', label: 'Alle Fragen' },
-    { id: 'webseite', label: 'Webseite & Fixpreise' },
-    { id: 'recruiting', label: 'Mitarbeitergewinnung' },
-    { id: 'socialmedia', label: 'Social Media' },
-    { id: 'ki', label: 'KI & Automatisierung' },
-    { id: 'seo', label: 'SEO & Google' }
+const CORE_FAQ_INDICES = [0, 1, 2, 13, 14, 17];
+
+const TOPIC_FAQ_LINKS = [
+    { href: '/webdesign-landingpages#faq', label: 'Webdesign & Barrierefreiheit' },
+    { href: '/seo-geo-ki-suche#faq', label: 'SEO & KI-Suche (GEO)' },
+    { href: '/social-recruiting#faq', label: 'Social Recruiting' },
+    { href: '/ki-automatisierung#faq', label: 'KI & EU AI Act 2026' },
+    { href: '/social-media-werbung#faq', label: 'Social Media & Ads' },
+    { href: '/preise#faq', label: 'Preise & Ablauf' },
 ];
 
 const FAQ = () => {
-    const [activeCategory, setActiveCategory] = useState('all');
-    const [openQuestion, setOpenQuestion] = useState<string | null>(FAQS[0]?.question || null);
+    const coreFaqs = CORE_FAQ_INDICES.map((i) => FAQS[i]);
+    const [openQuestion, setOpenQuestion] = useState<string | null>(coreFaqs[0]?.question || null);
 
-    const filteredFaqs = activeCategory === 'all' 
-        ? FAQS 
-        : FAQS.filter(f => f.category === activeCategory);
-
-    // Two masonry columns on desktop for minimal vertical scrolling
-    const leftCol = filteredFaqs.filter((_, i) => i % 2 === 0);
-    const rightCol = filteredFaqs.filter((_, i) => i % 2 !== 0);
+    const leftCol = coreFaqs.filter((_, i) => i % 2 === 0);
+    const rightCol = coreFaqs.filter((_, i) => i % 2 !== 0);
 
     const renderCard = (faq: typeof FAQS[0]) => {
         const isOpen = openQuestion === faq.question;
@@ -32,8 +29,8 @@ const FAQ = () => {
             <div
                 key={faq.question}
                 className={`border rounded-2xl transition-all duration-200 overflow-hidden ${
-                    isOpen 
-                        ? 'bg-white border-[#F7C429] shadow-sm' 
+                    isOpen
+                        ? 'bg-white border-[#F7C429] shadow-sm'
                         : 'bg-white/80 border-[#1C1C1C]/10 hover:bg-white hover:border-[#1C1C1C]/25'
                 }`}
             >
@@ -64,7 +61,7 @@ const FAQ = () => {
                     }`}
                 >
                     <div className="overflow-hidden">
-                        <div className="px-5 sm:px-6 pb-5 pt-1 font-[var(--font-inter)] text-[#1C1C1C]/75 text-[14px] sm:text-[15px] leading-relaxed border-t border-[#1C1C1C]/5">
+                        <div className="px-5 sm:px-6 pb-5 pt-1 font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] leading-relaxed border-t border-[#1C1C1C]/5">
                             <p>{faq.answer}</p>
                             {faq.links && faq.links.length > 0 && (
                                 <div className="mt-3 pt-3 border-t border-[#1C1C1C]/5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-[13px]">
@@ -90,10 +87,10 @@ const FAQ = () => {
 
     return (
         <section id="faq" className="scroll-mt-20 bg-[#F5EFE6] py-20 md:py-28">
-            <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── HEADER ── */}
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-10 items-end">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-12 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-6">
                         <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Antworten
@@ -109,52 +106,38 @@ const FAQ = () => {
                         </h2>
                     </ScrollReveal>
                     <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-6 flex items-end">
-                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed">
-                            Alles, was du über unsere Zusammenarbeit, Kosten, Mitarbeitergewinnung und KI-Webseiten wissen musst.
+                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base sm:text-[17px] leading-relaxed">
+                            Die 6 wichtigsten Fragen auf einen Blick – alle weiteren Fachfragen findest du gebündelt auf den jeweiligen Leistungsseiten.
                         </p>
                     </ScrollReveal>
                 </div>
 
-                {/* ── CATEGORY FILTER CHIPS ── */}
-                <ScrollReveal animation="reveal-up" className="mb-10">
-                    <div className="flex flex-wrap gap-2 sm:gap-2.5">
-                        {categories.map((cat) => {
-                            const isActive = activeCategory === cat.id;
-                            const count = cat.id === 'all' 
-                                ? FAQS.length 
-                                : FAQS.filter(f => f.category === cat.id).length;
-                            return (
-                                <button
-                                    key={cat.id}
-                                    onClick={() => {
-                                        setActiveCategory(cat.id);
-                                        setOpenQuestion(null);
-                                    }}
-                                    className={`px-4 py-2 rounded-full font-[var(--font-inter)] text-xs sm:text-[13px] font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
-                                        isActive
-                                            ? 'bg-[#1C1C1C] text-white shadow-sm'
-                                            : 'bg-white/70 text-[#1C1C1C]/70 hover:bg-white hover:text-[#1C1C1C] border border-[#1C1C1C]/10'
-                                    }`}
-                                >
-                                    <span>{cat.label}</span>
-                                    <span className={`text-[11px] px-1.5 py-0.5 rounded-full tabular-nums ${
-                                        isActive ? 'bg-white/20 text-white' : 'bg-[#1C1C1C]/8 text-[#1C1C1C]/70'
-                                    }`}>
-                                        {count}
-                                    </span>
-                                </button>
-                            );
-                        })}
-                    </div>
-                </ScrollReveal>
-
-                {/* ── 2-COLUMN MASONRY FAQ ACCORDION (Cuts scroll height by 50%) ── */}
+                {/* ── COMPACT 6-CARD 2-COLUMN FAQ ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-5 items-start">
                     <div className="flex flex-col gap-4">
                         {leftCol.map(renderCard)}
                     </div>
                     <div className="flex flex-col gap-4">
                         {rightCol.map(renderCard)}
+                    </div>
+                </div>
+
+                {/* ── TOPIC FAQ BAR ── */}
+                <div className="mt-10 pt-8 border-t border-[#1C1C1C]/10">
+                    <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 block mb-4">
+                        Alle weiteren Fachfragen nach Thema
+                    </span>
+                    <div className="flex flex-wrap gap-2.5">
+                        {TOPIC_FAQ_LINKS.map((topic) => (
+                            <Link
+                                key={topic.href}
+                                href={topic.href}
+                                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-[#1C1C1C]/10 font-[var(--font-inter)] text-sm sm:text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/20 transition-colors no-underline"
+                            >
+                                <span>{topic.label}</span>
+                                <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] shrink-0" />
+                            </Link>
+                        ))}
                     </div>
                 </div>
 

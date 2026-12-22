@@ -120,8 +120,8 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
       <main id="main-content">
         {/* ── 1. HERO ── */}
-        <section className="relative bg-[#F5EFE6] pt-14 sm:pt-16 pb-20 md:pb-24 border-b border-[#1C1C1C]/10">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+        <section className="relative bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-20 md:pb-24 border-b border-[#1C1C1C]/10">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             {/* Breadcrumb */}
             <nav aria-label="Breadcrumb" className="mb-8">
               <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/65">
@@ -276,7 +276,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 2. KAUFPSYCHOLOGIE DER BRANCHE ── */}
         <section className="py-20 md:py-28 bg-[#EDE7DB] border-b border-[#1C1C1C]/10">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
@@ -334,7 +334,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 3. DIE 6 PFLICHT-BAUSTEINE ── */}
         <section className="py-20 md:py-28 bg-[#F5EFE6]">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
@@ -389,7 +389,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 4. SUCHANFRAGEN-MATRIX ── */}
         <section className="py-20 md:py-28 bg-white border-y border-[#1C1C1C]/10">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
@@ -439,7 +439,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 5. RECRUITING & KI-AUTOMATISIERUNG (DUNKEL) ── */}
         <section className="py-20 md:py-28 bg-[#1C1C1C] text-white">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               {/* Left Pitch + KPIs */}
               <ScrollReveal animation="reveal-right" className="lg:col-span-5">
@@ -503,7 +503,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 6. ECHTE KUNDENSTIMMEN & REFERENZEN ── */}
         <section className="py-20 md:py-24 bg-[#F5EFE6]">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
@@ -620,7 +620,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 8. ABLAUF IN 4 SCHRITTEN ── */}
         <section className="py-20 md:py-28 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
@@ -679,7 +679,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
 
         {/* ── 10. INTERNE VERNETZUNG (BLOG, BRANCHEN, REGIONEN) ── */}
         <section className="py-20 bg-white border-t border-[#1C1C1C]/10">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
               <div>
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">

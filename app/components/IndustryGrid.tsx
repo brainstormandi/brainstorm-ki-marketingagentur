@@ -11,7 +11,7 @@ const IndustryGrid = () => {
       id="branchen"
       className="scroll-mt-20 py-20 md:py-28 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 relative"
     >
-      <div className="max-w-6xl mx-auto px-6 md:px-12">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         {/* ── HEADER ── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-14 items-end">
           <ScrollReveal animation="reveal-right" className="lg:col-span-7">

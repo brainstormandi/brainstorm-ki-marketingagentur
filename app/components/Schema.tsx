@@ -19,7 +19,19 @@ export function GlobalSchema() {
             "Werbeagentur Perg",
             "Werbeagentur St. Pölten",
             "Werbeagentur Salzburg",
-            "Werbeagentur Wien"
+            "Werbeagentur Wien",
+            "Webdesign Bauunternehmen",
+            "Webdesign Handwerk & Gewerbe",
+            "Webdesign Architekten & Planer",
+            "Webdesign Industrie & Produktion",
+            "Webdesign Arztpraxen & Ordinationen",
+            "Webdesign Physiotherapie & Gesundheit",
+            "Webdesign Steuerberater & Kanzleien",
+            "Webdesign Unternehmensberater & Dienstleister",
+            "Webdesign Gastronomie & Restaurants",
+            "Webdesign Hotels & Tourismus",
+            "Webdesign Handel & Onlineshops",
+            "Webdesign IT-Dienstleister & Software"
         ],
         "url": "https://ki-marketingagentur.jetzt",
         "logo": "https://ki-marketingagentur.jetzt/bilder/logo.png",
@@ -48,6 +60,7 @@ export function GlobalSchema() {
             "telephone": CONTACT_INFO.phone,
             "contactType": "customer service",
             "email": CONTACT_INFO.email,
+            "url": "https://ki-marketingagentur.jetzt/kontakt",
             "areaServed": ["AT", "DE", "CH"],
             "availableLanguage": ["German", "de-AT"]
         },
@@ -69,7 +82,19 @@ export function GlobalSchema() {
             "Werbeagentur Perg",
             "Werbeagentur St. Pölten",
             "Werbeagentur Salzburg",
-            "Werbeagentur Wien"
+            "Werbeagentur Wien",
+            "Webdesign Bauunternehmen",
+            "Webdesign Handwerk & Gewerbe",
+            "Webdesign Architekten & Planer",
+            "Webdesign Industrie & Produktion",
+            "Webdesign Arztpraxen & Ordinationen",
+            "Webdesign Physiotherapie & Gesundheit",
+            "Webdesign Steuerberater & Kanzleien",
+            "Webdesign Unternehmensberater & Dienstleister",
+            "Webdesign Gastronomie & Restaurants",
+            "Webdesign Hotels & Tourismus",
+            "Webdesign Handel & Onlineshops",
+            "Webdesign IT-Dienstleister & Software"
         ]
     };
 
@@ -324,6 +349,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Webseite & Landingpage (Sprint-Webseite in 5-7 Tagen)",
+                        "url": "https://ki-marketingagentur.jetzt/webdesign-landingpages",
                         "description": "Erstellung von modernen, verkaufspsychologisch optimierten Webseiten und Landingpages mit Next.js. Barrierefrei nach BFSG und mobil optimiert."
                     }
                 },
@@ -333,6 +359,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Mitarbeitergewinnung & Social Recruiting für KMU & Handwerk",
+                        "url": "https://ki-marketingagentur.jetzt/social-recruiting",
                         "description": "Gewinnung qualifizierter Fachkräfte aus der Region über zielgerichtete Social-Media-Kampagnen und barrierefreie 60-Sekunden-Smartphone-Bewerbungen."
                     }
                 },
@@ -342,6 +369,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "GEO - Generative Engine Optimization & KI-Suche",
+                        "url": "https://ki-marketingagentur.jetzt/seo-geo-ki-suche",
                         "description": "Sichtbarkeit und Zitierung auf Position 1 in modernen KI-Assistenten und KI-Suchmaschinen wie ChatGPT, Perplexity, Claude und Google Gemini."
                     }
                 },
@@ -351,6 +379,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "SEO & Lokale Suchmaschinenoptimierung",
+                        "url": "https://ki-marketingagentur.jetzt/seo-geo-ki-suche",
                         "description": "Top-Platzierungen bei Google und Google Maps in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg, Wien und im gesamten Mostviertel."
                     }
                 },
@@ -360,6 +389,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Digitale Werbekampagnen & Social Media Marketing",
+                        "url": "https://ki-marketingagentur.jetzt/social-media-werbung",
                         "description": "Zielgerichtete Werbekampagnen auf Instagram, Facebook und Google Ads zur planbaren Gewinnung von Neukunden mit bis zu 5-fachem ROI."
                     }
                 },
@@ -369,6 +399,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "KI- & Prozessautomatisierung",
+                        "url": "https://ki-marketingagentur.jetzt/ki-automatisierung",
                         "description": "Automatisierung von Terminbuchungen, Anfragenqualifizierung und CRM-Schnittstellen für eine Zeitersparnis von bis zu 15 Stunden pro Woche."
                     }
                 }
@@ -398,10 +429,11 @@ export function HomeSchema() {
         }
     };
 
+    const coreFaqIndices = [0, 1, 2, 13, 14, 17];
     const faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "mainEntity": FAQS.map(faq => ({
+        "mainEntity": coreFaqIndices.map(i => FAQS[i]).map(faq => ({
             "@type": "Question",
             "name": faq.question,
             "acceptedAnswer": {

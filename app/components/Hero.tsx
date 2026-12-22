@@ -30,8 +30,9 @@ const Hero = () => {
             </div>
 
             {/* Content Container (vertically centered on desktop, flows naturally on mobile) */}
-            <div className="relative z-10 w-full px-6 md:px-12 flex flex-col justify-start pt-8 pb-16 lg:absolute lg:inset-0 lg:h-full lg:justify-center lg:py-0 order-2 lg:order-none">
-                <div className="max-w-4xl lg:pl-16 xl:pl-24">
+            <div className="relative z-10 w-full flex flex-col justify-start pt-8 pb-16 lg:absolute lg:inset-0 lg:h-full lg:justify-center lg:py-0 order-2 lg:order-none">
+                <div className="max-w-[1440px] mx-auto px-6 md:px-12 w-full">
+                    <div className="max-w-3xl">
                     <span className="font-[var(--font-inter)] text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
                         Deine KI-Werbeagentur für Webseiten, SEO &amp; GEO
                     </span>
@@ -77,6 +78,7 @@ const Hero = () => {
                             <span className="text-[#1C1C1C] font-extrabold text-[15px] tabular-nums">32</span>
                             <span>Jahre Erfahrung</span>
                         </div>
+                    </div>
                     </div>
                 </div>
             </div>

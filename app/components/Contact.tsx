@@ -9,7 +9,7 @@ const Contact = () => {
     return (
         <section id="kontakt" className="scroll-mt-20 bg-[#EDE7DB] py-20 md:py-28 lg:py-32 relative">
             <div id="contact" className="sr-only" aria-hidden="true" />
-            <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── EXACT 50 / 50 BALANCED 2-COLUMN GRID (BOTTOM FLUSH ALIGNED) ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">

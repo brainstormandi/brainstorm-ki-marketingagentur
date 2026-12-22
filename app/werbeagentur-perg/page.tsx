@@ -240,7 +240,7 @@ export default function WerbeagenturPerg() {
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
       <Navbar />
       <main>
-        <section className="relative min-h-screen flex items-center overflow-hidden pt-32 sm:pt-28 pb-20">
+        <section className="relative min-h-screen flex items-center overflow-hidden pt-36 sm:pt-36 lg:pt-40 pb-20">
             <div className="absolute inset-0 z-0 overflow-hidden">
                 <video
                     autoPlay
@@ -258,7 +258,7 @@ export default function WerbeagenturPerg() {
                 <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
             </div>
 
-            <div className="max-w-6xl mx-auto px-6 md:px-12 relative z-10 w-full">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 w-full">
                 <div className="max-w-2xl xl:max-w-3xl">
                     <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
                         <MapPin className="w-4 h-4 text-[#F7C429]" />
@@ -324,7 +324,7 @@ export default function WerbeagenturPerg() {
             </div>
         </section>
         <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     <div>
                         <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
@@ -359,7 +359,7 @@ export default function WerbeagenturPerg() {
         </section>
 
         <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
-          <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <ScrollReveal animation="reveal-right">
                   <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">

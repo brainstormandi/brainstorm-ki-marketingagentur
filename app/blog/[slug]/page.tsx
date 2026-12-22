@@ -302,7 +302,7 @@ export default async function BlogPostPage(props: Props) {
 
         {/* Related Articles */}
         <section className="bg-[#EDE7DB] border-t border-[#1C1C1C]/10 py-16">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div>
                 <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">

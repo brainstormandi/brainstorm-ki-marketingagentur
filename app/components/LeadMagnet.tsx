@@ -58,7 +58,7 @@ const LeadMagnet = () => {
     return (
         <section id="gratis-check" className="scroll-mt-20 bg-[#1C1C1C] py-24 md:py-32 lg:py-36 relative">
             <div id="website-check" className="sr-only" aria-hidden="true" />
-            <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
                     <div className="lg:col-span-6">
                         <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">

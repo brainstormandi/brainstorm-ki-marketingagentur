@@ -29,7 +29,7 @@ export default function RegionalInternalLinks({
 
   return (
     <section className="py-20 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
-      <div className="max-w-6xl mx-auto px-6 md:px-12">
+      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div>
             <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">

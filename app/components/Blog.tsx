@@ -8,11 +8,11 @@ import { ArrowRight } from 'lucide-react';
 
 // ally.co: "Trusted by Industry Leaders" — cream section with editorial cards
 const Blog = () => {
-    const recentPosts = blogPosts.slice(0, 6);
+    const recentPosts = blogPosts.slice(0, 3);
 
     return (
         <section id="blog" className="scroll-mt-20 bg-[#F5EFE6] pt-10 md:pt-14 pb-20 md:pb-28">
-            <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── HEADER ROW ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">

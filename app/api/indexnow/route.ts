@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { blogPosts } from '../../data/blogData';
+import { INDUSTRIES_OVERVIEW } from '../../data/industriesData';
+import { SERVICES_OVERVIEW } from '../../data/servicesData';
 import { getClientIp, rateLimit } from '../../lib/securityUtils';
 
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY || 'b79f1d4a721ee4b2b7b53fa718a819a0';
@@ -34,11 +36,14 @@ async function handleIndexNow(req: NextRequest) {
 
     const urlList = [
         `${BASE_URL}/`,
+        `${BASE_URL}/preise`,
+        `${BASE_URL}/ueber-uns`,
+        `${BASE_URL}/kontakt`,
+        ...SERVICES_OVERVIEW.map((srv) => `${BASE_URL}${srv.href}`),
+        ...INDUSTRIES_OVERVIEW.filter((item) => item.isLive).map((item) => `${BASE_URL}${item.href}`),
         ...regionalCities.map((city) => `${BASE_URL}/werbeagentur-${city}`),
         `${BASE_URL}/blog`,
         ...blogPosts.map((post) => `${BASE_URL}/blog/${post.slug}`),
-        `${BASE_URL}/llms.txt`,
-        `${BASE_URL}/llms-full.txt`,
     ];
 
     try {

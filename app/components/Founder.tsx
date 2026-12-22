@@ -27,7 +27,7 @@ const Founder = () => {
             <div id="about" className="sr-only" aria-hidden="true" />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
 
-            <div className="max-w-6xl mx-auto px-6 md:px-12 pb-0">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12 pb-0">
                 {/* ── TOP: BIG BELIEF STATEMENT ── */}
                 <div className="mb-10 md:mb-14">
                     <ScrollReveal animation="reveal-up">
@@ -75,9 +75,18 @@ const Founder = () => {
                                     KI kann Code und Text generieren. Aber KI versteht <strong className="font-bold text-[#1C1C1C]">weder den regionalen Markt noch deine Kunden</strong>. Ich verbinde die <Link href="/blog/warum-ki-im-marketing-dich-nicht-ersetzt" className="font-bold text-[#1C1C1C] underline decoration-[#1C1C1C]/40 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Schnelligkeit modernster KI-Tools</Link> mit über drei Jahrzehnten <strong className="font-bold text-[#1C1C1C]">echter Unternehmer- und Marketingerfahrung</strong>.
                                 </p>
                             </div>
-                            <Link href="/#kontakt" className="btn-dark text-[15px] xl:text-[17px] py-2.5 px-6 w-max">
-                                Kontakt aufnehmen <ArrowRight className="w-4 h-4" />
-                            </Link>
+                            <div className="flex flex-wrap items-center gap-4">
+                                <Link href="/kontakt" className="btn-dark text-[15px] xl:text-[17px] py-2.5 px-6 w-max">
+                                    Kontakt aufnehmen <ArrowRight className="w-4 h-4" />
+                                </Link>
+                                <Link
+                                    href="/ueber-uns"
+                                    className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-[15px] xl:text-[17px] font-bold text-[#1C1C1C] underline decoration-[#1C1C1C]/45 decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                >
+                                    <span>Mehr über Andi &amp; BrainStorm</span>
+                                    <ArrowRight className="w-4 h-4 shrink-0" />
+                                </Link>
+                            </div>
                         </ScrollReveal>
 
                         <ScrollReveal animation="reveal-left" delay={200}>

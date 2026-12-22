@@ -19,7 +19,7 @@ const Process = () => {
 
     return (
         <section id="angebote" className="scroll-mt-20 bg-[#F5EFE6] py-24 md:py-32">
-            <div className="max-w-6xl mx-auto px-6 md:px-12 w-full">
+            <div className="max-w-[1440px] mx-auto px-6 md:px-12 w-full">
 
                 {/* ── HEADER ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 items-end">
@@ -134,7 +134,7 @@ const Process = () => {
                                                 </Link>
                                             )}
                                             <Link 
-                                                href="/#kontakt" 
+                                                href="/kontakt" 
                                                 className={`w-full py-3.5 px-3 sm:px-4 rounded-xl text-center text-[13px] sm:text-sm font-bold flex items-center justify-center gap-2 whitespace-nowrap !whitespace-nowrap transition-all duration-200 cursor-pointer shadow-sm hover:-translate-y-0.5 ${
                                                     isMiddle 
                                                         ? 'bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-white hover:text-[#1C1C1C] hover:border-[#1C1C1C]' 
@@ -150,6 +150,18 @@ const Process = () => {
                             </ScrollReveal>
                         );
                     })}
+                </div>
+
+                {/* ── LINK TO FULL PRICING COMPARISON ── */}
+                <div className="mt-10 flex flex-wrap items-center justify-between gap-4 font-[var(--font-inter)] text-base text-[#1C1C1C]/75">
+                    <span>Du willst alle Leistungen der drei Systeme Zeile für Zeile vergleichen?</span>
+                    <Link
+                        href="/preise"
+                        className="btn-secondary text-[15px] py-2.5 px-5"
+                    >
+                        <span>Alle Leistungen &amp; Pakete im Detail vergleichen</span>
+                        <ArrowRight className="w-4 h-4 shrink-0" />
+                    </Link>
                 </div>
 
             </div>
