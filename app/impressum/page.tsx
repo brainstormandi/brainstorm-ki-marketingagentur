@@ -1,9 +1,17 @@
-"use client";
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+
+export const metadata: Metadata = {
+    title: 'Impressum | BrainStorm KI Werbeagentur',
+    description: 'Rechtliche Informationen, Firmendaten und Direktkontakt der BrainStorm Werbeagentur in 3353 Seitenstetten, Niederösterreich.',
+    alternates: {
+        canonical: 'https://ki-marketingagentur.jetzt/impressum',
+    },
+};
 
 export default function ImpressumPage() {
     return (
@@ -44,7 +52,7 @@ export default function ImpressumPage() {
                                     <p className="text-lg text-[#1C1C1C]/75 leading-relaxed">
                                         BrainStorm Werbeagentur / Webagentur<br />
                                         Am Ziegelfeld 8<br />
-                                        3333 Seitenstetten<br />
+                                        3353 Seitenstetten<br />
                                         Bezirk Amstetten in Niederösterreich
                                     </p>
                                 </div>
@@ -89,12 +97,6 @@ export default function ImpressumPage() {
                                     Die EU hat ein Online-Verfahren zur Beilegung von Streitigkeiten zwischen Unternehmern und Verbrauchern geschaffen. Informationen dazu finden Sie unter <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer" className="text-[#1C1C1C] underline font-medium hover:text-[#1C1C1C]/80">https://ec.europa.eu/consumers/odr/</a>.
                                 </p>
                             </div>
-                        </section>
-
-                        <section className="pt-12 border-t border-[#1C1C1C]/10">
-                            <p className="text-sm text-[#1C1C1C]/40 italic">
-                                Webseite Werbeagentur Homepage Landingpage Social Media Linz Wien Amstetten
-                            </p>
                         </section>
                     </div>
                 </div>

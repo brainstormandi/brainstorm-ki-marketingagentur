@@ -5,10 +5,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ki-marketingagentur.jetzt";
 
   // Feste Daten für statische Seiten – aktualisiert bei echtem SEO/Schema-Release
-  const LAST_CONTENT_UPDATE = new Date('2026-11-09');
+  const LAST_CONTENT_UPDATE = new Date('2026-12-22');
   const LEGAL_LAST_UPDATED = new Date('2025-06-01');
 
-  // Core pages + AI Knowledge Base (llms.txt)
+  // Core pages (llms.txt & llms-full.txt bewusst nicht in der XML-Sitemap, da Google reine Prompt-Textdateien nicht indexiert)
   const coreRoutes: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}`,
@@ -21,18 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: LAST_CONTENT_UPDATE,
       changeFrequency: 'weekly',
       priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/llms.txt`,
-      lastModified: LAST_CONTENT_UPDATE,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/llms-full.txt`,
-      lastModified: LAST_CONTENT_UPDATE,
-      changeFrequency: 'weekly',
-      priority: 0.8,
     },
   ];
 
@@ -77,7 +65,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Dynamic Blog Posts from central data
   const blogRoutes: MetadataRoute.Sitemap = blogPosts.map(post => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: parseGermanDate(post.date),
+    lastModified: parseGermanDate(post.updatedDate || post.date),
     changeFrequency: 'monthly',
     priority: 0.75,
   }));

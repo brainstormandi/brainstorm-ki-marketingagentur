@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Inter, Vollkorn } from "next/font/google";
 import "./globals.css";
-import Schema from "./components/Schema";
+import { GlobalSchema } from "./components/Schema";
 import StickyCTA from "./components/StickyCTA";
 
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair", weight: ["400", "500", "600", "700", "800", "900"] });
@@ -9,6 +9,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", weight: ["40
 const vollkorn = Vollkorn({ subsets: ["latin"], variable: "--font-vollkorn", weight: ["400", "500", "600", "700", "800", "900"], style: ["normal", "italic"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ki-marketingagentur.jetzt"),
   title: "BrainStorm KI | Werbeagentur, Webseite, Landingpage, SEO & KI",
   description: "Moderne Webseiten, verkaufsstarke Landingpages, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO & KI-Automatisierung für KMUs in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg & Wien. Live in 5-7 Tagen!",
   keywords: [
@@ -134,9 +135,6 @@ export const metadata: Metadata = {
     type: "website",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
-  alternates: {
-    canonical: "https://ki-marketingagentur.jetzt",
-  },
   twitter: {
     card: "summary_large_image",
     title: "BrainStorm KI | Werbeagentur, Webseite, Landingpage, SEO & KI",
@@ -187,7 +185,7 @@ export default function RootLayout({
         >
           Zum Hauptinhalt springen
         </a>
-        <Schema />
+        <GlobalSchema />
         {children}
         <StickyCTA />
       </body>

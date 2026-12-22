@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react';
 
 // ally.co: "Trusted by Industry Leaders" — cream section with editorial cards
 const Blog = () => {
-    const recentPosts = blogPosts.slice(0, 2);
+    const recentPosts = blogPosts.slice(0, 6);
 
     return (
         <section id="blog" className="scroll-mt-20 bg-[#F5EFE6] pt-10 md:pt-14 pb-20 md:pb-28">
@@ -39,7 +39,7 @@ const Blog = () => {
                 </div>
 
                 {/* ── BLOG CARDS (minimal ally-style) ── */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 bg-transparent">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 bg-transparent">
                     {recentPosts.map((post, index) => (
                         <ScrollReveal key={post.slug} animation="reveal-up" delay={index * 120}>
                             <Link href={`/blog/${post.slug}`}

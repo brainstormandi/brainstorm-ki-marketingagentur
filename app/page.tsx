@@ -1,8 +1,8 @@
-"use client";
+import type { Metadata } from 'next';
 import Image from 'next/image';
-import dynamic from 'next/dynamic';
 import { GOOGLE_REVIEW_LINK } from './constants';
 import { ArrowRight } from 'lucide-react';
+import { HomeSchema } from './components/Schema';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import ChallengeSection from './components/ChallengeSection';
@@ -30,9 +30,16 @@ const customerFaces = [
   "/bilder/testimonial-perg.jpg"
 ];
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "https://ki-marketingagentur.jetzt",
+  },
+};
+
 export default function Home() {
   return (
     <div className="min-h-screen relative bg-[#F5EFE6]">
+      <HomeSchema />
       <Navbar />
       <main id="main-content">
         <Hero />

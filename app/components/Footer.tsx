@@ -54,6 +54,7 @@ const Footer = () => {
                                     { name: 'Über uns', href: '/#agentur' },
                                     { name: 'Angebote', href: '/#angebote' },
                                     { name: 'FAQ', href: '/#faq' },
+                                    { name: 'Blog & Ratgeber', href: '/blog' },
                                     { name: 'Kontakt', href: '/#kontakt' }
                                 ].map((l) => (
                                     <li key={l.name}>

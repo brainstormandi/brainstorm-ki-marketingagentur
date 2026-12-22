@@ -1,7 +1,7 @@
 import React from 'react';
 import { CONTACT_INFO, FAQS } from '../constants';
 
-export default function Schema() {
+export function GlobalSchema() {
     const organizationSchema = {
         "@context": "https://schema.org",
         "@type": "AdvertisingAgency",
@@ -73,6 +73,59 @@ export default function Schema() {
         ]
     };
 
+    const personSchema = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
+        "name": "Andreas Sturm",
+        "alternateName": "Andi Sturm",
+        "jobTitle": "Gründer & Inhaber",
+        "worksFor": {
+            "@id": "https://ki-marketingagentur.jetzt/#organization"
+        },
+        "url": "https://www.linkedin.com/in/brainstorm-andi/",
+        "image": "https://ki-marketingagentur.jetzt/bilder/andi-sturm.png",
+        "description": "Andreas Sturm ist erfahrener Marketing-Stratege und Gründer der BrainStorm KI Werbeagentur mit über 32 Jahren Erfahrung für KMUs und Handwerksbetriebe in Österreich."
+    };
+
+    const webSiteSchema = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://ki-marketingagentur.jetzt/#website",
+        "url": "https://ki-marketingagentur.jetzt",
+        "name": "BrainStorm KI Werbeagentur",
+        "alternateName": "BrainStorm Werbeagentur Seitenstetten",
+        "inLanguage": "de-AT",
+        "publisher": {
+            "@id": "https://ki-marketingagentur.jetzt/#organization"
+        }
+    };
+
+    return (
+        <>
+            <script
+                id="org-schema"
+                key="org-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+            />
+            <script
+                id="person-schema"
+                key="person-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+            />
+            <script
+                id="website-schema"
+                key="website-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+            />
+        </>
+    );
+}
+
+export function HomeSchema() {
     const localBusinessSchema = {
         "@context": "https://schema.org",
         "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
@@ -253,21 +306,6 @@ export default function Schema() {
         ]
     };
 
-    const personSchema = {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
-        "name": "Andreas Sturm",
-        "alternateName": "Andi Sturm",
-        "jobTitle": "Gründer & Inhaber",
-        "worksFor": {
-            "@id": "https://ki-marketingagentur.jetzt/#organization"
-        },
-        "url": "https://www.linkedin.com/in/brainstorm-andi/",
-        "image": "https://ki-marketingagentur.jetzt/bilder/andi-sturm.png",
-        "description": "Andreas Sturm ist erfahrener Marketing-Stratege und Gründer der BrainStorm KI Werbeagentur mit über 32 Jahren Erfahrung für KMUs und Handwerksbetriebe in Österreich."
-    };
-
     const serviceSchema = {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -338,19 +376,6 @@ export default function Schema() {
         }
     };
 
-    const webSiteSchema = {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://ki-marketingagentur.jetzt/#website",
-        "url": "https://ki-marketingagentur.jetzt",
-        "name": "BrainStorm KI Werbeagentur",
-        "alternateName": "BrainStorm Werbeagentur Seitenstetten",
-        "inLanguage": "de-AT",
-        "publisher": {
-            "@id": "https://ki-marketingagentur.jetzt/#organization"
-        }
-    };
-
     const webPageSchema = {
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -402,34 +427,16 @@ export default function Schema() {
     return (
         <>
             <script
-                id="org-schema"
-                key="org-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-            />
-            <script
                 id="biz-schema"
                 key="biz-schema"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
             />
             <script
-                id="person-schema"
-                key="person-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-            />
-            <script
                 id="service-schema"
                 key="service-schema"
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
-            />
-            <script
-                id="website-schema"
-                key="website-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
             />
             <script
                 id="webpage-schema"
@@ -452,3 +459,5 @@ export default function Schema() {
         </>
     );
 }
+
+export default GlobalSchema;

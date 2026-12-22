@@ -6,7 +6,7 @@ import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
 import { blogPosts } from '../../data/blogData';
-import { ArrowLeft, Calendar, User } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, ExternalLink, MapPin, User } from 'lucide-react';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -50,6 +50,7 @@ export async function generateMetadata(props: Props, parent: ResolvingMetadata):
 
   const absoluteImageUrl = getAbsoluteImageUrl(post.imageUrl);
   const isoDate = parseGermanDateToISO(post.date);
+  const modifiedIsoDate = parseGermanDateToISO(post.updatedDate || post.date);
 
   return {
     title: `${post.title} | BrainStorm KI Werbeagentur`,
@@ -71,7 +72,7 @@ export async function generateMetadata(props: Props, parent: ResolvingMetadata):
       type: 'article',
       authors: [post.author],
       publishedTime: isoDate,
-      modifiedTime: isoDate,
+      modifiedTime: modifiedIsoDate,
       locale: 'de_AT',
       siteName: 'BrainStorm Werbeagentur',
     },
@@ -100,6 +101,28 @@ export default async function BlogPostPage(props: Props) {
 
   const absoluteImageUrl = getAbsoluteImageUrl(post.imageUrl);
   const isoDate = parseGermanDateToISO(post.date);
+  const modifiedIsoDate = parseGermanDateToISO(post.updatedDate || post.date);
+  const plainText = post.content.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const wordCount = plainText ? plainText.split(' ').length : 0;
+
+  const relatedBySlug = (post.relatedSlugs || [])
+    .map((slug) => blogPosts.find((p) => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p) && p!.slug !== post.slug);
+
+  const fallbackPosts = blogPosts.filter(
+    (p) => p.slug !== post.slug && !relatedBySlug.some((r) => r.slug === p.slug)
+  );
+  const relatedPosts = [...relatedBySlug, ...fallbackPosts].slice(0, 4);
+
+  const regionalLinks = [
+    { name: 'Werbeagentur Amstetten', href: '/werbeagentur-amstetten' },
+    { name: 'Werbeagentur Linz', href: '/werbeagentur-linz' },
+    { name: 'Werbeagentur Steyr', href: '/werbeagentur-steyr' },
+    { name: 'Werbeagentur Perg', href: '/werbeagentur-perg' },
+    { name: 'Werbeagentur St. Pölten', href: '/werbeagentur-st-poelten' },
+    { name: 'Werbeagentur Salzburg', href: '/werbeagentur-salzburg' },
+    { name: 'Werbeagentur Wien', href: '/werbeagentur-wien' },
+  ];
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -132,16 +155,20 @@ export default async function BlogPostPage(props: Props) {
     "headline": post.title,
     "image": [absoluteImageUrl],
     "datePublished": isoDate,
-    "dateModified": isoDate,
+    "dateModified": modifiedIsoDate,
     "inLanguage": "de-AT",
+    "articleSection": post.category || "Online-Marketing & KI",
+    "wordCount": wordCount,
     "author": {
       "@type": "Person",
+      "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
       "name": post.author,
       "jobTitle": "Gründer & Geschäftsführer",
       "url": "https://www.linkedin.com/in/brainstorm-andi/"
     },
     "publisher": {
       "@type": "Organization",
+      "@id": "https://ki-marketingagentur.jetzt/#organization",
       "name": "BrainStorm Werbeagentur",
       "url": "https://ki-marketingagentur.jetzt",
       "logo": {
@@ -207,8 +234,16 @@ export default async function BlogPostPage(props: Props) {
               <div className="flex flex-wrap items-center gap-4 text-white/80 text-sm sm:text-base font-semibold uppercase tracking-wider">
                 <div className="flex items-center gap-2">
                   <Calendar className="w-4 h-4 text-[#F7C429]" />
-                  <time>{post.date}</time>
+                  <time dateTime={isoDate}>{post.date}</time>
                 </div>
+                {post.updatedDate && (
+                  <>
+                    <div className="hidden sm:block text-white/20">|</div>
+                    <div className="text-white/75 text-xs sm:text-sm font-medium normal-case tracking-normal">
+                      Aktualisiert: <time dateTime={modifiedIsoDate}>{post.updatedDate}</time>
+                    </div>
+                  </>
+                )}
                 <div className="hidden sm:block text-white/20">|</div>
                 <div className="flex items-center gap-2">
                   <User className="w-4 h-4 text-[#F7C429]" />
@@ -220,7 +255,7 @@ export default async function BlogPostPage(props: Props) {
         </div>
 
         {/* Article Content */}
-        <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12">
           <div 
             className="prose prose-lg max-w-none font-[var(--font-inter)] text-[#1C1C1C]/85 
                        prose-headings:font-[var(--font-vollkorn)] prose-headings:font-bold prose-headings:text-[#1C1C1C]
@@ -228,9 +263,118 @@ export default async function BlogPostPage(props: Props) {
                        prose-strong:text-[#1C1C1C] prose-strong:font-bold"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
-
-
         </article>
+
+        {/* Author Box (E-E-A-T) */}
+        <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+          <div className="bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start sm:items-center shadow-sm">
+            <div className="relative w-20 h-20 rounded-full overflow-hidden shrink-0 border-4 border-[#F5EFE6] shadow-sm">
+              <Image
+                src="/bilder/andreas-sturm-profil.jpg"
+                alt="Andreas Sturm – Gründer & Geschäftsführer der BrainStorm KI Werbeagentur"
+                fill
+                className="object-cover object-top"
+                sizes="80px"
+              />
+            </div>
+            <div className="flex-grow">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 block mb-1">
+                Über den Autor
+              </span>
+              <h2 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] mb-2">
+                Andi Sturm
+              </h2>
+              <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 leading-relaxed mb-3">
+                Gründer &amp; Geschäftsführer der BrainStorm KI Werbeagentur in Seitenstetten mit über 32 Jahren Marketing-Erfahrung für KMU und Handwerksbetriebe in Österreich.
+              </p>
+              <a
+                href="https://www.linkedin.com/in/brainstorm-andi/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors"
+              >
+                LinkedIn-Profil ansehen
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* Related Articles */}
+        <section className="bg-[#EDE7DB] border-t border-[#1C1C1C]/10 py-16">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+              <div>
+                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/45 block mb-2">
+                  Weiterlesen
+                </span>
+                <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
+                  Weitere Praxis-Artikel
+                </h2>
+              </div>
+              <Link
+                href="/blog"
+                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors"
+              >
+                Alle 15 Artikel ansehen
+                <ArrowRight className="w-4 h-4 text-[#F7C429]" />
+              </Link>
+            </div>
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {relatedPosts.map((rel) => (
+                <Link
+                  key={rel.slug}
+                  href={`/blog/${rel.slug}`}
+                  className="group bg-white rounded-2xl overflow-hidden border border-[#1C1C1C]/10 hover:border-[#F7C429] transition-all duration-200 flex flex-col shadow-sm"
+                >
+                  <div className="relative h-36 w-full overflow-hidden">
+                    <Image
+                      src={rel.imageUrl}
+                      alt={rel.title}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    />
+                  </div>
+                  <div className="p-5 flex flex-col flex-grow">
+                    {rel.category && (
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#1C1C1C]/45 mb-2 block">
+                        {rel.category}
+                      </span>
+                    )}
+                    <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-base leading-snug line-clamp-3 mb-3 group-hover:text-[#1C1C1C]/80 flex-grow">
+                      {rel.title}
+                    </h3>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors mt-auto">
+                      Lesen
+                      <ArrowRight className="w-3.5 h-3.5 text-[#F7C429]" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+
+            {/* Regional Services Links */}
+            <div className="mt-14 pt-10 border-t border-[#1C1C1C]/10">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-4">
+                <MapPin className="w-4 h-4 text-[#F7C429]" />
+                Unsere Leistungen in deiner Region
+              </div>
+              <div className="flex flex-wrap gap-2.5">
+                {regionalLinks.map((region) => (
+                  <Link
+                    key={region.href}
+                    href={region.href}
+                    className="px-4 py-2 rounded-full bg-white border border-[#1C1C1C]/10 text-sm font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors"
+                  >
+                    {region.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       <Footer />

@@ -1,9 +1,17 @@
-"use client";
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+
+export const metadata: Metadata = {
+    title: 'Datenschutzerklärung | BrainStorm KI Werbeagentur',
+    description: 'Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO auf der Website der BrainStorm Werbeagentur.',
+    alternates: {
+        canonical: 'https://ki-marketingagentur.jetzt/datenschutz',
+    },
+};
 
 export default function DatenschutzPage() {
     return (

@@ -20,7 +20,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
         { name: 'Angebote', href: '/#angebote' },
         { name: 'Gratis-Check', href: '/#gratis-check' },
         { name: 'FAQ', href: '/#faq' },
-        { name: 'Blog', href: '/#blog' }
+        { name: 'Blog', href: '/blog' }
     ];
 
     const isDark = theme === 'dark';
