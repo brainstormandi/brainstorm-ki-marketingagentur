@@ -12,6 +12,7 @@ import Founder from './components/Founder';
 import Process from './components/Process';
 import LeadMagnet from './components/LeadMagnet';
 import TestimonialSlider from './components/TestimonialSlider';
+import IndustryGrid from './components/IndustryGrid';
 import FAQ from './components/FAQ';
 import Blog from './components/Blog';
 import RegionalLocations from './components/RegionalLocations';
@@ -57,7 +58,7 @@ export default function Home() {
             {/* Header row */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
               <ScrollReveal animation="reveal-right" className="lg:col-span-6">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/40 mb-4 block">
+                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   Erfolgsgeschichten
                 </span>
                 <h2
@@ -65,13 +66,13 @@ export default function Home() {
                   style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}
                 >
                   Reale Projekte.{" "}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/50">
+                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
                     Echte Ergebnisse.
                   </span>
                 </h2>
               </ScrollReveal>
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-6 flex flex-col justify-end gap-6">
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/55 text-base leading-relaxed">
+                <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed">
                   Über 50 kleine und mittlere Betriebe haben sich in den letzten 12 Monaten mit uns an die Spitze gesetzt.
                 </p>
 
@@ -106,6 +107,7 @@ export default function Home() {
           </div>
         </section>
 
+        <IndustryGrid />
         <Process />
         <LeadMagnet />
         <FAQ />

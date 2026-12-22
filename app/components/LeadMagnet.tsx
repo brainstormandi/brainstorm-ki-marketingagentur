@@ -71,20 +71,20 @@ const LeadMagnet = () => {
                             Ist deine Webseite dein bester{' '}
                             <span className="text-underline-yellow">Verkäufer</span> – oder dein teuerster Fehler?
                         </h2>
-                        <p className="font-[var(--font-inter)] text-white/70 text-base leading-relaxed mb-5">
+                        <p className="font-[var(--font-inter)] text-white/80 text-base leading-relaxed mb-5 max-w-[62ch]">
                             Viele Betriebe kämpfen täglich härter als nötig, weil ihre Webseite im Hintergrund heimlich wertvolle Kunden und Anfragen verliert.
                         </p>
-                        <p className="font-[var(--font-inter)] text-white/70 text-base leading-relaxed">
+                        <p className="font-[var(--font-inter)] text-white/80 text-base leading-relaxed max-w-[62ch]">
                             <strong className="text-white font-bold">Kein 50-seitiger technischer PDF-Müll:</strong> Du erhältst <strong className="text-white font-bold">3 konkrete Punkte</strong>, wo deine Seite heute Kunden verliert – und wie du das <strong className="text-white font-bold">in wenigen Tagen behebst</strong>.
                         </p>
                     </div>
 
                     <div className="lg:col-span-6 w-full">
                         {success ? (
-                            <div className="border border-[#F7C429]/30 bg-[#F7C429]/10 p-10 text-center max-w-xl mx-auto rounded-2xl">
-                                <CheckCircle2 className="w-10 h-10 text-[#F7C429] mx-auto mb-4" />
+                            <div role="status" aria-live="polite" className="border border-[#F7C429]/40 bg-[#F7C429]/10 p-10 text-center max-w-xl mx-auto rounded-2xl">
+                                <CheckCircle2 className="w-10 h-10 text-[#F7C429] mx-auto mb-4" aria-hidden="true" />
                                 <h3 className="font-[var(--font-vollkorn)] text-xl font-semibold text-white mb-2">Anfrage erfolgreich!</h3>
-                                <p className="font-[var(--font-inter)] text-white/60 text-sm">Wir haben deine Daten erhalten und melden uns in Kürze mit deiner Analyse.</p>
+                                <p className="font-[var(--font-inter)] text-white/80 text-sm">Wir haben deine Daten erhalten und melden uns in Kürze mit deiner Analyse.</p>
                             </div>
                         ) : (
                             <form className="bg-white/5 border border-white/10 p-5 sm:p-8 md:p-10 rounded-3xl" onSubmit={handleSubmit}>
@@ -113,20 +113,28 @@ const LeadMagnet = () => {
                                 </div>
 
                                 <div className="space-y-4 mb-6">
-                                    <input
-                                        type="text" value={url} onChange={(e) => setUrl(e.target.value)}
-                                        placeholder="Deine Webseite (z. B. www.meine-seite.at)" required
-                                        className="w-full bg-white/5 border border-white/15 text-white px-5 py-4 outline-none placeholder:text-white/25 font-[var(--font-inter)] text-sm focus:border-[#F7C429] transition-colors rounded-xl"
-                                    />
-                                    <input
-                                        type="email" value={email} onChange={(e) => setEmail(e.target.value)}
-                                        placeholder="Deine E-Mail für die Analyse" required
-                                        className="w-full bg-white/5 border border-white/15 text-white px-5 py-4 outline-none placeholder:text-white/25 font-[var(--font-inter)] text-sm focus:border-[#F7C429] transition-colors rounded-xl"
-                                    />
+                                    <div>
+                                        <label htmlFor="lm-url" className="sr-only">Deine Webseite</label>
+                                        <input
+                                            id="lm-url"
+                                            type="text" value={url} onChange={(e) => setUrl(e.target.value)}
+                                            placeholder="Deine Webseite (z. B. www.meine-seite.at)" required
+                                            className="w-full bg-white/5 border border-white/25 text-white caret-[#F7C429] px-5 py-4 placeholder:text-white/60 font-[var(--font-inter)] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors rounded-xl"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label htmlFor="lm-email" className="sr-only">Deine E-Mail für die Analyse</label>
+                                        <input
+                                            id="lm-email"
+                                            type="email" value={email} onChange={(e) => setEmail(e.target.value)}
+                                            placeholder="Deine E-Mail für die Analyse" required
+                                            className="w-full bg-white/5 border border-white/25 text-white caret-[#F7C429] px-5 py-4 placeholder:text-white/60 font-[var(--font-inter)] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors rounded-xl"
+                                        />
+                                    </div>
                                 </div>
 
                                 {errorMessage && (
-                                    <div className="mb-6 p-3.5 bg-red-500/10 border border-red-500/30 rounded-xl text-red-300 text-xs sm:text-sm font-[var(--font-inter)] text-center">
+                                    <div role="alert" className="mb-6 p-3.5 bg-red-500/15 border border-red-400/40 rounded-xl text-red-100 text-xs sm:text-sm font-[var(--font-inter)] text-center">
                                         {errorMessage}
                                     </div>
                                 )}
@@ -139,8 +147,8 @@ const LeadMagnet = () => {
                                 </button>
                                 <div className="flex flex-col gap-3 mt-8 pt-6 border-t border-white/10">
                                     {['100% kostenlos', 'Analyse in 24 Stunden', 'Keine versteckten Kosten'].map((item) => (
-                                        <span key={item} className="flex items-center gap-2 font-[var(--font-inter)] text-[11px] font-bold text-white/35 uppercase tracking-[0.12em]">
-                                            <CheckCircle2 className="w-3.5 h-3.5 text-[#F7C429]" /> {item}
+                                        <span key={item} className="flex items-center gap-2 font-[var(--font-inter)] text-xs font-semibold text-white/75 uppercase tracking-[0.1em]">
+                                            <CheckCircle2 className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" /> {item}
                                         </span>
                                     ))}
                                 </div>

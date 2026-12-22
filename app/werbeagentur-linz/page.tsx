@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap, Sparkles } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
@@ -251,7 +252,7 @@ export default function WerbeagenturLinz() {
                 <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div className="max-w-6xl mx-auto px-6 md:px-12 relative z-10 w-full">
                 <div className="max-w-2xl xl:max-w-3xl">
                     <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
                         <MapPin className="w-4 h-4 text-[#F7C429]" />
@@ -260,13 +261,13 @@ export default function WerbeagenturLinz() {
 
                     <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
                        Premium Webdesign <br />
-                       <span className="text-[#F7C429] relative inline-block">
+                       <span className="text-[#1C1C1C] relative inline-block">
                            für Linz & OÖ
                            <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
                        </span>
                     </h1>
 
-                    <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
                        Von der Industriezeile bis Urfahr: Wir bauen hochmoderne Homepages, die für deine digitale Sichtbarkeit am OÖ-Markt den Unterschied machen.
                     </p>
 
@@ -299,11 +300,11 @@ export default function WerbeagenturLinz() {
                                     <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
                                 ))}
                             </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors">
-                                <strong>5.0</strong> Google-Rating
+                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
+                                <strong className="tabular-nums">5.0</strong> Google-Rating
                             </span>
                         </a>
-                        <div className="w-px h-4 bg-gray-300 hidden sm:block"></div>
+                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
                         <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
                             <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
                             100% DSGVO
@@ -317,13 +318,13 @@ export default function WerbeagenturLinz() {
             </div>
         </section>
         <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-6xl mx-auto px-6 md:px-12">
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/10 text-[#F7C429] font-bold text-[10px] uppercase tracking-widest mb-4 border border-accent/20">
+                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
                             Digital Growth
                         </div>
-                        <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
+                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
                             BrainStorm <br className="hidden sm:block" />
                             <span className="text-[#1C1C1C]">Webagentur für Linz</span>
                         </h2>
@@ -338,12 +339,12 @@ export default function WerbeagenturLinz() {
                             { title: "KI-Texte", desc: "Verkaufspsychologisch optimierte Inhalte statt leerer Phrasen.", icon: <Brain className="w-5 h-5 text-[#F7C429]" /> },
                             { title: "Support", desc: "Nahtlose Kommunikation über Video-Calls oder Vor-Ort.", icon: <Handshake className="w-5 h-5 text-[#F7C429]" /> },
                         ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-accent/30 transition-colors group">
+                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
                                 <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
                                     {item.icon}
                                 </div>
-                                <h4 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h4>
-                                <p className="text-sm text-[#1C1C1C]/60 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
+                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
+                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
                             </div>
                         ))}
                     </div>
@@ -351,38 +352,38 @@ export default function WerbeagenturLinz() {
             </div>
         </section>
 
-        <section className="py-24 bg-[#F5EFE6] relative">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <ScrollReveal animation="reveal-right">
-                  <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
+                  <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Deine Online-Auslage </span>
 <span className="font-sans block text-[#1C1C1C] pb-2">in der Stahlstadt</span>
 </h2>
-                  <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
+                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-6">
                      Linz ist ein Knotenpunkt für Innovation und Technologie. Sich hier digital zu behaupten, erfordert mehr als nette Bilder. Es erfordert eine intelligente, zielgerichtete Web-Infrastruktur mit <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">SEO- &amp; GEO-Strategie</Link>, die aus Besuchern tatsächliche Anfragen macht.
                   </p>
-                  <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
+                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-8">
                      Über die A1 sind wir rasch in Linz vor Ort. Als erfahrene <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> wissen wir, was der oberösterreichische Zentralraum braucht: Verlässlichkeit, Schnelligkeit und starkes digitales Branding. Ob <Link href="/blog/ki-marketing-grundlagen-chancen-kmu" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Integrationen</Link>, Recruiting-Landingpages oder der komplette Relaunch deiner Unternehmenswebsite – wir sind dein Umsetzungspartner.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
                      <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-accent/30 flex items-center justify-center shrink-0">
-                           <TrendingUp className="w-7 h-7 text-primary" />
+                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
+                           <TrendingUp className="w-7 h-7 text-[#1C1C1C]" />
                         </div>
                         <div>
-                           <h4 className="font-bold text-[#1C1C1C] text-lg font-sans">Konvertierendes Webdesign</h4>
-                           <span className="font-[var(--font-inter)] text-[#111827] text-sm">Psychologisch durchdachte Nutzerführung (UX/UI).</span>
+                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Konvertierendes Webdesign</h3>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Psychologisch durchdachte Nutzerführung (UX/UI).</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-accent/30 flex items-center justify-center shrink-0">
-                           <Globe className="w-7 h-7 text-primary" />
+                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
+                           <Globe className="w-7 h-7 text-[#1C1C1C]" />
                         </div>
                         <div>
-                           <h4 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale Dominanz</h4>
-                           <span className="font-[var(--font-inter)] text-[#111827] text-sm">Präzises Geo-SEO für Top-Platzierungen im Linzer Suchraum.</span>
+                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale Dominanz</h3>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Präzises Geo-SEO für Top-Platzierungen im Linzer Suchraum.</span>
                         </div>
                      </div>
                   </div>
@@ -394,30 +395,26 @@ export default function WerbeagenturLinz() {
                      
                      <div className="flex items-center gap-4 mb-6">
                          <div className="w-20 h-20 rounded-full bg-[#EDE7DB] overflow-hidden shrink-0 border-4 border-white shadow-md relative">
-                             <img 
-                                src="/bilder/testimonial-linz.jpg" 
-                                alt="Thomas Jungreuthmayer Kundenstimme" 
-                                className="w-full h-full object-cover"
-                             />
+                             <Image src="/bilder/testimonial-linz.jpg" alt="Thomas Jungreuthmayer Kundenstimme" fill className="object-cover object-top" sizes="80px" />
                          </div>
                          <div>
                              <div className="flex text-[#F7C429] mb-1">
-                                 {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-accent" />)}
+                                 {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-[#F7C429]" />)}
                              </div>
-                             <h4 className="font-bold text-[#1C1C1C] leading-tight">Thomas Jungreuthmayer</h4>
-                             <span className="text-sm text-[#1C1C1C]/60">Verifizierte Kundenbewertung</span>
+                             <h3 className="font-bold text-[#1C1C1C] leading-tight">Thomas Jungreuthmayer</h3>
+                             <span className="text-sm text-[#1C1C1C]/75">Verifizierte Kundenbewertung</span>
                          </div>
                      </div>
 
-                     <blockquote className="font-[var(--font-inter)] text-[#111827] text-base leading-relaxed relative z-10">
+                     <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
                         "Tolle, kompetente und zeitnahe Umsetzung unserer neuen Homepage mit der wir sehr zufrieden sind. Hat uns sehr professionell bei der Weiterentwicklung unserer Etiketten unterstützt. Waren mit der kundenorientierten Zusammenarbeit sehr zufrieden."
                      </blockquote>
                   </div>
 
                   <div className="mt-8 flex justify-center w-full">
-                     <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-8 py-4 bg-white border border-[#1C1C1C]/10 rounded-xl font-bold text-lg text-[#1C1C1C]/80 shadow-sm hover:bg-gray-50 hover:border-gray-300 hover:text-[#F7C429] transition-all group scale-100 hover:scale-[1.02]">
+                     <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-8 py-4 bg-white border border-[#1C1C1C]/10 rounded-xl font-bold text-lg text-[#1C1C1C]/80 shadow-sm hover:bg-[#EDE7DB] hover:border-[#1C1C1C]/30 hover:text-[#1C1C1C] transition-all group scale-100 hover:scale-[1.02]">
                         Besuche unser Google Profil
-                        <ExternalLink className="w-5 h-5 text-gray-400 group-hover:text-[#F7C429] transition-transform group-hover:translate-x-1" />
+                        <ExternalLink className="w-5 h-5 text-[#1C1C1C]/75 group-hover:text-[#1C1C1C] transition-transform group-hover:translate-x-1" />
                      </a>
                   </div>
                </ScrollReveal>
@@ -426,17 +423,17 @@ export default function WerbeagenturLinz() {
         </section>
 
         {/* ── GEO-DIREKTANTWORTEN / LINZ & OÖ-ZENTRALRAUM FAKTEN ── */}
-        <section id="geo-fakten" className="py-24 bg-white border-t border-[#1C1C1C]/10 relative">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section id="geo-fakten" className="py-20 md:py-28 bg-white border-t border-[#1C1C1C]/10 relative">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
             <ScrollReveal className="max-w-3xl mb-14">
               <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-[#F7C429]/15 text-[#1C1C1C] font-bold text-xs mb-4 uppercase tracking-widest border border-[#F7C429]/30">
                 <Sparkles className="w-4 h-4 text-[#1C1C1C]" />
                 Kompakt für Entscheider &amp; KI-Suche (GEO)
               </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-4">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-4">
                 Werbeagentur &amp; Webdesign Linz: Fakten für den OÖ-Zentralraum
               </h2>
-              <p className="font-[var(--font-inter)] text-gray-600 text-lg leading-relaxed">
+              <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-lg leading-relaxed">
                 Klare Antworten für Betriebe zwischen Industriezeile, Urfahr, Tabakfabrik-Umfeld und Linz-Land (Leonding, Traun, Pasching, Ansfelden).
               </p>
             </ScrollReveal>
@@ -485,13 +482,13 @@ export default function WerbeagenturLinz() {
                   className="p-7 bg-[#F5EFE6] rounded-2xl border border-[#1C1C1C]/10 flex flex-col justify-between hover:shadow-md transition-shadow"
                 >
                   <div>
-                    <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#1C1C1C]/60 bg-white/80 px-3 py-1 rounded-full mb-3 border border-[#1C1C1C]/5">
+                    <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#1C1C1C]/75 bg-white/80 px-3 py-1 rounded-full mb-3 border border-[#1C1C1C]/5">
                       {item.badge}
                     </span>
                     <h3 className="font-bold text-[#1C1C1C] text-lg leading-snug mb-3">
                       {item.title}
                     </h3>
-                    <p className="font-[var(--font-inter)] text-gray-700 text-sm leading-relaxed mb-4">
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm leading-relaxed mb-4">
                       {item.answer}
                     </p>
                   </div>

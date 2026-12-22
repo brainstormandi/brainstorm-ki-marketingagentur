@@ -63,7 +63,7 @@ const ChallengeSection = () => {
 
                     {/* Left: descriptive block */}
                     <ScrollReveal animation="reveal-right" className="md:col-span-5">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/50 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Warum?
                         </span>
                         <h3
@@ -72,7 +72,7 @@ const ChallengeSection = () => {
                         >
                             Der Alltag ist keine Ausrede mehr — er ist dein Wettbewerbsvorteil.
                         </h3>
-                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/65 text-base leading-relaxed mb-8">
+                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed mb-8">
                             Als Einzelunternehmer oder KMU-Chef kämpfst du an vielen Fronten gleichzeitig.
                             Fachkräftemangel bremst dich, die Konkurrenz im Netz wächst und für gutes Marketing fehlt die Zeit.
                         </p>
@@ -95,18 +95,18 @@ const ChallengeSection = () => {
                                             <div className="w-10 h-10 rounded-xl border border-[#D6CFC5]/50 flex items-center justify-center bg-white/50 shrink-0">
                                                 {c.icon}
                                             </div>
-                                            <h4 className="font-[var(--font-inter)] text-lg font-bold text-[#1C1C1C]">
+                                            <h3 className="font-[var(--font-inter)] text-lg font-bold text-[#1C1C1C]">
                                                 {c.title}
-                                            </h4>
+                                            </h3>
                                         </div>
                                         {/* Chip/Badge */}
-                                        <span className="font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-wider text-[#1C1C1C]/45 bg-[#1C1C1C]/5 py-1 px-3 rounded-full">
+                                        <span className="font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-wider text-[#1C1C1C]/70 bg-[#1C1C1C]/8 py-1 px-3 rounded-full">
                                             {c.badge}
                                         </span>
                                     </div>
 
                                     {/* Description */}
-                                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/65 text-[15px] leading-relaxed">
+                                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] leading-relaxed">
                                         {c.desc}
                                     </p>
 
@@ -134,7 +134,7 @@ const ChallengeSection = () => {
                         <ScrollReveal key={i} delay={i * 100} animation="reveal-up">
                             <div className="flex flex-col items-center text-center">
                                 <div
-                                    className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-none mb-3 flex items-baseline justify-center gap-1.5"
+                                    className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-none mb-3 flex items-baseline justify-center gap-1.5 tabular-nums tracking-[-0.03em]"
                                     style={{ fontSize: 'clamp(2.25rem, 7vw, 5.5rem)' }}
                                 >
                                     {s.value}<sup className="text-[0.4em] align-super">{s.sup}</sup>

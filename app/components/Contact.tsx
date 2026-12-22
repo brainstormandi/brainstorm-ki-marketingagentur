@@ -18,7 +18,7 @@ const Contact = () => {
                     <ScrollReveal animation="reveal-right" className="w-full h-full flex flex-col">
                         <div className="bg-transparent flex flex-col justify-between h-full">
                             <div>
-                                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/40 mb-4 block">
+                                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                                     KONTAKT &amp; ERSTGESPRÄCH
                                 </span>
                                 <h2
@@ -28,11 +28,11 @@ const Contact = () => {
                                     15 Minuten, die deinem Betrieb <span className="text-underline-yellow">Zeit und Kunden</span> bringen.
                                 </h2>
 
-                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/65 text-base md:text-[17px] leading-relaxed mb-5">
+                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base md:text-[17px] leading-relaxed mb-5">
                                     Kein Verkaufsdruck, kein Fachchinesisch. Wir werfen gemeinsam einen Blick auf deinen aktuellen Auftritt und zeigen dir die 2–3 Hebel, mit denen du sofort Zeit sparst und mehr Anfragen gewinnst.
                                 </p>
 
-                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/60 text-sm md:text-[15px] leading-relaxed mb-6">
+                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm md:text-[15px] leading-relaxed mb-6">
                                     <strong className="font-semibold text-[#1C1C1C]">Vor-Ort-Besuch oder Video-Call?</strong> Betriebe in{' '}
                                     <Link href="/werbeagentur-amstetten" className="text-[#1C1C1C]/80 underline decoration-[#1C1C1C]/20 underline-offset-4 hover:decoration-[#F7C429] hover:text-[#1C1C1C] transition-colors">Webdesign Amstetten</Link> und{' '}
                                     <Link href="/werbeagentur-steyr" className="text-[#1C1C1C]/80 underline decoration-[#1C1C1C]/20 underline-offset-4 hover:decoration-[#F7C429] hover:text-[#1C1C1C] transition-colors">Steyr</Link> besuche ich auf Wunsch gerne persönlich vor Ort. Alle weiteren Regionen – wie{' '}
@@ -46,7 +46,7 @@ const Contact = () => {
 
                             {/* Direct contact buttons (untereinander: 1x Gelb, 1x 2. Button-Farbe Dunkel) */}
                             <div className="pt-6 border-t border-[#1C1C1C]/10 flex flex-col gap-3">
-                                <p className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/45 mb-1">
+                                <p className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/70 mb-1">
                                     Lieber direkt sprechen?
                                 </p>
                                 

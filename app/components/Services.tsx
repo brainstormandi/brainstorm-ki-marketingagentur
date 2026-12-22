@@ -37,7 +37,7 @@ const Services = () => {
                 {/* ── HEADER ROW (headline left, subline right) ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-white/40 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
                             Was wir für dich tun
                         </span>
                         <h2
@@ -48,7 +48,7 @@ const Services = () => {
                         </h2>
                     </ScrollReveal>
                     <ScrollReveal animation="reveal-left" delay={150} className="lg:col-span-5 flex items-end">
-                        <p className="font-[var(--font-inter)] text-white/55 text-base leading-relaxed">
+                        <p className="font-[var(--font-inter)] text-white/80 text-base leading-relaxed">
                             Zukunftsweisende KI-Technologien, kombiniert mit 32 Jahren Marketing-Handwerk. So eroberst du deinen Markt.
                         </p>
                     </ScrollReveal>
@@ -82,19 +82,17 @@ const Services = () => {
                                     </div>
  
                                     {/* Description */}
-                                    <p className={`font-[var(--font-inter)] text-[15px] sm:text-base leading-relaxed flex-grow relative z-10 ${
-                                        isHighlighted ? 'text-white/75' : 'text-white/60'
-                                    }`}>
+                                    <p className="font-[var(--font-inter)] text-[15px] sm:text-base leading-relaxed flex-grow relative z-10 text-white/80">
                                         {service.description}
                                     </p>
  
                                     {/* Stat Footer */}
                                     {service.stat && (
-                                        <div className="mt-6 pt-4 border-t border-white/10 relative z-10">
-                                            <span className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-bold block text-[#F7C429]">
+                                        <div className="mt-6 pt-4 border-t border-white/15 relative z-10">
+                                            <span className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-bold block text-[#F7C429] tabular-nums">
                                                 {service.stat.value}
                                             </span>
-                                            <span className={`font-[var(--font-inter)] text-xs sm:text-sm font-bold uppercase tracking-wider block mt-1 ${isHighlighted ? 'text-white/60' : 'text-white/50'}`}>
+                                            <span className="font-[var(--font-inter)] text-xs sm:text-sm font-semibold uppercase tracking-wider block mt-1 text-white/70">
                                                 {service.stat.label}
                                             </span>
                                             {service.guideLink && (

@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react';
 
 const Hero = () => {
     return (
-        <section className="w-full bg-[#F5EFE6] overflow-hidden flex flex-col relative pt-28 sm:pt-32 lg:pt-0 lg:h-[calc(100vh-80px)] lg:min-h-[650px]">
+        <section className="w-full bg-[#F5EFE6] overflow-hidden flex flex-col relative pt-8 sm:pt-12 lg:pt-0 lg:h-[calc(100vh-96px)] lg:min-h-[650px]">
             
             {/* Video Background - full screen on desktop, flows above text on mobile */}
             <div className="relative w-full aspect-video lg:absolute lg:inset-0 lg:w-full lg:h-full lg:aspect-auto z-0 order-1 lg:order-none">
@@ -32,18 +32,18 @@ const Hero = () => {
             {/* Content Container (vertically centered on desktop, flows naturally on mobile) */}
             <div className="relative z-10 w-full px-6 md:px-12 flex flex-col justify-start pt-8 pb-16 lg:absolute lg:inset-0 lg:h-full lg:justify-center lg:py-0 order-2 lg:order-none">
                 <div className="max-w-4xl lg:pl-16 xl:pl-24">
-                    <span className="font-[var(--font-inter)] text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/60 mb-3 block">
+                    <span className="font-[var(--font-inter)] text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
                         Deine KI-Werbeagentur für Webseiten, SEO &amp; GEO
                     </span>
                     <h1
-                        className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-tight lg:leading-[1.1] mb-5"
+                        className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em] mb-5"
                         style={{ fontSize: 'clamp(1.75rem, 4.2vw, 3.75rem)' }}
                     >
                         Gefunden bei Google. <br />
                         Empfohlen von der KI. <br />
                         Gewählt von deinen Kunden.
                     </h1>
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-8 max-w-2xl">
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-8 max-w-[65ch]">
                         Schluss mit schönen Online-Visitenkarten, die im Netz niemand findet. Als deine Werbeagentur entwickeln wir <Link href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">verkaufsstarke Webseiten</Link>, die durch gezielte <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">SEO- und GEO-Optimierung</Link> sowohl bei Google als auch in der KI-Suche ganz oben stehen. <strong className="font-bold text-[#1C1C1C]">Dein bester digitaler Verkäufer</strong>, der rund um die Uhr verlässlich <Link href="/blog/social-recruiting-fachkraefte-handwerk-kmu" className="font-bold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">neue Kunden und Mitarbeiter</Link> bringt: Modernste Technologie kombiniert mit <strong className="font-bold text-[#1C1C1C]">32 Jahren Marketing-Erfahrung</strong> und echter <strong className="font-bold text-[#1C1C1C]">Handschlagqualität</strong> – <strong className="font-bold text-[#1C1C1C]">schlüsselfertig in wenigen Tagen</strong>.
                     </p>
                     
@@ -59,22 +59,22 @@ const Hero = () => {
                     </div>
 
                     {/* Trust Elements */}
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-10 pt-6 border-t border-[#1C1C1C]/10 font-[var(--font-inter)] text-[13px] xl:text-[14px] font-bold uppercase tracking-[0.08em] text-[#1C1C1C]/60">
+                    <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-10 pt-6 border-t border-[#1C1C1C]/12 font-[var(--font-inter)] text-[13px] xl:text-[14px] font-bold uppercase tracking-[0.08em] text-[#1C1C1C]/75">
                         <div className="flex items-center gap-2.5">
-                            <div className="flex text-[#F7C429] gap-0.5 text-[15px]">
+                            <div className="flex text-[#F7C429] gap-0.5 text-[15px]" aria-hidden="true">
                                 <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
                             </div>
-                            <span className="text-[#1C1C1C] font-extrabold text-[15px]">5.0</span>
+                            <span className="text-[#1C1C1C] font-extrabold text-[15px] tabular-nums">5.0</span>
                             <span>Google Rezensionen</span>
                         </div>
                         
                         <div className="flex items-center gap-2">
-                            <div className="w-5 h-5 rounded-full bg-[#10b981] flex items-center justify-center text-white text-[11px] shrink-0 font-sans">✓</div>
+                            <div className="w-5 h-5 rounded-full bg-[#1C1C1C] flex items-center justify-center text-[#F7C429] text-[11px] shrink-0 font-sans" aria-hidden="true">✓</div>
                             <span>100% DSGVO</span>
                         </div>
                         
                         <div className="flex items-center gap-2">
-                            <span className="text-[#1C1C1C] font-extrabold text-[15px]">32</span>
+                            <span className="text-[#1C1C1C] font-extrabold text-[15px] tabular-nums">32</span>
                             <span>Jahre Erfahrung</span>
                         </div>
                     </div>

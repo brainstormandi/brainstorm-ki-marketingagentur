@@ -36,7 +36,7 @@ const Founder = () => {
                             style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}
                         >
                             KI ist das Werkzeug,<br />
-                            <span className="italic font-normal text-[#1C1C1C]/60">Marketing bleibt unser Handwerk.</span>
+                            <span className="italic font-normal text-[#1C1C1C]/75">Marketing bleibt unser Handwerk.</span>
                         </h2>
                     </ScrollReveal>
                 </div>
@@ -65,13 +65,13 @@ const Founder = () => {
                                 <h3 className="font-[var(--font-vollkorn)] text-xl font-semibold text-[#1C1C1C] mb-1">
                                     Andi Sturm
                                 </h3>
-                                <p className="font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/50 mb-5">
+                                <p className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/75 mb-5">
                                     Gründer &amp; Visionär
                                 </p>
-                                <p className="font-[var(--font-inter)] text-[#1C1C1C] text-base leading-relaxed mb-6">
+                                <p className="font-[var(--font-inter)] text-[#1C1C1C] text-base leading-relaxed mb-6 max-w-[65ch]">
                                     Hallo, ich bin Andi Sturm. Seit über 32 Jahren begleite ich <Link href="/#standorte" className="font-semibold text-[#1C1C1C] underline decoration-[#1C1C1C]/40 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Betriebe in Österreich</Link> dabei, sichtbarer und erfolgreicher zu werden.
                                 </p>
-                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-8">
+                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/85 text-base leading-relaxed mb-8 max-w-[65ch]">
                                     KI kann Code und Text generieren. Aber KI versteht <strong className="font-bold text-[#1C1C1C]">weder den regionalen Markt noch deine Kunden</strong>. Ich verbinde die <Link href="/blog/warum-ki-im-marketing-dich-nicht-ersetzt" className="font-bold text-[#1C1C1C] underline decoration-[#1C1C1C]/40 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Schnelligkeit modernster KI-Tools</Link> mit über drei Jahrzehnten <strong className="font-bold text-[#1C1C1C]">echter Unternehmer- und Marketingerfahrung</strong>.
                                 </p>
                             </div>
@@ -85,7 +85,7 @@ const Founder = () => {
                                 <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-xl leading-relaxed">
                                     „Sichtbarkeit schafft Erfolg. Aber nur Relevanz schafft Vertrauen.“
                                 </p>
-                                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/60 mt-3 block">
+                                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/75 mt-3 block">
                                     — Andi Sturm
                                 </span>
                             </div>

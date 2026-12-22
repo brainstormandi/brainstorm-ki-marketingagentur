@@ -73,17 +73,17 @@ export default function BlogIndex() {
       />
       <Navbar />
       
-      <main className="flex-grow pt-32 pb-24 bg-[#F5EFE6]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/40 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/15">
+      <main className="flex-grow pt-24 sm:pt-28 pb-24 bg-[#F5EFE6]">
+        <div className="max-w-6xl mx-auto px-6 md:px-12">
+          <div className="text-center max-w-[68ch] mx-auto mb-16">
+            <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/70 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/20">
               Wissen & Insights
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-6 uppercase">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] tracking-[-0.03em] leading-[1.08] py-1 mb-6 uppercase">
               <span className="block">BrainStorm</span>
-              <span className="block text-[#F7C429] pb-2 sm:pb-4">Blog.</span>
+              <span className="block text-[#1C1C1C] underline decoration-[#F7C429] decoration-4 underline-offset-8 pb-2 sm:pb-4">Blog.</span>
             </h1>
-            <p className="text-xl text-[#1C1C1C]/70 font-[var(--font-inter)] leading-relaxed">
+            <p className="text-lg sm:text-xl text-[#1C1C1C]/80 font-[var(--font-inter)] leading-relaxed">
               Praxiswissen zu{' '}
               <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">
                 Webdesign, SEO &amp; KI-Marketing
@@ -115,8 +115,8 @@ export default function BlogIndex() {
                 </div>
                 
                 <div className="p-8 flex flex-col flex-grow">
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/50 mb-3 font-[var(--font-inter)]">
-                    <Calendar className="w-3.5 h-3.5 text-[#F7C429]" />
+                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/70 mb-3 font-[var(--font-inter)] tabular-nums">
+                    <Calendar className="w-3.5 h-3.5 text-[#F7C429]" aria-hidden="true" />
                     <span>{post.date}</span>
                   </div>
                   
@@ -124,11 +124,11 @@ export default function BlogIndex() {
                     {post.title}
                   </h2>
                   
-                  <p className="text-[#1C1C1C]/70 text-sm font-[var(--font-inter)] mb-6 flex-grow line-clamp-3 leading-relaxed">
+                  <p className="text-[#1C1C1C]/75 text-sm font-[var(--font-inter)] mb-6 flex-grow line-clamp-3 leading-relaxed">
                     {post.excerpt}
                   </p>
                   
-                  <div className="mt-auto flex items-center text-[#1C1C1C] text-sm font-bold uppercase tracking-wider group-hover:text-[#F7C429] transition-colors">
+                  <div className="mt-auto flex items-center text-[#1C1C1C] text-sm font-bold uppercase tracking-wider group-hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors">
                     Artikel lesen
                     <ArrowRight className="w-4 h-4 ml-2 transform group-hover:translate-x-1.5 transition-transform text-[#F7C429]" />
                   </div>
@@ -141,7 +141,7 @@ export default function BlogIndex() {
           <section className="mt-20 pt-12 border-t border-[#1C1C1C]/10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
               <div>
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-2">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-2">
                   <MapPin className="w-4 h-4 text-[#F7C429]" />
                   Regionale Standorte &amp; Leistungen
                 </div>

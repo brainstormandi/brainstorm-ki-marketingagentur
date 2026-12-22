@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
@@ -257,7 +258,7 @@ export default function WerbeagenturPerg() {
                 <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div className="max-w-6xl mx-auto px-6 md:px-12 relative z-10 w-full">
                 <div className="max-w-2xl xl:max-w-3xl">
                     <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
                         <MapPin className="w-4 h-4 text-[#F7C429]" />
@@ -266,13 +267,13 @@ export default function WerbeagenturPerg() {
 
                     <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
                        High-End Webdesign <br />
-                       <span className="text-[#F7C429] relative inline-block">
+                       <span className="text-[#1C1C1C] relative inline-block">
                            für Perg & Machland
                            <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
                        </span>
                     </h1>
 
-                    <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
                        Machland und Mühlviertel digital. Hol dir mit einer modernen Webseite den entscheidenden Marktvorteil für Kundengewinnung und Recruiting.
                     </p>
 
@@ -305,11 +306,11 @@ export default function WerbeagenturPerg() {
                                     <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
                                 ))}
                             </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors">
-                                <strong>5.0</strong> Google-Rating
+                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
+                                <strong className="tabular-nums">5.0</strong> Google-Rating
                             </span>
                         </a>
-                        <div className="w-px h-4 bg-gray-300 hidden sm:block"></div>
+                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
                         <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
                             <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
                             100% DSGVO
@@ -323,13 +324,13 @@ export default function WerbeagenturPerg() {
             </div>
         </section>
         <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-6xl mx-auto px-6 md:px-12">
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
                     <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/10 text-[#F7C429] font-bold text-[10px] uppercase tracking-widest mb-4 border border-accent/20">
+                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
                             Regionale Sichtbarkeit
                         </div>
-                        <h2 className="text-3xl sm:text-4xl font-black text-[#1C1C1C] tracking-tight leading-tight mb-6">
+                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
                             Dein Partner für <br className="hidden sm:block" />
                             <span className="text-[#1C1C1C]">Webseiten im Machland</span>
                         </h2>
@@ -344,12 +345,12 @@ export default function WerbeagenturPerg() {
                             { title: "High-Tech", desc: "Next-Gen Webdesign kombiniert mit KI-Sichtbarkeit.", icon: <Zap className="w-5 h-5 text-[#F7C429]" /> },
                             { title: "Persönlich", desc: "Ein fester, naher Ansprechpartner anstatt anonymer Call-Center.", icon: <Handshake className="w-5 h-5 text-[#F7C429]" /> },
                         ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-accent/30 transition-colors group">
+                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
                                 <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
                                     {item.icon}
                                 </div>
-                                <h4 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h4>
-                                <p className="text-sm text-[#1C1C1C]/60 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
+                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
+                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
                             </div>
                         ))}
                     </div>
@@ -357,38 +358,38 @@ export default function WerbeagenturPerg() {
             </div>
         </section>
 
-        <section className="py-24 bg-[#F5EFE6] relative">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
                <ScrollReveal animation="reveal-right">
-                  <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
+                  <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
 <span className="font-sans block">Digital in der </span>
 <span className="font-sans block text-[#1C1C1C] pb-2">Bezirkshauptstadt</span>
 </h2>
-                  <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-6">
+                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-6">
                      Der Bezirk Perg ist wirtschaftlich florierend und enorm wettbewerbsintensiv. Egal ob du Handwerker aus Schwertberg, Dienstleister am Perger Hauptplatz oder ein Industriezulieferer aus Grein bist – deine <Link href="/blog/warum-ladezeit-wichtig-ist" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">blitzschnelle, DSGVO-sichere Webseite</Link> muss makellos sitzen.
                   </p>
-                  <p className="font-[var(--font-inter)] text-[#111827] text-lg leading-relaxed mb-8">
+                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-8">
                      Ob bei einem Vor-Ort-Termin direkt im Raum Perg oder völlig flexibel via Video-Call – als spezialisierte <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> sorgen wir dafür, dass dein Webauftritt nicht nur ästhetisch glänzt, sondern durch <Link href="/blog/lokale-dominanz-google-maps" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">Google Maps &amp; Local SEO</Link> Kunden und Bewerber generiert.
                   </p>
                   
                   <div className="flex flex-col gap-4 mb-10">
                      <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-accent/30 flex items-center justify-center shrink-0">
-                           <TrendingUp className="w-7 h-7 text-primary" />
+                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
+                           <TrendingUp className="w-7 h-7 text-[#1C1C1C]" />
                         </div>
                         <div>
-                           <h4 className="font-bold text-[#1C1C1C] text-lg font-sans">Wettbewerbsvorteil</h4>
-                           <span className="font-[var(--font-inter)] text-[#111827] text-sm">Überflügeln du deine Konkurrenz mit exzellentem UI/UX Design.</span>
+                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Wettbewerbsvorteil</h3>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Überflügeln du deine Konkurrenz mit exzellentem UI/UX Design.</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-accent/30 flex items-center justify-center shrink-0">
-                           <Globe className="w-7 h-7 text-primary" />
+                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
+                           <Globe className="w-7 h-7 text-[#1C1C1C]" />
                         </div>
                         <div>
-                           <h4 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale SEO</h4>
-                           <span className="font-[var(--font-inter)] text-[#111827] text-sm">Werde exakt dort gefunden, wo deine Zielgruppe nach dir sucht.</span>
+                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale SEO</h3>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Werde exakt dort gefunden, wo deine Zielgruppe nach dir sucht.</span>
                         </div>
                      </div>
                   </div>
@@ -400,30 +401,26 @@ export default function WerbeagenturPerg() {
                      
                      <div className="flex items-center gap-4 mb-6">
                          <div className="w-20 h-20 rounded-full bg-[#EDE7DB] overflow-hidden shrink-0 border-4 border-white shadow-md relative">
-                             <img 
-                                src="/bilder/testimonial-perg.jpg" 
-                                alt="Thomas Hinterreiter Kundenstimme" 
-                                className="w-full h-full object-cover"
-                             />
+                             <Image src="/bilder/testimonial-perg.jpg" alt="Thomas Hinterreiter Kundenstimme" fill className="object-cover object-top" sizes="80px" />
                          </div>
                          <div>
                              <div className="flex text-[#F7C429] mb-1">
-                                 {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-accent" />)}
+                                 {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-[#F7C429]" />)}
                              </div>
-                             <h4 className="font-bold text-[#1C1C1C] leading-tight">Thomas Hinterreiter</h4>
-                             <span className="text-sm text-[#1C1C1C]/60">Verifizierte Kundenbewertung</span>
+                             <h3 className="font-bold text-[#1C1C1C] leading-tight">Thomas Hinterreiter</h3>
+                             <span className="text-sm text-[#1C1C1C]/75">Verifizierte Kundenbewertung</span>
                          </div>
                      </div>
 
-                     <blockquote className="font-[var(--font-inter)] text-[#111827] text-base leading-relaxed relative z-10">
+                     <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
                         "Die Jobpage und die dazugehörigen Bewerbungen funktionieren perfekt! Immer schnell und professionell!"
                      </blockquote>
                   </div>
 
                   <div className="mt-8 flex justify-center w-full">
-                     <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-8 py-4 bg-white border border-[#1C1C1C]/10 rounded-xl font-bold text-lg text-[#1C1C1C]/80 shadow-sm hover:bg-gray-50 hover:border-gray-300 hover:text-[#F7C429] transition-all group scale-100 hover:scale-[1.02]">
+                     <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-8 py-4 bg-white border border-[#1C1C1C]/10 rounded-xl font-bold text-lg text-[#1C1C1C]/80 shadow-sm hover:bg-[#EDE7DB] hover:border-[#1C1C1C]/30 hover:text-[#1C1C1C] transition-all group scale-100 hover:scale-[1.02]">
                         Besuche unser Google Profil
-                        <ExternalLink className="w-5 h-5 text-gray-400 group-hover:text-[#F7C429] transition-transform group-hover:translate-x-1" />
+                        <ExternalLink className="w-5 h-5 text-[#1C1C1C]/75 group-hover:text-[#1C1C1C] transition-transform group-hover:translate-x-1" />
                      </a>
                   </div>
                </ScrollReveal>

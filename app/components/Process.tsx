@@ -24,7 +24,7 @@ const Process = () => {
                 {/* ── HEADER ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/40 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Transparente Fixpreise
                         </span>
                         <h2
@@ -32,13 +32,13 @@ const Process = () => {
                             style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}
                         >
                             Drei klare Angebote –{' '}
-                            <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/50">
+                            <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
                                 maximale Wirkung.
                             </span>
                         </h2>
                     </ScrollReveal>
                     <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-5 flex items-end">
-                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/55 text-base leading-relaxed">
+                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed">
                             Kein Stundensatz-Dschungel, keine bösen Überraschungen. Wähle das System, das perfekt zu deinen Wachstumszielen passt.
                         </p>
                     </ScrollReveal>
@@ -50,13 +50,15 @@ const Process = () => {
                         const isMiddle = pkg.highlight;
                         return (
                             <ScrollReveal key={index} delay={index * 120} animation="reveal-up" className="h-full">
-                                <div className={`group relative h-full flex flex-col justify-between p-8 md:p-9 rounded-2xl border transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[#F7C429] hover:shadow-[0_20px_40px_-15px_rgba(28,28,28,0.08)] ${
+                                <div className={`group relative h-full flex flex-col justify-between p-8 md:p-9 rounded-2xl border transition-all duration-300 ease-out hover:-translate-y-1.5 ${
                                     isMiddle 
-                                        ? 'bg-[#EDE7DB] border-[#F7C429]/50 shadow-md ring-1 ring-[#F7C429]/30' 
-                                        : 'bg-white border-[#D6CFC5]'
+                                        ? 'bg-[#F7C429] border-[#F7C429] shadow-[0_20px_40px_-15px_rgba(28,28,28,0.16)] hover:border-[#1C1C1C]/40' 
+                                        : 'bg-white border-[#D6CFC5] hover:border-[#F7C429] hover:shadow-[0_20px_40px_-15px_rgba(28,28,28,0.08)]'
                                 }`}>
                                     {/* Giant watermark number in bottom-right */}
-                                    <span className="absolute -bottom-10 -right-4 font-[var(--font-vollkorn)] text-[180px] font-black pointer-events-none select-none leading-none z-0 text-[#1C1C1C]/[0.02]">
+                                    <span className={`absolute -bottom-10 -right-4 font-[var(--font-vollkorn)] text-[180px] font-black pointer-events-none select-none leading-none z-0 ${
+                                        isMiddle ? 'text-[#1C1C1C]/[0.06]' : 'text-[#1C1C1C]/[0.02]'
+                                    }`}>
                                         {index + 1}
                                     </span>
 
@@ -64,13 +66,17 @@ const Process = () => {
                                         <div>
                                             {/* Card Top Row: Badge & Icon */}
                                             <div className="flex items-center justify-between gap-3 mb-6">
-                                                <div className="w-12 h-12 rounded-xl bg-white border border-[#D6CFC5]/40 flex items-center justify-center shadow-sm shrink-0">
+                                                <div className={`w-12 h-12 rounded-xl border flex items-center justify-center shadow-sm shrink-0 ${
+                                                    isMiddle
+                                                        ? 'bg-[#1C1C1C] border-[#1C1C1C]'
+                                                        : 'bg-white border-[#D6CFC5]/40'
+                                                }`}>
                                                     {icons[index]}
                                                 </div>
                                                 <span className={`inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider ${
                                                     isMiddle 
-                                                        ? 'bg-[#F7C429] text-[#1C1C1C]' 
-                                                        : 'bg-[#1C1C1C]/5 text-[#1C1C1C]/60'
+                                                        ? 'bg-[#1C1C1C] text-[#F7C429]' 
+                                                        : 'bg-[#1C1C1C]/8 text-[#1C1C1C]/75'
                                                 }`}>
                                                     {pkg.badge}
                                                 </span>
@@ -80,20 +86,30 @@ const Process = () => {
                                             <h3 className="font-[var(--font-vollkorn)] text-2xl font-bold text-[#1C1C1C] leading-snug mb-1">
                                                 {pkg.title}
                                             </h3>
-                                            <p className="font-[var(--font-inter)] text-xs font-bold text-[#1C1C1C]/50 uppercase tracking-[0.12em] mb-4">
+                                            <p className={`font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.12em] mb-4 ${
+                                                isMiddle ? 'text-[#1C1C1C]/85' : 'text-[#1C1C1C]/70'
+                                            }`}>
                                                 {pkg.subtitle}
                                             </p>
 
                                             {/* Description */}
-                                            <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] leading-relaxed mb-6">
+                                            <p className={`font-[var(--font-inter)] text-[15px] leading-relaxed mb-6 ${
+                                                isMiddle ? 'text-[#1C1C1C]/85' : 'text-[#1C1C1C]/80'
+                                            }`}>
                                                 {pkg.description}
                                             </p>
 
                                             {/* Features list */}
-                                            <ul className="space-y-2.5 pt-5 border-t border-[#1C1C1C]/10 mb-8">
+                                            <ul className={`space-y-2.5 pt-5 border-t mb-8 ${
+                                                isMiddle ? 'border-[#1C1C1C]/15' : 'border-[#1C1C1C]/10'
+                                            }`}>
                                                 {pkg.features.map((feat, fIdx) => (
-                                                    <li key={fIdx} className="flex items-start gap-2.5 text-sm font-[var(--font-inter)] text-[#1C1C1C]/85">
-                                                        <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-0.5" />
+                                                    <li key={fIdx} className={`flex items-start gap-2.5 text-sm font-[var(--font-inter)] ${
+                                                        isMiddle ? 'text-[#1C1C1C]' : 'text-[#1C1C1C]/85'
+                                                    }`}>
+                                                        <Check className={`w-4 h-4 shrink-0 mt-0.5 ${
+                                                            isMiddle ? 'text-[#1C1C1C]' : 'text-[#10b981]'
+                                                        }`} />
                                                         <span>{feat}</span>
                                                     </li>
                                                 ))}
@@ -105,17 +121,23 @@ const Process = () => {
                                             {packageGuides[index] && (
                                                 <Link
                                                     href={packageGuides[index].href}
-                                                    className="inline-flex items-center justify-center gap-1.5 text-xs font-[var(--font-inter)] font-semibold text-[#1C1C1C]/65 hover:text-[#1C1C1C] underline decoration-[#F7C429]/60 underline-offset-4 transition-colors"
+                                                    className={`inline-flex items-center justify-center gap-1.5 text-xs font-[var(--font-inter)] font-semibold underline underline-offset-4 transition-colors ${
+                                                        isMiddle
+                                                            ? 'text-[#1C1C1C] decoration-[#1C1C1C]/45 hover:decoration-[#1C1C1C]'
+                                                            : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C] decoration-[#F7C429]/70'
+                                                    }`}
                                                 >
                                                     <span>{packageGuides[index].label}</span>
-                                                    <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] shrink-0" />
+                                                    <ArrowRight className={`w-3.5 h-3.5 shrink-0 ${
+                                                        isMiddle ? 'text-[#1C1C1C]' : 'text-[#F7C429]'
+                                                    }`} />
                                                 </Link>
                                             )}
                                             <Link 
                                                 href="/#kontakt" 
                                                 className={`w-full py-3.5 px-3 sm:px-4 rounded-xl text-center text-[13px] sm:text-sm font-bold flex items-center justify-center gap-2 whitespace-nowrap !whitespace-nowrap transition-all duration-200 cursor-pointer shadow-sm hover:-translate-y-0.5 ${
                                                     isMiddle 
-                                                        ? 'bg-[#F7C429] text-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-[#F7C429] border-2 border-[#F7C429]' 
+                                                        ? 'bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-white hover:text-[#1C1C1C] hover:border-[#1C1C1C]' 
                                                         : 'bg-[#1C1C1C] text-white hover:bg-[#F7C429] hover:text-[#1C1C1C] border-2 border-[#1C1C1C] hover:border-[#F7C429]'
                                                 }`}
                                             >

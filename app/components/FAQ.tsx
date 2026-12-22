@@ -38,8 +38,9 @@ const FAQ = () => {
                 }`}
             >
                 <button
+                    type="button"
                     onClick={() => setOpenQuestion(isOpen ? null : faq.question)}
-                    className="w-full py-4 px-5 sm:px-6 flex items-center justify-between gap-4 text-left cursor-pointer focus:outline-none group"
+                    className="w-full py-4 px-5 sm:px-6 flex items-center justify-between gap-4 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:ring-inset group"
                     aria-expanded={isOpen}
                 >
                     <h3 className={`font-[var(--font-vollkorn)] font-bold text-base sm:text-[17px] leading-snug transition-colors duration-200 ${
@@ -67,7 +68,7 @@ const FAQ = () => {
                             <p>{faq.answer}</p>
                             {faq.links && faq.links.length > 0 && (
                                 <div className="mt-3 pt-3 border-t border-[#1C1C1C]/5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-[13px]">
-                                    <span className="font-bold uppercase tracking-wider text-[#1C1C1C]/45">Vertiefend:</span>
+                                    <span className="font-bold uppercase tracking-wider text-[#1C1C1C]/70">Vertiefend:</span>
                                     {faq.links.map((item) => (
                                         <Link
                                             key={item.href}
@@ -94,7 +95,7 @@ const FAQ = () => {
                 {/* ── HEADER ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-10 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-6">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/40 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Antworten
                         </span>
                         <h2
@@ -102,13 +103,13 @@ const FAQ = () => {
                             style={{ fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}
                         >
                             Häufige Fragen,{" "}
-                            <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/50">
+                            <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
                                 ehrlich beantwortet.
                             </span>
                         </h2>
                     </ScrollReveal>
                     <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-6 flex items-end">
-                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/55 text-base leading-relaxed">
+                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed">
                             Alles, was du über unsere Zusammenarbeit, Kosten, Mitarbeitergewinnung und KI-Webseiten wissen musst.
                         </p>
                     </ScrollReveal>
@@ -136,8 +137,8 @@ const FAQ = () => {
                                     }`}
                                 >
                                     <span>{cat.label}</span>
-                                    <span className={`text-[11px] px-1.5 py-0.2 rounded-full ${
-                                        isActive ? 'bg-white/20 text-white' : 'bg-[#1C1C1C]/5 text-[#1C1C1C]/50'
+                                    <span className={`text-[11px] px-1.5 py-0.5 rounded-full tabular-nums ${
+                                        isActive ? 'bg-white/20 text-white' : 'bg-[#1C1C1C]/8 text-[#1C1C1C]/70'
                                     }`}>
                                         {count}
                                     </span>

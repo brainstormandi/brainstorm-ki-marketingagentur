@@ -7,12 +7,18 @@ const TestimonialSlider = () => {
     const [activeIndex, setActiveIndex] = useState(0);
     const [isHovered, setIsHovered] = useState(false);
     const [isMobile, setIsMobile] = useState(true);
+    const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
     
     const touchStartXRef = useRef<number | null>(null);
 
     const handleTouchStart = (e: React.TouchEvent) => {
         touchStartXRef.current = e.touches[0].clientX;
         setIsHovered(true);
+    };
+
+    const handleTouchCancel = () => {
+        setIsHovered(false);
+        touchStartXRef.current = null;
     };
 
     const handleTouchEnd = (e: React.TouchEvent) => {
@@ -34,24 +40,41 @@ const TestimonialSlider = () => {
         touchStartXRef.current = null;
     };
 
-    // Track if screen is mobile to toggle 3D Coverflow on/off
+    const handleKeyDown = (e: React.KeyboardEvent) => {
+        if (e.key === 'ArrowRight') {
+            setActiveIndex((prev) => (prev + 1) % TESTIMONIALS.length);
+        } else if (e.key === 'ArrowLeft') {
+            setActiveIndex((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length);
+        }
+    };
+
+    // Track viewport & reduced-motion preference
     useEffect(() => {
         const checkMobile = () => {
             setIsMobile(window.innerWidth < 768);
         };
         checkMobile();
         window.addEventListener('resize', checkMobile);
-        return () => window.removeEventListener('resize', checkMobile);
+
+        const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+        setPrefersReducedMotion(mq.matches);
+        const onMotionChange = (e: MediaQueryListEvent) => setPrefersReducedMotion(e.matches);
+        mq.addEventListener('change', onMotionChange);
+
+        return () => {
+            window.removeEventListener('resize', checkMobile);
+            mq.removeEventListener('change', onMotionChange);
+        };
     }, []);
 
-    // Auto-play interval
+    // Auto-play interval (paused on hover or reduced motion)
     useEffect(() => {
-        if (isHovered) return;
+        if (isHovered || prefersReducedMotion) return;
         const interval = setInterval(() => {
             setActiveIndex((prev) => (prev + 1) % TESTIMONIALS.length);
         }, 6000);
         return () => clearInterval(interval);
-    }, [isHovered]);
+    }, [isHovered, prefersReducedMotion]);
 
     // Calculate position & 3D Coverflow styling for each card
     const getCardStyle = (index: number) => {
@@ -118,11 +141,16 @@ const TestimonialSlider = () => {
 
     return (
         <div
-            className="relative w-full max-w-5xl mx-auto px-4 py-8 flex flex-col items-center select-none"
+            className="relative w-full max-w-5xl mx-auto px-4 py-8 flex flex-col items-center select-none touch-pan-y"
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
+            onTouchCancel={handleTouchCancel}
+            onKeyDown={handleKeyDown}
+            role="region"
+            aria-roledescription="Karussell"
+            aria-label="Kundenbewertungen"
         >
             {/* ── 3D SLIDER VIEWPORT ── */}
             <div className="relative w-full h-[470px] md:h-[460px] flex items-center justify-center overflow-visible md:perspective-[900px]">
@@ -171,8 +199,8 @@ const TestimonialSlider = () => {
                                             </div>
 
                                             {/* Verified Pill */}
-                                            <span className={`px-2.5 py-0.5 rounded-full border text-[8px] font-bold uppercase tracking-widest ${
-                                                isCenter ? 'border-[#1C1C1C]/20 text-[#1C1C1C]/60' : 'border-[#1C1C1C]/10 text-[#1C1C1C]/40'
+                                            <span className={`px-2.5 py-0.5 rounded-full border text-[10px] font-bold uppercase tracking-widest ${
+                                                isCenter ? 'border-[#1C1C1C]/25 text-[#1C1C1C]/80' : 'border-[#1C1C1C]/15 text-[#1C1C1C]/70'
                                             }`}>
                                                 • Google Verified
                                             </span>
@@ -194,7 +222,9 @@ const TestimonialSlider = () => {
                                             <span className="font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] block leading-tight">
                                                 {t.name}
                                             </span>
-                                            <span className="font-[var(--font-inter)] text-[9px] text-[#1C1C1C]/40 font-bold uppercase tracking-wider block mt-1">
+                                            <span className={`font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-wider block mt-1 tabular-nums ${
+                                                isCenter ? 'text-[#1C1C1C]/75' : 'text-[#1C1C1C]/65'
+                                            }`}>
                                                 VOR {index % 3 === 0 ? '6' : index % 3 === 1 ? '4' : '12'} MONATEN • GOOGLE
                                             </span>
                                         </div>
@@ -219,18 +249,19 @@ const TestimonialSlider = () => {
             </div>
 
             {/* ── CONTROLS (ARROWS & DOTS) ── */}
-            <div className="flex items-center gap-6 mt-4 z-20">
+            <div className="flex items-center gap-4 sm:gap-6 mt-4 z-20">
                 {/* Previous Arrow */}
                 <button
+                    type="button"
                     onClick={() => setActiveIndex((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length)}
-                    className="w-10 h-10 rounded-full border border-[#1C1C1C]/10 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all"
+                    className="w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer"
                     aria-label="Vorherige Bewertung"
                 >
                     <ChevronLeft className="w-5 h-5" />
                 </button>
 
                 {/* Rolling Dots Indicator */}
-                <div className="flex items-center gap-1.5 max-w-[220px] overflow-hidden py-1">
+                <div className="flex items-center gap-0.5 max-w-[240px] overflow-hidden py-1">
                     {TESTIMONIALS.map((_, idx) => {
                         // Display a rolling window of max 7 dots centered around activeIndex
                         const isVisible = Math.abs(idx - activeIndex) <= 3 || 
@@ -241,20 +272,27 @@ const TestimonialSlider = () => {
                         return (
                             <button
                                 key={idx}
+                                type="button"
                                 onClick={() => setActiveIndex(idx)}
-                                className={`w-1.5 h-1.5 rounded-full transition-all duration-300 ${
-                                    idx === activeIndex ? 'bg-[#F7C429] w-3.5' : 'bg-[#1C1C1C]/20 hover:bg-[#1C1C1C]/40'
-                                }`}
+                                className="min-w-[28px] min-h-[28px] flex items-center justify-center cursor-pointer"
                                 aria-label={`Gehe zu Bewertung ${idx + 1}`}
-                            />
+                                aria-current={idx === activeIndex ? 'true' : undefined}
+                            >
+                                <span
+                                    className={`h-1.5 rounded-full transition-all duration-300 ${
+                                        idx === activeIndex ? 'bg-[#1C1C1C] w-4' : 'bg-[#1C1C1C]/30 w-1.5 hover:bg-[#1C1C1C]/55'
+                                    }`}
+                                />
+                            </button>
                         );
                     })}
                 </div>
 
                 {/* Next Arrow */}
                 <button
+                    type="button"
                     onClick={() => setActiveIndex((prev) => (prev + 1) % TESTIMONIALS.length)}
-                    className="w-10 h-10 rounded-full border border-[#1C1C1C]/10 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all"
+                    className="w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer"
                     aria-label="Nächste Bewertung"
                 >
                     <ChevronRight className="w-5 h-5" />

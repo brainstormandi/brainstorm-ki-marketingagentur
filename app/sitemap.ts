@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { blogPosts } from './data/blogData';
+import { INDUSTRIES_OVERVIEW } from './data/industriesData';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ki-marketingagentur.jetzt";
@@ -62,6 +63,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return LAST_CONTENT_UPDATE;
   };
 
+  // Industry Landing Pages (all 12 live)
+  const industryRoutes: MetadataRoute.Sitemap = INDUSTRIES_OVERVIEW.filter(item => item.isLive).map(item => ({
+    url: `${baseUrl}${item.href}`,
+    lastModified: LAST_CONTENT_UPDATE,
+    changeFrequency: 'weekly',
+    priority: 0.9,
+  }));
+
   // Dynamic Blog Posts from central data
   const blogRoutes: MetadataRoute.Sitemap = blogPosts.map(post => ({
     url: `${baseUrl}/blog/${post.slug}`,
@@ -86,5 +95,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   ];
 
-  return [...coreRoutes, ...regionalRoutes, ...blogRoutes, ...legalRoutes];
+  return [...coreRoutes, ...regionalRoutes, ...industryRoutes, ...blogRoutes, ...legalRoutes];
 }

@@ -29,22 +29,22 @@ export default function RegionalInternalLinks({
 
   return (
     <section className="py-20 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-6 md:px-12">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
           <div>
-            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/50 block mb-2">
+            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
               Wissen &amp; Ratgeber
             </span>
             <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
               Praxis-Guides für Unternehmen in {cityName}
             </h2>
-            <p className="font-[var(--font-inter)] text-sm sm:text-base text-[#1C1C1C]/65 mt-2">
+            <p className="font-[var(--font-inter)] text-sm sm:text-base text-[#1C1C1C]/75 mt-2">
               {regionSubtitle}
             </p>
           </div>
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors shrink-0"
+            className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors shrink-0"
           >
             Zum gesamten Blog
             <ArrowRight className="w-4 h-4 text-[#F7C429]" />
@@ -60,18 +60,18 @@ export default function RegionalInternalLinks({
             >
               <div>
                 {guide.category && (
-                  <span className="inline-block text-[10px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-3">
+                  <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-3">
                     {guide.category}
                   </span>
                 )}
                 <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-lg leading-snug mb-2 group-hover:text-[#1C1C1C]/80 line-clamp-3">
                   {guide.title}
                 </h3>
-                <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 leading-relaxed mb-4 line-clamp-3">
+                <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 leading-relaxed mb-4 line-clamp-3">
                   {guide.excerpt}
                 </p>
               </div>
-              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors mt-auto">
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors mt-auto">
                 Artikel lesen
                 <ArrowRight className="w-3.5 h-3.5 text-[#F7C429]" />
               </span>
@@ -82,10 +82,10 @@ export default function RegionalInternalLinks({
         {/* Zurück zur Startseite & zentrale Leistungen + Nachbarregionen */}
         <div className="mt-12 pt-8 border-t border-[#1C1C1C]/10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7">
-            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 block mb-3">
+            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 block mb-3">
               Überblick &amp; Angebote
             </span>
-            <p className="font-[var(--font-inter)] text-sm sm:text-base text-[#1C1C1C]/75 leading-relaxed">
+            <p className="font-[var(--font-inter)] text-sm sm:text-base text-[#1C1C1C]/80 leading-relaxed">
               Entdecke das gesamte Leistungsportfolio unserer{' '}
               <Link
                 href="/"
@@ -112,7 +112,7 @@ export default function RegionalInternalLinks({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-3">
+            <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-3">
               <MapPin className="w-4 h-4 text-[#F7C429]" />
               Weitere Standorte in deiner Nähe
             </div>

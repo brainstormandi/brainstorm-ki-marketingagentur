@@ -255,19 +255,19 @@ export default async function BlogPostPage(props: Props) {
         </div>
 
         {/* Article Content */}
-        <article className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12">
+        <article className="max-w-[70ch] mx-auto px-6 sm:px-8 pt-16 sm:pt-20 pb-12">
           <div 
-            className="prose prose-lg max-w-none font-[var(--font-inter)] text-[#1C1C1C]/85 
-                       prose-headings:font-[var(--font-vollkorn)] prose-headings:font-bold prose-headings:text-[#1C1C1C]
-                       prose-a:text-[#F7C429] prose-a:font-bold hover:prose-a:text-[#1C1C1C] prose-a:no-underline prose-a:transition-colors
+            className="prose prose-lg max-w-none font-[var(--font-inter)] text-[#1C1C1C]/90 leading-[1.7]
+                       prose-headings:font-[var(--font-vollkorn)] prose-headings:font-bold prose-headings:text-[#1C1C1C] prose-headings:tracking-[-0.025em] prose-headings:mt-12 prose-headings:mb-4
+                       prose-a:text-[#1C1C1C] prose-a:font-semibold prose-a:underline prose-a:decoration-[#F7C429] prose-a:decoration-2 prose-a:underline-offset-4 hover:prose-a:decoration-[#1C1C1C] prose-a:transition-colors
                        prose-strong:text-[#1C1C1C] prose-strong:font-bold"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
         </article>
 
         {/* Author Box (E-E-A-T) */}
-        <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-          <div className="bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start sm:items-center shadow-sm">
+        <section className="max-w-[70ch] mx-auto px-6 sm:px-8 pb-16">
+          <div className="bg-white border border-[#1C1C1C]/12 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start sm:items-center shadow-[0_8px_24px_-12px_rgba(28,28,28,0.12)]">
             <div className="relative w-20 h-20 rounded-full overflow-hidden shrink-0 border-4 border-[#F5EFE6] shadow-sm">
               <Image
                 src="/bilder/andreas-sturm-profil.jpg"
@@ -278,20 +278,20 @@ export default async function BlogPostPage(props: Props) {
               />
             </div>
             <div className="flex-grow">
-              <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/50 block mb-1">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 block mb-1">
                 Über den Autor
               </span>
               <h2 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] mb-2">
                 Andi Sturm
               </h2>
-              <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 leading-relaxed mb-3">
+              <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/80 leading-relaxed mb-3">
                 Gründer &amp; Geschäftsführer der BrainStorm KI Werbeagentur in Seitenstetten mit über 32 Jahren Marketing-Erfahrung für KMU und Handwerksbetriebe in Österreich.
               </p>
               <a
                 href="https://www.linkedin.com/in/brainstorm-andi/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
               >
                 LinkedIn-Profil ansehen
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -305,7 +305,7 @@ export default async function BlogPostPage(props: Props) {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
               <div>
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/45 block mb-2">
+                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
                   Weiterlesen
                 </span>
                 <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
@@ -314,7 +314,7 @@ export default async function BlogPostPage(props: Props) {
               </div>
               <Link
                 href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] hover:text-[#F7C429] transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
               >
                 Alle 15 Artikel ansehen
                 <ArrowRight className="w-4 h-4 text-[#F7C429]" />
@@ -339,14 +339,14 @@ export default async function BlogPostPage(props: Props) {
                   </div>
                   <div className="p-5 flex flex-col flex-grow">
                     {rel.category && (
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#1C1C1C]/45 mb-2 block">
+                      <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-2 block">
                         {rel.category}
                       </span>
                     )}
                     <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-base leading-snug line-clamp-3 mb-3 group-hover:text-[#1C1C1C]/80 flex-grow">
                       {rel.title}
                     </h3>
-                    <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:text-[#F7C429] transition-colors mt-auto">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1C1C1C] group-hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors mt-auto">
                       Lesen
                       <ArrowRight className="w-3.5 h-3.5 text-[#F7C429]" />
                     </span>
@@ -357,7 +357,7 @@ export default async function BlogPostPage(props: Props) {
 
             {/* Regional Services Links */}
             <div className="mt-14 pt-10 border-t border-[#1C1C1C]/10">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/50 mb-4">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-4">
                 <MapPin className="w-4 h-4 text-[#F7C429]" />
                 Unsere Leistungen in deiner Region
               </div>

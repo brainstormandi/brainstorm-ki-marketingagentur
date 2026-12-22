@@ -28,8 +28,55 @@ html, body {
   background-color: #F5EFE6 !important;
   color: #1C1C1C !important;
   font-family: var(--font-geist), system-ui, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100%;
+  scrollbar-color: rgba(28, 28, 28, 0.28) #F5EFE6;
+  scrollbar-width: thin;
+}
+
+/* Browser surfaces in brand palette */
+::selection {
+  background-color: #F7C429;
+  color: #1C1C1C;
+}
+
+input, textarea {
+  caret-color: #1C1C1C;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EFE6;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(28, 28, 28, 0.24);
+  border-radius: 9999px;
+  border: 2px solid #F5EFE6;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(28, 28, 28, 0.4);
+}
+
+:focus-visible {
+  outline: 2px solid #F7C429;
+  outline-offset: 3px;
+}
+
+/* Geist typographic tuning */
+h1, h2, h3 {
+  text-wrap: balance;
+  letter-spacing: -0.025em;
+}
+
+p, li {
+  text-wrap: pretty;
+}
+
+a {
+  text-underline-offset: 4px;
 }
 
 /* Map legacy font variables cleanly to self-hosted Geist */
@@ -38,13 +85,6 @@ body {
   --font-vollkorn: var(--font-geist);
   --font-playfair: var(--font-geist);
 }
-
-/* ── SECTION BACKGROUNDS ── */
-.section-cream  { background-color: #F5EFE6; }
-.section-dark   { background-color: #1C1C1C; color: #fff; }
-.section-yellow { background-color: #F7C429; color: #1C1C1C; }
-.section-sand   { background-color: #EDE7DB; }
-.section-white  { background-color: #ffffff; }
 
 /* ── ALLY-STYLE PILL BUTTONS ── */
 /* Primary: yellow fill, dark text */
@@ -152,42 +192,7 @@ body {
   transform: translateY(-1px);
 }
 
-/* Backward compat — old btn-accent maps to new pill primary */
-.btn-accent {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.8rem 1.75rem;
-  background-color: #F7C429;
-  color: #1C1C1C;
-  border-radius: 1rem;
-  font-family: var(--font-geist), system-ui, sans-serif;
-  font-weight: 700;
-  font-size: 15px;
-  @media (min-width: 1280px) {
-    font-size: 17px;
-  }
-  letter-spacing: 0.02em;
-  border: 2px solid #F7C429;
-  transition: background-color 0.2s, color 0.2s, transform 0.2s;
-  cursor: pointer;
-}
-.btn-accent:hover {
-  background-color: #1C1C1C;
-  border-color: #1C1C1C;
-  color: #F7C429;
-  transform: translateY(-1px);
-}
-
-/* ── TYPOGRAPHY UTILITIES ── */
-.font-display {
-  font-family: var(--font-geist), system-ui, sans-serif !important;
-}
-.font-body {
-  font-family: var(--font-geist), system-ui, sans-serif !important;
-}
-
-/* Yellow underline on accent words (ally.co style) */
+/* Yellow underline on accent words */
 .text-underline-yellow {
   text-decoration: underline;
   text-decoration-color: #F7C429;
@@ -195,34 +200,14 @@ body {
   text-underline-offset: 5px;
 }
 
-/* ── ALLY-STYLE CARDS (minimal, no shadows) ── */
-.ally-card {
-  background: #fff;
-  border: 1px solid #D6CFC5;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.ally-card:hover {
-  border-color: #F7C429;
-  transform: translateY(-2px);
-}
-
-/* Dark section card */
-.ally-card-dark {
-  background: #2A2A2A;
-  border: 1px solid rgba(255,255,255,0.08);
-  transition: border-color 0.2s;
-}
-.ally-card-dark:hover {
-  border-color: rgba(247,196,41,0.5);
-}
-
 /* ── INDUSTRY MARQUEE ── */
 @keyframes marquee {
-  0%   { transform: translateX(0%); }
-  100% { transform: translateX(-50%); }
+  0%   { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
 }
 .animate-marquee {
-  animation: marquee 120s linear infinite;
+  animation: marquee 75s linear infinite;
+  will-change: transform;
 }
 
 /* ── SCROLL REVEAL ANIMATIONS ── */
@@ -247,11 +232,11 @@ body {
   to   { opacity: 1; transform: scale(1); }
 }
 
-.animate-reveal-up    { animation: revealUp    0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-.animate-reveal-left  { animation: revealLeft  0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-.animate-reveal-right { animation: revealRight 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-.animate-reveal-down  { animation: revealDown  0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
-.animate-zoom-in      { animation: zoomIn      0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-reveal-up    { animation: revealUp    0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-reveal-left  { animation: revealLeft  0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-reveal-right { animation: revealRight 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-reveal-down  { animation: revealDown  0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.animate-zoom-in      { animation: zoomIn      0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
 
 .reveal-delay-100 { animation-delay: 100ms; }
 .reveal-delay-200 { animation-delay: 200ms; }
@@ -286,46 +271,24 @@ body {
 }
 .animate-bounce-slow { animation: bounce-slow 3s ease-in-out infinite; }
 
-/* ── LEGACY COMPAT (used by some sub-pages) ── */
-.ct-card {
-  background: #fff;
-  border: 1px solid #D6CFC5;
-  border-radius: 4px;
-  transition: border-color 0.2s, transform 0.2s;
-}
-.ct-card:hover {
-  border-color: #F7C429;
-  transform: translateY(-2px);
-}
-.glass-morphism {
-  background: rgba(255,255,255,0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255,255,255,0.4);
-}
-.label-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.25rem 0.875rem;
-  border-radius: 9999px;
-  background-color: #F7C429;
-  color: #1C1C1C;
-  font-weight: 700;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-.label-chip-outline {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.25rem 0.875rem;
-  border-radius: 9999px;
-  background-color: transparent;
-  color: #1C1C1C;
-  font-weight: 700;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  border: 1.5px solid #D6CFC5;
+/* Respect user motion preference while keeping state transitions intact */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: marquee 120s linear infinite;
+  }
+  .animate-float,
+  .animate-pulse-gentle,
+  .animate-bounce-slow,
+  .animate-reveal-up,
+  .animate-reveal-left,
+  .animate-reveal-right,
+  .animate-reveal-down,
+  .animate-zoom-in {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

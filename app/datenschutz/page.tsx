@@ -18,12 +18,12 @@ export default function DatenschutzPage() {
         <div className="min-h-screen bg-[#F5EFE6] font-[var(--font-inter)] text-[#1C1C1C]">
             <Navbar />
 
-            <main className="pt-40 pb-20">
+            <main className="pt-28 sm:pt-32 pb-20">
                 <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12">
                     <div className="mb-12">
                         <Link
                             href="/"
-                            className="inline-flex items-center gap-2 text-[#1C1C1C]/60 hover:text-[#1C1C1C] transition-colors font-bold uppercase tracking-widest text-sm"
+                            className="inline-flex items-center gap-2 text-[#1C1C1C]/75 hover:text-[#1C1C1C] transition-colors font-bold uppercase tracking-widest text-sm"
                         >
                             <ArrowLeft className="w-4 h-4" />
                             Zurück zur Startseite
@@ -31,18 +31,18 @@ export default function DatenschutzPage() {
                     </div>
 
                     <header className="mb-16">
-                        <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/60 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/10">
+                        <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/75 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/20">
                             Rechtliches
                         </div>
                         <h1 className="text-4xl sm:text-5xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-4 uppercase tracking-tight">
                             Datenschutz&shy;erklärung
                         </h1>
-                        <p className="text-xl text-[#1C1C1C]/60 font-body">
+                        <p className="text-xl text-[#1C1C1C]/75 font-body">
                             Informationen über die Verarbeitung Ihrer personenbezogenen Daten
                         </p>
                     </header>
 
-                    <div className="prose prose-slate max-w-none space-y-12 text-[#1C1C1C]/70 leading-relaxed prose-headings:font-[var(--font-vollkorn)] prose-headings:text-[#1C1C1C] prose-p:text-[#1C1C1C]/70 prose-a:text-[#1C1C1C] prose-a:underline hover:prose-a:text-[#1C1C1C]/80 prose-strong:text-[#1C1C1C] prose-headings:font-semibold">
+                    <div className="prose prose-slate max-w-none space-y-12 text-[#1C1C1C]/80 leading-relaxed prose-headings:font-[var(--font-vollkorn)] prose-headings:text-[#1C1C1C] prose-p:text-[#1C1C1C]/80 prose-a:text-[#1C1C1C] prose-a:underline hover:prose-a:text-[#1C1C1C]/80 prose-strong:text-[#1C1C1C] prose-headings:font-semibold">
                         <section>
                             <p>
                                 Wir freuen uns sehr über Ihr Interesse an unserer Webseite. Datenschutz hat einen besonders hohen Stellenwert für BrainStorm Werbeagentur. Eine Nutzung der Internetseiten ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Sofern eine betroffene Person besondere Services unseres Vereins über unsere Internetseite in Anspruch nehmen möchte, könnte jedoch eine Verarbeitung personenbezogener Daten erforderlich werden. Ist die Verarbeitung personenbezogener Daten erforderlich und besteht für eine solche Verarbeitung keine gesetzliche Grundlage, holen wir generell eine Einwilligung der betroffenen Person ein.
@@ -55,20 +55,20 @@ export default function DatenschutzPage() {
                             </p>
                         </section>
 
-                        <section className="bg-white border border-[#1C1C1C]/10 p-8 sm:p-12 rounded-[1.5rem] not-prose text-[#1C1C1C]">
+                        <section className="bg-white border border-[#1C1C1C]/10 p-8 sm:p-12 rounded-2xl not-prose text-[#1C1C1C]">
                             <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-8 border-b border-[#1C1C1C]/10 pb-4">Verantwortlicher</h2>
                             <div className="grid sm:grid-cols-2 gap-10">
                                 <div>
-                                    <h3 className="text-[11px] font-bold text-[#1C1C1C]/40 uppercase tracking-widest mb-4">Anschrift</h3>
-                                    <p className="text-lg text-[#1C1C1C]/75 leading-relaxed font-medium">
+                                    <h3 className="text-[11px] font-bold text-[#1C1C1C]/70 uppercase tracking-widest mb-4">Anschrift</h3>
+                                    <p className="text-lg text-[#1C1C1C]/85 leading-relaxed font-medium">
                                         BrainStorm Werbeagentur<br />
                                         Am Ziegelfeld 8<br />
                                         3353 Seitenstetten
                                     </p>
                                 </div>
                                 <div>
-                                    <h3 className="text-[11px] font-bold text-[#1C1C1C]/40 uppercase tracking-widest mb-4">Kontakt</h3>
-                                    <p className="text-lg text-[#1C1C1C]/75 leading-relaxed">
+                                    <h3 className="text-[11px] font-bold text-[#1C1C1C]/70 uppercase tracking-widest mb-4">Kontakt</h3>
+                                    <p className="text-lg text-[#1C1C1C]/85 leading-relaxed">
                                         E-Mail: <a href="mailto:info@brainstorm-werbeagentur.at" className="text-[#1C1C1C] underline font-bold hover:text-[#1C1C1C]/80">info@brainstorm-werbeagentur.at</a><br />
                                         Tel: <a href="tel:+436605203171" className="text-[#1C1C1C] underline font-bold hover:text-[#1C1C1C]/80">0660/5203171</a>
                                     </p>

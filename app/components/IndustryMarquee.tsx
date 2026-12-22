@@ -35,7 +35,25 @@ const items = [
     "Niederösterreich"
 ];
 
-const regionLinks: Record<string, string> = {
+const itemLinks: Record<string, string> = {
+    "Gastronomie": "/webdesign-gastronomie",
+    "Handwerk": "/webdesign-handwerk",
+    "Handel": "/webdesign-handel",
+    "Industrie": "/webdesign-industrie",
+    "Dienstleistung": "/webdesign-unternehmensberater",
+    "Bauwesen": "/webdesign-bauunternehmen",
+    "Architekten": "/webdesign-architekten",
+    "Bauträger": "/webdesign-bauunternehmen",
+    "Arzt": "/webdesign-arztpraxen",
+    "Arztpraxen": "/webdesign-arztpraxen",
+    "Physiotherapeut": "/webdesign-physiotherapie",
+    "Unternehmensberater": "/webdesign-unternehmensberater",
+    "Fahrschule": "/blog/lokale-dominanz-google-maps",
+    "Hotels": "/webdesign-hotels",
+    "Fotografie": "/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen",
+    "Steuerberater": "/webdesign-steuerberater",
+    "Recruiting": "/blog/social-recruiting-fachkraefte-handwerk-kmu",
+    "IT-Dienstleister": "/webdesign-it-dienstleister",
     "Amstetten": "/werbeagentur-amstetten",
     "Mostviertel": "/werbeagentur-amstetten",
     "Steyr": "/werbeagentur-steyr",
@@ -44,63 +62,57 @@ const regionLinks: Record<string, string> = {
     "Perg": "/werbeagentur-perg",
     "St. Pölten": "/werbeagentur-st-poelten",
     "Wien": "/werbeagentur-wien",
+    "Webagentur": "/#loesungen",
+    "Werbeagentur": "/#agentur",
+    "Website": "/blog/ultimativer-guide-kmu-webseiten-oesterreich",
+    "Niederösterreich": "/werbeagentur-st-poelten",
 };
 
 const IndustryMarquee = () => {
     const renderItem = (item: string) => {
-        const href = regionLinks[item];
-        const baseClass = "font-[var(--font-inter)] font-semibold text-sm text-[#1C1C1C]/35 uppercase tracking-[0.2em] whitespace-nowrap group-hover:text-[#1C1C1C]/70 transition-colors duration-300 px-6 sm:px-10 no-underline";
-
-        if (href) {
-            return (
-                <Link href={href} className={`${baseClass} cursor-pointer`} tabIndex={-1}>
-                    {item}
-                </Link>
-            );
-        }
+        const href = itemLinks[item] || "/#loesungen";
+        const baseClass =
+            "font-[var(--font-inter)] font-semibold text-sm text-[#1C1C1C]/70 uppercase tracking-[0.2em] whitespace-nowrap hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors duration-200 px-6 sm:px-10 cursor-pointer no-underline";
 
         return (
-            <span className={`${baseClass} cursor-default`}>
+            <Link href={href} className={baseClass} tabIndex={-1}>
                 {item}
-            </span>
+            </Link>
         );
     };
 
     return (
-        <div className="py-6 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 overflow-hidden relative flex flex-col items-center">
-            <h2 id="marquee-heading" className="sr-only">Branchen & Fokus, die wir betreuen</h2>
+        <div className="py-6 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 w-full overflow-hidden relative">
+            <h2 id="marquee-heading" className="sr-only">Branchen, Leistungen &amp; Regionen, die wir betreuen</h2>
             <div className="sr-only">
-                Wir betreuen folgende Branchen und Regionen:{' '}
-                {items.map((item, idx) => {
-                    const href = regionLinks[item];
-                    return (
-                        <React.Fragment key={item}>
-                            {idx > 0 && ', '}
-                            {href ? <Link href={href}>{item}</Link> : item}
-                        </React.Fragment>
-                    );
-                })}
+                Wir betreuen folgende Branchen, Leistungen und Regionen:{' '}
+                {items.map((item, idx) => (
+                    <React.Fragment key={item}>
+                        {idx > 0 && ', '}
+                        <Link href={itemLinks[item] || "/#loesungen"}>{item}</Link>
+                    </React.Fragment>
+                ))}
             </div>
 
             <div className="absolute left-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-r from-[#EDE7DB] to-transparent z-10 pointer-events-none"></div>
             <div className="absolute right-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-l from-[#EDE7DB] to-transparent z-10 pointer-events-none"></div>
 
-            <div aria-hidden="true" className="flex flex-nowrap w-max animate-marquee hover:[animation-play-state:paused] transition-all duration-300 items-center">
+            <div aria-hidden="true" className="flex flex-nowrap w-max animate-marquee hover:[animation-play-state:paused] items-center">
                 {/* First Set of Items */}
                 <div className="flex shrink-0 items-center gap-0">
                     {items.map((item, index) => (
-                        <div key={`set1-${index}`} className="flex items-center justify-center group">
+                        <div key={`set1-${index}`} className="flex items-center justify-center">
                             {renderItem(item)}
-                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/20"></span>
+                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/25"></span>
                         </div>
                     ))}
                 </div>
                 {/* Second Set of Items for Seamless Infinite Loop */}
                 <div className="flex shrink-0 items-center gap-0">
                     {items.map((item, index) => (
-                        <div key={`set2-${index}`} className="flex items-center justify-center group">
+                        <div key={`set2-${index}`} className="flex items-center justify-center">
                             {renderItem(item)}
-                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/20"></span>
+                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/25"></span>
                         </div>
                     ))}
                 </div>
