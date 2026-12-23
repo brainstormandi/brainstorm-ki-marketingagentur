@@ -63,7 +63,7 @@ const ChallengeSection = () => {
 
                     {/* Left: descriptive block */}
                     <ScrollReveal animation="reveal-right" className="md:col-span-5">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Warum?
                         </span>
                         <h3
@@ -78,7 +78,7 @@ const ChallengeSection = () => {
                         </p>
                         <blockquote className="border-l-[3px] border-[#F7C429] pl-5 py-2">
                             <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-lg leading-snug">
-                                „Wer heute noch alles manuell macht, wird von Mitbewerbern abgehängt."
+                                „Wer heute noch alles manuell macht, wird von Mitbewerbern abgehängt.“
                             </p>
                         </blockquote>
                     </ScrollReveal>
@@ -100,7 +100,7 @@ const ChallengeSection = () => {
                                             </h3>
                                         </div>
                                         {/* Chip/Badge */}
-                                        <span className="font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-wider text-[#1C1C1C]/70 bg-[#1C1C1C]/8 py-1 px-3 rounded-full">
+                                        <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/70 bg-[#1C1C1C]/8 py-1 px-3 rounded-full">
                                             {c.badge}
                                         </span>
                                     </div>
@@ -115,7 +115,7 @@ const ChallengeSection = () => {
                                         <ShieldCheck className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" />
                                         <Link
                                             href={c.href}
-                                            className="font-[var(--font-inter)] text-[14px] text-[#1C1C1C] font-bold leading-relaxed underline decoration-[#F7C429]/60 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                            className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C] font-bold leading-relaxed underline decoration-[#F7C429]/60 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
                                         >
                                             {c.rule}
                                         </Link>

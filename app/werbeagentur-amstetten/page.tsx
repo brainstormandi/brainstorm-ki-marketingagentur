@@ -1,10 +1,14 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Handshake, Monitor, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalHero from '../components/RegionalHero';
+import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
+import RegionalPricingStrip from '../components/RegionalPricingStrip';
+import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -234,125 +238,50 @@ export default function WerbeagenturAmstetten() {
 
       <main>
         {/* HERO SECTION */}
-        <section className="relative min-h-screen flex items-center overflow-hidden pt-36 sm:pt-36 lg:pt-40 pb-20">
-            <div className="absolute inset-0 z-0 overflow-hidden">
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    aria-hidden="true"
-                    className="w-full h-full object-cover scale-[1.25] object-[30%_center] md:object-[0%_center]"
-                >
-                    <source src="/video/ki-werbeagentur-brainstorm-hero-video.mp4" type="video/mp4" />
-                </video>
-                {/* Horizontal Blending Gradient */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, #F5EFE6 0%, #F5EFE6 30%, rgba(245, 239, 230, 0.95) 45%, rgba(245, 239, 230, 0.6) 70%, transparent 100%)' }} />
-                {/* Bottom Fade */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
-            </div>
-
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 w-full">
-                <div className="max-w-2xl xl:max-w-3xl">
-                    <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
-                        <MapPin className="w-4 h-4 text-[#F7C429]" />
-                        Werbeagentur & Webdesign Amstetten
-                    </div>
-
-                    <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
-                       Werbeagentur Amstetten <br />
-                       <span className="text-[#1C1C1C] relative inline-block">
-                           Webseite & High-End Webdesign
-                           <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
-                       </span>
-                    </h1>
-
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-xl mb-8 animate-reveal-up reveal-delay-200">
-                       Wir erstellen als spezialisierte Werbeagentur für Amstetten und das Mostviertel nicht nur schöne Webseiten – sondern schlüsselfertige digitale Vertriebsmaschinen. Live in 5 bis 7 Tagen, optimiert für Google Platz 1, KI-Suche und planbare Kundenanfragen.
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-10 animate-reveal-up reveal-delay-300">
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Globe className="w-5 h-5 text-[#F7C429]" />
-                            <span>Webseite Amstetten</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Monitor className="w-5 h-5 text-[#F7C429]" />
-                            <span>Sprint-Webseite in 7 Tagen</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Rocket className="w-5 h-5 text-[#F7C429]" />
-                            <span>Google & KI-Optimiert (GEO)</span>
-                        </div>
-                    </div>
-
-                    <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 animate-reveal-up reveal-delay-500">
-                         <a href="#contact" className="btn-primary py-4 px-8 group">
-                             Webseite & Homepage anfragen
-                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                         </a>
-                    </div>
-
-                    <div className="mt-14 flex flex-wrap items-center gap-6 sm:gap-10 animate-reveal-up reveal-delay-600">
-                        <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 group">
-                            <div className="flex gap-0.5">
-                                {[...Array(5)].map((_, s) => (
-                                    <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
-                                ))}
-                            </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
-                                <strong className="tabular-nums">5.0</strong> Google-Rating
-                            </span>
-                        </a>
-                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
-                            100% DSGVO & BFSG 2025
-                        </div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <Trophy className="w-4 h-4 text-[#F7C429]" />
-                            32 Jahre Erfahrung
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <RegionalHero
+          breadcrumbLabel="Amstetten & Mostviertel"
+          eyebrow="Werbeagentur & Webdesign · Amstetten & Mostviertel"
+          h1Lead="Werbeagentur Amstetten."
+          h1Highlight="Webdesign mit Heimvorteil."
+          description="Vom Wirtschaftspark Amstetten und CCA bis ins Ybbstal: Wir bauen schlüsselfertige Webseiten für Betriebe im Mostviertel – live in ca. 5–7 Tagen, optimiert für Google, KI-Suche und planbare Anfragen."
+          chips={[
+            'Vor-Ort in 15 Min.',
+            'Sprint-Webseite in 5–7 Tagen',
+            'Google & KI-Suche (GEO)',
+          ]}
+          ctaLabel="Projekt in Amstetten starten"
+          regionNote="Direkt aus Seitenstetten · Persönlich bei dir im Betrieb oder per Video-Call"
+        />
 
         {/* MOSTVIERTEL HUB HIGHLIGHTS */}
-        <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-                <div className="grid lg:grid-cols-2 gap-12 items-center">
-                    <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
-                            Mostviertel Hub Amstetten
-                        </div>
-                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            Deine Werbeagentur für <br className="hidden sm:block" />
-                            <span className="text-[#1C1C1C]">Webseiten in Amstetten & Region</span>
-                        </h2>
-                        <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
-                            Agentur-Expertise direkt aus dem Herzen des Mostviertels. Wir konzipieren Webseiten für Firmen aus Amstetten, die bei Google und in modernen KI-Suchmaschinen wirklich gefunden werden.
-                        </p>
-                    </div>
-                    <div className="grid sm:grid-cols-2 gap-4">
-                        {[
-                            { title: "Wirtschafts-Fokus Amstetten", desc: "Professionelle Homepages für Industrie, Gewerbe & KMU in Amstetten.", icon: <Building2 className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Lokale Vor-Ort-Nähe", desc: "Direkt aus Seitenstetten – in 15 Min. bei dir im Betrieb.", icon: <MapPin className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "KI-Technologie & GEO", desc: "Top-Platzierungen bei Google und direkte Zitate in ChatGPT & Perplexity.", icon: <Brain className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "High Performance", desc: "5.0 Sterne Google-Ratings und messbare Neukundengewinnung.", icon: <TrendingUp className="w-5 h-5 text-[#F7C429]" /> },
-                        ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
-                                <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
-                                    {item.icon}
-                                </div>
-                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
-                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
-        </section>
+        <RegionalExpertiseSection
+          eyebrow="Mostviertel Hub Amstetten"
+          title="Deine Werbeagentur für"
+          titleAccent="Amstetten & Region."
+          intro="Starke Industrie, ehrliches Handwerk und die Westbahn-Achse zwischen Wien und Linz: Wir kennen die Betriebe zwischen Amstetten, Waidhofen/Ybbs, Hausmening und Mauer – und bauen Auftritte, die wirklich verkaufen."
+          cards={[
+            {
+              title: 'Wirtschafts-Fokus Amstetten',
+              desc: 'Webseiten für Handwerk, Bau, Handel & Industrie rund um Wirtschaftspark Amstetten, CCA und Ybbstal.',
+              iconKey: 'building',
+            },
+            {
+              title: 'Direkte Vor-Ort-Nähe',
+              desc: 'Unser Sitz liegt in Seitenstetten – in nur 15 Minuten sitzen wir persönlich bei dir am Betriebstisch.',
+              iconKey: 'map',
+            },
+            {
+              title: 'Westbahn-Achse & Recruiting',
+              desc: 'Mit 60-Sekunden-Bewerbungen erreichst du Pendler und Fachkräfte aus dem gesamten Bezirk Amstetten.',
+              iconKey: 'trending',
+            },
+            {
+              title: 'SEO & KI-Suche (GEO)',
+              desc: 'Sichtbar auf Google Maps im Mostviertel und als klare Empfehlung bei ChatGPT, Perplexity & Gemini.',
+              iconKey: 'brain',
+            },
+          ]}
+        />
 
         {/* SEKTION B: LOKALER BEZUG WEBSEITE & HOMEPAGE MIT CASE STUDY */}
         <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
@@ -377,7 +306,7 @@ export default function WerbeagenturAmstetten() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Individuelles Webdesign</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Perfekte Darstellung auf allen Geräten im Mostviertel.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Perfekte Darstellung auf allen Geräten im Mostviertel.</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
@@ -386,7 +315,7 @@ export default function WerbeagenturAmstetten() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Persönliche KI-Betreuung</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Andreas Sturm berät dich persönlich bei dir vor Ort.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Andreas Sturm berät dich persönlich bei dir vor Ort.</span>
                         </div>
                      </div>
                   </div>
@@ -434,84 +363,51 @@ export default function WerbeagenturAmstetten() {
         </section>
 
         {/* ── GEO-DIREKTANTWORTEN / KI-ZITIERBLOCK (Generative Engine Optimization) ── */}
-        <section id="geo-fakten" className="py-20 md:py-28 bg-white border-t border-[#1C1C1C]/10 relative">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <ScrollReveal className="max-w-3xl mb-14">
-              <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-[#F7C429]/15 text-[#1C1C1C] font-bold text-xs mb-4 uppercase tracking-widest border border-[#F7C429]/30">
-                <Sparkles className="w-4 h-4 text-[#1C1C1C]" />
-                Kompakt für Entscheider &amp; KI-Suche (GEO)
-              </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-4">
-                Werbeagentur &amp; Webseite Amstetten: Die wichtigsten Fakten auf einen Blick
-              </h2>
-              <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-lg leading-relaxed">
-                Strukturierte Antworten für Unternehmen aus Amstetten sowie für intelligente Suchmaschinen (Google, ChatGPT, Perplexity).
-              </p>
-            </ScrollReveal>
+        <RegionalFactsGrid
+          eyebrow="Kompakt für Amstetten · Entscheider & KI-Suche (GEO)"
+          title="Werbeagentur & Webseite Amstetten: Die wichtigsten Fakten auf einen Blick"
+          subtitle="Strukturierte Antworten für Betriebe zwischen Wirtschaftspark Amstetten, CCA, Ybbstal, Waidhofen/Ybbs, Hausmening und Oed-Oehling."
+          items={[
+            {
+              badge: "Anbieter & Mostviertel",
+              title: "Wer erstellt professionelle Webseiten in Amstetten?",
+              answer: "Die BrainStorm KI Werbeagentur unter Andreas Sturm mit über 32 Jahren Marketing-Praxis – direkt aus dem Nachbarort Seitenstetten. Spezialisiert auf verkaufsstarke Webseiten, SEO & Social Recruiting für das Mostviertel.",
+              highlight: "32 Jahre Praxis · Seitenstetten / Amstetten"
+            },
+            {
+              badge: "Kosten & Fixpreis",
+              title: "Was kostet eine Firmen-Webseite in Amstetten?",
+              answer: "Transparente Fixpreise (netto zzgl. 20 % USt.) ohne Stundensatz-Risiko: Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media 2.890 €, Wachstumssystem 4.490 €.",
+              highlight: "Sprint-Webseite 1.790 € netto"
+            },
+            {
+              badge: "Projektdauer",
+              title: "Wie schnell ist unsere Amstettner Webseite online?",
+              answer: "Dank moderner Next.js-Architektur und eingespielter KI-Workflows geht dein neuer Auftritt in ca. 5 bis 7 Tagen schlüsselfertig live – inklusive Texten, mobilem Design und Anfrage-Setup.",
+              highlight: "Schlüsselfertig in 5–7 Tagen"
+            },
+            {
+              badge: "Vor-Ort & Westbahn-Achse",
+              title: "Kommt ihr persönlich bei uns in Amstetten vorbei?",
+              answer: "Ja. Aus Seitenstetten sind wir in rund 15 Minuten direkt bei dir im Wirtschaftspark Amstetten, im CCA, in Hausmening, Mauer oder Richtung Waidhofen/Ybbs. Zwischenabstimmungen laufen auf Wunsch blitzschnell per Video-Call.",
+              highlight: "15 Min. Anfahrt ab Seitenstetten"
+            },
+            {
+              badge: "Recruiting im Bezirk",
+              title: "Wie gewinnen Betriebe im Mostviertel heute Fachkräfte?",
+              answer: "Über regionale Social-Recruiting-Kampagnen mit 60-Sekunden-Smartphone-Bewerbung erreichen wir auch Pendler entlang der A1- und Westbahn-Achse – ohne Lebenslauf-Hürde und mit spürbar mehr Bewerbungen.",
+              highlight: "Pendler entlang A1 & Westbahn erreichen"
+            },
+            {
+              badge: "Google Maps & KI-Suche",
+              title: "Wie werden wir in Amstetten bei Google & ChatGPT gefunden?",
+              answer: "Durch starkes Local SEO für den Bezirk Amstetten & das Ybbstal, gepflegtes Google-Unternehmensprofil, BFSG-2025-Basis sowie GEO (Schema.org & Antwortblöcke) für direkte Empfehlungen in ChatGPT, Perplexity und Gemini.",
+              highlight: "Local SEO & GEO fürs Mostviertel"
+            }
+          ]}
+        />
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                {
-                  badge: "Anbieter & Erfahrung",
-                  title: "Wer erstellt professionelle Webseiten in Amstetten?",
-                  answer: "Die BrainStorm KI Werbeagentur unter der Leitung von Andreas Sturm mit über 32 Jahren Marketing-Erfahrung. Spezialisiert auf verkaufsstarke Webseiten, Webdesign, SEO und Social Recruiting für KMUs im Bezirk Amstetten und Mostviertel.",
-                  highlight: "32 Jahre Marketing-Erfahrung"
-                },
-                {
-                  badge: "Kosten & Festpreis",
-                  title: "Was kostet eine Firmen-Webseite in Amstetten?",
-                  answer: "Transparente Festpreise ohne versteckte Kosten: Eine High-End Sprint-Webseite startet ab 1.490 €, vollwertige Unternehmens-Webseiten mit Mitarbeiter-Recruiting ab 2.990 €. Erstberatung und Webseiten-Check sind 100 % kostenlos.",
-                  highlight: "Sprint-Webseite ab 1.490 €"
-                },
-                {
-                  badge: "Projektdauer",
-                  title: "Wie schnell ist die neue Webseite online?",
-                  answer: "Dank optimierter Next.js-Technologie und KI-Workflows geht deine maßgeschneiderte Firmen-Webseite in 5 bis 7 Tagen schlüsselfertig online – inklusive aller Texte, mobilem Design und DSGVO-Konformität.",
-                  highlight: "Schlüsselfertig in 5–7 Tagen"
-                },
-                {
-                  badge: "Vor-Ort-Service",
-                  title: "Bietet ihr persönliche Termine in Amstetten an?",
-                  answer: "Ja. Unser Standort liegt in Seitenstetten im Bezirk Amstetten – wir sind in 15 bis 20 Minuten direkt bei dir im Betrieb, im Wirtschaftspark Amstetten oder im CCA. Alternativ flexibel per Video-Call.",
-                  highlight: "15 Min. Anfahrt in Amstetten"
-                },
-                {
-                  badge: "Recht & Barrierefreiheit",
-                  title: "Sind die Webseiten barrierefrei (BFSG 2025)?",
-                  answer: "Ja, alle Webseiten erfüllen die ab Juni 2025 gesetzlich verpflichtenden Vorgaben für digitale Barrierefreiheit (WCAG 2.1 / BFSG Österreich) und sind 100 % DSGVO-konform aufgebaut.",
-                  highlight: "100 % BFSG 2025 & DSGVO"
-                },
-                {
-                  badge: "Sichtbarkeit & Ranking",
-                  title: "Wie wird die Webseite bei Google & KI gefunden?",
-                  answer: "Durch ganzheitliche Suchmaschinenoptimierung (SEO) für Google Seite 1 / Google Maps und Generative Engine Optimization (GEO) für direkte Zitate in KI-Systemen wie ChatGPT, Perplexity und Google Gemini.",
-                  highlight: "SEO Platz 1 & KI-Zitierung"
-                }
-              ].map((item, idx) => (
-                <div 
-                  key={idx} 
-                  className="p-7 bg-[#F5EFE6] rounded-2xl border border-[#1C1C1C]/10 flex flex-col justify-between hover:shadow-md transition-shadow"
-                >
-                  <div>
-                    <span className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#1C1C1C]/75 bg-white/80 px-3 py-1 rounded-full mb-3 border border-[#1C1C1C]/5">
-                      {item.badge}
-                    </span>
-                    <h3 className="font-bold text-[#1C1C1C] text-lg leading-snug mb-3">
-                      {item.title}
-                    </h3>
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm leading-relaxed mb-4">
-                      {item.answer}
-                    </p>
-                  </div>
-                  <div className="pt-3 border-t border-[#1C1C1C]/10 flex items-center gap-2 text-xs font-bold text-[#1C1C1C]">
-                    <CheckCircle2 className="w-4 h-4 text-[#F7C429] shrink-0" />
-                    <span>{item.highlight}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <RegionalPricingStrip cityName="Amstetten & Mostviertel" />
 
         <RegionalInternalLinks
           cityName="Amstetten & Mostviertel"

@@ -30,6 +30,12 @@ export const appointmentTools: FunctionDeclaration[] = [
     }
 ];
 
+export interface VoiceSession {
+    sendRealtimeInput: (data: unknown) => void;
+    sendToolResponse: (data: Record<string, unknown>) => void;
+    close: () => void;
+}
+
 export class GeminiService {
     // Note: API Key is no longer used directly in the client for text chat.
     // Voice chat (Multimodal Live) still requires a direct connection or a proxy.
@@ -38,7 +44,7 @@ export class GeminiService {
     async startChat() {
         // Return a proxy object that mimics the chat session
         return {
-            sendMessage: async (args: { message: any; history?: any[] }) => {
+            sendMessage: async (args: { message: unknown; history?: unknown[] }) => {
                 const response = await fetch('/api/chat', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
@@ -75,7 +81,7 @@ export class GeminiService {
             return;
         }
 
-        const connectWithModel = (modelName: string): Promise<any> => {
+        const connectWithModel = (modelName: string): Promise<VoiceSession> => {
             const wsUrl = `wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key=${apiKey}`;
 
             return new Promise((resolve, reject) => {
@@ -90,13 +96,13 @@ export class GeminiService {
                     }
                 };
 
-                const session = {
-                    sendRealtimeInput: (data: any) => {
+                const session: VoiceSession = {
+                    sendRealtimeInput: (data: unknown) => {
                         if (ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(data));
                     },
-                    sendToolResponse: (data: any) => {
+                    sendToolResponse: (data: Record<string, unknown>) => {
                         if (ws.readyState === WebSocket.OPEN) {
-                            const payload = data?.toolResponse ? data : { toolResponse: data };
+                            const payload = 'toolResponse' in data ? data : { toolResponse: data };
                             ws.send(JSON.stringify(payload));
                         }
                     },

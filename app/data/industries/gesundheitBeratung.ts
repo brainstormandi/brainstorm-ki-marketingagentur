@@ -311,7 +311,7 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Wie transparent sind die Kosten?',
           answer:
-            'Du erhältst vor Projektstart einen fixen, nachvollziehbaren Gesamtpreis ohne Stundensatz-Risiko. Auf Wunsch übernehmen wir danach auch laufende Wartung und schnelle Textänderungen.',
+            'Du erhältst vor Projektstart einen klaren Fixpreis (netto zzgl. 20 % USt.) ohne Stundensatz-Risiko: Sprint-Webseite 1.790 €, Kombi-System 2.890 € oder Wachstumssystem 4.490 €. Optional übernehmen wir danach Wartung & Hosting um 45 € / Monat netto.',
         },
       ],
     },
@@ -628,7 +628,7 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Was kostet eine Webseite für eine Einzelpraxis?',
           answer:
-            'Gerade für Einzelpraxen ist unsere Sprint-Webseite zum transparenten Fixpreis ideal. Im kostenlosen Erstgespräch klären wir, welcher Umfang für deine Ziele am sinnvollsten ist.',
+            'Gerade für Einzelpraxen ist unsere Sprint-Webseite um 1.790 € (einmalig, netto zzgl. 20 % USt.) ideal – egal ob One-Pager oder bis zu 5 Standard-Unterseiten. Im kostenlosen Erstgespräch klären wir, ob zusätzlich das SEO-/GEO-Fundament (690 €) oder Wartung & Hosting (45 €/Monat) sinnvoll sind.',
         },
         {
           question: 'Betreut ihr auch Praxen außerhalb des Mostviertels?',
@@ -950,7 +950,7 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Welche Kosten fallen für eine Kanzlei-Webseite an?',
           answer:
-            'Du erhältst einen klaren Fixpreis vor Start – abhängig davon, ob es eine kompakte Kanzlei-Seite oder ein Komplettsystem inklusive Recruiting-Bereich und laufender Sichtbarkeits-Begleitung sein soll.',
+            'Du erhältst einen klaren Fixpreis vor Start (netto zzgl. 20 % USt.): Sprint-Webseite um 1.790 € (bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media um 2.890 € oder Wachstumssystem (8–10+ Seiten inkl. Recruiting-Funnel & Workflow-Basis) um 4.490 €.',
         },
         {
           question: 'Können wir Fachbeiträge oder Klienten-Infos später ergänzen?',

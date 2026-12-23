@@ -78,7 +78,7 @@ export default function DatenschutzPage() {
 
                         <section>
                             <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">1. Begriffsbestimmungen</h2>
-                            <p className="mb-6">Die Datenschutzerklärung der "BrainStorm Werbeagentur" beruht auf den Begrifflichkeiten, die durch den Europäischen Richtlinien- und Verordnungsgeber beim Erlass der Datenschutz-Grundverordnung (DS-GVO) verwendet wurden. Wir verwenden unter anderem die folgenden Begriffe:</p>
+                            <p className="mb-6">Die Datenschutzerklärung der „BrainStorm Werbeagentur“ beruht auf den Begrifflichkeiten, die durch den Europäischen Richtlinien- und Verordnungsgeber beim Erlass der Datenschutz-Grundverordnung (DS-GVO) verwendet wurden. Wir verwenden unter anderem die folgenden Begriffe:</p>
 
                             <div className="space-y-6">
                                 <div>
@@ -103,7 +103,7 @@ export default function DatenschutzPage() {
                         <section>
                             <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">2. Cookies</h2>
                             <p>
-                                Die Internetseiten der "BrainStorm Werbeagentur" verwenden Cookies. Cookies sind Textdateien, welche über einen Internetbrowser auf einem Computersystem abgelegt und gespeichert werden. Durch den Einsatz von Cookies kann BrainStorm Werbeagentur den Nutzern dieser Internetseite nutzerfreundlichere Services bereitstellen.
+                                Die Internetseiten der „BrainStorm Werbeagentur“ verwenden Cookies. Cookies sind Textdateien, welche über einen Internetbrowser auf einem Computersystem abgelegt und gespeichert werden. Durch den Einsatz von Cookies kann BrainStorm Werbeagentur den Nutzern dieser Internetseite nutzerfreundlichere Services bereitstellen.
                             </p>
                             <p className="mt-4">
                                 Die betroffene Person kann die Setzung von Cookies durch unsere Internetseite jederzeit mittels einer entsprechenden Einstellung des genutzten Internetbrowsers verhindern und damit der Setzung von Cookies dauerhaft widersprechen.
@@ -162,8 +162,8 @@ export default function DatenschutzPage() {
                                     <p className="text-sm text-[#1C1C1C]/70">Auf dieser Seite sind Komponenten von Facebook integriert. Durch den Aufruf von Seiten mit Facebook-Plugins kann Facebook Informationen über Ihren Besuch erhalten.</p>
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">KI-Assistentin "Susi KI" (Google Gemini API)</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Wir nutzen auf unserer Website den interaktiven KI-Assistenten "Susi KI" (Text- und Voice-Chat) zur Beantwortung von Anfragen und zur automatisierten Terminbuchung. Bei Nutzung dieses Dienstes werden Ihre eingegebenen Texte, Audiodaten (bei Nutzung des Voice-Assistentens) sowie eventuell angegebene Termindaten (Name, E-Mail-Adresse, Terminwunsch) an die Google Gemini API übertragen, um die Anfrage zu verarbeiten. Betreibergesellschaft ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und unseres berechtigten Interesses an einem effizienten Kundenservice (Art. 6 Abs. 1 lit. f DSGVO). Die übermittelten Daten werden laut Google nicht zur Verbesserung oder zum Training der Modelle verwendet, wenn der Zugriff über die geschäftliche Programmierschnittstelle (API) erfolgt.</p>
+                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">KI-Assistentin „Susi KI“ (Google Gemini API)</h3>
+                                    <p className="text-sm text-[#1C1C1C]/70">Wir nutzen auf unserer Website den interaktiven KI-Assistenten „Susi KI“ (Text- und Voice-Chat) zur Beantwortung von Anfragen und zur automatisierten Terminbuchung. Bei Nutzung dieses Dienstes werden Ihre eingegebenen Texte, Audiodaten (bei Nutzung des Voice-Assistentens) sowie eventuell angegebene Termindaten (Name, E-Mail-Adresse, Terminwunsch) an die Google Gemini API übertragen, um die Anfrage zu verarbeiten. Betreibergesellschaft ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und unseres berechtigten Interesses an einem effizienten Kundenservice (Art. 6 Abs. 1 lit. f DSGVO). Die übermittelten Daten werden laut Google nicht zur Verbesserung oder zum Training der Modelle verwendet, wenn der Zugriff über die geschäftliche Programmierschnittstelle (API) erfolgt.</p>
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Weitere Dienste</h3>

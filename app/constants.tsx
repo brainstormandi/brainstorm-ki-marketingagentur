@@ -1,4 +1,7 @@
 import { Layout, Users, Zap, Search, Megaphone, Target } from 'lucide-react';
+import { PACKAGES } from './data/pricingData';
+
+export { PACKAGES };
 
 export const CONTACT_INFO = {
     email: "info@brainstorm-werbeagentur.at",
@@ -66,54 +69,8 @@ export const SERVICES = [
     }
 ];
 
-export const PACKAGES = [
-    {
-        title: "Sprint-Webseite",
-        subtitle: "Go-Live in 7 Tagen",
-        badge: "Schnellstart",
-        description: "Fixpreis für lokale Betriebe, die schnell eine anfragestarke Seite brauchen. Schlüsselfertig online in nur 7 Tagen.",
-        features: [
-            "Verkaufspsychologisch optimiert für Kundenanfragen",
-            "Modernes, mobiles Design & blitzschnelle Ladezeit",
-            "100% DSGVO-konform & rechtssicher",
-            "Garantierter Go-Live in maximal 7 Tagen",
-            "Transparenter Fixpreis ohne böse Überraschungen"
-        ],
-        ctaText: "Sprint-Webseite anfragen"
-    },
-    {
-        title: "Kombi-System",
-        subtitle: "Webseite + Social Media",
-        badge: "Beliebteste Wahl",
-        highlight: true,
-        description: "Fixpreis für neue Webseite und 3 Monate Social Media auf mehreren Kanälen (z. B. Facebook, Instagram, LinkedIn) – für schnelle Sichtbarkeit in deiner Region.",
-        features: [
-            "Komplette Sprint-Webseite inklusive",
-            "3 Monate aktive Social-Media-Betreuung",
-            "Content-Erstellung für Facebook, Instagram & LinkedIn",
-            "Regionale Sichtbarkeit & aktiver Vertrauensaufbau",
-            "Monatliches Reporting der Reichweite & Anfragen"
-        ],
-        ctaText: "Kombi-System anfragen"
-    },
-    {
-        title: "Wachstums-System",
-        subtitle: "Webseite + KI & Lead-Gen",
-        badge: "Maximale Power",
-        description: "Für Betriebe, die Bewerber und Neukunden auf Autopilot wollen. Die perfekte Kombination aus High-End-Webseite und automatisierter Kundengewinnung.",
-        features: [
-            "High-End Webseite & zielgerichtete Landingpages",
-            "Automatisierte Funnels für Mitarbeiter & Neukunden",
-            "Intelligente KI-Workflows für Anfragen & Termine",
-            "Planbare Neukunden & Bewerber rund um die Uhr",
-            "Laufende Optimierung & persönliche Betreuung"
-        ],
-        ctaText: "Wachstums-System anfragen"
-    }
-];
-
 export const PROCESS_STEPS = PACKAGES.map(p => ({
-    title: `${p.title} (${p.subtitle})`,
+    title: `${p.title} – ${p.price} (${p.priceNote})`,
     description: p.description
 }));
 
@@ -322,9 +279,12 @@ export interface FAQItem {
 export const FAQS: FAQItem[] = [
     {
         question: "Was kostet eine professionelle Webseite bei euch?",
-        answer: "Wir arbeiten mit 100% transparenten Festpreisen – ohne versteckte Kosten oder unkalkulierbare Stundensätze. Je nach Bedarf wählst du zwischen unserer schnellen Sprint-Webseite (Go-Live in 7 Tagen), dem Kombi-System (Webseite + 3 Monate Social Media) oder dem Wachstums-System mit vollautomatischer Lead- und Mitarbeitergewinnung. Im kostenlosen Erstgespräch erfährst du sofort, welches Paket für deinen Betrieb am rentabelsten ist.",
+        answer: "Wir arbeiten mit 100 % transparenten Fixpreisen (netto zzgl. 20 % USt.) – ohne versteckte Kosten oder Stundensatz-Risiko. Die Sprint-Webseite kostet 1.790 € (egal ob One-Pager oder bis zu 5 Standard-Unterseiten), das beliebte Kombi-System inkl. 3 Monate aktiver Social-Media-Betreuung liegt bei 2.890 € und das Wachstumssystem (8–10+ Seiten, Recruiting- & Workflow-Basis) bei 4.490 €. Optional ergänzbar: Onlineshop Kompakt (3.490 €), Wartung & Hosting (45 €/Monat) sowie das SEO-/GEO-Fundament (690 € bzw. laufend 290 €/Monat).",
         category: "webseite",
-        links: [{ href: "/blog/mythos-billig-website-foerderung-kostenfalle-kmu", label: "Webdesign-Kosten & Fixpreise vs. Förderung" }]
+        links: [
+            { href: "/preise", label: "Alle Fixpreise & Pakete im Vergleich" },
+            { href: "/blog/mythos-billig-website-foerderung-kostenfalle-kmu", label: "Webdesign-Kosten & Fixpreise vs. Förderung" }
+        ]
     },
     {
         question: "Wie kann eine neue Webseite in nur 7 Tagen fertig sein, ohne an Qualität zu verlieren?",

@@ -63,7 +63,7 @@ export default function RegionalLocations() {
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-end">
           <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 inline-flex items-center gap-1.5">
+            <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 inline-flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-[#F7C429]" aria-hidden="true" />
               Regionale Nähe &amp; Handschlagqualität
             </span>
@@ -100,7 +100,7 @@ export default function RegionalLocations() {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className={`text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md ${
+                    <span className={`text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-md ${
                       region.isPrimary
                         ? 'bg-[#1C1C1C]/10 text-[#1C1C1C]'
                         : 'text-[#1C1C1C]/75 bg-[#F5EFE6]'
@@ -108,7 +108,7 @@ export default function RegionalLocations() {
                       {region.tag}
                     </span>
                     {region.isPrimary && (
-                      <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[#F7C429] bg-[#1C1C1C] px-2.5 py-1 rounded-md">
+                      <span className="inline-flex items-center gap-1 text-xs font-extrabold text-[#F7C429] bg-[#1C1C1C] px-2.5 py-1 rounded-md">
                         <Sparkles className="w-3 h-3 text-[#F7C429]" /> Fokus-Standort
                       </span>
                     )}
@@ -118,7 +118,7 @@ export default function RegionalLocations() {
                   }`}>
                     {region.title}
                   </h3>
-                  <p className={`font-[var(--font-inter)] text-sm leading-relaxed mb-4 ${
+                  <p className={`font-[var(--font-inter)] text-[15px] leading-relaxed mb-4 ${
                     region.isPrimary ? 'text-[#1C1C1C]/85' : 'text-[#1C1C1C]/75'
                   }`}>
                     {region.desc}
@@ -126,13 +126,13 @@ export default function RegionalLocations() {
                 </div>
                 {region.isPrimary ? (
                   <div className="pt-4 border-t border-[#1C1C1C]/15 flex items-center justify-start">
-                    <span className="inline-flex items-center gap-2 bg-[#1C1C1C] text-white px-4 py-2.5 rounded-xl text-xs font-bold group-hover:bg-white group-hover:text-[#1C1C1C] border-2 border-[#1C1C1C] transition-colors">
+                    <span className="inline-flex items-center gap-2 bg-[#1C1C1C] text-white px-4 py-2.5 rounded-xl text-sm font-bold group-hover:bg-white group-hover:text-[#1C1C1C] border-2 border-[#1C1C1C] transition-colors">
                       <span>Webdesign, SEO &amp; Leistungen ansehen</span>
                       <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                     </span>
                   </div>
                 ) : (
-                  <div className="pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between text-xs font-bold text-[#1C1C1C] transition-colors">
+                  <div className="pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between text-sm font-bold text-[#1C1C1C] transition-colors">
                     <span>Webdesign, SEO &amp; Leistungen ansehen</span>
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </div>

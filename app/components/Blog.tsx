@@ -17,7 +17,7 @@ const Blog = () => {
                 {/* ── HEADER ROW ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-6">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             BrainStorm Blog
                         </span>
                         <h2
@@ -55,21 +55,21 @@ const Blog = () => {
 
                                 <div className="p-8 flex flex-col flex-grow">
                                     <div className="flex items-center gap-3 mb-4">
-                                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65">
+                                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65">
                                             {post.date}
                                         </span>
                                         <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/30" aria-hidden="true" />
-                                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65">
+                                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65">
                                             {post.author}
                                         </span>
                                     </div>
                                     <h3 className="font-[var(--font-vollkorn)] text-xl font-semibold text-[#1C1C1C] mb-3 leading-snug line-clamp-2 flex-grow">
                                         {post.title}
                                     </h3>
-                                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm mb-5 line-clamp-2 leading-relaxed">
+                                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] mb-5 line-clamp-2 leading-relaxed">
                                         {post.excerpt}
                                     </p>
-                                    <div className="flex items-center font-[var(--font-inter)] text-[12px] font-bold uppercase tracking-[0.1em] text-[#1C1C1C] border-t border-[#1C1C1C]/10 pt-4">
+                                    <div className="flex items-center font-[var(--font-inter)] text-sm font-bold uppercase tracking-[0.1em] text-[#1C1C1C] border-t border-[#1C1C1C]/10 pt-4">
                                         Artikel lesen <ArrowRight className="w-3.5 h-3.5 ml-2 transition-transform group-hover:translate-x-1 text-[#F7C429]" />
                                     </div>
                                 </div>

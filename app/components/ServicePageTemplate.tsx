@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import Navbar from './Navbar';
 import Process from './Process';
+import SubpagePricingSpotlight, { type SpotlightVariant } from './SubpagePricingSpotlight';
 import IndustryFAQ from './IndustryFAQ';
 import Contact from './Contact';
 import Footer from './Footer';
@@ -100,6 +101,15 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
     })),
   };
 
+  const spotlightMap: Record<string, SpotlightVariant> = {
+    'seo-geo-ki-suche': 'seo-geo',
+    'social-media-werbung': 'social-media',
+    'social-recruiting': 'recruiting',
+    'ki-automatisierung': 'automation',
+    'webdesign-landingpages': 'webdesign',
+  };
+  const spotlightVariant = spotlightMap[data.slug];
+
   return (
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
       <script
@@ -123,7 +133,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             {/* Breadcrumb */}
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
                 <li>
                   <Link href="/" className="hover:text-[#1C1C1C] transition-colors">
                     Startseite
@@ -145,7 +155,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               {/* Left Copy */}
               <div className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.eyebrow}
                 </span>
 
@@ -229,7 +239,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         492+
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
                         Kunden
                       </span>
                     </div>
@@ -237,7 +247,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         32
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
                         Jahre Praxis
                       </span>
                     </div>
@@ -245,7 +255,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         &lt; 7 T.
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs font-semibold text-[#1C1C1C]/85 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C]/85 mt-1 block">
                         Go-Live
                       </span>
                     </div>
@@ -273,7 +283,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.approachSection.eyebrow}
                 </span>
                 <h2
@@ -297,7 +307,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
               {data.approachSection.cards.map((card, idx) => (
                 <ScrollReveal key={card.title} animation="reveal-up" delay={idx * 80} className="h-full">
                   <div className="h-full bg-white rounded-2xl border border-[#1C1C1C]/10 p-7 flex flex-col shadow-xs">
-                    <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 tabular-nums block mb-3">
+                    <span className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 tabular-nums block mb-3">
                       {card.eyebrow}
                     </span>
                     <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] leading-snug mb-3">
@@ -316,7 +326,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                 <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-xl sm:text-2xl leading-snug">
                   {data.approachSection.quote}
                 </p>
-                <footer className="font-[var(--font-inter)] text-xs sm:text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/70 mt-3">
+                <footer className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/70 mt-3">
                   — {data.approachSection.quoteAuthor}
                 </footer>
               </blockquote>
@@ -329,7 +339,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.deliverablesSection.eyebrow}
                 </span>
                 <h2
@@ -384,7 +394,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <ScrollReveal animation="reveal-right" className="lg:col-span-5">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
                   {data.impactSection.eyebrow}
                 </span>
                 <h2
@@ -443,7 +453,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.referencesSection.eyebrow}
                 </span>
                 <h2
@@ -550,10 +560,16 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           </div>
         </section>
 
-        {/* ── 6. FIXPREIS-SYSTEME ── */}
+        {/* ── 6. FIXPREIS-SYSTEME & PASSENDE BAUSTEINE ── */}
+        {spotlightVariant && spotlightVariant !== 'webdesign' && (
+          <SubpagePricingSpotlight variant={spotlightVariant} />
+        )}
         <div className="border-t border-[#1C1C1C]/10">
           <Process />
         </div>
+        {spotlightVariant === 'webdesign' && (
+          <SubpagePricingSpotlight variant="webdesign" />
+        )}
 
         {/* ── 7. LEISTUNGS-FAQ ── */}
         <IndustryFAQ
@@ -569,7 +585,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
               <div>
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
                   Wissen &amp; Praxis-Guides
                 </span>
                 <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
@@ -594,7 +610,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                 >
                   <div>
                     {guide.category && (
-                      <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/65 mb-3">
+                      <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/65 mb-3">
                         {guide.category}
                       </span>
                     )}

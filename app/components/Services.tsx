@@ -37,7 +37,7 @@ const Services = () => {
                 {/* ── HEADER ROW (headline left, subline right) ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
+                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
                             Was wir für dich tun
                         </span>
                         <h2
@@ -92,13 +92,13 @@ const Services = () => {
                                             <span className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-bold block text-[#F7C429] tabular-nums">
                                                 {service.stat.value}
                                             </span>
-                                            <span className="font-[var(--font-inter)] text-xs sm:text-sm font-semibold uppercase tracking-wider block mt-1 text-white/70">
+                                            <span className="font-[var(--font-inter)] text-sm font-semibold uppercase tracking-wider block mt-1 text-white/70">
                                                 {service.stat.label}
                                             </span>
                                             {service.serviceHref && (
                                                 <Link
                                                     href={service.serviceHref}
-                                                    className="inline-flex items-center gap-1.5 mt-4 text-sm font-[var(--font-inter)] font-bold text-[#F7C429] hover:text-white transition-colors group"
+                                                    className="inline-flex items-center gap-1.5 mt-4 text-[15px] font-[var(--font-inter)] font-bold text-[#F7C429] hover:text-white transition-colors group"
                                                 >
                                                     <span>{service.serviceLabel}</span>
                                                     <ArrowRight className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-1" />
@@ -107,7 +107,7 @@ const Services = () => {
                                             {service.guideLink && (
                                                 <Link
                                                     href={service.guideLink.href}
-                                                    className="inline-flex items-center gap-1.5 mt-2 block text-[13px] font-[var(--font-inter)] font-medium text-white/70 hover:text-white transition-colors group"
+                                                    className="inline-flex items-center gap-1.5 mt-2 block text-sm font-[var(--font-inter)] font-medium text-white/70 hover:text-white transition-colors group"
                                                 >
                                                     <span>{service.guideLink.label}</span>
                                                     <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-1" />

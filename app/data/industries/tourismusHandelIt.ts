@@ -305,7 +305,7 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Wie hoch sind die Kosten für eine Gastro-Webseite?',
           answer:
-            'Du bekommst immer einen klaren Fixpreis vorab – ohne laufende Überraschungskosten. Für viele Gasthäuser und Cafés ist unsere Sprint-Webseite oder das Kombi-System inkl. Social Media der stärkste Einstieg.',
+            'Du bekommst immer einen klaren Fixpreis vorab (netto zzgl. 20 % USt.) – ohne Überraschungskosten. Für viele Gasthäuser und Cafés ist unsere Sprint-Webseite (1.790 €) oder das Kombi-System inkl. 3 Monate Social Media (2.890 €) der stärkste Einstieg.',
         },
         {
           question: 'Ist die Seite DSGVO-konform und barrierefrei nach BFSG 2025?',
@@ -949,7 +949,7 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Wie transparent sind eure Preise?',
           answer:
-            'Immer als klarer Fixpreis vor Projektstart – je nachdem, ob du eine schlanke Fachhandels-Seite, das Kombi-System mit Social Media oder einen umfangreicheren Shop-Aufbau brauchst.',
+            'Immer als klarer Fixpreis vor Projektstart (netto zzgl. 20 % USt.): Sprint-Webseite um 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media um 2.890 €, Wachstumssystem um 4.490 € sowie unser schlüsselfertiger Onlineshop Kompakt (bis zu 20 Produkte) um 3.490 €. Optional: Wartung & Hosting um 45 € / Monat.',
         },
         {
           question: 'Wie schnell kann mein Geschäft damit online durchstarten?',
@@ -1276,7 +1276,7 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Gibt es versteckte monatliche Lizenzkosten?',
           answer:
-            'Nein. Du arbeitest mit transparenten Fixpreisen und entscheidest völlig frei, ob du danach eine laufende Betreuung oder SEO-/Content-Unterstützung nutzen möchtest.',
+            'Nein. Du arbeitest mit transparenten Fixpreisen (Sprint-Webseite 1.790 €, Kombi-System 2.890 €, Wachstumssystem 4.490 €, netto) und entscheidest völlig frei, ob du danach Wartung & Hosting (45 €/Monat) oder laufende SEO-/GEO-Betreuung (290 €/Monat) nutzen möchtest.',
         },
       ],
     },

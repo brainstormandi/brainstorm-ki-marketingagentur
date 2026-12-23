@@ -11,10 +11,12 @@ const Hero = () => {
             <div className="relative w-full aspect-video lg:absolute lg:inset-0 lg:w-full lg:h-full lg:aspect-auto z-0 order-1 lg:order-none">
                 <video
                     autoPlay muted playsInline preload="metadata"
+                    poster="/video/werbeagentur-ki-video-3-poster.webp"
                     aria-hidden="true"
                     className="w-full h-full object-cover object-[75%_center] sm:object-center"
                 >
                     <source src="/video/werbeagentur-ki-video-3.webm" type="video/webm" />
+                    <source src="/video/werbeagentur-ki-video-3.mp4" type="video/mp4" />
                 </video>
                 {/* linear gradient overlay: left solid cream #F5EFE5 fading to transparent right (desktop only) */}
                 <div 
@@ -33,7 +35,7 @@ const Hero = () => {
             <div className="relative z-10 w-full flex flex-col justify-start pt-8 pb-16 lg:absolute lg:inset-0 lg:h-full lg:justify-center lg:py-0 order-2 lg:order-none">
                 <div className="max-w-[1440px] mx-auto px-6 md:px-12 w-full">
                     <div className="max-w-3xl">
-                    <span className="font-[var(--font-inter)] text-[11px] sm:text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
+                    <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
                         Deine KI-Werbeagentur für Webseiten, SEO &amp; GEO
                     </span>
                     <h1
@@ -45,22 +47,25 @@ const Hero = () => {
                         Gewählt von deinen Kunden.
                     </h1>
                     <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-8 max-w-[65ch]">
-                        Schluss mit schönen Online-Visitenkarten, die im Netz niemand findet. Als deine Werbeagentur entwickeln wir <Link href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">verkaufsstarke Webseiten</Link>, die durch gezielte <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">SEO- und GEO-Optimierung</Link> sowohl bei Google als auch in der KI-Suche ganz oben stehen. <strong className="font-bold text-[#1C1C1C]">Dein bester digitaler Verkäufer</strong>, der rund um die Uhr verlässlich <Link href="/blog/social-recruiting-fachkraefte-handwerk-kmu" className="font-bold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">neue Kunden und Mitarbeiter</Link> bringt: Modernste Technologie kombiniert mit <strong className="font-bold text-[#1C1C1C]">32 Jahren Marketing-Erfahrung</strong> und echter <strong className="font-bold text-[#1C1C1C]">Handschlagqualität</strong> – <strong className="font-bold text-[#1C1C1C]">schlüsselfertig in wenigen Tagen</strong>.
+                        Wir entwickeln <Link href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">verkaufsstarke Webseiten</Link>, die durch gezielte <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors font-medium">SEO- und GEO-Optimierung</Link> sowohl bei Google als auch in der KI-Suche ganz oben stehen. <strong className="font-bold text-[#1C1C1C]">Dein bester digitaler Verkäufer</strong>, der rund um die Uhr verlässlich <Link href="/blog/social-recruiting-fachkraefte-handwerk-kmu" className="font-bold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">neue Kunden und Mitarbeiter</Link> bringt: Modernste Technologie kombiniert mit <strong className="font-bold text-[#1C1C1C]">32 Jahren Marketing-Erfahrung</strong> und echter <strong className="font-bold text-[#1C1C1C]">Handschlagqualität</strong> – <strong className="font-bold text-[#1C1C1C]">schlüsselfertig in wenigen Tagen</strong>.
                     </p>
                     
                     <div className="flex flex-col items-center sm:items-start gap-2.5">
-                        <div className="flex flex-wrap gap-4 w-full sm:w-auto">
+                        <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
                             <Link href="/#gratis-check" className="btn-primary text-center !whitespace-normal sm:!whitespace-nowrap text-sm sm:text-base py-4 px-6 sm:px-8 flex items-center justify-center gap-3 w-full sm:w-auto">
                                 <span>Kostenlosen Webseiten-Check sichern</span> <ArrowRight className="w-5 h-5 shrink-0" />
                             </Link>
+                            <Link href="/preise" className="btn-secondary text-center !whitespace-nowrap text-sm sm:text-base py-4 px-6 flex items-center justify-center gap-2 w-full sm:w-auto">
+                                <span>Preise ansehen</span> <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                            </Link>
                         </div>
-                        <p className="text-xs sm:text-[13px] text-[#1C1C1C]/70 font-[var(--font-inter)] font-medium text-center sm:text-left">
+                        <p className="text-sm sm:text-[15px] text-[#1C1C1C]/70 font-[var(--font-inter)] font-medium text-center sm:text-left">
                             Erhalte in 24h die 3 Hebel für mehr Anfragen
                         </p>
                     </div>
 
                     {/* Trust Elements */}
-                    <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-10 pt-6 border-t border-[#1C1C1C]/12 font-[var(--font-inter)] text-[13px] xl:text-[14px] font-bold uppercase tracking-[0.08em] text-[#1C1C1C]/75">
+                    <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-10 pt-6 border-t border-[#1C1C1C]/12 font-[var(--font-inter)] text-sm xl:text-[15px] font-bold uppercase tracking-[0.08em] text-[#1C1C1C]/75">
                         <div className="flex items-center gap-2.5">
                             <div className="flex text-[#F7C429] gap-0.5 text-[15px]" aria-hidden="true">
                                 <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>

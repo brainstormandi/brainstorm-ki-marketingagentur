@@ -277,7 +277,7 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Was kostet eine Webseite für ein Bauunternehmen bei BrainStorm?',
           answer:
-            'Du bekommst immer einen 100 % transparenten Fixpreis – ohne Stundensatz-Risiko oder versteckte Zusatzkosten. Ob schnelle Sprint-Webseite, das Kombi-System inkl. 3 Monaten Social Media oder das Wachstums-System mit automatisierter Lead- und Mitarbeitergewinnung: Im kostenlosen Erstgespräch empfehlen wir dir genau das Paket, das für deinen Betrieb wirtschaftlich am meisten Sinn ergibt.',
+            'Du bekommst immer einen 100 % transparenten Fixpreis (netto zzgl. 20 % USt.): Die Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten) liegt bei 1.790 €, das beliebte Kombi-System inkl. 3 Monate Social Media bei 2.890 € und das Wachstumssystem (8–10+ Seiten inkl. Recruiting-Funnel & Workflow-Basis) bei 4.490 €.',
         },
         {
           question: 'Wie schafft ihr den Go-Live in nur 5 bis 7 Tagen ohne Qualitätsverlust?',
@@ -620,7 +620,7 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Was kostet eine professionelle Handwerker-Webseite?',
           answer:
-            'Wir arbeiten ausschließlich mit fairen, vorher vereinbarten Fixpreisen – ohne Stundensatz-Überraschungen. Je nachdem, ob du nur eine starke Sprint-Webseite, zusätzlich 3 Monate Social Media im Kombi-System oder unser Wachstums-System mit Recruiting und KI-Workflows brauchst, weißt du vor dem Start exakt, womit du rechnest.',
+            'Wir arbeiten ausschließlich mit klaren Fixpreisen (netto zzgl. 20 % USt.) – ohne Stundensatz-Überraschungen: Sprint-Webseite um 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media um 2.890 € oder Wachstumssystem inkl. Recruiting-Funnel und Workflow-Basis um 4.490 €.',
         },
         {
           question: 'Bringt mir die Webseite wirklich Anfragen aus meinem Bezirk?',
@@ -957,7 +957,7 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
         {
           question: 'Was kostet der Relaunch unseres Büro-Auftritts?',
           answer:
-            'Du bekommst immer einen transparenten Fixpreis vor Projektstart, abhängig vom Umfang deiner Projekte und gewünschten Zusatzfunktionen wie Karrierebereich oder mehrsprachigen Inhalten.',
+            'Du bekommst immer einen transparenten Fixpreis vor Projektstart (netto zzgl. 20 % USt.): Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten) um 1.790 €, Kombi-System um 2.890 € oder Wachstumssystem (8–10+ Seiten für Projekte, Leistungen & Recruiting) um 4.490 €.',
         },
         {
           question: 'Ist auch eine barrierefreie Umsetzung nach BFSG 2025 gewährleistet?',

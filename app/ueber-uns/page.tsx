@@ -147,7 +147,7 @@ export default function UeberUnsPage() {
         <section className="bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-16 md:pb-20">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
                 <li>
                   <Link href="/" className="hover:text-[#1C1C1C] transition-colors">Startseite</Link>
                 </li>
@@ -157,7 +157,7 @@ export default function UeberUnsPage() {
             </nav>
 
             <div className="max-w-4xl">
-              <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                 Über BrainStorm KI · Seitenstetten / Mostviertel
               </span>
               <h1
@@ -182,7 +182,7 @@ export default function UeberUnsPage() {
         <section className="py-20 md:py-24 bg-[#F5EFE6]">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <ScrollReveal className="mb-12 max-w-2xl">
-              <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
+              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
                 Wofür wir stehen
               </span>
               <h2
@@ -227,7 +227,7 @@ export default function UeberUnsPage() {
                 >
                   {s.value}
                 </span>
-                <span className="font-[var(--font-inter)] text-sm sm:text-base text-white/80">
+                <span className="font-[var(--font-inter)] text-[15px] sm:text-base text-white/80">
                   {s.label}
                 </span>
               </div>
@@ -240,7 +240,7 @@ export default function UeberUnsPage() {
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
               <div>
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
                   Verifizierte Stimmen
                 </span>
                 <h2

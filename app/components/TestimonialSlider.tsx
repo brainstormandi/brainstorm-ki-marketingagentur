@@ -57,11 +57,14 @@ const TestimonialSlider = () => {
         window.addEventListener('resize', checkMobile);
 
         const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-        setPrefersReducedMotion(mq.matches);
+        const rafId = requestAnimationFrame(() => {
+            setPrefersReducedMotion(mq.matches);
+        });
         const onMotionChange = (e: MediaQueryListEvent) => setPrefersReducedMotion(e.matches);
         mq.addEventListener('change', onMotionChange);
 
         return () => {
+            cancelAnimationFrame(rafId);
             window.removeEventListener('resize', checkMobile);
             mq.removeEventListener('change', onMotionChange);
         };
@@ -199,7 +202,7 @@ const TestimonialSlider = () => {
                                             </div>
 
                                             {/* Verified Pill */}
-                                            <span className={`px-2.5 py-0.5 rounded-full border text-[10px] font-bold uppercase tracking-widest ${
+                                            <span className={`px-2.5 py-0.5 rounded-full border text-xs font-bold uppercase tracking-widest ${
                                                 isCenter ? 'border-[#1C1C1C]/25 text-[#1C1C1C]/80' : 'border-[#1C1C1C]/15 text-[#1C1C1C]/70'
                                             }`}>
                                                 • Google Verified
@@ -210,7 +213,7 @@ const TestimonialSlider = () => {
                                         <p className={`font-[var(--font-inter)] leading-relaxed text-[#1C1C1C] ${
                                             isCenter 
                                                 ? 'text-[14.5px] sm:text-[15.5px] md:text-[16px] line-clamp-[7]' 
-                                                : 'text-xs sm:text-sm line-clamp-[8]'
+                                                : 'text-sm sm:text-[15px] line-clamp-[8]'
                                         }`}>
                                             „{t.quote}“
                                         </p>
@@ -219,10 +222,10 @@ const TestimonialSlider = () => {
                                     {/* Footer (Author + Stars) */}
                                     <div className="mt-4 pt-4 border-t border-[#1C1C1C]/10 flex items-end justify-between">
                                         <div>
-                                            <span className="font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] block leading-tight">
+                                            <span className="font-[var(--font-inter)] text-[15px] font-bold text-[#1C1C1C] block leading-tight">
                                                 {t.name}
                                             </span>
-                                            <span className={`font-[var(--font-inter)] text-[10px] font-bold uppercase tracking-wider block mt-1 tabular-nums ${
+                                            <span className={`font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider block mt-1 tabular-nums ${
                                                 isCenter ? 'text-[#1C1C1C]/75' : 'text-[#1C1C1C]/65'
                                             }`}>
                                                 VOR {index % 3 === 0 ? '6' : index % 3 === 1 ? '4' : '12'} MONATEN • GOOGLE

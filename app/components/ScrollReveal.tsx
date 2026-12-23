@@ -26,30 +26,37 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
     useEffect(() => {
         const currentRef = ref.current;
         if (!currentRef || typeof IntersectionObserver === 'undefined') {
-            setIsRevealed(true);
             return;
         }
+
+        let rafId: number | null = null;
+        let observer: IntersectionObserver | null = null;
 
         // Prüfen, ob das Element beim Laden noch unterhalb des sichtbaren Viewports liegt
         const rect = currentRef.getBoundingClientRect();
         const isInitiallyInView = rect.top < window.innerHeight * 0.95;
 
         if (isInitiallyInView) {
-            setIsRevealed(true);
-            setHasAnimated(true);
-            return;
+            rafId = requestAnimationFrame(() => {
+                setHasAnimated(true);
+            });
+            return () => {
+                if (rafId !== null) cancelAnimationFrame(rafId);
+            };
         }
 
         // Nur Elemente unterhalb des Folds für die Scroll-Animation ausblenden
-        setIsRevealed(false);
+        rafId = requestAnimationFrame(() => {
+            setIsRevealed(false);
+        });
 
-        const observer = new IntersectionObserver(
+        observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting) {
                     setIsRevealed(true);
                     setHasAnimated(true);
                     if (once && ref.current) {
-                        observer.unobserve(ref.current);
+                        observer?.unobserve(ref.current);
                     }
                 } else if (!once) {
                     setIsRevealed(false);
@@ -61,7 +68,8 @@ const ScrollReveal: React.FC<ScrollRevealProps> = ({
         observer.observe(currentRef);
 
         return () => {
-            observer.unobserve(currentRef);
+            if (rafId !== null) cancelAnimationFrame(rafId);
+            observer?.unobserve(currentRef);
         };
     }, [once, threshold]);
 

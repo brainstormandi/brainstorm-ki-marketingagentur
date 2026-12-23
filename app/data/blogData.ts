@@ -128,7 +128,7 @@ export const blogPosts: BlogPost[] = [
       <h2 id="fazit" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">7. Fazit: Mitarbeitergewinnung auf Autopilot mit Handschlagqualität</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Der Fachkräftemangel ist keine Naturgewalt, der man hilflos ausgeliefert ist. Er ist schlicht ein Signal dafür, dass die alten Rekrutierungswege endgültig ausgedient haben. Betriebe, die heute den Mut haben, wechselwillige Fachkräfte dort abzuholen, wo sie sich täglich aufhalten – am Smartphone in ihrer Freizeit –, haben keinen Personalmangel mehr.</p>
       
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Mit unserem <a href="/#angebote" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Kombi-System (Webseite + Social Media)</a> oder dem vollautomatisierten <a href="/#angebote" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wachstums-System</a> machen wir deinen Betrieb in deiner Region zum begehrtesten Arbeitgeber – ohne bürokratisches Kauderwelsch, zum transparenten Fixpreis und mit persönlicher Betreuung direkt vor Ort.</p>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Mit unserem <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Kombi-System (2.890 € netto, Webseite + Social Media)</a> oder dem <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wachstumssystem (4.490 € netto)</a> machen wir deinen Betrieb in deiner Region zum begehrtesten Arbeitgeber – ohne bürokratisches Kauderwelsch, zum transparenten Fixpreis und mit persönlicher Betreuung direkt vor Ort.</p>
 
       <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Brauchst du dringend Fachkräfte für deinen Betrieb?</p>
@@ -364,7 +364,7 @@ export const blogPosts: BlogPost[] = [
             </tr>
           </thead>
           <tbody class="text-[#1C1C1C]/85">
-            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Eigenanteil (3.000 € Projekt)</td><td class="py-3 px-4">ca. 3.200 € inkl. Vorab-Beratung</td><td class="py-3 pl-4 font-semibold text-[#1C1C1C]">ab 1.490 € – 2.990 € Fixpreis</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Eigenanteil (3.000 € Projekt)</td><td class="py-3 px-4">ca. 3.200 € inkl. Vorab-Beratung</td><td class="py-3 pl-4 font-semibold text-[#1C1C1C]">1.790 € – 4.490 € Fixpreis (netto)</td></tr>
             <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Dauer bis Livegang</td><td class="py-3 px-4">oft 3–6 Monate (Antrag &amp; Freigabe)</td><td class="py-3 pl-4 font-semibold text-[#1C1C1C]">5 bis 7 Werktage</td></tr>
             <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Ansprechpartner</td><td class="py-3 px-4">Berater, Förderstelle, Agentur</td><td class="py-3 pl-4">1 direkter Partner</td></tr>
             <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Wann sinnvoll?</td><td class="py-3 px-4">Großprojekte ab ca. 10.000–15.000 €</td><td class="py-3 pl-4">KMU-Webseiten, Landingpages &amp; Relaunch</td></tr>
@@ -729,6 +729,26 @@ export const blogPosts: BlogPost[] = [
             <tr><td class="py-3 pr-4 font-semibold">Einmaliges SEO-Grundsetup</td><td class="py-3 px-4">ca. 800 € – 2.200 €</td><td class="py-3 px-4">Relaunch / Startphase</td><td class="py-3 pl-4">Seitenstruktur, Meta-Daten, Schema.org, Google Search Console</td></tr>
           </tbody>
         </table>
+      </div>
+
+      <div class="not-prose bg-white border-2 border-[#F7C429] rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 mb-2">Transparente Fixpreise bei BrainStorm KI</p>
+        <p class="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-[#1C1C1C] mb-3">Unser SEO- &amp; KI-Optimierungs-Angebot (GEO)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-5">Für nachhaltige Sichtbarkeit in klassischen Suchmaschinen (Google, Bing &amp; Co.) und modernen KI-Antworten (ChatGPT, Gemini, Perplexity &amp; Co.) bieten wir klare Fixpreise (netto zzgl. 20 % USt.):</p>
+        <div class="grid sm:grid-cols-2 gap-4 mb-5">
+          <div class="bg-[#F5EFE6] rounded-xl p-4 border border-[#1C1C1C]/10">
+            <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Einmaliges Fundament — 690 € netto</p>
+            <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Technische Prüfung &amp; Korrektur, Schema.org / JSON-LD, Google-Unternehmensprofil &amp; KI-Lesbarkeit.</p>
+          </div>
+          <div class="bg-[#F5EFE6] rounded-xl p-4 border border-[#1C1C1C]/10">
+            <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Laufende Betreuung — 290 € / Monat netto</p>
+            <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Optional: Pflege der Vertrauenssignale, laufende Schema- &amp; Inhaltsanpassungen im Monatsrahmen.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="/preise#bausteine" class="inline-flex items-center justify-center bg-[#F7C429] text-[#1C1C1C] font-bold text-sm px-5 py-2.5 rounded-xl border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-colors no-underline">Alle Bausteine &amp; Preise ansehen →</a>
+          <a href="/seo-geo-ki-suche" class="inline-flex items-center justify-center bg-transparent text-[#1C1C1C] font-bold text-sm px-5 py-2.5 rounded-xl border-2 border-[#1C1C1C]/25 hover:border-[#1C1C1C] transition-colors no-underline">Mehr zu SEO &amp; GEO</a>
+        </div>
       </div>
 
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Für einen Betrieb in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Perg</a> oder <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a> ist ein 3.000-Euro-Budget fast immer überdimensioniert. In umkämpften Ballungsräumen wie <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Salzburg</a> oder <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a> lohnt sich hingegen eine stärkere Kombination aus lokalen Leistungsseiten, <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">Suchmaschinenoptimierung (SEO) &amp; GEO</a> sowie starkem Google-Maps-Profil (<a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Local SEO Guide</a>).</p>

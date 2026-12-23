@@ -1,9 +1,27 @@
 import { CONTACT_INFO, SERVICES, PROCESS_STEPS, TESTIMONIALS, FAQS } from '../constants';
 import { blogPosts } from '../data/blogData';
+import {
+    PACKAGES,
+    ADDON_SHOP,
+    ADDON_MAINTENANCE,
+    ADDON_SEO_GEO,
+    TRANSPARENCY_POINTS,
+} from '../data/pricingData';
 
 export const buildSystemInstruction = (): string => {
     const servicesKB = SERVICES.map(s => `- ${s.title}: ${s.description} (${s.stat?.label || ''}: ${s.stat?.value || ''})`).join('\n');
     const processKB = PROCESS_STEPS.map((p, i) => `Schritt ${i + 1}. ${p.title}: ${p.description}`).join('\n');
+    const packagesKB = PACKAGES.map(pkg => {
+        const feats = pkg.detailedFeatures.map(f => `  * ${f.label}: ${f.text}`).join('\n');
+        const extra = [pkg.formatBanner, pkg.formatDetailNote, pkg.finePrint].filter(Boolean).join(' ');
+        return `- ${pkg.title}: ${pkg.price} (${pkg.priceNote}) – ${pkg.subtitle}\n${feats}${extra ? `\n  Hinweis: ${extra}` : ''}`;
+    }).join('\n');
+    const addonsKB = [
+        `- ${ADDON_SHOP.title}: ${ADDON_SHOP.price} (${ADDON_SHOP.priceNote}) – ${ADDON_SHOP.subtitle} (${ADDON_SHOP.optionalNote})`,
+        `- ${ADDON_MAINTENANCE.title}: ${ADDON_MAINTENANCE.price} (${ADDON_MAINTENANCE.priceNote}) – ${ADDON_MAINTENANCE.subtitle}`,
+        `- ${ADDON_SEO_GEO.title} – ${ADDON_SEO_GEO.fundament.title}: ${ADDON_SEO_GEO.fundament.price} (${ADDON_SEO_GEO.fundament.priceNote}) | ${ADDON_SEO_GEO.betreuung.title}: ${ADDON_SEO_GEO.betreuung.price} (${ADDON_SEO_GEO.betreuung.priceNote})`,
+    ].join('\n');
+    const transparencyKB = TRANSPARENCY_POINTS.map(t => `- ${t.title}: ${t.text}`).join('\n');
     const faqsKB = FAQS.map((f, i) => `Frage ${i + 1}: ${f.question}\nAntwort: ${f.answer}`).join('\n\n');
     const reviewsKB = TESTIMONIALS.slice(0, 15).map(t => `- ${t.name} (${t.company}): "${t.quote}"`).join('\n');
     // Include publication date explicitly so the AI understands chronological order
@@ -72,6 +90,15 @@ ${servicesKB}
 
 UNSER UMSETZUNGS-PROZESS:
 ${processKB}
+
+UNSERE FIXPREIS-PAKETE & BAUSTEINE (ALLE PREISE NETTO ZZGL. 20 % UST.):
+${packagesKB}
+
+ZUSÄTZLICHE BAUSTEINE & ADD-ONS:
+${addonsKB}
+
+TRANSPARENZ-REGELN:
+${transparencyKB}
 
 REGIONALE PRÄSENZ:
 Wir betreuen regionale KMUs in ganz Österreich und verfügen über spezialisierte Landingpages für:

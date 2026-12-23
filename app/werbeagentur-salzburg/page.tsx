@@ -1,10 +1,14 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
+import { Globe, Star, Quote, ExternalLink, Brain } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalHero from '../components/RegionalHero';
+import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
+import RegionalPricingStrip from '../components/RegionalPricingStrip';
+import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -234,123 +238,49 @@ export default function WerbeagenturSalzburg() {
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
       <Navbar />
       <main>
-        <section className="relative min-h-screen flex items-center overflow-hidden pt-36 sm:pt-36 lg:pt-40 pb-20">
-            <div className="absolute inset-0 z-0 overflow-hidden">
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    aria-hidden="true"
-                    className="w-full h-full object-cover scale-[1.25] object-[30%_center] md:object-[0%_center]"
-                >
-                    <source src="/video/ki-werbeagentur-brainstorm-hero-video.mp4" type="video/mp4" />
-                </video>
-                {/* Clean Horizontal Blending Gradient */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, #F5EFE6 0%, #F5EFE6 30%, rgba(245, 239, 230, 0.95) 45%, rgba(245, 239, 230, 0.6) 70%, transparent 100%)' }} />
-                {/* Gentle Bottom Fade */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
-            </div>
+        <RegionalHero
+          breadcrumbLabel="Salzburg & Umgebung"
+          eyebrow="Werbeagentur & Webdesign · Mozartstadt & Salzburger Land"
+          h1Lead="High-End Webdesign"
+          h1Highlight="für Salzburg & Region."
+          description="Von Altstadt, Nonntal und Europark bis zur Science City Itzling, Flachgau, Hallein und dem bayerischen Grenzraum: Wir bauen elegante, schnelle Webseiten mit klarem Anfrage-Fokus."
+          chips={[
+            'Altstadt, Nonntal & Flachgau',
+            'Sprint-Webseite in 5–7 Tagen',
+            'Tourismus, B2B & GEO',
+          ]}
+          ctaLabel="Projekt in Salzburg starten"
+          regionNote="Qualität auf Festspielstadt-Niveau · Zu transparenten Mostviertler Fixpreisen"
+        />
 
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 w-full">
-                <div className="max-w-2xl xl:max-w-3xl">
-                    <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
-                        <MapPin className="w-4 h-4 text-[#F7C429]" />
-                        Webdesign & KI-Marketing für Salzburg
-                    </div>
-
-                    <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
-                       High-End Webdesign <br />
-                       <span className="text-[#1C1C1C] relative inline-block">
-                           für Salzburg & Region
-                           <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
-                       </span>
-                    </h1>
-
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
-                       Vom Europark bis in die historische Altstadt: Wir bauen intelligente Webseiten, die Salzburger Unternehmen digital an die Spitze bringen.
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-10 animate-reveal-up reveal-delay-300">
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Globe className="w-5 h-5 text-[#F7C429]" />
-                            <span>Konvertierende Websites</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Monitor className="w-5 h-5 text-[#F7C429]" />
-                            <span>Business Homepages</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Rocket className="w-5 h-5 text-[#F7C429]" />
-                            <span>SEO & KI-Sichtbarkeit</span>
-                        </div>
-                    </div>
-
-                    <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 animate-reveal-up reveal-delay-500">
-                         <a href="#contact" className="btn-primary py-4 px-8 group">
-                             Projekt in Salzburg starten
-                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                         </a>
-                    </div>
-
-                    <div className="mt-14 flex flex-wrap items-center gap-6 sm:gap-10 animate-reveal-up reveal-delay-600">
-                        <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 group">
-                            <div className="flex gap-0.5">
-                                {[...Array(5)].map((_, s) => (
-                                    <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
-                                ))}
-                            </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
-                                <strong className="tabular-nums">5.0</strong> Google-Rating
-                            </span>
-                        </a>
-                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
-                            100% DSGVO
-                        </div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <Trophy className="w-4 h-4 text-[#F7C429]" />
-                            32 Jahre Erfahrung
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-                <div className="grid lg:grid-cols-2 gap-12 items-center">
-                    <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
-                            Innovationsstandort Salzburg
-                        </div>
-                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            Dein Partner für <br className="hidden sm:block" />
-                            <span className="text-[#1C1C1C]">Webdesign in Salzburg</span>
-                        </h2>
-                        <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
-                            Wir bringen moderne Werbeagentur-Expertise direkt in die Mozartstadt. Premium Webdesign, psychologisch optimiert für deinen Unternehmenserfolg in Salzburg.
-                        </p>
-                    </div>
-                    <div className="grid sm:grid-cols-2 gap-4">
-                        {[
-                            { title: "Zukunftssicher", desc: "Webseiten, die dank KI-Technologie heute schon die Standards von morgen setzen.", icon: <Zap className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Design-Exzellenz", desc: "Ästhetik auf höchstem Niveau, passend zum Salzburger Qualitätsanspruch.", icon: <Monitor className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Smart SEO", desc: "KI-gestützte Optimierung für messbare regionale Sichtbarkeit.", icon: <TrendingUp className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Partnerschaft", desc: "Persönliche Betreuung und nahtlose Kommunikation via Video-Call.", icon: <Handshake className="w-5 h-5 text-[#F7C429]" /> },
-                        ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
-                                <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
-                                    {item.icon}
-                                </div>
-                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
-                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
-        </section>
+        <RegionalExpertiseSection
+          eyebrow="Festspielstadt & Grenzraum Bayern"
+          title="Dein Partner für"
+          titleAccent="Webdesign in Salzburg."
+          intro="Salzburg verbindet internationalen Tourismus, hohen Designanspruch und einen kaufkräftigen Wirtschaftsraum bis nach Freilassing und ins Berchtesgadener Land. Genau darauf richten wir deinen Auftritt aus."
+          cards={[
+            {
+              title: 'Hoher Qualitätsanspruch',
+              desc: 'Aufgeräumtes, repräsentatives Webdesign, das zu Salzburger Traditionsbetrieben, Hotels und Kanzleien passt.',
+              iconKey: 'monitor',
+            },
+            {
+              title: 'Salzburg & Bayern im Blick',
+              desc: 'Regionale SEO- & GEO-Struktur für Stadt Salzburg, Wals-Siezenheim, Hallein, Flachgau und den Grenzraum.',
+              iconKey: 'map',
+            },
+            {
+              title: 'Direktbuchungen & Anfragen',
+              desc: 'Mehr eigene Anfragen statt hoher Plattform-Provisionen – mit verkaufspsychologischer Führung auf jedem Gerät.',
+              iconKey: 'trending',
+            },
+            {
+              title: 'Fairer Fixpreis statt Overhead',
+              desc: 'Schlanke Abstimmung per Video-Call spart Reisekosten und liefert Top-Performance ohne Salzburger Agenturaufschläge.',
+              iconKey: 'handshake',
+            },
+          ]}
+        />
 
         <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
@@ -374,7 +304,7 @@ export default function WerbeagenturSalzburg() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">KI-Vorsprung</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Nutze modernste Algorithmen für dein regionales Marketing in Salzburg.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Nutze modernste Algorithmen für dein regionales Marketing in Salzburg.</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
@@ -383,7 +313,7 @@ export default function WerbeagenturSalzburg() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale Dominanz</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Targeting-Strategien, die du exakt in deiner Zielgruppe platzieren.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Targeting-Strategien, die deine Marke exakt in deiner Zielgruppe platzieren.</span>
                         </div>
                      </div>
                   </div>
@@ -407,7 +337,7 @@ export default function WerbeagenturSalzburg() {
                      </div>
 
                      <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
-                        "Brainstorm KI Werbeagentur zählt zu den TOP Adressen wenn es um innovative Lösungen geht. 100% zuverlässig und 100% am neuesten Stand. Zudem äußerst serviceorientiert, was für mich den selben Stellenwert hat wie technisches Know how. Bei Brainstorm kann man sich entspannt zurücklehnen und sicher sein, dass die beste individuelle Lösung gefunden wird. 100 Prozent Weiterempfehlung :-)"
+                        „Brainstorm KI Werbeagentur zählt zu den TOP Adressen wenn es um innovative Lösungen geht. 100% zuverlässig und 100% am neuesten Stand. Zudem äußerst serviceorientiert, was für mich den selben Stellenwert hat wie technisches Know how. Bei Brainstorm kann man sich entspannt zurücklehnen und sicher sein, dass die beste individuelle Lösung gefunden wird. 100 Prozent Weiterempfehlung :-)“
                      </blockquote>
                   </div>
 
@@ -421,6 +351,52 @@ export default function WerbeagenturSalzburg() {
             </div>
           </div>
         </section>
+
+        <RegionalFactsGrid
+          eyebrow="Kompakt für Salzburg · Entscheider & KI-Suche (GEO)"
+          title="Werbeagentur & Webdesign Salzburg: Fakten auf einen Blick"
+          subtitle="Kompakte Antworten für Betriebe zwischen Altstadt, Nonntal, Europark, Science City Itzling, Flachgau, Hallein und bayerischem Grenzraum."
+          items={[
+            {
+              badge: "Stadt & Grenzraum",
+              title: "Welche Salzburger Betriebe passen zu BrainStorm KI?",
+              answer: "Qualitätsbetriebe in Altstadt, Nonntal, Maxglan oder Gnigl, innovative Firmen in der Science City Itzling sowie Tourismus-, Handels- und B2B-Unternehmen in Flachgau, Hallein und Wals-Siezenheim.",
+              highlight: "Tourismus, B2B & Qualitätshandwerk"
+            },
+            {
+              badge: "Mostviertler Fixpreise",
+              title: "Was kostet eine neue Webseite für Salzburg?",
+              answer: "Klare Fixpreise (netto zzgl. 20 % USt.) ohne Salzburger Agentur-Overhead: Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 €, Wachstumssystem 4.490 €.",
+              highlight: "Sprint-Webseite 1.790 € netto"
+            },
+            {
+              badge: "Umsetzungszeit",
+              title: "Wie schnell geht unser Salzburger Projekt online?",
+              answer: "Durch unsere moderne Next.js-Architektur und eingespielte KI-Prozesse startet deine neue Webseite in ca. 5 bis 7 Tagen schlüsselfertig – inkl. Texten, SSL und mobilem Design.",
+              highlight: "Livegang in 5–7 Tagen"
+            },
+            {
+              badge: "Effiziente Zusammenarbeit",
+              title: "Wie funktioniert die Betreuung zwischen Mostviertel & Salzburg?",
+              answer: "Zeiteffizient und persönlich via Video-Call direkt mit Andi Sturm – das spart lange Abstimmungsschleifen. Für größere Strategie-Kickoffs kommen wir bei Bedarf auch nach Salzburg.",
+              highlight: "Digital-First + Strategie-Kickoffs"
+            },
+            {
+              badge: "Speed & Barrierefreiheit",
+              title: "Sind internationale Gäste & BFSG 2025 berücksichtigt?",
+              answer: "Ja. Gerade im Salzburger Tourismus & Handel zählt Tempo am Smartphone: Next.js-Ladezeiten unter 1 Sekunde, DSGVO-Basis und Barrierefreiheit nach WCAG 2.1 / BFSG 2025.",
+              highlight: "Top-Speed, DSGVO & BFSG 2025"
+            },
+            {
+              badge: "AT + DE Sichtbarkeit",
+              title: "Wie werden wir in Salzburg & Bayern bei Google & KI empfohlen?",
+              answer: "Durch präzises Local SEO für Stadt & Land Salzburg sowie das bayerische Grenzgebiet (z. B. Freilassing) – kombiniert mit GEO (Schema.org & Antwortblöcke) für ChatGPT, Perplexity & Gemini.",
+              highlight: "Local SEO & GEO für AT & Grenzraum"
+            }
+          ]}
+        />
+
+        <RegionalPricingStrip cityName="Salzburg" />
 
         <RegionalInternalLinks
           cityName="Salzburg"

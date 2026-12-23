@@ -402,6 +402,115 @@ export function HomeSchema() {
                         "url": "https://ki-marketingagentur.jetzt/ki-automatisierung",
                         "description": "Automatisierung von Terminbuchungen, Anfragenqualifizierung und CRM-Schnittstellen für eine Zeitersparnis von bis zu 15 Stunden pro Woche."
                     }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 7,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten)",
+                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "price": 1790,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 1790,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Der schnelle, conversion-starke Start – live in ca. 5–7 Tagen. Egal ob One-Pager oder bis zu 5 Standard-Unterseiten zum selben Fixpreis (netto zzgl. 20 % USt.)."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 8,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Kombi-System (Website + 3 Monate Social Media)",
+                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "price": 2890,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 2890,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Komplette Sprint-Webseite plus 3 Monate aktive Social-Media-Betreuung, SEO & KI-Suche (Google-Unternehmensprofil & Schema.org), netto zzgl. 20 % USt."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 9,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Wachstumssystem (8–10+ Seiten, Recruiting- & Workflow-Basis)",
+                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "price": 4490,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 4490,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Erweiterte Web-Architektur mit 8–10+ Seiten, Conversion-System, optionalem Recruiting-Funnel, SEO-/KI-Architektur & Workflow-Basis (netto zzgl. 20 % USt.)."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 10,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Onlineshop Kompakt (bis zu 20 Produkte)",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 3490,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 3490,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Schlüsselfertiger Einstieg in den Online-Verkauf mit bis zu 20 Produkten, Zahlungsarten, Versandzonen, Click & Collect & Produkt-SEO (netto zzgl. 20 % USt.)."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 11,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Suchmaschinen- (SEO) & KI-Optimierung (GEO) – Einmaliges Fundament",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 690,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 690,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Technische Prüfung, Schema.org / JSON-LD, vollständige Google-Profil-Optimierung & KI-Lesbarkeit (netto zzgl. 20 % USt.). Laufende Betreuung optional 290 €/Monat netto."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 12,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "Wartung & Hosting",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 45,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "UnitPriceSpecification",
+                            "price": 45,
+                            "priceCurrency": "EUR",
+                            "unitCode": "MON",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Hosting, SSL, regelmäßige Backups, Uptime-Monitoring & laufende Updates inkl. Funktionsprüfung (netto zzgl. 20 % USt.)."
+                    }
                 }
             ]
         }

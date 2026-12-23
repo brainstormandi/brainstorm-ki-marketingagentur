@@ -1,10 +1,14 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
+import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalHero from '../components/RegionalHero';
+import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
+import RegionalPricingStrip from '../components/RegionalPricingStrip';
+import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -229,123 +233,49 @@ export default function WerbeagenturWien() {
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
       <Navbar />
       <main>
-        <section className="relative min-h-screen flex items-center overflow-hidden pt-36 sm:pt-36 lg:pt-40 pb-20">
-            <div className="absolute inset-0 z-0 overflow-hidden">
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    aria-hidden="true"
-                    className="w-full h-full object-cover scale-[1.25] object-[30%_center] md:object-[0%_center]"
-                >
-                    <source src="/video/ki-werbeagentur-brainstorm-hero-video.mp4" type="video/mp4" />
-                </video>
-                {/* Clean Horizontal Blending Gradient */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, #F5EFE6 0%, #F5EFE6 30%, rgba(245, 239, 230, 0.95) 45%, rgba(245, 239, 230, 0.6) 70%, transparent 100%)' }} />
-                {/* Gentle Bottom Fade */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
-            </div>
+        <RegionalHero
+          breadcrumbLabel="Wien & Umgebung"
+          eyebrow="Werbeagentur & Webdesign · Wien (23 Bezirke) & Wiener Becken"
+          h1Lead="High-End Webdesign"
+          h1Highlight="für Wien & Umgebung."
+          description="Von Innerer Stadt, Neubau und Döbling bis Donaustadt, Liesing und ins IZ NÖ-Süd: In der Bundeshauptstadt entscheidet der erste Eindruck in Sekunden. Wir bauen Webseiten auf Metropol-Niveau – zu fairen Mostviertler Fixpreisen."
+          chips={[
+            '23 Bezirke & Speckgürtel',
+            'Sprint-Webseite in 5–7 Tagen',
+            'Bezirks-SEO & KI-Suche (GEO)',
+          ]}
+          ctaLabel="Projekt in Wien starten"
+          regionNote="Kein Stau auf der Tangente · Effizient per Video-Call direkt mit Andi Sturm"
+        />
 
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 w-full">
-                <div className="max-w-2xl xl:max-w-3xl">
-                    <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
-                        <MapPin className="w-4 h-4 text-[#F7C429]" />
-                        Webdesign & KI-Marketing für Wien
-                    </div>
-
-                    <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
-                       High-End Webdesign <br />
-                       <span className="text-[#1C1C1C] relative inline-block">
-                           für Wien & Umgebung
-                           <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
-                       </span>
-                    </h1>
-
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
-                       Der Markt in der Hauptstadt verzeiht keine Fehler. Beeindrucke deine Wiener Zielgruppe mit Webseiten, die messbar besser performen.
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-10 animate-reveal-up reveal-delay-300">
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Globe className="w-5 h-5 text-[#F7C429]" />
-                            <span>KI-Landingpages</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Monitor className="w-5 h-5 text-[#F7C429]" />
-                            <span>Business Webseiten</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Rocket className="w-5 h-5 text-[#F7C429]" />
-                            <span>Digitale Sichtbarkeit</span>
-                        </div>
-                    </div>
-
-                    <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 animate-reveal-up reveal-delay-500">
-                         <a href="#contact" className="btn-primary py-4 px-8 group">
-                             Projekt in Wien starten
-                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                         </a>
-                    </div>
-
-                    <div className="mt-14 flex flex-wrap items-center gap-6 sm:gap-10 animate-reveal-up reveal-delay-600">
-                        <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 group">
-                            <div className="flex gap-0.5">
-                                {[...Array(5)].map((_, s) => (
-                                    <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
-                                ))}
-                            </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
-                                <strong className="tabular-nums">5.0</strong> Google-Rating
-                            </span>
-                        </a>
-                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
-                            100% DSGVO
-                        </div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <Trophy className="w-4 h-4 text-[#F7C429]" />
-                            32 Jahre Erfahrung
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-                <div className="grid lg:grid-cols-2 gap-12 items-center">
-                    <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
-                            Local Expertise
-                        </div>
-                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            Dein Webdesign-Partner <br className="hidden sm:block" />
-                            <span className="text-[#1C1C1C]">für den Standort Wien</span>
-                        </h2>
-                        <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
-                            Wir kombinieren Agentur-Expertise auf Metropol-Niveau mit der Effizienz moderner KI-Prozesse. Das Ergebnis: Webseiten, die in Wien wirklich herausstechen.
-                        </p>
-                    </div>
-                    <div className="grid sm:grid-cols-2 gap-4">
-                        {[
-                            { title: "Wiener Markt", desc: "Konvertierende Landingpages für das hart umkämpfte Umfeld.", icon: <Building2 className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "KI-Power", desc: "Smarte Chatbots und automatisierte Marketing-Funnels.", icon: <Brain className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Effizienz", desc: "Premium-Qualität zu fairen, regionalen Business-Preisen.", icon: <Zap className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Digital-First", desc: "Nahtlose Abstimmung via Video-Call ohne Zeitverlust.", icon: <Handshake className="w-5 h-5 text-[#F7C429]" /> },
-                        ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
-                                <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
-                                    {item.icon}
-                                </div>
-                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
-                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
-        </section>
+        <RegionalExpertiseSection
+          eyebrow="23 Bezirke & Wiener Becken"
+          title="Dein Webdesign-Partner"
+          titleAccent="für den Standort Wien."
+          intro="Jeder Wiener Bezirk ist ein eigener Markt: 1010, Neubau und Hietzing ticken anders als Donaustadt, Floridsdorf, Liesing oder Mödling und Schwechat. Genau diese Unterschiede übersetzen wir in klare, konversionsstarke Webseiten."
+          cards={[
+            {
+              title: 'Bezirks-Mikromärkte',
+              desc: 'Zielgenaue Seiten für 23 Wiener Bezirke sowie den starken Speckgürtel (Mödling, Schwechat, Klosterneuburg, IZ NÖ-Süd).',
+              iconKey: 'building',
+            },
+            {
+              title: 'Mostviertler Fixpreis-Vorteil',
+              desc: 'Qualität auf Metropol-Niveau ohne aufgeblähte Wiener Agenturmieten und unkalkulierbare Stundensätze.',
+              iconKey: 'zap',
+            },
+            {
+              title: 'U-Bahn-tauglicher Speed',
+              desc: 'Über 80 % deiner Wiener Kunden surfen mobil in Öffis & unterwegs – unsere Next.js-Seiten laden in unter 1 Sekunde.',
+              iconKey: 'brain',
+            },
+            {
+              title: 'Ohne Tangenten-Stau',
+              desc: 'Schlanke Abstimmung via Video-Call statt Parkplatzsuche und Meeting-Marathons – schnell, persönlich, verbindlich.',
+              iconKey: 'handshake',
+            },
+          ]}
+        />
 
         <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
@@ -369,7 +299,7 @@ export default function WerbeagenturWien() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Mitarbeitergewinnung</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Automatisierte Recruiting-Webseiten für den Wiener Arbeitsmarkt.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Automatisierte Recruiting-Webseiten für den Wiener Arbeitsmarkt.</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
@@ -378,7 +308,7 @@ export default function WerbeagenturWien() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Lokales SEO</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Mach deinen Betrieb im passenden Wiener Bezirk online zum Platzhirsch.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Mach deinen Betrieb im passenden Wiener Bezirk online zum Platzhirsch.</span>
                         </div>
                      </div>
                   </div>
@@ -402,7 +332,7 @@ export default function WerbeagenturWien() {
                      </div>
 
                      <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
-                        "Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!"
+                        „Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!“
                      </blockquote>
                   </div>
 
@@ -416,6 +346,52 @@ export default function WerbeagenturWien() {
             </div>
           </div>
         </section>
+
+        <RegionalFactsGrid
+          eyebrow="Kompakt für Wien · Entscheider & KI-Suche (GEO)"
+          title="Werbeagentur & Webdesign Wien: Fakten für 23 Bezirke & Umland"
+          subtitle="Großstadt-Qualität und KI-Performance zu transparenten Mostviertler Fixpreisen – für Unternehmen zwischen 1010, Neubau, Donaustadt, Liesing und IZ NÖ-Süd."
+          items={[
+            {
+              badge: "Wiener Bezirke & Speckgürtel",
+              title: "Für welche Wiener Unternehmen arbeitet BrainStorm KI?",
+              answer: "Für Kanzleien, Praxen, Dienstleister, Handel und B2B-Betriebe von der Inneren Stadt (1010), Neubau (1070) und Döbling (1190) bis Donaustadt (1220), Floridsdorf, Liesing sowie Mödling, Schwechat & IZ NÖ-Süd.",
+              highlight: "Alle 23 Bezirke & Wiener Becken"
+            },
+            {
+              badge: "Mostviertler Fixpreise",
+              title: "Was kostet eine neue Webseite statt teurer Wiener Stundensätze?",
+              answer: "Transparente Fixpreise (netto zzgl. 20 % USt.) ohne Großstadt-Overhead: Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media 2.890 €, Wachstumssystem 4.490 €.",
+              highlight: "Fixpreise ab 1.790 € netto"
+            },
+            {
+              badge: "Tempo im Hauptstadt-Markt",
+              title: "Wie schnell geht unser Wiener Webprojekt live?",
+              answer: "In ca. 5 bis 7 Tagen schlüsselfertig online – inkl. verkaufspsychologischer Texte, responsive Design, Anfrage-Setup und SSL. Während andere Agenturen noch Angebote schreiben, bist du schon sichtbar.",
+              highlight: "Livegang in 5–7 Tagen"
+            },
+            {
+              badge: "Ohne Tangenten-Stau",
+              title: "Wie läuft die Abstimmung mit Wien ab?",
+              answer: "Komplett schlank per Video-Call – keine Parkplatzsuche, kein Stau auf der A23 und direkter Draht zu Andi Sturm mit über 32 Jahren Marketing-Erfahrung statt wechselnder Junioren.",
+              highlight: "Direkt & effizient per Video-Call"
+            },
+            {
+              badge: "Mobile Speed & BFSG 2025",
+              title: "Warum ist Ladezeit in Wien besonders entscheidend?",
+              answer: "In U-Bahn, Bim und unterwegs vergleichen über 80 % der Wiener mobil. Unsere Next.js-Architektur lädt in unter 1 Sekunde, nutzt lokale Schriften und erfüllt DSGVO & BFSG 2025.",
+              highlight: "Unter 1 Sek. Ladezeit & BFSG 2025"
+            },
+            {
+              badge: "Bezirks-SEO & KI-Suche",
+              title: "Wie werden wir bei „Leistung + Bezirk“ in Google & ChatGPT gefunden?",
+              answer: "Durch saubere Bezirks- und Leistungssignale (z. B. „Steuerberater 1010“, „Installateur Liesing“, „Ordination Döbling“) kombiniert mit GEO (Schema.org & zitierfähige Antwortblöcke).",
+              highlight: "Bezirks-SEO & GEO für Wien"
+            }
+          ]}
+        />
+
+        <RegionalPricingStrip cityName="Wien & Umgebung" />
 
         <RegionalInternalLinks
           cityName="Wien & Umgebung"

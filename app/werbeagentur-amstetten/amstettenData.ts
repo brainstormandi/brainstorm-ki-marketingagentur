@@ -10,7 +10,7 @@ export const AMSTETTEN_FAQS: FAQItem[] = [
   },
   {
     question: "Was kostet eine professionelle Webseite bei einer Werbeagentur in Amstetten?",
-    answer: "Wir arbeiten mit transparenten Festpreisen ohne versteckte Kosten. Eine maßgeschneiderte Sprint-Webseite (High-End OnePager, mobil optimiert mit Verkaufspsychologie und SEO) startet ab 1.490 €. Umfassendere Unternehmens-Webseiten mit Unterseiten, Lead-Funnels und automatisiertem Social Recruiting beginnen ab 2.990 €. Das Erstgespräch und die Potenzialanalyse sind 100 % kostenlos."
+    answer: "Wir arbeiten mit transparenten Fixpreisen (netto zzgl. 20 % USt.) ohne versteckte Kosten: Die Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten) kostet 1.790 €, das beliebte Kombi-System inkl. 3 Monate Social Media liegt bei 2.890 € und das Wachstumssystem (8–10+ Seiten inkl. Recruiting- & Workflow-Basis) bei 4.490 €. Erstgespräch und Webseiten-Check sind 100 % kostenlos."
   },
   {
     question: "Wie schnell ist eine neue Firmen-Webseite in Amstetten online?",

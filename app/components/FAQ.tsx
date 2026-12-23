@@ -61,10 +61,10 @@ const FAQ = () => {
                     }`}
                 >
                     <div className="overflow-hidden">
-                        <div className="px-5 sm:px-6 pb-5 pt-1 font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] leading-relaxed border-t border-[#1C1C1C]/5">
+                        <div className="px-5 sm:px-6 pb-5 pt-1 font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed border-t border-[#1C1C1C]/5">
                             <p>{faq.answer}</p>
                             {faq.links && faq.links.length > 0 && (
-                                <div className="mt-3 pt-3 border-t border-[#1C1C1C]/5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-[13px]">
+                                <div className="mt-3 pt-3 border-t border-[#1C1C1C]/5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
                                     <span className="font-bold uppercase tracking-wider text-[#1C1C1C]/70">Vertiefend:</span>
                                     {faq.links.map((item) => (
                                         <Link
@@ -92,7 +92,7 @@ const FAQ = () => {
                 {/* ── HEADER ── */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-12 items-end">
                     <ScrollReveal animation="reveal-right" className="lg:col-span-6">
-                        <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                        <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                             Antworten
                         </span>
                         <h2
@@ -124,7 +124,7 @@ const FAQ = () => {
 
                 {/* ── TOPIC FAQ BAR ── */}
                 <div className="mt-10 pt-8 border-t border-[#1C1C1C]/10">
-                    <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 block mb-4">
+                    <span className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 block mb-4">
                         Alle weiteren Fachfragen nach Thema
                     </span>
                     <div className="flex flex-wrap gap-2.5">
@@ -132,7 +132,7 @@ const FAQ = () => {
                             <Link
                                 key={topic.href}
                                 href={topic.href}
-                                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-[#1C1C1C]/10 font-[var(--font-inter)] text-sm sm:text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/20 transition-colors no-underline"
+                                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white border border-[#1C1C1C]/10 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/20 transition-colors no-underline"
                             >
                                 <span>{topic.label}</span>
                                 <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] shrink-0" />

@@ -1,10 +1,14 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, MapPin, Building2, TrendingUp, Handshake, Globe, Monitor, Rocket, Star, CheckCircle2, Quote, ExternalLink, ShieldCheck, Trophy, Brain, Zap } from 'lucide-react';
+import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Services from '../components/Services';
+import RegionalHero from '../components/RegionalHero';
+import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
+import RegionalPricingStrip from '../components/RegionalPricingStrip';
+import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
@@ -235,123 +239,49 @@ export default function WerbeagenturStPoelten() {
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
       <Navbar />
       <main>
-        <section className="relative min-h-screen flex items-center overflow-hidden pt-36 sm:pt-36 lg:pt-40 pb-20">
-            <div className="absolute inset-0 z-0 overflow-hidden">
-                <video
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    aria-hidden="true"
-                    className="w-full h-full object-cover scale-[1.25] object-[30%_center] md:object-[0%_center]"
-                >
-                    <source src="/video/ki-werbeagentur-brainstorm-hero-video.mp4" type="video/mp4" />
-                </video>
-                {/* Clean Horizontal Blending Gradient */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to right, #F5EFE6 0%, #F5EFE6 30%, rgba(245, 239, 230, 0.95) 45%, rgba(245, 239, 230, 0.6) 70%, transparent 100%)' }} />
-                {/* Gentle Bottom Fade */}
-                <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(245, 239, 230, 0.6) 0%, rgba(245, 239, 230, 0) 15%, rgba(245, 239, 230, 0) 75%, #F5EFE6 100%)' }} />
-            </div>
+        <RegionalHero
+          breadcrumbLabel="St. Pölten & NÖ Mitte"
+          eyebrow="Werbeagentur & Webdesign · Landeshauptstadt St. Pölten & Traisental"
+          h1Lead="High-End Webdesign"
+          h1Highlight="für St. Pölten & NÖ."
+          description="Vom Regierungsviertel und Kulturbezirk über VAZ und Gewerbeparks bis ins Traisental und Pielachtal: Wir bauen schnelle Webseiten, die im niederösterreichischen Zentralraum klar überzeugen."
+          chips={[
+            'NÖ Landeshauptstadt',
+            'Sprint-Webseite in 5–7 Tagen',
+            'Local SEO & BFSG 2025',
+          ]}
+          ctaLabel="Projekt in St. Pölten starten"
+          regionNote="Über Westbahn & A1 direkt verbunden · Video-Call oder Vor-Ort in NÖ Mitte"
+        />
 
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12 relative z-10 w-full">
-                <div className="max-w-2xl xl:max-w-3xl">
-                    <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/80 backdrop-blur-sm text-[#1C1C1C] font-bold text-xs mb-6 sm:mb-8 uppercase tracking-widest border border-[#1C1C1C]/10 shadow-sm animate-reveal-down">
-                        <MapPin className="w-4 h-4 text-[#F7C429]" />
-                        Webdesign & KI-Marketing für St. Pölten
-                    </div>
-
-                    <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-[var(--font-vollkorn)] font-medium text-[#1C1C1C] tracking-tight leading-[1.05] mb-6 animate-reveal-up">
-                       High-End Webdesign <br />
-                       <span className="text-[#1C1C1C] relative inline-block">
-                           für St. Pölten & NÖ
-                           <span className="absolute bottom-[10%] left-0 right-0 h-[25%] bg-[#F7C429]/20 -z-10 skew-x-[-15deg]" />
-                       </span>
-                    </h1>
-
-                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed max-w-lg mb-8 animate-reveal-up reveal-delay-200">
-                       Als intelligente Werbeagentur bauen wir für Firmen in der Landeshauptstadt Webseiten, die messerscharf positionieren und den Umsatz steigern.
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-10 animate-reveal-up reveal-delay-300">
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Globe className="w-5 h-5 text-[#F7C429]" />
-                            <span>Konvertierende Websites</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Monitor className="w-5 h-5 text-[#F7C429]" />
-                            <span>Business Webseiten</span>
-                        </div>
-                        <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/60 backdrop-blur-sm border border-white/60 shadow-sm text-[#1C1C1C]/80 font-bold text-[13px] sm:text-sm">
-                            <Rocket className="w-5 h-5 text-[#F7C429]" />
-                            <span>Recruiting & Sichtbarkeit</span>
-                        </div>
-                    </div>
-
-                    <div className="flex flex-col sm:flex-row items-center sm:items-start gap-4 animate-reveal-up reveal-delay-500">
-                         <a href="#contact" className="btn-primary py-4 px-8 group">
-                             Projekt in St. Pölten starten
-                             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                         </a>
-                    </div>
-
-                    <div className="mt-14 flex flex-wrap items-center gap-6 sm:gap-10 animate-reveal-up reveal-delay-600">
-                        <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 group">
-                            <div className="flex gap-0.5">
-                                {[...Array(5)].map((_, s) => (
-                                    <Star key={s} className="w-4 h-4 fill-[#F7C429] text-[#F7C429]" />
-                                ))}
-                            </div>
-                            <span className="text-sm font-bold text-[#1C1C1C] group-hover:text-[#1C1C1C] transition-colors">
-                                <strong className="tabular-nums">5.0</strong> Google-Rating
-                            </span>
-                        </a>
-                        <div className="w-px h-4 bg-[#1C1C1C]/20 hidden sm:block"></div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <ShieldCheck className="w-4 h-4 text-[#F7C429]" />
-                            100% DSGVO
-                        </div>
-                        <div className="flex items-center gap-2 text-[13px] font-semibold text-[#1C1C1C]/90">
-                            <Trophy className="w-4 h-4 text-[#F7C429]" />
-                            32 Jahre Erfahrung
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section className="py-20 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
-            <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-                <div className="grid lg:grid-cols-2 gap-12 items-center">
-                    <div>
-                        <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#F7C429]/20 text-[#1C1C1C] font-bold text-[10px] uppercase tracking-widest mb-4 border border-[#F7C429]/40">
-                            NÖ Landeshauptstadt
-                        </div>
-                        <h2 className="text-3xl sm:text-4xl font-bold text-[#1C1C1C] tracking-tight leading-tight mb-6">
-                            Dein Partner für <br className="hidden sm:block" />
-                            <span className="text-[#1C1C1C]">Webdesign in St. Pölten</span>
-                        </h2>
-                        <p className="text-[#1C1C1C]/70 text-lg leading-relaxed mb-8 font-[var(--font-inter)]">
-                            Wir bringen Metropol-Qualität direkt ins Herz von Niederösterreich. Premium Webdesign, psychologisch optimiert für deine Zielgruppe in St. Pölten.
-                        </p>
-                    </div>
-                    <div className="grid sm:grid-cols-2 gap-4">
-                        {[
-                            { title: "Regionale Stärke", desc: "Fokussiert auf den Zentralraum St. Pölten und das Traisental.", icon: <Building2 className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Premium UI", desc: "Webdesign, das auf allen Endgeräten atemberaubend aussieht.", icon: <Monitor className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Smart Copy", desc: "Verkaufsstarke Websitetexte dank KI-Unterstützung.", icon: <Brain className="w-5 h-5 text-[#F7C429]" /> },
-                            { title: "Agiler Service", desc: "Ohne Bürokratie, schnelle Umsetzung und absolute Verlässlichkeit.", icon: <Handshake className="w-5 h-5 text-[#F7C429]" /> },
-                        ].map((item, i) => (
-                            <div key={i} className="p-6 bg-white rounded-2xl border border-[#1C1C1C]/10 shadow-sm hover:border-[#F7C429]/40 transition-colors group">
-                                <div className="w-10 h-10 rounded-xl bg-[#F5EFE6] flex items-center justify-center mb-4 group-hover:bg-[#F7C429]/10 transition-colors">
-                                    {item.icon}
-                                </div>
-                                <h3 className="font-bold text-[#1C1C1C] mb-2">{item.title}</h3>
-                                <p className="text-sm text-[#1C1C1C]/75 leading-relaxed font-[var(--font-inter)]">{item.desc}</p>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </div>
-        </section>
+        <RegionalExpertiseSection
+          eyebrow="NÖ Landeshauptstadt & Traisental"
+          title="Dein Partner für"
+          titleAccent="Webdesign in St. Pölten."
+          intro="Als Verkehrs- und Wirtschaftsknotenpunkt zwischen Wien und dem Mostviertel wächst St. Pölten rasant. Wer hier Kanzleien, Praxen, Bau- oder Gewerbebetriebe führt, braucht online Klarheit statt Durchschnitt."
+          cards={[
+            {
+              title: 'Zentralraum & Traisental',
+              desc: 'Spezialisiert auf Betriebe in St. Pölten, Herzogenburg, Böheimkirchen, Wilhelmsburg und im Pielachtal.',
+              iconKey: 'building',
+            },
+            {
+              title: 'Kanzleien, Praxen & B2B',
+              desc: 'Seriöse, barrierefreie Auftritte (BFSG 2025), die Vertrauen aufbauen und sofort zu Anfragen führen.',
+              iconKey: 'monitor',
+            },
+            {
+              title: 'A1- & S33-Recruiting-Reichweite',
+              desc: 'Mit 60-Sekunden-Bewerbungen erreichst du Fachkräfte entlang der gesamten Achse bis Tulln und Krems.',
+              iconKey: 'brain',
+            },
+            {
+              title: 'Agil & ohne Bürokratie',
+              desc: 'Direkter Draht zu Andi Sturm via Video-Call – und auf Wunsch in rund 40 Minuten über die A1 bei dir vor Ort.',
+              iconKey: 'handshake',
+            },
+          ]}
+        />
 
         <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
@@ -375,7 +305,7 @@ export default function WerbeagenturStPoelten() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Wettbewerbsvorteil</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Hebe dich im Großraum NÖ signifikant vom Durchschnitt ab.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Hebe dich im Großraum NÖ signifikant vom Durchschnitt ab.</span>
                         </div>
                      </div>
                      <div className="flex items-center gap-4">
@@ -384,7 +314,7 @@ export default function WerbeagenturStPoelten() {
                         </div>
                         <div>
                            <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Regionale SEO</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-sm">Werde in St. Pölten gefunden, wo immer nach dir gesucht wird.</span>
+                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Werde in St. Pölten gefunden, wo immer nach dir gesucht wird.</span>
                         </div>
                      </div>
                   </div>
@@ -408,7 +338,7 @@ export default function WerbeagenturStPoelten() {
                      </div>
 
                      <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
-                        "Andreas Sturm ist sehr kompetent. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!"
+                        „Andreas Sturm ist sehr kompetent. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!“
                      </blockquote>
                   </div>
 
@@ -422,6 +352,52 @@ export default function WerbeagenturStPoelten() {
             </div>
           </div>
         </section>
+
+        <RegionalFactsGrid
+          eyebrow="Kompakt für St. Pölten · Entscheider & KI-Suche (GEO)"
+          title="Werbeagentur & Webdesign St. Pölten: Fakten für NÖ Mitte"
+          subtitle="Strukturierte Antworten für Unternehmen zwischen Regierungsviertel, Kulturbezirk, VAZ, Traisental, Pielachtal, Herzogenburg und Wilhelmsburg."
+          items={[
+            {
+              badge: "Landeshauptstadt & Täler",
+              title: "Für welche Betriebe in St. Pölten arbeitet ihr?",
+              answer: "Von Kanzleien, Praxen und Dienstleistern rund um Regierungsviertel & Innenstadt bis zu Bau- und Gewerbebetrieben im Traisental, Pielachtal, Herzogenburg, Böheimkirchen und Wilhelmsburg.",
+              highlight: "KMU, Kanzleien & Gewerbe in NÖ Mitte"
+            },
+            {
+              badge: "Fixpreise ohne Ballast",
+              title: "Was kostet eine neue Webseite für St. Pölten?",
+              answer: "Verbindliche Fixpreise (netto zzgl. 20 % USt.): Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System inkl. 3 Monate Social Media 2.890 €, Wachstumssystem 4.490 €.",
+              highlight: "Sprint-Webseite 1.790 € netto"
+            },
+            {
+              badge: "Umsetzungszeit",
+              title: "Wie schnell geht unser Projekt live?",
+              answer: "Mit moderner Next.js-Architektur und effizienten KI-Workflows ist deine Firmenwebseite oder Landingpage in ca. 5 bis 7 Tagen schlüsselfertig online.",
+              highlight: "Livegang in 5–7 Tagen"
+            },
+            {
+              badge: "A1 & Westbahn-Achse",
+              title: "Wie läuft die Abstimmung mit St. Pölten ab?",
+              answer: "Schlank und zeiteffizient per Video-Call direkt mit Andi Sturm – und für Workshops oder Kickoffs sind wir über die A1 in rund 40 Minuten direkt bei dir in St. Pölten.",
+              highlight: "Video-Call + 40 Min. über die A1"
+            },
+            {
+              badge: "Recht & Barrierefreiheit",
+              title: "Sind BaFG/BFSG 2025 & EU AI Act berücksichtigt?",
+              answer: "Ja. Alle Projekte erfüllen die gesetzliche Barrierefreiheits-Basis (WCAG 2.1 / BaFG), sind 100 % DSGVO-konform und berücksichtigen die Transparenzpflichten des EU AI Act.",
+              highlight: "BaFG, DSGVO & AI-Act-ready"
+            },
+            {
+              badge: "Google & KI-Suche",
+              title: "Wie werden wir in St. Pölten bei Google & KI gefunden?",
+              answer: "Durch gezieltes Local SEO für die Landeshauptstadt und das Traisental kombiniert mit GEO (Schema.org & Antwortblöcke) für Sichtbarkeit in ChatGPT, Perplexity und Google Gemini.",
+              highlight: "Local SEO & GEO für St. Pölten"
+            }
+          ]}
+        />
+
+        <RegionalPricingStrip cityName="St. Pölten & NÖ Mitte" />
 
         <RegionalInternalLinks
           cityName="St. Pölten & NÖ Mitte"

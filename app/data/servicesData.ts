@@ -346,7 +346,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         {
           question: 'Wie hoch sind die Kosten für eine Sprint-Webseite oder Landingpage?',
           answer:
-            'Wir arbeiten ausschließlich mit klaren Fixpreisen, die wir vor dem Start gemeinsam festlegen. Auf unserer Preis-Seite findest du alle drei Systeme im Überblick – die genaue Einordnung gibt es unverbindlich im 15-Minuten-Erstgespräch.',
+            'Wir arbeiten ausschließlich mit klaren Fixpreisen (netto zzgl. 20 % USt.): Die Sprint-Webseite kostet 1.790 € – egal ob One-Pager oder bis zu 5 Standard-Unterseiten. Das Kombi-System inkl. 3 Monate Social Media liegt bei 2.890 €, das Wachstumssystem (8–10+ Seiten inkl. Recruiting- & Workflow-Basis) bei 4.490 €. Optional buchbar: Wartung & Hosting um 45 € / Monat netto.',
         },
       ],
     },
@@ -565,7 +565,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         {
           question: 'Was kostet professionelle Suchmaschinenoptimierung für ein KMU?',
           answer:
-            'Die Grundoptimierung ist bei jeder unserer neuen Webseiten bereits sauber eingebaut. Weiterführende SEO- & GEO-Begleitung kalkulieren wir transparent nach Zielregion, Wettbewerb und gewünschtem Tempo.',
+            'Die Web-Pakete enthalten bereits eine saubere SEO- & KI-Basis (Kombi- und Wachstumssystem inkl. Google-Unternehmensprofil & Schema.org). Als separates Extra bieten wir das einmalige SEO-/GEO-Fundament um 690 € (netto) sowie eine optionale laufende Betreuung um 290 € / Monat (netto) an.',
         },
         {
           question: 'Warum sind eigene Seiten für Branchen, Leistungen und Regionen so wichtig?',
@@ -1039,7 +1039,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         {
           question: 'Wie starten wir am sinnvollsten mit dem ersten KI-Workflow?',
           answer:
-            'Im kostenlosen 15-Minuten-Gespräch identifizieren wir die eine wiederkehrende Aufgabe, die dich jede Woche am meisten Zeit kostet – und automatisieren zuerst genau diese sauber und zuverlässig.',
+            'Im kostenlosen 15-Minuten-Gespräch identifizieren wir die eine wiederkehrende Aufgabe, die dich jede Woche am meisten Zeit kostet. Im Wachstumssystem (4.490 € einmalig, netto) ist die E-Mail-/Newsletter-/CRM-Basisanbindung bereits enthalten – Sonder-APIs oder ERP-/WaWi-Anbindungen bieten wir vorab transparent an.',
         },
       ],
     },
@@ -1273,7 +1273,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         {
           question: 'Kann ich Social Media auch zusammen mit einer neuen Webseite buchen?',
           answer:
-            'Ja – genau dafür haben wir unser beliebtestes Paket, das Kombi-System (neue Sprint-Webseite + 3 Monate aktive Social-Media-Betreuung zum Fixpreis), entwickelt.',
+            'Ja – genau dafür haben wir unser beliebtestes Paket, das Kombi-System um 2.890 € (einmalig, netto): Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten) plus 3 Monate aktive Social-Media-Betreuung, SEO & KI-Suche (Google-Profil & Schema.org) und Einschulung. Werbebudget (Ads) und Sonder-Shootings vor Ort werden separat vereinbart.',
         },
       ],
     },

@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import Navbar from './Navbar';
 import Process from './Process';
+import SubpagePricingSpotlight from './SubpagePricingSpotlight';
 import IndustryFAQ from './IndustryFAQ';
 import Contact from './Contact';
 import Footer from './Footer';
@@ -124,7 +125,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             {/* Breadcrumb */}
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
                 <li>
                   <Link href="/" className="hover:text-[#1C1C1C] transition-colors">
                     Startseite
@@ -146,7 +147,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               {/* Left Copy */}
               <div className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.eyebrow}
                 </span>
 
@@ -234,7 +235,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         492+
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
                         Kunden
                       </span>
                     </div>
@@ -242,7 +243,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         32
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
                         Jahre Praxis
                       </span>
                     </div>
@@ -250,7 +251,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                       <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
                         &lt; 7 T.
                       </span>
-                      <span className="font-[var(--font-inter)] text-xs font-semibold text-[#1C1C1C]/85 mt-1 block">
+                      <span className="font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C]/85 mt-1 block">
                         Go-Live
                       </span>
                     </div>
@@ -279,7 +280,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.marketSection.eyebrow}
                 </span>
                 <h2
@@ -304,7 +305,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                 <ScrollReveal key={item.title} animation="reveal-up" delay={idx * 80} className="h-full">
                   <div className="h-full bg-white rounded-2xl border border-[#1C1C1C]/10 p-7 flex flex-col justify-between shadow-xs">
                     <div>
-                      <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 tabular-nums block mb-3">
+                      <span className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 tabular-nums block mb-3">
                         {item.eyebrow}
                       </span>
                       <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] leading-snug mb-3">
@@ -324,7 +325,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                 <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-xl sm:text-2xl leading-snug">
                   {data.marketSection.quote}
                 </p>
-                <footer className="font-[var(--font-inter)] text-xs sm:text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/70 mt-3">
+                <footer className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/70 mt-3">
                   — {data.marketSection.quoteAuthor}
                 </footer>
               </blockquote>
@@ -337,7 +338,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.mustHavesSection.eyebrow}
                 </span>
                 <h2
@@ -392,7 +393,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.searchIntentSection.eyebrow}
                 </span>
                 <h2
@@ -443,7 +444,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               {/* Left Pitch + KPIs */}
               <ScrollReveal animation="reveal-right" className="lg:col-span-5">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
                   {data.recruitingKiSection.eyebrow}
                 </span>
                 <h2
@@ -506,7 +507,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.referencesSection.eyebrow}
                 </span>
                 <h2
@@ -614,6 +615,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
         </section>
 
         {/* ── 7. FIXPREIS-SYSTEME (WIEDERVERWENDET INKL. GELBER KOMBI-BOX) ── */}
+        {data.slug === 'webdesign-handel' && <SubpagePricingSpotlight variant="shop" />}
         <div className="border-t border-[#1C1C1C]/10">
           <Process />
         </div>
@@ -623,7 +625,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                   {data.processSection.eyebrow}
                 </span>
                 <h2
@@ -682,7 +684,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
               <div>
-                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
+                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
                   Wissen &amp; Praxis-Guides
                 </span>
                 <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
@@ -707,7 +709,7 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                 >
                   <div>
                     {guide.category && (
-                      <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-[#1C1C1C]/65 mb-3">
+                      <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/65 mb-3">
                         {guide.category}
                       </span>
                     )}

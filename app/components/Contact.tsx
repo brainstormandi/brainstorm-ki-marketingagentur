@@ -1,9 +1,122 @@
 "use client";
-import React from 'react';
+import React, { Suspense } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { CONTACT_INFO } from '../constants';
-import { Mail, Phone, Calendar, CheckCircle2, ArrowRight } from 'lucide-react';
+import { INQUIRY_PACKAGES } from '../data/pricingData';
+import { Mail, Phone, MessageCircle, Calendar, CheckCircle2, ArrowRight, X } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+
+function ContactChannels() {
+    const searchParams = useSearchParams();
+    const paketParam = searchParams.get('paket') || '';
+    const selectedPackage = INQUIRY_PACKAGES[paketParam] || '';
+
+    const whatsappPhone = CONTACT_INFO.phone.replace(/\D/g, '');
+    const whatsappMessage = selectedPackage
+        ? `Hallo Andi! Ich interessiere mich für: ${selectedPackage}. Wann passt dir ein kurzes Erstgespräch?`
+        : 'Hallo Andi! Ich habe eine Frage zu euren Webseiten- & Marketing-Paketen.';
+    const whatsappHref = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    const mailHref = selectedPackage
+        ? `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(`Anfrage: ${selectedPackage}`)}`
+        : `mailto:${CONTACT_INFO.email}`;
+
+    return (
+        <>
+            {selectedPackage && (
+                <div className="mb-6 rounded-2xl bg-white border-2 border-[#F7C429] p-4 sm:p-5 flex items-start justify-between gap-4 shadow-xs">
+                    <div>
+                        <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/70 block mb-1">
+                            Ausgewähltes Paket
+                        </span>
+                        <p className="font-[var(--font-vollkorn)] font-bold text-lg text-[#1C1C1C] leading-snug">
+                            {selectedPackage}
+                        </p>
+                    </div>
+                    <Link
+                        href="/kontakt"
+                        className="inline-flex items-center gap-1 text-sm font-[var(--font-inter)] font-semibold text-[#1C1C1C]/70 hover:text-[#1C1C1C] shrink-0 underline underline-offset-4"
+                        aria-label="Paketauswahl zurücksetzen"
+                    >
+                        <X className="w-4 h-4" aria-hidden="true" />
+                        <span className="hidden sm:inline">Zurücksetzen</span>
+                    </Link>
+                </div>
+            )}
+
+            <div className="pt-6 border-t border-[#1C1C1C]/10 flex flex-col gap-3">
+                <p className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-wider text-[#1C1C1C]/70 mb-1">
+                    Lieber direkt sprechen oder schreiben?
+                </p>
+
+                {/* 1. Button: Telefon (GELB) */}
+                <a
+                    href={`tel:${CONTACT_INFO.phone.replace(/\s/g, '')}`}
+                    className="w-full py-3.5 px-4 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
+                >
+                    <Phone className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                    <span>{CONTACT_INFO.phone}</span>
+                </a>
+
+                {/* 2. Button: WhatsApp (WEISS MIT DUNKLER KONTUR) */}
+                <a
+                    href={whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full py-3.5 px-4 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-white text-[#1C1C1C] border-2 border-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
+                >
+                    <MessageCircle className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                    <span>Direkt per WhatsApp schreiben</span>
+                </a>
+
+                {/* 3. Button: E-Mail (ANTHRAZIT / DUNKEL) */}
+                <a
+                    href={mailHref}
+                    className="w-full py-3.5 px-3 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[14px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap tracking-tight sm:tracking-normal"
+                >
+                    <Mail className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                    <span>{CONTACT_INFO.email}</span>
+                </a>
+            </div>
+        </>
+    );
+}
+
+function ContactChannelsFallback() {
+    const whatsappPhone = CONTACT_INFO.phone.replace(/\D/g, '');
+    const whatsappHref = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent('Hallo Andi! Ich habe eine Frage zu euren Webseiten- & Marketing-Paketen.')}`;
+    return (
+        <div className="pt-6 border-t border-[#1C1C1C]/10 flex flex-col gap-3">
+            <p className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-wider text-[#1C1C1C]/70 mb-1">
+                Lieber direkt sprechen oder schreiben?
+            </p>
+            <a
+                href={`tel:${CONTACT_INFO.phone.replace(/\s/g, '')}`}
+                className="w-full py-3.5 px-4 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
+            >
+                <Phone className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>{CONTACT_INFO.phone}</span>
+            </a>
+            <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3.5 px-4 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[15px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-white text-[#1C1C1C] border-2 border-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
+            >
+                <MessageCircle className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>Direkt per WhatsApp schreiben</span>
+            </a>
+            <a
+                href={`mailto:${CONTACT_INFO.email}`}
+                className="w-full py-3.5 px-3 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[14px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap tracking-tight sm:tracking-normal"
+            >
+                <Mail className="hidden sm:block w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>{CONTACT_INFO.email}</span>
+            </a>
+        </div>
+    );
+}
 
 const Contact = () => {
     return (
@@ -18,7 +131,7 @@ const Contact = () => {
                     <ScrollReveal animation="reveal-right" className="w-full h-full flex flex-col">
                         <div className="bg-transparent flex flex-col justify-between h-full">
                             <div>
-                                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                                     KONTAKT &amp; ERSTGESPRÄCH
                                 </span>
                                 <h2
@@ -32,7 +145,7 @@ const Contact = () => {
                                     Kein Verkaufsdruck, kein Fachchinesisch. Wir werfen gemeinsam einen Blick auf deinen aktuellen Auftritt und zeigen dir die 2–3 Hebel, mit denen du sofort Zeit sparst und mehr Anfragen gewinnst.
                                 </p>
 
-                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm md:text-[15px] leading-relaxed mb-6">
+                                <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] md:text-base leading-relaxed mb-6">
                                     <strong className="font-semibold text-[#1C1C1C]">Vor-Ort-Besuch oder Video-Call?</strong> Betriebe in{' '}
                                     <Link href="/werbeagentur-amstetten" className="text-[#1C1C1C]/80 underline decoration-[#1C1C1C]/20 underline-offset-4 hover:decoration-[#F7C429] hover:text-[#1C1C1C] transition-colors">Webdesign Amstetten</Link> und{' '}
                                     <Link href="/werbeagentur-steyr" className="text-[#1C1C1C]/80 underline decoration-[#1C1C1C]/20 underline-offset-4 hover:decoration-[#F7C429] hover:text-[#1C1C1C] transition-colors">Steyr</Link> besuche ich auf Wunsch gerne persönlich vor Ort. Alle weiteren Regionen – wie{' '}
@@ -44,55 +157,34 @@ const Contact = () => {
                                 </p>
                             </div>
 
-                            {/* Direct contact buttons (untereinander: 1x Gelb, 1x 2. Button-Farbe Dunkel) */}
-                            <div className="pt-6 border-t border-[#1C1C1C]/10 flex flex-col gap-3">
-                                <p className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/70 mb-1">
-                                    Lieber direkt sprechen?
-                                </p>
-                                
-                                {/* 1. Button: GELB */}
-                                <a 
-                                    href={`tel:${CONTACT_INFO.phone.replace(/\s/g, '')}`}
-                                    className="w-full py-3.5 px-4 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
-                                >
-                                    <Phone className="hidden sm:block w-5 h-5 shrink-0" />
-                                    <span>{CONTACT_INFO.phone}</span>
-                                </a>
-
-                                {/* 2. Button: 2te BUTTON-FARBE (Anthrazit / Dunkel) */}
-                                <a 
-                                    href={`mailto:${CONTACT_INFO.email}`}
-                                    className="w-full py-3.5 px-3 sm:px-6 rounded-xl font-[var(--font-inter)] font-bold text-[13px] sm:text-base flex items-center justify-center gap-2.5 sm:gap-3 bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap tracking-tight sm:tracking-normal"
-                                >
-                                    <Mail className="hidden sm:block w-5 h-5 shrink-0" />
-                                    <span>{CONTACT_INFO.email}</span>
-                                </a>
-                            </div>
+                            <Suspense fallback={<ContactChannelsFallback />}>
+                                <ContactChannels />
+                            </Suspense>
                         </div>
                     </ScrollReveal>
 
                     {/* ── RIGHT: FOCUSED BOOKING CARD (50%, BÜNDIG MIT LINKS) ── */}
                     <ScrollReveal animation="reveal-left" delay={150} className="w-full h-full flex flex-col">
                         <div className="bg-white p-6 sm:p-9 md:p-10 rounded-2xl border border-[#1C1C1C]/10 shadow-[0_10px_30px_-10px_rgba(28,28,28,0.06)] flex flex-col justify-between h-full">
-                            
+
                             <div>
                                 {/* Card Header with calendar icon & status */}
                                 <div className="flex items-center justify-between mb-8 pb-5 border-b border-[#1C1C1C]/10">
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-[#F7C429] flex items-center justify-center shrink-0">
-                                            <Calendar className="w-5 h-5 text-[#1C1C1C]" />
+                                            <Calendar className="w-5 h-5 text-[#1C1C1C]" aria-hidden="true" />
                                         </div>
                                         <div>
                                             <h3 className="font-[var(--font-vollkorn)] font-bold text-lg text-[#1C1C1C] leading-none mb-1">
                                                 Online-Kalender
                                             </h3>
-                                            <p className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/50">
+                                            <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/60">
                                                 15 Minuten Erstgespräch
                                             </p>
                                         </div>
                                     </div>
-                                    <div className="flex items-center gap-2 font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider text-[#1C1C1C]/50">
-                                        <span className="relative flex h-2 w-2">
+                                    <div className="flex items-center gap-2 font-[var(--font-inter)] text-sm font-bold uppercase tracking-wider text-[#1C1C1C]/60">
+                                        <span className="relative flex h-2 w-2" aria-hidden="true">
                                             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75" />
                                             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                                         </span>
@@ -103,20 +195,20 @@ const Contact = () => {
                                 {/* Die 3 Punkte (kompakte Checkliste) */}
                                 <div className="space-y-4 mb-8">
                                     <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm sm:text-base leading-relaxed">
+                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
                                             <strong className="font-bold text-[#1C1C1C]">15 Minuten:</strong> Kompakt, ehrlich und respektvoll mit deiner Zeit.
                                         </p>
                                     </div>
                                     <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm sm:text-base leading-relaxed">
+                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
                                             <strong className="font-bold text-[#1C1C1C]">Konkreter Fahrplan:</strong> Du erfährst direkt, wo du aktuell Kunden oder Zeit verlierst.
                                         </p>
                                     </div>
                                     <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-sm sm:text-base leading-relaxed">
+                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
                                             <strong className="font-bold text-[#1C1C1C]">Handschlagqualität:</strong> 100 % unverbindlich – direkt aus dem Mostviertel.
                                         </p>
                                     </div>
@@ -125,17 +217,17 @@ const Contact = () => {
 
                             {/* CTA-Button & Mikrotext (unten bündig) */}
                             <div className="pt-5 border-t border-[#1C1C1C]/10 flex flex-col gap-2.5">
-                                <a 
-                                    href={CONTACT_INFO.calendly} 
-                                    target="_blank" 
-                                    rel="noopener noreferrer" 
+                                <a
+                                    href={CONTACT_INFO.calendly}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
                                     className="btn-primary w-full py-3.5 sm:py-4 px-4 sm:px-6 text-center text-[15px] sm:text-base md:text-lg font-bold flex items-center justify-center gap-2 sm:gap-3 shadow-sm hover:-translate-y-0.5 transition-all whitespace-normal sm:whitespace-nowrap leading-snug"
                                 >
                                     <span className="sm:hidden">15-Min.-Gespräch sichern</span>
                                     <span className="hidden sm:inline">Jetzt 15-Minuten-Gespräch sichern</span>
-                                    <ArrowRight className="w-5 h-5 shrink-0" />
+                                    <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
                                 </a>
-                                <p className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60 text-center font-medium">
+                                <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65 text-center font-medium">
                                     Wähle direkt deinen Wunschtermin im Kalender
                                 </p>
                             </div>

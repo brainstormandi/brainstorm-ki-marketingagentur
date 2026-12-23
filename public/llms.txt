@@ -19,7 +19,7 @@ Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetz
 
 ## Zentrale Seiten
 - [Startseite](https://ki-marketingagentur.jetzt/): Überblick über Leistungen, Branchen, Erfolge, Fixpreis-Systeme und direkten Kontakt.
-- [Preise & Fixpreis-Pakete](https://ki-marketingagentur.jetzt/preise): Transparente Fixpreis-Systeme ohne Stundensatz-Risiko – Sprint-Webseite, Kombi-System (Webseite + 3 Monate Social Media) und Wachstums-System (mit automatisierten Funnels & KI-Workflows) inkl. Leistungsvergleich und FAQ.
+- [Preise & Fixpreis-Pakete](https://ki-marketingagentur.jetzt/preise): Transparente Fixpreise (netto zzgl. 20 % USt.) – Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 € (Website + 3 Monate Social Media), Wachstumssystem 4.490 € (8–10+ Seiten inkl. Recruiting- & Workflow-Basis), Onlineshop Kompakt 3.490 €, Wartung & Hosting 45 €/Monat sowie SEO-/GEO-Fundament 690 € (laufend optional 290 €/Monat).
 - [Über uns](https://ki-marketingagentur.jetzt/ueber-uns): Vorstellung von Andi Sturm, Werte, Kennzahlen (492+ Kunden, 32 Jahre Erfahrung, 5,0 ★ Google, < 7 Tage Go-Live) und Kundenstimmen.
 - [Kontakt & Erstgespräch](https://ki-marketingagentur.jetzt/kontakt): Direkte Kontaktmöglichkeiten, Terminbuchung und kostenloser Webseiten-Check.
 - [Blog & Ratgeber](https://ki-marketingagentur.jetzt/blog): 15 Fachartikel zu Webdesign, Ladezeit, SEO, KI-Suche, Social Recruiting, DSGVO, Barrierefreiheit und EU AI Act 2026.

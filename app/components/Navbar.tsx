@@ -168,7 +168,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                                         <span className="font-[var(--font-inter)] text-[15px] font-semibold text-[#1C1C1C] block leading-snug">
                                                             {srv.name}
                                                         </span>
-                                                        <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/65 block mt-0.5 leading-snug">
+                                                        <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 block mt-0.5 leading-snug">
                                                             {srv.shortDesc}
                                                         </span>
                                                     </div>
@@ -177,13 +177,13 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                             ))}
                                         </div>
                                         <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                                            <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60">
+                                            <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
                                                 Aus einer Hand
                                             </span>
                                             <Link
                                                 href="/#loesungen"
                                                 onClick={() => setOpenDropdown(null)}
-                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-xs font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
                                             >
                                                 <span>Alle Leistungen auf der Startseite</span>
                                                 <ArrowRight className="w-3.5 h-3.5 shrink-0" />
@@ -236,7 +236,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                                     href={item.href}
                                                     role="menuitem"
                                                     onClick={() => setOpenDropdown(null)}
-                                                    className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
+                                                    className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
                                                 >
                                                     <span>{item.name}</span>
                                                     <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all shrink-0" />
@@ -244,13 +244,13 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                             ))}
                                         </div>
                                         <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                                            <span className="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60">
+                                            <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
                                                 Passgenaue Webseiten, SEO &amp; Recruiting
                                             </span>
                                             <Link
                                                 href="/#branchen"
                                                 onClick={() => setOpenDropdown(null)}
-                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-xs font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
                                             >
                                                 <span>Alle 12 Branchen im Überblick</span>
                                                 <ArrowRight className="w-3.5 h-3.5 shrink-0" />
@@ -356,7 +356,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                         {/* Middle Area: Links */}
                         <div className="flex flex-col gap-5 py-4 my-auto">
                             <div>
-                                <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/60 block mb-2">
+                                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 block mb-2">
                                     Leistungen
                                 </span>
                                 <div className="flex flex-col gap-1.5">

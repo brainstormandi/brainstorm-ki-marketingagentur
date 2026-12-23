@@ -118,7 +118,7 @@ export default function KontaktPage() {
         <section className="bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-12 md:pb-16">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
                 <li>
                   <Link href="/" className="hover:text-[#1C1C1C] transition-colors">Startseite</Link>
                 </li>
@@ -128,7 +128,7 @@ export default function KontaktPage() {
             </nav>
 
             <div className="max-w-3xl">
-              <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
                 Kontakt &amp; Erstgespräch
               </span>
               <h1
@@ -154,7 +154,7 @@ export default function KontaktPage() {
         {/* ── REGIONEN ── */}
         <section className="py-16 bg-white border-b border-[#1C1C1C]/10">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-4">
+            <div className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-4">
               <MapPin className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
               <span>Persönlich im Mostviertel &amp; digital in ganz Österreich</span>
             </div>

@@ -15,7 +15,7 @@ const IndustryGrid = () => {
         {/* ── HEADER ── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 mb-14 items-end">
           <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-            <span className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+            <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
               Branchen-Expertise
             </span>
             <h2
@@ -53,7 +53,7 @@ const IndustryGrid = () => {
                   </p>
                 </div>
 
-                <span className="inline-flex items-center gap-1.5 text-sm font-[var(--font-inter)] font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 group-hover:decoration-[#1C1C1C] transition-colors mt-auto">
+                <span className="inline-flex items-center gap-1.5 text-[15px] font-[var(--font-inter)] font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 group-hover:decoration-[#1C1C1C] transition-colors mt-auto">
                   <span>{item.linkLabel}</span>
                   <ArrowRight className="w-4 h-4 shrink-0 group-hover:translate-x-1 transition-transform" />
                 </span>

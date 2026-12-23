@@ -1,4 +1,6 @@
 import type { Config } from "tailwindcss";
+import tailwindcssAnimate from "tailwindcss-animate";
+import typography from "@tailwindcss/typography";
 
 const config: Config = {
   content: [
@@ -38,10 +40,9 @@ const config: Config = {
       }
     },
   },
-  // eslint-disable-next-line @typescript-eslint/no-require-imports
   plugins: [
-    require("tailwindcss-animate"),
-    require("@tailwindcss/typography")
+    tailwindcssAnimate,
+    typography
   ],
 };
 export default config;

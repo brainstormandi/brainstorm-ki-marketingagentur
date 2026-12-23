@@ -65,7 +65,7 @@ const Footer = () => {
                         <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed mb-5 max-w-md">
                             Wir begleiten österreichische KMUs in die digitale Zukunft – mit Herz, Verstand und modernster KI-Technologie.
                         </p>
-                        <div className="inline-flex items-center gap-2 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/75 tabular-nums">
+                        <div className="inline-flex items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/75 tabular-nums">
                             <Star className="w-4 h-4 fill-[#F7C429] text-[#F7C429] shrink-0" aria-hidden="true" />
                             <span>5,0 Google · 492+ KMUs · 32 Jahre Erfahrung</span>
                         </div>
@@ -89,7 +89,7 @@ const Footer = () => {
                             href="https://www.google.com/maps/search/?api=1&query=Am+Ziegelfeld+8,+3353+Seitenstetten"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65 hover:text-[#1C1C1C] transition-colors mt-2 no-underline"
+                            className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/70 hover:text-[#1C1C1C] transition-colors mt-2 no-underline"
                         >
                             Am Ziegelfeld 8, 3353 Seitenstetten, AT
                         </a>
@@ -125,7 +125,7 @@ const Footer = () => {
                 <div className="py-12 border-t border-[#1C1C1C]/10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12">
                     {/* Col 1: Leistungen */}
                     <div className="lg:col-span-4">
-                        <h2 className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
+                        <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Leistungen
                         </h2>
                         <ul className="space-y-2.5">
@@ -144,7 +144,7 @@ const Footer = () => {
 
                     {/* Col 2: Agentur */}
                     <div className="lg:col-span-4">
-                        <h2 className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
+                        <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Agentur
                         </h2>
                         <ul className="space-y-2.5">
@@ -163,7 +163,7 @@ const Footer = () => {
 
                     {/* Col 3: Regionen (2-column balanced sub-grid) */}
                     <div className="sm:col-span-2 lg:col-span-4">
-                        <h2 className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
+                        <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Regionen
                         </h2>
                         <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5">
@@ -184,12 +184,12 @@ const Footer = () => {
                 {/* ── TIER 3: LIGHTWEIGHT OPEN BRANCHEN ROW ── */}
                 <div className="py-8 border-t border-[#1C1C1C]/10">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-                        <h2 className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65">
+                        <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65">
                             Branchen
                         </h2>
                         <Link
                             href="/#branchen"
-                            className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                            className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-[15px] font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
                         >
                             <span>Alle 12 im Überblick</span>
                             <ArrowRight className="w-4 h-4 shrink-0" />

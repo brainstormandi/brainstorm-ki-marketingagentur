@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ki-marketingagentur.jetzt";
 
   // Feste Daten für statische Seiten – aktualisiert bei echtem SEO/Schema-Release
-  const LAST_CONTENT_UPDATE = new Date('2026-12-22');
+  const LAST_CONTENT_UPDATE = new Date('2026-12-23');
   const LEGAL_LAST_UPDATED = new Date('2025-06-01');
 
   // Core pages (llms.txt & llms-full.txt bewusst nicht in der XML-Sitemap, da Google reine Prompt-Textdateien nicht indexiert)

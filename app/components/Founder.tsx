@@ -65,7 +65,7 @@ const Founder = () => {
                                 <h3 className="font-[var(--font-vollkorn)] text-xl font-semibold text-[#1C1C1C] mb-1">
                                     Andi Sturm
                                 </h3>
-                                <p className="font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/75 mb-5">
+                                <p className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/75 mb-5">
                                     Gründer &amp; Visionär
                                 </p>
                                 <p className="font-[var(--font-inter)] text-[#1C1C1C] text-base leading-relaxed mb-6 max-w-[65ch]">
@@ -94,7 +94,7 @@ const Founder = () => {
                                 <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-xl leading-relaxed">
                                     „Sichtbarkeit schafft Erfolg. Aber nur Relevanz schafft Vertrauen.“
                                 </p>
-                                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/75 mt-3 block">
+                                <span className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/75 mt-3 block">
                                     — Andi Sturm
                                 </span>
                             </div>
