@@ -1,10 +1,11 @@
 "use client";
 import React, { Suspense } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useSearchParams } from 'next/navigation';
 import { CONTACT_INFO } from '../constants';
 import { INQUIRY_PACKAGES } from '../data/pricingData';
-import { Mail, Phone, MessageCircle, Calendar, CheckCircle2, ArrowRight, X } from 'lucide-react';
+import { Mail, Phone, MessageCircle, Calendar, CheckCircle2, ArrowRight, X, Star } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 
 function ContactChannels() {
@@ -165,11 +166,11 @@ const Contact = () => {
 
                     {/* ── RIGHT: FOCUSED BOOKING CARD (50%, BÜNDIG MIT LINKS) ── */}
                     <ScrollReveal animation="reveal-left" delay={150} className="w-full h-full flex flex-col">
-                        <div className="bg-white p-6 sm:p-9 md:p-10 rounded-2xl border border-[#1C1C1C]/10 shadow-[0_10px_30px_-10px_rgba(28,28,28,0.06)] flex flex-col justify-between h-full">
+                        <div className="bg-white p-6 sm:p-8 md:p-9 rounded-2xl border border-[#1C1C1C]/10 shadow-[0_10px_30px_-10px_rgba(28,28,28,0.06)] flex flex-col justify-between h-full">
 
                             <div>
                                 {/* Card Header with calendar icon & status */}
-                                <div className="flex items-center justify-between mb-8 pb-5 border-b border-[#1C1C1C]/10">
+                                <div className="flex items-center justify-between mb-6 pb-5 border-b border-[#1C1C1C]/10">
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-[#F7C429] flex items-center justify-center shrink-0">
                                             <Calendar className="w-5 h-5 text-[#1C1C1C]" aria-hidden="true" />
@@ -192,44 +193,84 @@ const Contact = () => {
                                     </div>
                                 </div>
 
-                                {/* Die 3 Punkte (kompakte Checkliste) */}
-                                <div className="space-y-4 mb-8">
-                                    <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
-                                            <strong className="font-bold text-[#1C1C1C]">15 Minuten:</strong> Kompakt, ehrlich und respektvoll mit deiner Zeit.
+                                {/* Personal Contact Highlight Block */}
+                                <div className="rounded-xl bg-[#F5EFE6] border border-[#1C1C1C]/8 p-4 sm:p-5 mb-6 flex items-center gap-4">
+                                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#F7C429] shrink-0 bg-[#EDE7DB]">
+                                        <Image
+                                            src="/bilder/andreas-sturm-profil.jpg"
+                                            alt="Andi Sturm – Gründer & Geschäftsführer der BrainStorm KI Werbeagentur"
+                                            fill
+                                            className="object-cover object-top"
+                                            sizes="56px"
+                                        />
+                                    </div>
+                                    <div className="min-w-0">
+                                        <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65 block mb-0.5">
+                                            Dein direkter Ansprechpartner
+                                        </span>
+                                        <p className="font-[var(--font-vollkorn)] font-bold text-[17px] text-[#1C1C1C] leading-snug">
+                                            Andi Sturm – Gründer &amp; Geschäftsführer
+                                        </p>
+                                        <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-0.5">
+                                            32 Jahre Erfahrung – kein Callcenter, kein Verkaufsdruck.
                                         </p>
                                     </div>
-                                    <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
-                                            <strong className="font-bold text-[#1C1C1C]">Konkreter Fahrplan:</strong> Du erfährst direkt, wo du aktuell Kunden oder Zeit verlierst.
-                                        </p>
-                                    </div>
-                                    <div className="flex items-start gap-3.5">
-                                        <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
-                                        <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
-                                            <strong className="font-bold text-[#1C1C1C]">Handschlagqualität:</strong> 100 % unverbindlich – direkt aus dem Mostviertel.
-                                        </p>
+                                </div>
+
+                                {/* Structured 3-Step Mini-Agenda */}
+                                <div className="mb-6">
+                                    <p className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/65 mb-3.5">
+                                        Was wir in 15 Minuten klären
+                                    </p>
+                                    <div className="space-y-3.5">
+                                        <div className="flex items-start gap-3.5">
+                                            <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                            <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
+                                                <strong className="font-bold text-[#1C1C1C]">Kurzer Ist-Check:</strong> Wir schauen live auf deine aktuelle Website und Google-Sichtbarkeit.
+                                            </p>
+                                        </div>
+                                        <div className="flex items-start gap-3.5">
+                                            <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                            <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
+                                                <strong className="font-bold text-[#1C1C1C]">Konkreter Fahrplan:</strong> Du erfährst direkt, wo du aktuell Kunden oder Zeit verlierst.
+                                            </p>
+                                        </div>
+                                        <div className="flex items-start gap-3.5">
+                                            <CheckCircle2 className="w-5 h-5 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
+                                            <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-[15px] sm:text-base leading-relaxed">
+                                                <strong className="font-bold text-[#1C1C1C]">Ehrliche Einschätzung:</strong> Klare Fixpreis-Empfehlung &amp; Zeitplan – 100 % unverbindlich.
+                                            </p>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
 
-                            {/* CTA-Button & Mikrotext (unten bündig) */}
-                            <div className="pt-5 border-t border-[#1C1C1C]/10 flex flex-col gap-2.5">
-                                <a
-                                    href={CONTACT_INFO.calendly}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="btn-primary w-full py-3.5 sm:py-4 px-4 sm:px-6 text-center text-[15px] sm:text-base md:text-lg font-bold flex items-center justify-center gap-2 sm:gap-3 shadow-sm hover:-translate-y-0.5 transition-all whitespace-normal sm:whitespace-nowrap leading-snug"
-                                >
-                                    <span className="sm:hidden">15-Min.-Gespräch sichern</span>
-                                    <span className="hidden sm:inline">Jetzt 15-Minuten-Gespräch sichern</span>
-                                    <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
-                                </a>
-                                <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65 text-center font-medium">
-                                    Wähle direkt deinen Wunschtermin im Kalender
-                                </p>
+                            {/* Bottom Area: Trust Strip + CTA-Button (unten bündig) */}
+                            <div>
+                                <div className="flex flex-wrap items-center justify-center sm:justify-between gap-x-4 gap-y-2 py-3 px-4 rounded-xl bg-[#F5EFE6]/80 border border-[#1C1C1C]/8 mb-5 font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/80">
+                                    <span className="inline-flex items-center gap-1.5 font-semibold text-[#1C1C1C]">
+                                        <Star className="w-4 h-4 fill-[#F7C429] text-[#F7C429] shrink-0" aria-hidden="true" />
+                                        5,0 Google
+                                    </span>
+                                    <span>Video-Call oder vor Ort</span>
+                                    <span>100 % kostenlos</span>
+                                </div>
+
+                                <div className="pt-5 border-t border-[#1C1C1C]/10 flex flex-col gap-2.5">
+                                    <a
+                                        href={CONTACT_INFO.calendly}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="btn-primary w-full py-3.5 sm:py-4 px-4 sm:px-6 text-center text-[15px] sm:text-base md:text-lg font-bold flex items-center justify-center gap-2 sm:gap-3 shadow-sm hover:-translate-y-0.5 transition-all whitespace-normal sm:whitespace-nowrap leading-snug"
+                                    >
+                                        <span className="sm:hidden">15-Min.-Gespräch sichern</span>
+                                        <span className="hidden sm:inline">Jetzt 15-Minuten-Gespräch sichern</span>
+                                        <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
+                                    </a>
+                                    <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65 text-center font-medium">
+                                        Wähle direkt deinen Wunschtermin im Kalender
+                                    </p>
+                                </div>
                             </div>
 
                         </div>

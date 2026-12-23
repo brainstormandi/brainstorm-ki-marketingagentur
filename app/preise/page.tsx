@@ -10,6 +10,7 @@ import {
   Server,
   ShieldCheck,
   ShoppingBag,
+  Video,
 } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Process from '../components/Process';
@@ -21,6 +22,7 @@ import {
   ADDON_MAINTENANCE,
   ADDON_SEO_GEO,
   ADDON_SHOP,
+  ADDON_VIDEO,
   COMPARISON_ROWS,
   PACKAGES,
   PRICING_FAQS,
@@ -30,9 +32,9 @@ import {
 const BASE_URL = 'https://ki-marketingagentur.jetzt';
 
 export const metadata: Metadata = {
-  title: 'Preise & Fixpreis-Pakete | Webdesign, Onlineshop, SEO/GEO | BrainStorm KI',
+  title: 'Preise & Fixpreis-Pakete | Webdesign, Onlineshop, SEO/GEO & KI-Videos | BrainStorm KI',
   description:
-    'Transparente Fixpreise netto: Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Unterseiten), Kombi-System 2.890 €, Wachstumssystem 4.490 €, Onlineshop Kompakt 3.490 €, Wartung 45 €/Monat & SEO/GEO ab 690 €.',
+    'Transparente Fixpreise netto: Sprint-Webseite 1.790 €, Kombi-System 2.890 €, Wachstumssystem 4.490 €, Onlineshop Kompakt 3.490 €, Wartung 45 €/Monat, SEO/GEO ab 690 € & KI-Videoproduktion ab 290 € (3er-Paket ab 750 €, Produktvideo ab 690 €, Imagevideo ab 990 €).',
   keywords: [
     'webdesign preise österreich',
     'webseite kosten kmu fixpreis',
@@ -40,6 +42,8 @@ export const metadata: Metadata = {
     'social media betreuung kosten',
     'onlineshop kosten österreich',
     'seo geo optimierung preise',
+    'ki video kosten österreich',
+    'produktvideo imagevideo preis kmu',
     'werbeagentur fixpreis niederösterreich',
   ],
   openGraph: {
@@ -188,6 +192,38 @@ export default function PreisePage() {
           '@type': 'Service',
           name: `${ADDON_SEO_GEO.title} – ${ADDON_SEO_GEO.betreuung.title}`,
           description: ADDON_SEO_GEO.betreuung.description,
+        },
+      },
+      ...ADDON_VIDEO.tiers.map((tier) => ({
+        '@type': 'Offer',
+        price: tier.priceNumeric,
+        priceCurrency: 'EUR',
+        priceSpecification: {
+          '@type': 'PriceSpecification',
+          price: tier.priceNumeric,
+          priceCurrency: 'EUR',
+          valueAddedTaxIncluded: false,
+        },
+        itemOffered: {
+          '@type': 'Service',
+          name: `${ADDON_VIDEO.title} – ${tier.title} (${tier.duration})`,
+          description: tier.description,
+        },
+      })),
+      {
+        '@type': 'Offer',
+        price: 750,
+        priceCurrency: 'EUR',
+        priceSpecification: {
+          '@type': 'PriceSpecification',
+          price: 750,
+          priceCurrency: 'EUR',
+          valueAddedTaxIncluded: false,
+        },
+        itemOffered: {
+          '@type': 'Service',
+          name: `${ADDON_VIDEO.title} – Social-Media-Video / Reel 3er-Paket (je 10–15 Sekunden)`,
+          description: 'Drei kurze, aufmerksamkeitsstarke Hochformat-Clips für Instagram, Facebook, TikTok, Shorts & Ads.',
         },
       },
     ],
@@ -637,6 +673,103 @@ export default function PreisePage() {
                   </p>
                   <Link href="/kontakt?paket=seo-geo" className="btn-primary py-3 px-6 text-[15px] justify-center shrink-0">
                     <span>{ADDON_SEO_GEO.ctaText}</span>
+                    <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  </Link>
+                </div>
+              </div>
+            </ScrollReveal>
+
+            {/* Full-width White Feature Block: KI-Videoproduktion & Storytelling */}
+            <ScrollReveal animation="reveal-up">
+              <div className="mt-8 rounded-3xl bg-white text-[#1C1C1C] p-7 sm:p-10 xl:p-12 border border-[#D6CFC5]">
+                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+                  <div className="max-w-3xl">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1C1C1C] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-4">
+                      <Video className="w-3.5 h-3.5" aria-hidden="true" />
+                      {ADDON_VIDEO.badge}
+                    </span>
+                    <h3
+                      className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-tight mb-3"
+                      style={{ fontSize: 'clamp(1.65rem, 3vw, 2.5rem)' }}
+                    >
+                      {ADDON_VIDEO.title}
+                    </h3>
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed">
+                      {ADDON_VIDEO.subtitle}
+                    </p>
+                  </div>
+
+                  <Link
+                    href="/ki-videoproduktion"
+                    className="inline-flex items-center gap-2 text-sm font-[var(--font-inter)] font-bold text-[#1C1C1C] hover:text-[#1C1C1C]/75 underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors shrink-0"
+                  >
+                    <span>Mehr zu KI-Videoproduktion erfahren</span>
+                    <ArrowRight className="w-4 h-4 shrink-0 text-[#F7C429]" aria-hidden="true" />
+                  </Link>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                  {ADDON_VIDEO.tiers.map((tier) => (
+                    <div
+                      key={tier.id}
+                      className={`rounded-2xl p-6 sm:p-7 flex flex-col ${
+                        tier.highlight
+                          ? 'bg-[#F5EFE6] border-2 border-[#F7C429]'
+                          : 'bg-[#F5EFE6]/70 border border-[#D6CFC5]'
+                      }`}
+                    >
+                      <span
+                        className={`inline-block self-start px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 ${
+                          tier.highlight
+                            ? 'bg-[#F7C429] text-[#1C1C1C]'
+                            : 'bg-white border border-[#1C1C1C]/10 text-[#1C1C1C]/80'
+                        }`}
+                      >
+                        {tier.duration}
+                      </span>
+                      <h4 className="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-[#1C1C1C] mb-2">
+                        {tier.title}
+                      </h4>
+                      <div className="flex flex-wrap items-baseline gap-2 pb-4 mb-4 border-b border-[#1C1C1C]/10">
+                        <span className="font-[var(--font-vollkorn)] text-4xl font-bold text-[#1C1C1C] tabular-nums leading-none">
+                          {tier.price}
+                        </span>
+                        <span className="font-[var(--font-inter)] text-sm sm:text-[15px] font-semibold uppercase tracking-wide text-[#1C1C1C]/65">
+                          {tier.priceNote}
+                        </span>
+                      </div>
+                      {tier.bundleNote && (
+                        <p className="inline-block self-start px-3 py-1.5 rounded-lg bg-[#F7C429]/25 border border-[#F7C429]/60 font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C] mb-4">
+                          Optional: {tier.bundleNote.replace(/^Optional als /, '')}
+                        </p>
+                      )}
+                      <p className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 leading-relaxed mb-4">
+                        {tier.description}
+                      </p>
+                      <ul className="space-y-2.5 mt-auto">
+                        {tier.points.map((pt) => (
+                          <li
+                            key={pt}
+                            className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/85 leading-relaxed"
+                          >
+                            <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                            <span>{pt}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-[#1C1C1C]/10">
+                  <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/75 max-w-2xl">
+                    {ADDON_VIDEO.transparencyNote}
+                  </p>
+                  <Link
+                    href="/kontakt?paket=video"
+                    className="w-full sm:w-auto py-3 px-6 rounded-xl bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors shrink-0"
+                  >
+                    <span>{ADDON_VIDEO.ctaText}</span>
                     <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                   </Link>
                 </div>

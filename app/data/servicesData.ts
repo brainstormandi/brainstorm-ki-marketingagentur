@@ -129,6 +129,12 @@ export const SERVICES_OVERVIEW: ServiceOverviewItem[] = [
     shortDesc: 'Instagram, Facebook, LinkedIn & regionale Google/Meta Ads mit klarem ROI-Fokus.',
     href: '/social-media-werbung',
   },
+  {
+    slug: 'ki-videoproduktion',
+    name: 'KI-Videoproduktion & Storytelling',
+    shortDesc: 'Produktvideos (ab 690 €), Imagefilme (ab 990 €) & Social-Media-Clips (ab 290 €) mit KI.',
+    href: '/ki-videoproduktion',
+  },
 ];
 
 export const SERVICE_PAGES: Record<string, ServicePageData> = {
@@ -1284,5 +1290,243 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'mythos-billig-website-foerderung-kostenfalle-kmu',
     ],
     relatedIndustrySlugs: ['handel', 'gastronomie', 'hotels', 'handwerk'],
+  },
+
+  'ki-videoproduktion': {
+    slug: 'ki-videoproduktion',
+    serviceName: 'KI-Videoproduktion & Storytelling',
+    seoTitle: 'KI-Videoproduktion für KMU: Produkt-, Image- & Social-Media-Videos | BrainStorm',
+    seoDescription:
+      'KI-gestützte Videoerstellung für Unternehmen in Österreich: Social-Media-Videos (10–15 Sek.) ab 290 €, Produkt- & Erklärvideos (30–45 Sek.) ab 690 € und Image- & Storytelling-Videos (45–60 Sek.) ab 990 € netto.',
+    keywords: [
+      'ki videoproduktion österreich',
+      'ki video erstellen lassen kmu',
+      'produktvideo erstellen lassen preis',
+      'imagevideo kosten österreich',
+      'social media video reel agentur',
+      'storytelling video marketing',
+      'ki werbevideo erstellung',
+      'erklärvideo fixpreis österreich',
+    ],
+    eyebrow: 'KI-Videoproduktion & Storytelling · Ab 290 € netto',
+    h1Lead: 'Videos, die nicht nur beeindrucken –',
+    h1Highlight: 'sondern verkaufen.',
+    heroSubcopy:
+      'Klassische Videodrehs kosten oft tausende Euro, binden dein Team tagelang und scheitern an Kamerascheu. Wir verbinden 32 Jahre Werbe- und Storytelling-Erfahrung mit modernster KI-Videoproduktion: für starke Produktvideos, Imagefilme, Erklärvideos und Social-Media-Clips, die in wenigen Tagen fertig sind – rechtssicher nach EU AI Act und zum fairen Fixpreis ab 290 € netto.',
+    heroBadges: [
+      'Social-Media-Clips ab 290 €',
+      'Ohne tagelangen Vor-Ort-Dreh',
+      'EU AI Act & rechtssicher',
+    ],
+    trustChecklist: [
+      'Echte Produktfotos, Logo & kurze Betriebsklips nahtlos integrierbar',
+      '32 Jahre Storytelling- & Werbeerfahrung statt beliebiger KI-Templates',
+      '2 Korrekturschleifen & volle Nutzungsrechte für Web, Shop & Ads',
+      'Passende Formate für jeden Kanal (16:9, 9:16 & 1:1) inklusive',
+    ],
+    approachSection: {
+      eyebrow: 'Emotion + Tempo ohne Dreh-Aufwand',
+      title: 'Warum KI-Videos heute',
+      titleAccent: 'ein echter Wettbewerbsvorteil sind.',
+      intro:
+        'Bewegtbild schafft schneller Vertrauen als jeder Textblock – doch für viele KMUs war professionelle Videoproduktion bisher schlicht zu teuer oder zu zeitintensiv.',
+      cards: [
+        {
+          eyebrow: '01 · Klassische Dreh-Hürde',
+          title: 'Warum gute Betriebe oft ohne Video bleiben',
+          description:
+            'Kamerateam, Anfahrt, Licht, Drehtag, Betriebsausfall und wochenlange Nachbearbeitung treiben Image- oder Produktfilme schnell auf 4.000 bis 10.000 € – weit über dem Alltagsbudget vieler KMUs.',
+        },
+        {
+          eyebrow: '02 · Handwerk + modernste KI',
+          title: 'Storytelling schlägt reine Effekt-Clips',
+          description:
+            'KI liefert heute beeindruckende Bilder – doch verkaufen tut die Botschaft. Wir schreiben zuerst ein verkaufspsychologisches Skript aus 32 Jahren Praxis und produzieren daraufhin ein Video mit rotem Faden.',
+        },
+        {
+          eyebrow: '03 · Marke & Rechtssicherheit',
+          title: 'Konsistenter Look & EU AI Act 2026',
+          description:
+            'Farben, Logo, Tonalität und echte Produkte bleiben stimmig zu deinem Betrieb. Zudem berücksichtigen wir transparente Kennzeichnungspflichten nach dem EU AI Act 2026 und saubere Musik-/Nutzungsrechte.',
+        },
+      ],
+      quote:
+        '„KI ersetzt keine gute Idee – sie nimmt die riesige Hürde zwischen einer starken Botschaft und einem beeindruckenden fertigen Video.“',
+      quoteAuthor: 'Andi Sturm · Gründer BrainStorm KI Werbeagentur',
+    },
+    deliverablesSection: {
+      eyebrow: 'Vom Social-Clip bis zum Imagefilm',
+      title: 'Die 6 Bausteine unserer',
+      titleAccent: 'KI-Videoproduktion.',
+      intro:
+        'Ob knackiges Reel für Instagram, klares Produktvideo für deinen Onlineshop oder emotionaler Markenfilm für die Startseite – jedes Format ist klar auf Wirkung und Anfragen ausgelegt.',
+      items: [
+        {
+          number: '01',
+          title: 'Produktvideos & 3D-Inszenierung (ab 690 €)',
+          description:
+            'Wir rücken deine Produkte, Maschinen oder Dienstleistungen in 30–45 Sekunden ins beste Licht – ideal für Startseite, Produktdetailseiten, Onlineshop, E-Mail-Kampagnen und Messe-Screens.',
+        },
+        {
+          number: '02',
+          title: 'Imagevideos & Markenauftritt (ab 990 €)',
+          description:
+            'Ein hochwertiger 45–60-Sekunden-Unternehmensfilm für Website-Hero, Präsentationen und B2B-Vertrauen – stimmig zu deinem Markenauftritt und ganz ohne mehrtägigen Vor-Ort-Dreh.',
+        },
+        {
+          number: '03',
+          title: 'Emotionales Storytelling & Erklärvideos',
+          description:
+            'Komplexe Abläufe, Beratungsthemen oder echte Kundengeschichten werden in wenigen Sekunden verständlich und emotional greifbar – damit Interessenten sofort verstehen, warum sie zu dir kommen sollten.',
+        },
+        {
+          number: '04',
+          title: 'Social-Media-Videos: Reels, Shorts & Ads (ab 290 €)',
+          description:
+            'Kurze, aufmerksamkeitsstarke 10–15-Sekunden-Clips (optional als 3er-Paket ab 750 € netto) für laufende Sichtbarkeit und bezahlte Kampagnen:',
+          points: [
+            'Starke visuelle Hook in den ersten 2 Sekunden',
+            'Hochformat 9:16 für Instagram, Facebook, TikTok & Shorts',
+            'Gut lesbare Untertitel für tonloses Ansehen unterwegs',
+            'Klarer Call-to-Action für Anfragen, Shop oder Bewerbung',
+          ],
+        },
+        {
+          number: '05',
+          title: 'Recruiting- & Arbeitgeber-Videos',
+          description:
+            'Kombiniere auf Wunsch kurze echte Team-Eindrücke (auch vom Smartphone) mit modernem KI-Schnitt, Texteinblendungen und Voiceover – perfekt für deine Social-Recruiting-Kampagne.',
+        },
+        {
+          number: '06',
+          title: 'Skript, Voiceover (AT/DE), Schnitt & Rechtssicherheit',
+          description:
+            'Alles aus einer Hand: verkaufspsychologisches Drehbuch, natürliche Sprecherstimme auf Deutsch oder Österreichisch, stimmige Musik, Formatexport (16:9, 9:16, 1:1), 2 Korrekturschleifen und EU-AI-Act-Kennzeichnung.',
+        },
+      ],
+    },
+    impactSection: {
+      eyebrow: 'Schneller sichtbar, günstiger produziert',
+      title: 'Bewegtbild, das sich',
+      titleAccent: 'für KMUs sofort rechnet.',
+      intro:
+        'Statt monatelang auf ein teures Filmteam zu warten, nutzt du professionelle Videos flexibel für Website, Google-Profil, Social Media und laufende Werbekampagnen.',
+      kpis: [
+        {
+          value: 'ab 290 €',
+          label: 'günstiger KI-Video-Einstieg (netto)',
+          source: 'Social-Media-Clip (10–15 Sek.) · 3er-Paket ab 750 €',
+        },
+        {
+          value: '5–7 Tage',
+          label: 'Umsetzung statt monatelanger Produktion',
+          source: 'Vom kurzen Briefing bis zum fertigen Video-Export',
+        },
+      ],
+      cells: [
+        {
+          label: 'Website-Conversion',
+          title: 'Längere Verweildauer & schnelleres Vertrauen',
+          text: 'Ein starkes Image- oder Produktvideo im oberen Seitenbereich erklärt deinen Wert in Sekunden – Besucher verstehen sofort, wofür dein Betrieb steht, und fragen schneller an.',
+        },
+        {
+          label: 'Social Reach & Ads',
+          title: 'Deutlich mehr Aufmerksamkeit im Feed',
+          text: 'Bewegte Hochformat-Clips mit starker Hook in den ersten 2 Sekunden stoppen das Scrollen auf Instagram, Facebook und LinkedIn verlässlicher als statische Grafik-Postings.',
+        },
+        {
+          label: 'Kostenvorteil',
+          title: 'Bis zu 80 % schlanker als klassische Drehs',
+          text: 'Keine Anfahrt, kein Kamera-Aufbau und keine Ausfallzeiten im Tagesgeschäft – so kannst du regelmäßig frische Videos produzieren statt einmal alle fünf Jahre.',
+        },
+        {
+          label: 'Hybrid-Möglichkeit',
+          title: 'Echte Aufnahmen + KI optimal kombinierbar',
+          text: 'Du hast bereits Produktfotos, Drohnenbilder oder Handy-Clips aus deiner Werkstatt? Wir veredeln dein echtes Material gezielt mit KI-Szenen, Schnitt und professionellem Voiceover.',
+        },
+      ],
+    },
+    referencesSection: {
+      eyebrow: 'Echte Kundenstimmen',
+      title: 'Kreativität, Technik und',
+      titleAccent: 'echte Wirkung.',
+      intro:
+        'Verifizierte 5,0-Sterne-Google-Rezensionen von Betrieben, die bei Video, Social Media und KI-Marketing auf unsere Handschlagqualität setzen.',
+      cards: [
+        {
+          name: 'Regionaler Recruiting-Kunde',
+          tag: 'Video & Social Recruiting',
+          quote:
+            'Haben mit Andreas eine Kampagne gestartet, um neue Mitarbeiter für unser Unternehmen zu gewinnen. Nach einem kurzen Videodreh und einer guten Social Media Kampagne haben wir innerhalb eines Monats 13 Bewerbungen bekommen!',
+          sourceLabel: 'Verifizierte Google-Bewertung',
+          highlight: true,
+        },
+        {
+          name: 'Karin Metz',
+          tag: 'Webseite, Social Media & KI',
+          quote:
+            'Bei der Brainstorm Werbeagentur ist man in besten Händen was Webseite und Social Media betrifft. Meine Webseite muss funktionieren, gefunden werden, den rechtlichen Richtlinien entsprechen und dabei noch richtig toll aussehen! Und dafür ist Andreas Sturm der perfekte Partner.',
+          sourceLabel: 'Verifizierte Google-Bewertung',
+        },
+        {
+          name: 'Volkan Teker',
+          tag: 'Kreativität & Erfahrung',
+          quote:
+            'Toller Mensch sehr kreativ und iddenreich. Langjährige erfahrung Was will man mehr. Sehr empfehlenswert!',
+          sourceLabel: 'Verifizierte Google-Bewertung',
+        },
+      ],
+    },
+    faqSection: {
+      eyebrow: 'Häufige Fragen zur KI-Videoproduktion',
+      title: 'Klare Antworten zu',
+      titleAccent: 'Preisen, Echtheit und Rechten.',
+      subtitle:
+        'Alles Wichtige zu Ablauf, Formaten, eigenen Produktfotos, EU AI Act 2026 und unseren Ab-Preisen.',
+      faqs: [
+        {
+          question: 'Was kostet ein KI-Video bei euch?',
+          answer:
+            'Unsere Ab-Preise richten sich bewusst an KMUs (alle Preise netto zzgl. 20 % USt.): Social-Media-Videos / Reels (10–15 Sek.) starten ab 290 € (optional als 3er-Paket ab 750 €), Produkt- & Erklärvideos (30–45 Sek.) ab 690 € und Image- & Storytelling-Videos (45–60 Sek.) ab 990 €. Inklusive 2 Korrekturschleifen. Aufwendige Vor-Ort-Drehtage oder Sonder-Lizenzen bieten wir vorab transparent als Fixpreis an.',
+        },
+        {
+          question: 'Können meine echten Produkte, mein Logo oder mein Team eingebaut werden?',
+          answer:
+            'Ja, absolut. Wir integrieren dein Logo, deine Markenfarben, echte Produktfotos und auf Wunsch auch kurze Smartphone-Clips aus deinem Betrieb nahtlos in das fertige Video – so bleibt alles authentisch und wiedererkennbar.',
+        },
+        {
+          question: 'Sieht man, dass das Video mit KI erstellt wurde?',
+          answer:
+            'Durch sorgfältige Szenenauswahl, stimmiges Color-Grading, echte Markenelemente und professionellen Schnitt wirken die Ergebnisse ausgesprochen hochwertig und modern. Wo es der EU AI Act 2026 für realistische KI-Szenen vorsieht, integrieren wir eine dezente, saubere Kennzeichnung.',
+        },
+        {
+          question: 'Was gilt rechtlich beim EU AI Act 2026 & bei den Nutzungsrechten?',
+          answer:
+            'Bei täuschend echten KI-Szenen gelten ab August 2026 Transparenz- und Kennzeichnungspflichten nach Artikel 50 EU AI Act. Wir achten von Anfang an auf saubere Kennzeichnung, lizenzierte Musik und volle Nutzungsrechte für deine Webseite, Social Media, Präsentationen und Werbeanzeigen.',
+        },
+        {
+          question: 'Wie lange dauert die Produktion und welche Formate bekomme ich?',
+          answer:
+            'Nach unserem kurzen Briefing liegt der erste Entwurf in der Regel innerhalb von 5–7 Tagen vor. Du erhältst die finalen Videos im jeweils passenden Kanalformat (z. B. 9:16 Hochformat für Reels/Shorts/TikTok, 16:9 Querformat für Website/YouTube und auf Wunsch 1:1 quadratisch).',
+        },
+        {
+          question: 'Muss ich das Skript oder den Sprechertext selbst schreiben?',
+          answer:
+            'Nein. Du erzählst uns in einem kurzen Gespräch oder per Sprachnachricht, worum es geht – wir schreiben das verkaufspsychologische Skript, wählen die passende Sprecherstimme (AT/DE) und übernehmen Schnitt, Untertitel und Musik.',
+        },
+        {
+          question: 'Lässt sich ein Video direkt mit einer neuen Webseite oder Social Media kombinieren?',
+          answer:
+            'Ja, besonders stark wirkt ein Image- oder Produktvideo im Hero-Bereich deiner Sprint-Webseite (1.790 €) oder in Kombination mit dem Kombi-System (2.890 € netto, Website + 3 Monate Social Media) sowie im Recruiting-Funnel des Wachstumssystems (4.490 € netto).',
+        },
+      ],
+    },
+    relatedBlogSlugs: [
+      'emotionale-geschichten-schluessel-zu-mehr-kaeufen',
+      'social-recruiting-fachkraefte-handwerk-kmu',
+      'ai-act-eu-transparenzregeln-kmu',
+      'ki-marketing-grundlagen-chancen-kmu',
+    ],
+    relatedIndustrySlugs: ['handwerk', 'handel', 'hotels', 'bauunternehmen'],
   },
 };

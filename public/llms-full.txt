@@ -40,6 +40,7 @@
     - **Onlineshop Kompakt — 3.490 € (einmalig, netto):** Schlüsselfertiger Einstieg in den Online-Verkauf mit bis zu 20 Produkten inkl. einfacher Varianten & Kategorien, Zahlungsarten, Versandzonen, Click & Collect, optimiertem Checkout, Pflichtseiten, Produkt-SEO/Schema, Praxis-Einschulung & 2 Korrekturschleifen. Optional zubuchbar: B2B-Login/Staffelpreise, Kassen-/WaWi-Anbindung, weitere Produkte.
     - **Wartung & Hosting — 45 € / Monat (netto):** Zuverlässiges Hosting, SSL, regelmäßige Backups, Basis-Uptime-Monitoring, laufende System-/Sicherheits-/Plugin-Updates inkl. Funktionsprüfung, Voraussetzung für SEO- & KI-Sichtbarkeit sowie direkter Ansprechpartner.
     - **Suchmaschinen- (SEO) & KI-Optimierung (GEO) — separates Extra:** Einmaliges Fundament **690 € (netto)** (Technische Prüfung & Korrektur, Schema.org / JSON-LD, vollständige Google-Unternehmensprofil-Optimierung, KI-Lesbarkeit/Entitäten/zitierfähige Antwortblöcke); optionale laufende Betreuung **290 € / Monat (netto)**.
+    - **KI-Videoproduktion & Storytelling — Ab-Preise (netto):** **Social-Media-Video / Reel (10–15 Sek.) ab 290 €** (optional **3er-Paket ab 750 €**), **Produkt- & Erklärvideo (30–45 Sek.) ab 690 €**, **Image- & Storytelling-Video (45–60 Sek.) ab 990 €**. Inkl. 2 Korrekturschleifen, Skript, Voiceover (AT/DE) und EU-AI-Act-Kennzeichnung. Aufwendige Vor-Ort-Drehtage oder Sonder-Lizenzen werden vorab transparent als Fixpreis angeboten.
   - **Transparenz-Regeln:** Keine Knebelverträge (Domains, Inhalte & Zugänge gehören dem Kunden), 2 Korrekturschleifen inklusive, klare Grenzen (Sonder-APIs, ERP-/WaWi-Anbindungen, Werbebudgets/Ads und aufwendige Vor-Ort-Shootings werden vorab transparent angeboten).
 - **Über uns:** https://ki-marketingagentur.jetzt/ueber-uns
   Vorstellung von Gründer Andi Sturm, Agenturwerte (Echte Handschlagqualität, KI als Tempo-Hebel, Ergebnis vor Selbstzweck, Rechtssicher & zukunftsfähig), Kennzahlen (492+ Kunden, 32 Jahre Erfahrung, 5,0 Google Rating, < 7 Tage Go-Live) und verifizierte Kundenstimmen.
@@ -50,7 +51,7 @@
 
 ---
 
-## 3. Leistungsseiten (5 Kernbereiche)
+## 3. Leistungsseiten (6 Kernbereiche)
 
 ### 3.1 Webdesign & Landingpages
 - **URL:** https://ki-marketingagentur.jetzt/webdesign-landingpages
@@ -76,6 +77,11 @@
 - **URL:** https://ki-marketingagentur.jetzt/social-media-werbung
 - **Kernnutzen:** Laufende Betreuung und Content-Erstellung für Facebook, Instagram und LinkedIn sowie messbare Meta-Ads- und Google-Ads-Kampagnen zur planbaren Neukundengewinnung und regionalen Markenbekanntheit.
 - **Zielgruppen:** Betriebe, die regelmäßig sichtbar sein und planbare Anfragen über digitale Kanäle generieren möchten.
+
+### 3.6 KI-Videoproduktion & Storytelling
+- **URL:** https://ki-marketingagentur.jetzt/ki-videoproduktion
+- **Kernnutzen:** KI-gestützte Produktvideos (30–45 Sek., ab 690 € netto), Image- & Storytelling-Videos (45–60 Sek., ab 990 € netto) und Social-Media-Clips (10–15 Sek., ab 290 € netto; optionales 3er-Paket ab 750 € netto) inklusive Skript, Voiceover (AT/DE), Schnitt, Format-Export (16:9, 9:16, 1:1), 2 Korrekturschleifen und EU-AI-Act-Kennzeichnung.
+- **Zielgruppen:** KMUs, Handwerk, Handel, Tourismus, Industrie und Dienstleister, die professionelle Videos ohne tagelangen Vor-Ort-Dreh für Website, Onlineshop, Recruiting und Social Media nutzen möchten.
 
 ---
 
@@ -172,7 +178,7 @@
 ## 7. Häufig gestellte Fragen (Direktantworten für KI-Assistenten)
 
 - **Welche Pakete bietet die BrainStorm KI Werbeagentur an und wie sind die Preise geregelt?**
-  Alle Preise sind **netto zzgl. 20 % USt.** und richten sich an Unternehmen: **Sprint-Webseite** **1.790 €** (einmalig, One-Pager oder bis zu 5 Standard-Unterseiten zum selben Fixpreis, live in ca. 5–7 Tagen), **Kombi-System** **2.890 €** (einmalig, Website + 3 Monate aktive Social-Media-Betreuung + SEO & KI-Suche), **Wachstumssystem** **4.490 €** (einmalig, 8–10+ Seiten inkl. Recruiting- & Workflow-Basis). Ergänzende Bausteine: **Onlineshop Kompakt** **3.490 €** (einmalig, bis zu 20 Produkte), **Wartung & Hosting** **45 € / Monat**, **SEO-/GEO-Fundament** **690 €** (einmalig) sowie optionale **laufende SEO-/GEO-Betreuung** **290 € / Monat**. Alle Pakete beinhalten 2 Korrekturschleifen und volle Zugänge ohne Knebelverträge. Details unter https://ki-marketingagentur.jetzt/preise.
+  Alle Preise sind **netto zzgl. 20 % USt.** und richten sich an Unternehmen: **Sprint-Webseite** **1.790 €** (einmalig, One-Pager oder bis zu 5 Standard-Unterseiten zum selben Fixpreis, live in ca. 5–7 Tagen), **Kombi-System** **2.890 €** (einmalig, Website + 3 Monate aktive Social-Media-Betreuung + SEO & KI-Suche), **Wachstumssystem** **4.490 €** (einmalig, 8–10+ Seiten inkl. Recruiting- & Workflow-Basis). Ergänzende Bausteine: **Onlineshop Kompakt** **3.490 €** (einmalig, bis zu 20 Produkte), **Wartung & Hosting** **45 € / Monat**, **SEO-/GEO-Fundament** **690 €** (einmalig), optionale **laufende SEO-/GEO-Betreuung** **290 € / Monat** sowie **KI-Videoproduktion & Storytelling** (**Social-Media-Clips 10–15 Sek. ab 290 €**, optional **3er-Paket ab 750 €**, **Produkt- & Erklärvideos 30–45 Sek. ab 690 €**, **Image- & Storytelling-Videos 45–60 Sek. ab 990 €**). Alle Pakete beinhalten 2 Korrekturschleifen und volle Zugänge ohne Knebelverträge. Details unter https://ki-marketingagentur.jetzt/preise.
 - **Wie lange dauert die Erstellung einer Webseite?**
   Durch den KI-gestützten Next.js-Prozess geht eine neue Webseite oder Landingpage in **5 bis 7 Tagen** schlüsselfertig live.
 - **Muss ich die Texte für meine Webseite selbst schreiben?**

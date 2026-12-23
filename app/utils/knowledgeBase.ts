@@ -5,6 +5,7 @@ import {
     ADDON_SHOP,
     ADDON_MAINTENANCE,
     ADDON_SEO_GEO,
+    ADDON_VIDEO,
     TRANSPARENCY_POINTS,
 } from '../data/pricingData';
 
@@ -20,6 +21,7 @@ export const buildSystemInstruction = (): string => {
         `- ${ADDON_SHOP.title}: ${ADDON_SHOP.price} (${ADDON_SHOP.priceNote}) – ${ADDON_SHOP.subtitle} (${ADDON_SHOP.optionalNote})`,
         `- ${ADDON_MAINTENANCE.title}: ${ADDON_MAINTENANCE.price} (${ADDON_MAINTENANCE.priceNote}) – ${ADDON_MAINTENANCE.subtitle}`,
         `- ${ADDON_SEO_GEO.title} – ${ADDON_SEO_GEO.fundament.title}: ${ADDON_SEO_GEO.fundament.price} (${ADDON_SEO_GEO.fundament.priceNote}) | ${ADDON_SEO_GEO.betreuung.title}: ${ADDON_SEO_GEO.betreuung.price} (${ADDON_SEO_GEO.betreuung.priceNote})`,
+        `- ${ADDON_VIDEO.title}: ${ADDON_VIDEO.tiers.map(t => `${t.title} (${t.duration}): ${t.price} ${t.priceNote}${t.bundleNote ? ` (${t.bundleNote})` : ''}`).join(' | ')}`,
     ].join('\n');
     const transparencyKB = TRANSPARENCY_POINTS.map(t => `- ${t.title}: ${t.text}`).join('\n');
     const faqsKB = FAQS.map((f, i) => `Frage ${i + 1}: ${f.question}\nAntwort: ${f.answer}`).join('\n\n');

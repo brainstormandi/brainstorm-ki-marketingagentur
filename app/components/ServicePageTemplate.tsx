@@ -106,6 +106,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
     'social-media-werbung': 'social-media',
     'social-recruiting': 'recruiting',
     'ki-automatisierung': 'automation',
+    'ki-videoproduktion': 'video',
     'webdesign-landingpages': 'webdesign',
   };
   const spotlightVariant = spotlightMap[data.slug];

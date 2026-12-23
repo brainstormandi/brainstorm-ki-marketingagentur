@@ -1,4 +1,4 @@
-import { Layout, Users, Zap, Search, Megaphone, Target } from 'lucide-react';
+import { Layout, Users, Zap, Search, Megaphone, Video } from 'lucide-react';
 import { PACKAGES } from './data/pricingData';
 
 export { PACKAGES };
@@ -41,21 +41,21 @@ export const SERVICES = [
         guideLink: { href: "/blog/wie-viel-kostet-seo-oesterreich", label: "Ratgeber: SEO & GEO Kosten in Österreich" }
     },
     {
-        title: "Digitale Werbekampagnen",
-        description: "Überlass deinen Kundenstrom niemals dem Zufall. Mit hochpräzisen Werbekampagnen auf Google, Instagram und Facebook erreichen wir exakt deine Wunschzielgruppe in der Region – absolut budgetsicher, transparent messbar und voll auf maximalen Neukundengewinn optimiert.",
-        icon: <Target className="w-8 h-8 text-primary" />,
-        stat: { value: "5x", label: "höherer ROI" },
+        title: "Social Media & Werbekampagnen",
+        description: "Wir bringen deine Marke auf Facebook, Instagram und LinkedIn professionell zum Strahlen und erreichen mit präzisen Google- & Meta-Ads exakt deine Wunschzielgruppe in der Region – budgetsicher, messbar und voll auf Anfragen optimiert.",
+        icon: <Megaphone className="w-8 h-8 text-primary" />,
+        stat: { value: "+120%", label: "mehr Reichweite & ROI" },
         serviceHref: "/social-media-werbung",
-        serviceLabel: "Mehr zu Google & Meta Ads",
+        serviceLabel: "Mehr zu Social Media & Ads",
         guideLink: { href: "/blog/lokale-dominanz-google-maps", label: "Ratgeber: Local SEO & Google Maps" }
     },
     {
-        title: "Social Media Marketing",
-        description: "Wir bringen deine Marke auf Facebook, Instagram und LinkedIn professionell zum Strahlen. Baue eine dauerhafte Verbindung zu deiner regionalen Zielgruppe auf, stärke dein Firmenimage und ziehe verlässlich Kunden an, die Qualität und echte Handwerksarbeit schätzen.",
-        icon: <Megaphone className="w-8 h-8 text-primary" />,
-        stat: { value: "+120%", label: "mehr Reichweite" },
-        serviceHref: "/social-media-werbung",
-        serviceLabel: "Mehr zu Social Media Marketing",
+        title: "KI-Videoproduktion & Storytelling",
+        description: "Produktvideos, Imagefilme, Storytelling und kurze Social-Media-Clips mit modernster KI – ohne tagelangen Vor-Ort-Dreh. Verkaufspsychologisch getextet, professionell vertont und EU-AI-Act-konform ab 290 € netto.",
+        icon: <Video className="w-8 h-8 text-primary" />,
+        stat: { value: "ab 290 €", label: "KI-Video-Einstieg (netto)" },
+        serviceHref: "/ki-videoproduktion",
+        serviceLabel: "Mehr zu KI-Videoproduktion",
         guideLink: { href: "/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen", label: "Ratgeber: Storytelling im Marketing" }
     },
     {

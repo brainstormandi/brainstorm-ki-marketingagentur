@@ -337,7 +337,7 @@ export function HomeSchema() {
         "provider": {
             "@id": "https://ki-marketingagentur.jetzt/#organization"
         },
-        "serviceType": "Webdesign, Webseite, Landingpage, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO, Social Media Marketing & KI-Automatisierung",
+        "serviceType": "Webdesign, Webseite, Landingpage, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO, Social Media Marketing, KI-Automatisierung & KI-Videoproduktion",
         "areaServed": "AT",
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -510,6 +510,70 @@ export function HomeSchema() {
                             "valueAddedTaxIncluded": false
                         },
                         "description": "Hosting, SSL, regelmäßige Backups, Uptime-Monitoring & laufende Updates inkl. Funktionsprüfung (netto zzgl. 20 % USt.)."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 13,
+                    "item": {
+                        "@type": "Service",
+                        "name": "KI-Videoproduktion & Storytelling",
+                        "url": "https://ki-marketingagentur.jetzt/ki-videoproduktion",
+                        "description": "Produktvideos (30–45 Sek.) ab 690 €, Image- & Storytelling-Videos (45–60 Sek.) ab 990 € und Social-Media-Clips (10–15 Sek.) ab 290 € netto (3er-Paket ab 750 € netto) – ohne tagelangen Vor-Ort-Dreh."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 14,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "KI-Videoproduktion – Social-Media-Video / Reel (10–15 Sek.)",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 290,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 290,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Kurzer, aufmerksamkeitsstarker Hochformat-Clip (9:16) für Instagram, Facebook, TikTok, Shorts & Ads inkl. Untertitel & Musik (netto zzgl. 20 % USt.). Optional 3er-Paket ab 750 € netto."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 15,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "KI-Videoproduktion – Produkt- & Erklärvideo (30–45 Sek.)",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 690,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 690,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Produkte, Leistungen oder Abläufe klar inszeniert inkl. Skript, Voiceover (AT/DE), 16:9 & 9:16 Formaten und 2 Korrekturschleifen (netto zzgl. 20 % USt.)."
+                    }
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 16,
+                    "item": {
+                        "@type": "Offer",
+                        "name": "KI-Videoproduktion – Image- & Storytelling-Video (45–60 Sek.)",
+                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "price": 990,
+                        "priceCurrency": "EUR",
+                        "priceSpecification": {
+                            "@type": "PriceSpecification",
+                            "price": 990,
+                            "priceCurrency": "EUR",
+                            "valueAddedTaxIncluded": false
+                        },
+                        "description": "Hochwertiger Marken- und Storytelling-Film inkl. Konzept, Profi-Voiceover (AT/DE), Export in 16:9/9:16/1:1 & EU-AI-Act-Kennzeichnung (netto zzgl. 20 % USt.)."
                     }
                 }
             ]

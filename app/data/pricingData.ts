@@ -65,6 +65,30 @@ export interface SeoGeoAddon {
   ctaText: string;
 }
 
+export interface VideoAddonTier {
+  id: 'social' | 'produkt' | 'image';
+  title: string;
+  duration: string;
+  price: string;
+  priceNumeric: number;
+  priceNote: string;
+  bundleNote?: string;
+  bundlePriceNumeric?: number;
+  highlight?: boolean;
+  description: string;
+  points: string[];
+}
+
+export interface VideoAddon {
+  id: string;
+  title: string;
+  badge: string;
+  subtitle: string;
+  tiers: VideoAddonTier[];
+  transparencyNote: string;
+  ctaText: string;
+}
+
 export interface ComparisonRow {
   label: string;
   sprint: boolean | string;
@@ -342,6 +366,69 @@ export const ADDON_SEO_GEO: SeoGeoAddon = {
   ctaText: 'SEO- & KI-Optimierung anfragen',
 };
 
+export const ADDON_VIDEO: VideoAddon = {
+  id: 'ki-videoproduktion',
+  title: 'KI-Videoproduktion & Storytelling',
+  badge: 'Bewegtbild & KI',
+  subtitle:
+    'Produktvideos, Imagefilme, Storytelling & Social-Media-Clips mit KI – ohne tagelangen Dreh, zum fairen Fixpreis.',
+  tiers: [
+    {
+      id: 'social',
+      title: 'Social-Media-Video / Reel',
+      duration: '10–15 Sekunden',
+      price: 'ab 290 €',
+      priceNumeric: 290,
+      priceNote: 'einmalig, netto',
+      bundleNote: 'Optional als 3er-Paket ab 750 € (netto)',
+      bundlePriceNumeric: 750,
+      description:
+        'Kurze, aufmerksamkeitsstarke Hochformat-Clips für Instagram, Facebook, TikTok, Shorts & Ads.',
+      points: [
+        '9:16 Hochformat inkl. starker 2-Sekunden-Hook',
+        'Untertitel, passende Musik & sauberer Schnitt',
+        '2 Korrekturschleifen & EU-AI-Act-Kennzeichnung',
+      ],
+    },
+    {
+      id: 'produkt',
+      title: 'Produkt- & Erklärvideo',
+      duration: '30–45 Sekunden',
+      price: 'ab 690 €',
+      priceNumeric: 690,
+      priceNote: 'einmalig, netto',
+      highlight: true,
+      description:
+        'Produkte, Leistungen oder Abläufe klar inszeniert für Startseite, Onlineshop & Messe.',
+      points: [
+        '16:9 & 9:16 Formate für Website, Shop & Social',
+        'Verkaufspsychologisches Skript & Voiceover (AT/DE)',
+        'Echte Produktfotos & Logo nahtlos integrierbar',
+        '2 Korrekturschleifen & volle Nutzungsrechte',
+      ],
+    },
+    {
+      id: 'image',
+      title: 'Image- & Storytelling-Video',
+      duration: '45–60 Sekunden',
+      price: 'ab 990 €',
+      priceNumeric: 990,
+      priceNote: 'einmalig, netto',
+      description:
+        'Hochwertiger Marken- und Storytelling-Film, der Vertrauen weckt und deinen Betrieb unverwechselbar macht.',
+      points: [
+        'Komplettes Storytelling-Konzept im Marken-Look',
+        'Profi-Voiceover (AT/DE), Musik & dynamischer Schnitt',
+        'Export in 16:9, 9:16 & 1:1 inkl. EU-AI-Act-Hinweis',
+        '2 Korrekturschleifen & volle Nutzungsrechte',
+      ],
+    },
+  ],
+  transparencyNote:
+    'Alle Preise sind Ab-Preise netto zzgl. 20 % USt. und gelten für KI-gestützte Produktion inkl. 2 Korrekturschleifen. Aufwendige Vor-Ort-Drehtage oder Sonder-Lizenzen bieten wir vorab transparent als Fixpreis an.',
+  ctaText: 'KI-Video anfragen',
+};
+
 export const TRANSPARENCY_POINTS: TransparencyPoint[] = [
   {
     icon: 'shield',
@@ -483,6 +570,11 @@ export const PRICING_FAQS: PricingFAQItem[] = [
     answer:
       'Ganz unkompliziert: In 15–20 Minuten analysieren wir gemeinsam deine aktuelle Webseite, deinen Markt und deine Engpässe. Du erfährst sofort und unverbindlich die 3 größten Hebel, mit denen du schnell mehr Kunden oder Mitarbeiter gewinnen kannst.',
   },
+  {
+    question: 'Was kostet eine KI-Videoproduktion für Social Media, Produkte oder Imagefilme?',
+    answer:
+      'Unsere Ab-Preise netto (zzgl. 20 % USt.) starten bewusst KMU-freundlich: Social-Media-Videos / Reels (10–15 Sek.) gibt es ab 290 € (optional im 3er-Paket ab 750 €), Produkt- & Erklärvideos (30–45 Sek.) ab 690 € und Image- & Storytelling-Videos (45–60 Sek.) ab 990 €. Echte Produktfotos, dein Logo oder kurze Smartphone-Clips aus dem Betrieb können jederzeit nahtlos integriert werden – inklusive 2 Korrekturschleifen und sauberer EU-AI-Act-Kennzeichnung.',
+  },
 ];
 
 export const INQUIRY_PACKAGES: Record<string, string> = {
@@ -492,4 +584,5 @@ export const INQUIRY_PACKAGES: Record<string, string> = {
   onlineshop: 'Onlineshop Kompakt (3.490 € einmalig, netto)',
   wartung: 'Wartung & Hosting (45 € / Monat, netto)',
   'seo-geo': 'SEO- & KI-Optimierung (ab 690 € netto)',
+  video: 'KI-Videoproduktion & Storytelling (ab 290 € netto)',
 };

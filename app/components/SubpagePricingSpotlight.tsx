@@ -9,6 +9,7 @@ import {
   Megaphone,
   Users,
   Zap,
+  Video,
 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 import {
@@ -16,6 +17,7 @@ import {
   ADDON_SHOP,
   ADDON_MAINTENANCE,
   ADDON_SEO_GEO,
+  ADDON_VIDEO,
 } from '../data/pricingData';
 
 export type SpotlightVariant =
@@ -24,13 +26,120 @@ export type SpotlightVariant =
   | 'webdesign'
   | 'social-media'
   | 'recruiting'
-  | 'automation';
+  | 'automation'
+  | 'video';
 
 interface SubpagePricingSpotlightProps {
   variant: SpotlightVariant;
 }
 
 export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotlightProps) {
+  if (variant === 'video') {
+    return (
+      <section className="py-16 md:py-20 bg-[#1C1C1C] text-white border-t border-white/10">
+        <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+            <ScrollReveal animation="reveal-right" className="lg:col-span-7">
+              <span className="inline-flex items-center gap-2 font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-3">
+                <Video className="w-3.5 h-3.5" aria-hidden="true" />
+                {ADDON_VIDEO.badge} · Transparente Ab-Preise
+              </span>
+              <h2
+                className="font-[var(--font-vollkorn)] font-semibold text-white leading-tight"
+                style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.75rem)' }}
+              >
+                {ADDON_VIDEO.title}
+              </h2>
+            </ScrollReveal>
+            <ScrollReveal animation="reveal-left" delay={80} className="lg:col-span-5">
+              <p className="font-[var(--font-inter)] text-white/80 text-base sm:text-[17px] leading-relaxed">
+                {ADDON_VIDEO.subtitle}
+              </p>
+            </ScrollReveal>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            {ADDON_VIDEO.tiers.map((tier, idx) => (
+              <ScrollReveal key={tier.id} animation="reveal-up" delay={idx * 80} className="h-full">
+                <div
+                  className={`h-full rounded-2xl p-7 sm:p-8 flex flex-col justify-between ${
+                    tier.highlight
+                      ? 'border border-[#F7C429]/60 bg-white/[0.06]'
+                      : 'border border-white/15 bg-white/[0.04]'
+                  }`}
+                >
+                  <div>
+                    <span
+                      className={`inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-5 ${
+                        tier.highlight
+                          ? 'bg-[#F7C429] text-[#1C1C1C]'
+                          : 'bg-white/10 text-white'
+                      }`}
+                    >
+                      {tier.duration}
+                    </span>
+                    <h3 className="font-[var(--font-vollkorn)] text-2xl font-bold text-white mb-2">
+                      {tier.title}
+                    </h3>
+                    <div className="flex flex-wrap items-baseline gap-2 mb-3 pb-4 border-b border-white/15">
+                      <span
+                        className={`font-[var(--font-vollkorn)] text-4xl font-bold tabular-nums leading-none ${
+                          tier.highlight ? 'text-[#F7C429]' : 'text-white'
+                        }`}
+                      >
+                        {tier.price}
+                      </span>
+                      <span className="font-[var(--font-inter)] text-sm sm:text-[15px] font-semibold uppercase tracking-wide text-white/75">
+                        {tier.priceNote}
+                      </span>
+                    </div>
+                    {tier.bundleNote && (
+                      <p className="inline-block px-3 py-1.5 rounded-lg bg-[#F7C429]/15 border border-[#F7C429]/40 font-[var(--font-inter)] text-sm font-semibold text-[#F7C429] mb-4">
+                        {tier.bundleNote}
+                      </p>
+                    )}
+                    <p className="font-[var(--font-inter)] text-[15px] sm:text-base text-white/80 leading-relaxed mb-5">
+                      {tier.description}
+                    </p>
+                    <ul className="space-y-2.5">
+                      {tier.points.map((pt) => (
+                        <li
+                          key={pt}
+                          className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-white/90"
+                        >
+                          <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/15">
+            <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-white/75 max-w-2xl">
+              {ADDON_VIDEO.transparencyNote}
+            </p>
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link href="/kontakt?paket=video" className="btn-primary py-3 px-6 text-[15px] justify-center">
+                <span>{ADDON_VIDEO.ctaText}</span>
+                <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/preise#bausteine"
+                className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-2xl border-2 border-white/25 text-white font-[var(--font-inter)] font-bold text-[14px] hover:border-[#F7C429] hover:text-[#F7C429] transition-colors"
+              >
+                <span>Zur Preisseite</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (variant === 'seo-geo') {
     return (
       <section className="py-16 md:py-20 bg-[#1C1C1C] text-white border-t border-white/10">

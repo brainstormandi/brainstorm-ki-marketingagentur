@@ -19,17 +19,18 @@ Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetz
 
 ## Zentrale Seiten
 - [Startseite](https://ki-marketingagentur.jetzt/): Überblick über Leistungen, Branchen, Erfolge, Fixpreis-Systeme und direkten Kontakt.
-- [Preise & Fixpreis-Pakete](https://ki-marketingagentur.jetzt/preise): Transparente Fixpreise (netto zzgl. 20 % USt.) – Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 € (Website + 3 Monate Social Media), Wachstumssystem 4.490 € (8–10+ Seiten inkl. Recruiting- & Workflow-Basis), Onlineshop Kompakt 3.490 €, Wartung & Hosting 45 €/Monat sowie SEO-/GEO-Fundament 690 € (laufend optional 290 €/Monat).
+- [Preise & Fixpreis-Pakete](https://ki-marketingagentur.jetzt/preise): Transparente Fixpreise (netto zzgl. 20 % USt.) – Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 € (Website + 3 Monate Social Media), Wachstumssystem 4.490 € (8–10+ Seiten inkl. Recruiting- & Workflow-Basis), Onlineshop Kompakt 3.490 €, Wartung & Hosting 45 €/Monat, SEO-/GEO-Fundament 690 € (laufend optional 290 €/Monat) sowie KI-Videoproduktion ab 290 € (Social-Media-Clips 10–15 Sek. ab 290 €, 3er-Paket ab 750 €, Produkt- & Erklärvideos 30–45 Sek. ab 690 €, Image- & Storytelling-Videos 45–60 Sek. ab 990 €).
 - [Über uns](https://ki-marketingagentur.jetzt/ueber-uns): Vorstellung von Andi Sturm, Werte, Kennzahlen (492+ Kunden, 32 Jahre Erfahrung, 5,0 ★ Google, < 7 Tage Go-Live) und Kundenstimmen.
 - [Kontakt & Erstgespräch](https://ki-marketingagentur.jetzt/kontakt): Direkte Kontaktmöglichkeiten, Terminbuchung und kostenloser Webseiten-Check.
 - [Blog & Ratgeber](https://ki-marketingagentur.jetzt/blog): 15 Fachartikel zu Webdesign, Ladezeit, SEO, KI-Suche, Social Recruiting, DSGVO, Barrierefreiheit und EU AI Act 2026.
 
-## Leistungsseiten (5 Kernbereiche)
+## Leistungsseiten (6 Kernbereiche)
 - [Webdesign & Landingpages](https://ki-marketingagentur.jetzt/webdesign-landingpages): Verkaufspsychologisch optimierte Next.js-Webseiten und Landingpages, mobile-first, Ladezeit < 1 Sekunde, DSGVO- und BFSG-2025-konform, live in 5–7 Tagen.
 - [SEO, Maps & KI-Suche (GEO)](https://ki-marketingagentur.jetzt/seo-geo-ki-suche): Regionale Suchmaschinenoptimierung, Google-Maps-Dominanz und Generative Engine Optimization für Sichtbarkeit in ChatGPT, Perplexity, Claude und Google AI Overviews.
 - [Social Recruiting & Fachkräfte](https://ki-marketingagentur.jetzt/social-recruiting): Mitarbeitergewinnung für Handwerk und KMU über gezielte Social-Media-Kampagnen und 60-Sekunden-Smartphone-Bewerbungen.
 - [KI-Automatisierung & Workflows](https://ki-marketingagentur.jetzt/ki-automatisierung): Automatisierte Anfragenqualifizierung, Terminbuchung und CRM-Prozesse für bis zu 15 Stunden Zeitersparnis pro Woche, inkl. EU-AI-Act-2026-Einordnung.
 - [Social Media & Werbekampagnen](https://ki-marketingagentur.jetzt/social-media-werbung): Laufende Betreuung auf Facebook, Instagram und LinkedIn sowie zielgerichtete Meta- und Google-Ads-Kampagnen.
+- [KI-Videoproduktion & Storytelling](https://ki-marketingagentur.jetzt/ki-videoproduktion): KI-gestützte Produktvideos (30–45 Sek., ab 690 €), Image- & Storytelling-Videos (45–60 Sek., ab 990 €) und Social-Media-Clips (10–15 Sek., ab 290 € / 3er-Paket ab 750 € netto) inkl. Skript, Voiceover (AT/DE) & EU-AI-Act-Kennzeichnung.
 
 ## Branchen-Lösungen (12 spezialisierte Branchenseiten)
 - [Webdesign für Bauunternehmen](https://ki-marketingagentur.jetzt/webdesign-bauunternehmen): Referenzprojekte, Bauanfragen und Fachkräftegewinnung für Bau- und Generalunternehmen.

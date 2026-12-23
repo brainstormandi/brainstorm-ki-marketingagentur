@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
-import { PACKAGES, ADDON_SHOP, ADDON_MAINTENANCE, ADDON_SEO_GEO } from '../data/pricingData';
+import { PACKAGES, ADDON_SHOP, ADDON_MAINTENANCE, ADDON_SEO_GEO, ADDON_VIDEO } from '../data/pricingData';
 
 interface RegionalPricingStripProps {
   cityName: string;
@@ -111,7 +111,14 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
           <strong className="text-[#1C1C1C]">Weitere Bausteine:</strong>{' '}
           <span className="tabular-nums">
             {ADDON_SHOP.title} ({ADDON_SHOP.price}) · {ADDON_MAINTENANCE.title} ({ADDON_MAINTENANCE.price}/Monat) ·{' '}
-            SEO-/GEO-Fundament ({ADDON_SEO_GEO.fundament.price}) · Laufende SEO-/GEO-Betreuung ({ADDON_SEO_GEO.betreuung.price}/Monat).
+            SEO-/GEO-Fundament ({ADDON_SEO_GEO.fundament.price}) · Laufende SEO-/GEO-Betreuung ({ADDON_SEO_GEO.betreuung.price}/Monat) ·{' '}
+            <Link
+              href="/ki-videoproduktion"
+              className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+            >
+              KI-Videoproduktion
+            </Link>{' '}
+            (Social-Media-Clips {ADDON_VIDEO.tiers[0].price}, 3er-Paket ab {ADDON_VIDEO.tiers[0].bundlePriceNumeric} €, Produktvideos {ADDON_VIDEO.tiers[1].price}, Imagevideos {ADDON_VIDEO.tiers[2].price}).
           </span>{' '}
           Alle Preise sind netto zzgl. 20 % USt. und richten sich an Unternehmen.
         </p>
