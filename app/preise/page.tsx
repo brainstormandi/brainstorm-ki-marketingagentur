@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Process from '../components/Process';
+import ProjectCalculator from '../components/ProjectCalculator';
 import IndustryFAQ from '../components/IndustryFAQ';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -351,6 +352,15 @@ export default function PreisePage() {
               <p className="mt-5 font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/65">
                 Alle Preise sind netto zzgl. 20 % USt. und richten sich an Unternehmen.
               </p>
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <a href="#kalkulator" className="btn-primary py-3 px-6 text-[15px]">
+                  <span>Projekt-Kalkulator öffnen</span>
+                  <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                </a>
+                <a href="#bausteine" className="btn-secondary py-3 px-5 text-[15px]">
+                  <span>Alle Bausteine ansehen</span>
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -778,8 +788,11 @@ export default function PreisePage() {
           </div>
         </section>
 
+        {/* ── INTERAKTIVER PROJEKT-KALKULATOR ── */}
+        <ProjectCalculator compactHeader />
+
         {/* ── 4. TRANSPARENZ-BLOCK ── */}
-        <section className="py-20 md:py-24 bg-[#EDE7DB] border-y border-[#1C1C1C]/10">
+        <section className="py-20 md:py-24 bg-[#F5EFE6] border-b border-[#1C1C1C]/10">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <ScrollReveal className="mb-12 max-w-2xl">
               <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">

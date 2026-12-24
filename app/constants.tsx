@@ -20,7 +20,12 @@ export const SERVICES = [
         stat: { value: "80%", label: "mehr Conversion" },
         serviceHref: "/webdesign-landingpages",
         serviceLabel: "Mehr zu Webdesign & Landingpages",
-        guideLink: { href: "/blog/verkaufspsychologie-conversion-rate-optimierung", label: "Ratgeber: Webdesign & Verkaufspsychologie" }
+        guideLink: { href: "/blog/verkaufspsychologie-conversion-rate-optimierung", label: "Ratgeber: Webdesign & Verkaufspsychologie" },
+        media: {
+            video: "/video/services/webdesign.mp4",
+            poster: "/video/services/webdesign-poster.webp",
+            alt: "Animierte Vorschau: Verkaufsstarke Webseite & Landingpage mit +80% mehr Conversion"
+        }
     },
     {
         title: "Mitarbeitergewinnung / Recruiting",
@@ -29,7 +34,12 @@ export const SERVICES = [
         stat: { value: "+300%", label: "mehr Bewerbungen" },
         serviceHref: "/social-recruiting",
         serviceLabel: "Mehr zu Social Recruiting",
-        guideLink: { href: "/blog/social-recruiting-fachkraefte-handwerk-kmu", label: "Ratgeber: Social Recruiting für Handwerk & KMU" }
+        guideLink: { href: "/blog/social-recruiting-fachkraefte-handwerk-kmu", label: "Ratgeber: Social Recruiting für Handwerk & KMU" },
+        media: {
+            video: "/video/services/recruiting.mp4",
+            poster: "/video/services/recruiting-poster.webp",
+            alt: "Animierte Vorschau: 60-Sekunden-Bewerbung im Social Recruiting mit +300% mehr Bewerbungen"
+        }
     },
     {
         title: "SEO, GEO & KI Suche",
@@ -38,7 +48,12 @@ export const SERVICES = [
         stat: { value: "Top 3", label: "KI-Rankings" },
         serviceHref: "/seo-geo-ki-suche",
         serviceLabel: "Mehr zu SEO & KI-Suche (GEO)",
-        guideLink: { href: "/blog/wie-viel-kostet-seo-oesterreich", label: "Ratgeber: SEO & GEO Kosten in Österreich" }
+        guideLink: { href: "/blog/wie-viel-kostet-seo-oesterreich", label: "Ratgeber: SEO & GEO Kosten in Österreich" },
+        media: {
+            video: "/video/services/seo-geo.mp4",
+            poster: "/video/services/seo-geo-poster.webp",
+            alt: "Animierte Vorschau: Top-3-Platzierung bei Google sowie Empfehlung in ChatGPT und Perplexity"
+        }
     },
     {
         title: "Social Media & Werbekampagnen",
@@ -47,7 +62,12 @@ export const SERVICES = [
         stat: { value: "+120%", label: "mehr Reichweite & ROI" },
         serviceHref: "/social-media-werbung",
         serviceLabel: "Mehr zu Social Media & Ads",
-        guideLink: { href: "/blog/lokale-dominanz-google-maps", label: "Ratgeber: Local SEO & Google Maps" }
+        guideLink: { href: "/blog/lokale-dominanz-google-maps", label: "Ratgeber: Local SEO & Google Maps" },
+        media: {
+            video: "/video/services/social-ads.mp4",
+            poster: "/video/services/social-ads-poster.webp",
+            alt: "Animierte Vorschau: Lokale Zielgruppen-Ads mit +120% Reichweite und ROI"
+        }
     },
     {
         title: "KI-Videoproduktion & Storytelling",
@@ -56,7 +76,12 @@ export const SERVICES = [
         stat: { value: "ab 290 €", label: "KI-Video-Einstieg (netto)" },
         serviceHref: "/ki-videoproduktion",
         serviceLabel: "Mehr zu KI-Videoproduktion",
-        guideLink: { href: "/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen", label: "Ratgeber: Storytelling im Marketing" }
+        guideLink: { href: "/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen", label: "Ratgeber: Storytelling im Marketing" },
+        media: {
+            video: "/video/services/ki-video.mp4",
+            poster: "/video/services/ki-video-poster.webp",
+            alt: "Animierte Vorschau: KI-Videoproduktion mit Timeline, Untertiteln und EU-AI-Act-Konformität"
+        }
     },
     {
         title: "KI-Automatisierung",
@@ -65,7 +90,12 @@ export const SERVICES = [
         stat: { value: "15h", label: "Zeitersparnis pro Woche" },
         serviceHref: "/ki-automatisierung",
         serviceLabel: "Mehr zu KI-Automatisierung",
-        guideLink: { href: "/blog/ki-marketing-grundlagen-chancen-kmu", label: "Ratgeber: KI im Marketing für KMU" }
+        guideLink: { href: "/blog/ki-marketing-grundlagen-chancen-kmu", label: "Ratgeber: KI im Marketing für KMU" },
+        media: {
+            video: "/video/services/ki-automatisierung.mp4",
+            poster: "/video/services/ki-automatisierung-poster.webp",
+            alt: "Animierte Vorschau: Automatisierter KI-Workflow von Anfrage bis Kalender-Termin mit 15h Zeitersparnis"
+        }
     }
 ];
 
@@ -279,7 +309,7 @@ export interface FAQItem {
 export const FAQS: FAQItem[] = [
     {
         question: "Was kostet eine professionelle Webseite bei euch?",
-        answer: "Wir arbeiten mit 100 % transparenten Fixpreisen (netto zzgl. 20 % USt.) – ohne versteckte Kosten oder Stundensatz-Risiko. Die Sprint-Webseite kostet 1.790 € (egal ob One-Pager oder bis zu 5 Standard-Unterseiten), das beliebte Kombi-System inkl. 3 Monate aktiver Social-Media-Betreuung liegt bei 2.890 € und das Wachstumssystem (8–10+ Seiten, Recruiting- & Workflow-Basis) bei 4.490 €. Optional ergänzbar: Onlineshop Kompakt (3.490 €), Wartung & Hosting (45 €/Monat) sowie das SEO-/GEO-Fundament (690 € bzw. laufend 290 €/Monat).",
+        answer: "Eine schlüsselfertige Webseite bei BrainStorm KI kostet ab 1.790 € netto (Sprint-Webseite, One-Pager oder bis zu 5 Standard-Unterseiten), das Kombi-System inkl. 3 Monate Social Media 2.890 € netto und das Wachstumssystem (8–10+ Seiten inkl. Recruiting- & Workflow-Basis) 4.490 € netto – alles zu 100 % transparenten Fixpreisen (zzgl. 20 % USt.). Optional ergänzbar: Onlineshop Kompakt (3.490 €), Wartung & Hosting (45 €/Monat) sowie das SEO-/GEO-Fundament (690 € bzw. laufend 290 €/Monat).",
         category: "webseite",
         links: [
             { href: "/preise", label: "Alle Fixpreise & Pakete im Vergleich" },
@@ -288,13 +318,13 @@ export const FAQS: FAQItem[] = [
     },
     {
         question: "Wie kann eine neue Webseite in nur 7 Tagen fertig sein, ohne an Qualität zu verlieren?",
-        answer: "Durch die Kombination aus 32 Jahren Marketing-Handwerk und hocheffizienten KI-Workflows überspringen wir langwierige Agenturschleifen. Wir starten direkt mit praxiserprobter Verkaufspsychologie, optimierten Strukturen und klaren Inhalten. Du hast null Technik-Chaos und dein Betrieb ist in einer Woche online und anfragestark.",
+        answer: "Eine neue Webseite geht bei BrainStorm KI in 5 bis 7 Tagen live, weil wir 32 Jahre Marketing-Handwerk mit eingespielten KI-Workflows verbinden und langwierige Agenturschleifen eliminieren. Wir starten direkt mit praxiserprobter Verkaufspsychologie, optimierten Strukturen und fertigen Inhalten – ohne Technik-Chaos für deinen Betrieb.",
         category: "webseite",
         links: [{ href: "/blog/ultimativer-guide-kmu-webseiten-oesterreich", label: "KMU-Webseiten-Guide Österreich" }]
     },
     {
         question: "Wie funktioniert die Mitarbeitergewinnung über Social Recruiting für meinen Betrieb?",
-        answer: "Gute Fachkräfte sind fast nie arbeitslos und suchen selten auf Jobbörsen wie AMS oder willhaben. Über gezielte Social-Media-Kampagnen (Facebook, Instagram) sprechen wir wechselwillige Fachkräfte direkt in deiner Region in ihrer Freizeit an. Über einen simplen 60-Sekunden-Bewerbungsprozess auf deiner Webseite können sie sich ohne Lebenslauf oder Anschreiben direkt vom Smartphone aus bei dir bewerben. Das senkt die Hemmschwelle drastisch und bringt dir planbar neue Bewerber.",
+        answer: "Social Recruiting spricht wechselbereite Fachkräfte aus deiner Region direkt auf Facebook und Instagram an und führt sie in unter 60 Sekunden per Smartphone-Bewerbung (ohne Lebenslauf) zu deinem Betrieb. So erreichst du genau die qualifizierten Mitarbeiter, die nicht aktiv auf Jobbörsen wie AMS oder willhaben suchen, und gewinnst planbar neue Bewerber.",
         category: "recruiting",
         links: [{ href: "/blog/social-recruiting-fachkraefte-handwerk-kmu", label: "Social Recruiting für Handwerk & KMU" }]
     },
@@ -355,7 +385,7 @@ export const FAQS: FAQItem[] = [
     },
     {
         question: "Warum sollte ich eine regionale Agentur wählen statt einer anonymen Großagentur?",
-        answer: "Weil wir die Region zwischen Amstetten, Steyr, Linz und dem gesamten Mostviertel in Niederösterreich und Oberösterreich wie unsere Westentasche kennen. Bei uns gibt es keine anonymen Callcenter-Warteschleifen, sondern echte Handschlagqualität und einen persönlichen Ansprechpartner mit 32 Jahren Marketing-Erfahrung direkt vor Ort.",
+        answer: "Eine regionale Werbeagentur wie BrainStorm KI aus Seitenstetten (Mostviertel) bietet dir persönliche Vor-Ort-Betreuung in Niederösterreich und Oberösterreich, echte Handschlagqualität und 32 Jahre lokale Markterfahrung ohne anonyme Callcenter. Wir kennen die Region zwischen Amstetten, Steyr, Linz, St. Pölten und Wien sowie die Erwartungen regionaler Kunden aus der täglichen Praxis.",
         category: "webseite",
         links: [
             { href: "/werbeagentur-amstetten", label: "Webdesign Amstetten" },
@@ -365,7 +395,7 @@ export const FAQS: FAQItem[] = [
     },
     {
         question: "Was genau ist der Unterschied zwischen SEO und GEO?",
-        answer: "SEO (Suchmaschinenoptimierung) bringt deine Webseite auf die Top-Plätze bei Google. GEO (Generative Engine Optimization) sorgt dafür, dass moderne KI-Systeme wie ChatGPT oder Perplexity dein Unternehmen als vertrauenswürdige Top-Empfehlung für deine Region nennen. Wir verbinden beides für maximale Sichtbarkeit.",
+        answer: "SEO (Suchmaschinenoptimierung) bringt deine Webseite auf die Top-Plätze bei Google und Google Maps, während GEO (Generative Engine Optimization) dafür sorgt, dass KI-Systeme wie ChatGPT, Perplexity und Google AI Overviews dein Unternehmen als vertrauenswürdige Top-Empfehlung für deine Region nennen. BrainStorm KI verbindet beide Disziplinen für maximale Sichtbarkeit.",
         category: "seo",
         links: [
             { href: "/blog/wie-viel-kostet-seo-oesterreich", label: "Suchmaschinenoptimierung (SEO) & GEO Kosten" },
@@ -392,7 +422,7 @@ export const FAQS: FAQItem[] = [
     },
     {
         question: "Wie läuft das kostenlose Erstgespräch ab?",
-        answer: "Ganz unkompliziert: In 15–20 Minuten analysieren wir gemeinsam deine aktuelle Webseite, deinen Markt und deine Engpässe. Du erfährst sofort und unverbindlich die 3 größten Hebel, mit denen du schnell mehr Kunden oder Mitarbeiter gewinnen kannst.",
+        answer: "Das kostenlose Erstgespräch dauert 15 bis 20 Minuten (telefonisch, per Video-Call oder vor Ort): Wir analysieren gemeinsam deine aktuelle Webseite, deinen regionalen Markt und deine Engpässe. Du erfährst sofort und unverbindlich die 3 größten Hebel, mit denen du schnell mehr Kunden oder Mitarbeiter gewinnen kannst.",
         category: "webseite"
     }
 ];

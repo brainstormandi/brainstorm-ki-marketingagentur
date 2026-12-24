@@ -1,4 +1,3 @@
-"use client";
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -11,7 +10,7 @@ const Blog = () => {
     const recentPosts = blogPosts.slice(0, 3);
 
     return (
-        <section id="blog" className="scroll-mt-20 bg-[#F5EFE6] pt-10 md:pt-14 pb-20 md:pb-28">
+        <section id="blog" className="scroll-mt-20 bg-[#F5EFE6] py-20 md:py-24">
             <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── HEADER ROW ── */}

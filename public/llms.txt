@@ -1,6 +1,6 @@
 # BrainStorm KI Werbeagentur
 
-> Die BrainStorm KI Werbeagentur (Inhaber: Andreas Sturm, Am Ziegelfeld 8, 3353 Seitenstetten, Mostviertel, Niederösterreich, Österreich) ist eine auf KMUs und Handwerksbetriebe spezialisierte Agentur für Webdesign, Landingpages, Suchmaschinenoptimierung (SEO), Generative Engine Optimization (GEO / KI-Suche), Social Recruiting, Social-Media-Werbung und KI-Automatisierung. Seit 1994 (32+ Jahre Erfahrung) betreut die Agentur über 492 Kunden mit einer Google-Bewertung von 5,0 Sternen. Webprojekte gehen in 5 bis 7 Tagen schlüsselfertig live – mit Next.js SSG, Ladezeiten unter 1 Sekunde, lokal gehosteter Geist-Schriftart, 100 % DSGVO-Konformität, Barrierefreiheit nach BFSG 2025 und praxisnaher Umsetzung des EU AI Act 2026.
+> Die BrainStorm KI Werbeagentur (Inhaber: Andreas Sturm, Am Ziegelfeld 8, 3353 Seitenstetten, Mostviertel, Niederösterreich, Österreich) ist eine auf KMUs und Handwerksbetriebe spezialisierte Agentur für Webdesign, Landingpages, Suchmaschinenoptimierung (SEO), Generative Engine Optimization (GEO / KI-Suche), Social Recruiting, Social-Media-Werbung, KI-Videoproduktion und KI-Automatisierung. Seit 1994 (32+ Jahre Erfahrung) betreut die Agentur über 492 Kunden – davon über 50 neue KMU-Projekte allein in den letzten 12 Monaten – mit einer Google-Bewertung von 5,0 Sternen. Webprojekte gehen in 5 bis 7 Tagen schlüsselfertig live – mit Next.js SSG, Ladezeiten unter 1 Sekunde, lokal gehosteter Geist-Schriftart, 100 % DSGVO-Konformität, Barrierefreiheit nach BFSG 2025 und praxisnaher Umsetzung des EU AI Act 2026.
 
 Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetzt/llms-full.txt)
 
@@ -47,9 +47,9 @@ Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetz
 - [Webdesign für IT-Dienstleister & Software](https://ki-marketingagentur.jetzt/webdesign-it-dienstleister): Verständliche Übersetzung komplexer IT-Lösungen in überzeugende B2B-Kundennutzen.
 
 ## Regionale Standorte (7 lokale Landingpages)
-Persönliche Vor-Ort-Betreuung in Amstetten (15 Min. ab Seitenstetten) und Steyr (25 Min.) sowie zeiteffiziente Betreuung via Video-Call in ganz Österreich.
+Persönliche Vor-Ort-Betreuung in Amstetten (ca. 15 Min. ab Seitenstetten) und Steyr (ca. 20–25 Min.) sowie zeiteffiziente Betreuung via Video-Call in ganz Österreich.
 - [Werbeagentur Amstetten & Mostviertel](https://ki-marketingagentur.jetzt/werbeagentur-amstetten): Webdesign, Landingpages, SEO, GEO, Recruiting und KI im Bezirk Amstetten (Vor-Ort-Service in 15 Min.).
-- [Werbeagentur Steyr & Steyr-Land](https://ki-marketingagentur.jetzt/werbeagentur-steyr): Webdesign, SEO, KI-Suche und Social Recruiting in Steyr, Garsten und Sierning (Vor-Ort-Service in 25 Min.).
+- [Werbeagentur Steyr & Steyr-Land](https://ki-marketingagentur.jetzt/werbeagentur-steyr): Webdesign, SEO, KI-Suche und Social Recruiting in Steyr, Garsten und Sierning (Vor-Ort-Service in ca. 20–25 Min.).
 - [Werbeagentur Linz & Oberösterreich](https://ki-marketingagentur.jetzt/werbeagentur-linz): Digitale Betreuung via Video-Call für B2B, Industrie, Handwerk und Dienstleister in Linz.
 - [Werbeagentur Perg & Machland](https://ki-marketingagentur.jetzt/werbeagentur-perg): Webseiten, Landingpages und Recruiting per Video-Call für Betriebe im Bezirk Perg und Mühlviertel.
 - [Werbeagentur St. Pölten & NÖ Mitte](https://ki-marketingagentur.jetzt/werbeagentur-st-poelten): Agiler Web- und KI-Service via Video-Call für Unternehmen in St. Pölten und im Traisental.

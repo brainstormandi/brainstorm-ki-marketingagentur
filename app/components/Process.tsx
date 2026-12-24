@@ -66,10 +66,15 @@ const Process = ({
             return (
               <ScrollReveal key={pkg.id} delay={index * 100} animation="reveal-up" className="h-full">
                 <div
+                  onPointerMove={(e) => {
+                    const rect = e.currentTarget.getBoundingClientRect();
+                    e.currentTarget.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
+                    e.currentTarget.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
+                  }}
                   className={`group relative h-full flex flex-col justify-between p-7 sm:p-8 xl:p-9 rounded-2xl border transition-all duration-300 ease-out hover:-translate-y-1.5 overflow-hidden ${
                     isMiddle
-                      ? 'bg-[#F7C429] border-[#F7C429] shadow-[0_20px_40px_-15px_rgba(28,28,28,0.16)] hover:border-[#1C1C1C]/40'
-                      : 'bg-white border-[#D6CFC5] hover:border-[#F7C429] hover:shadow-[0_20px_40px_-15px_rgba(28,28,28,0.08)]'
+                      ? 'spotlight-card-gold bg-[#F7C429] border-[#F7C429] shadow-[0_20px_40px_-15px_rgba(28,28,28,0.16)] hover:border-[#1C1C1C]/40'
+                      : 'spotlight-card-light bg-white border-[#D6CFC5] hover:border-[#F7C429] hover:shadow-[0_20px_40px_-15px_rgba(28,28,28,0.08)]'
                   }`}
                 >
                   {/* Giant watermark number in bottom-right */}
@@ -285,10 +290,10 @@ const Process = ({
               <span className="text-[#1C1C1C]/65">— alle Preise netto zzgl. 20 % USt.</span>
             </div>
             <Link
-              href="/preise"
+              href="/preise#kalkulator"
               className="btn-secondary text-[15px] sm:text-base py-2.5 px-5 shrink-0 justify-center"
             >
-              <span>Alle Preise, Bausteine &amp; Vergleich</span>
+              <span>Preise &amp; Projekt-Kalkulator</span>
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
             </Link>
           </div>

@@ -18,15 +18,34 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
     const [isScrolled, setIsScrolled] = useState(false);
     const [openDropdown, setOpenDropdown] = useState<OpenDropdown>(null);
     const navRef = useRef<HTMLElement | null>(null);
+    const progressBarRef = useRef<HTMLDivElement | null>(null);
     const hoverTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     useEffect(() => {
-        const handleScroll = () => {
-            setIsScrolled(window.scrollY > 24);
+        let rafId: number | null = null;
+        const update = () => {
+            rafId = null;
+            const y = window.scrollY;
+            setIsScrolled(y > 24);
+            if (progressBarRef.current) {
+                const max = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+                const ratio = Math.min(1, Math.max(0, y / max));
+                progressBarRef.current.style.transform = `scaleX(${ratio.toFixed(4)})`;
+            }
         };
-        handleScroll();
+        const handleScroll = () => {
+            if (rafId === null) {
+                rafId = window.requestAnimationFrame(update);
+            }
+        };
+        update();
         window.addEventListener('scroll', handleScroll, { passive: true });
-        return () => window.removeEventListener('scroll', handleScroll);
+        window.addEventListener('resize', handleScroll, { passive: true });
+        return () => {
+            if (rafId !== null) window.cancelAnimationFrame(rafId);
+            window.removeEventListener('scroll', handleScroll);
+            window.removeEventListener('resize', handleScroll);
+        };
     }, []);
 
     useEffect(() => {
@@ -71,11 +90,11 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
 
     const headerClasses = isDark
         ? isScrolled
-            ? 'bg-[#1C1C1C]/92 backdrop-blur-md shadow-[0_10px_30px_-14px_rgba(0,0,0,0.4)] text-white'
-            : 'bg-[#1C1C1C] text-white'
+            ? 'bg-[#1C1C1C]/90 backdrop-blur-lg border-b border-white/10 shadow-[0_10px_30px_-14px_rgba(0,0,0,0.45)] text-white before:bg-[#1C1C1C]'
+            : 'bg-[#1C1C1C] border-b border-transparent text-white before:bg-[#1C1C1C]'
         : isScrolled
-            ? 'bg-[#F5EFE6]/90 backdrop-blur-md shadow-[0_10px_30px_-14px_rgba(28,28,28,0.12)] text-[#1C1C1C]'
-            : 'bg-[#F5EFE6]/95 text-[#1C1C1C]';
+            ? 'bg-[#F5EFE6]/88 backdrop-blur-lg border-b border-[#1C1C1C]/8 shadow-[0_10px_30px_-14px_rgba(28,28,28,0.12)] text-[#1C1C1C] before:bg-[#F5EFE6]'
+            : 'bg-[#F5EFE6]/95 border-b border-transparent text-[#1C1C1C] before:bg-[#F5EFE6]';
 
     const navLinkClass = isDark
         ? 'font-[var(--font-inter)] text-base xl:text-[17px] font-semibold text-white hover:underline decoration-[#F7C429] decoration-2 underline-offset-8 transition-colors whitespace-nowrap no-underline cursor-pointer'
@@ -84,32 +103,51 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
     return (
         <>
             {/* ── STICKY MODERN HEADER ── */}
-            <header className={`sticky top-0 z-50 w-full overflow-visible transition-all duration-300 ${headerClasses}`}>
-                <div
-                    className={`max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between gap-4 transition-all duration-300 ${
-                        isScrolled ? 'h-[74px] lg:h-[80px]' : 'h-[88px] lg:h-[96px]'
-                    }`}
-                >
-                    {/* Left: Oversized Brand Logo at top, fitting neatly inside header on scroll */}
+            <header className={`sticky top-0 z-50 w-full overflow-visible transition-[background-color,border-color,box-shadow] duration-300 before:content-[''] before:pointer-events-none before:absolute before:-top-1 before:left-0 before:right-0 before:h-1 ${headerClasses}`}>
+                <div className="max-w-[1440px] mx-auto px-6 md:px-12 flex items-center justify-between gap-4 h-[88px] lg:h-[96px]">
+                    {/* Left: Full logo at top → compact WebP "b" symbol flush-left on mobile, optically centered over original "b" X on desktop */}
                     <Link
                         href="/"
                         className="relative shrink-0 z-50 flex items-center h-full w-[170px] sm:w-[205px] lg:w-[155px] xl:w-[220px] no-underline group"
                         aria-label="BrainStorm KI Werbeagentur Startseite"
                     >
                         <div
-                            className={`absolute left-0 top-1/2 pointer-events-none transition-all duration-300 ${
+                            aria-hidden={isScrolled}
+                            className={`relative aspect-[953/525] h-[88px] sm:h-[118px] lg:h-[136px] shrink-0 pointer-events-none drop-shadow-[0_6px_14px_rgba(28,28,28,0.08)] transition-all ease-out ${
                                 isScrolled
-                                    ? 'h-[56px] w-[125px] sm:h-[62px] sm:w-[140px] lg:h-[68px] lg:w-[155px] -translate-y-1/2'
-                                    : 'h-[104px] w-[210px] sm:h-[118px] sm:w-[240px] lg:h-[136px] lg:w-[280px] -translate-y-[26%] drop-shadow-[0_6px_14px_rgba(28,28,28,0.08)]'
+                                    ? 'opacity-0 invisible translate-y-[6%] sm:translate-y-[18%] duration-150'
+                                    : 'opacity-100 visible translate-y-[10%] sm:translate-y-[24%] duration-200 delay-100'
                             }`}
                         >
+                            {/* Full logo layer (visible at scrollY <= 24) */}
                             <Image
                                 src="/logo/logo.webp"
                                 alt="BrainStorm Webagentur - deine Webagentur & Werbeagentur in Niederösterreich"
                                 fill
-                                className="object-contain object-left group-hover:opacity-90 transition-opacity"
-                                sizes="(max-width: 640px) 210px, (max-width: 1024px) 240px, 280px"
+                                className="object-contain transition-opacity duration-200 group-hover:opacity-85"
+                                sizes="(max-width: 640px) 160px, (max-width: 1024px) 214px, 247px"
                                 priority
+                            />
+                        </div>
+
+                        {/* Scrolled WebP "b" symbol: flush-left on mobile, aligned to original "b" X and vertically centered inside header on desktop */}
+                        <div
+                            data-logo-symbol-box="true"
+                            aria-hidden={!isScrolled}
+                            className={`pointer-events-none absolute top-1/2 -translate-y-1/2 left-0 lg:left-[90px] h-[52px] w-[39px] sm:h-[58px] sm:w-[44px] lg:h-[68px] lg:w-[51px] transition-all ease-out ${
+                                isScrolled
+                                    ? 'opacity-100 visible scale-100 duration-200 delay-100'
+                                    : 'opacity-0 invisible scale-95 duration-150'
+                            }`}
+                        >
+                            <Image
+                                src="/logo/logo-symbol.webp"
+                                alt="BrainStorm Symbol"
+                                fill
+                                sizes="(max-width: 640px) 39px, (max-width: 1024px) 44px, 51px"
+                                className={`object-contain group-hover:opacity-85 transition-opacity ${
+                                    isDark ? 'brightness-0 invert' : ''
+                                }`}
                             />
                         </div>
                     </Link>
@@ -310,6 +348,18 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                         </button>
                     </div>
                 </div>
+
+                {/* Ultra-thin 2px scroll progress bar flush at bottom of header */}
+                <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-0 right-0 bottom-0 h-[2px] bg-transparent overflow-hidden"
+                >
+                    <div
+                        ref={progressBarRef}
+                        className="h-full w-full bg-[#F7C429] origin-left"
+                        style={{ transform: 'scaleX(0)' }}
+                    />
+                </div>
             </header>
 
             {/* ── MOBILE MENU DRAWER ── */}
@@ -339,8 +389,8 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                     src="/logo/logo.webp"
                                     alt="BrainStorm KI"
                                     fill
+                                    sizes="(max-width: 640px) 240px, 288px"
                                     className="object-contain object-left"
-                                    priority
                                 />
                             </Link>
                             <button
@@ -353,19 +403,19 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                             </button>
                         </div>
 
-                        {/* Middle Area: Links */}
-                        <div className="flex flex-col gap-5 py-4 my-auto">
+                        {/* Middle Area: Links (top-aligned, 44px touch targets) */}
+                        <div className="flex flex-col gap-4 py-4 flex-1">
                             <div>
                                 <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 block mb-2">
                                     Leistungen
                                 </span>
-                                <div className="flex flex-col gap-1.5">
+                                <div className="flex flex-col gap-0.5">
                                     {SERVICES_OVERVIEW.map((srv) => (
                                         <Link
                                             key={srv.slug}
                                             href={srv.href}
                                             onClick={() => setIsMobileMenuOpen(false)}
-                                            className="font-[var(--font-inter)] font-semibold text-base text-[#1C1C1C]/85 hover:text-[#1C1C1C] py-0.5"
+                                            className="font-[var(--font-inter)] font-semibold text-base text-[#1C1C1C]/85 hover:text-[#1C1C1C] active:bg-[#1C1C1C]/6 min-h-[44px] flex items-center px-2 -mx-2 rounded-xl transition-colors"
                                         >
                                             {srv.name}
                                         </Link>
@@ -373,7 +423,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                 </div>
                             </div>
 
-                            <div className="pt-4 border-t border-[#1C1C1C]/10 flex flex-col gap-2">
+                            <div className="pt-3 border-t border-[#1C1C1C]/10 flex flex-col gap-0.5">
                                 {[
                                     { name: 'Branchen', href: '/#branchen' },
                                     { name: 'Preise', href: '/preise' },
@@ -385,7 +435,7 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                         key={item.name}
                                         href={item.href}
                                         onClick={() => setIsMobileMenuOpen(false)}
-                                        className="font-[var(--font-vollkorn)] font-semibold text-[22px] tracking-tight text-[#1C1C1C] hover:translate-x-1 transition-all cursor-pointer leading-tight py-0.5"
+                                        className="font-[var(--font-vollkorn)] font-semibold text-[21px] tracking-tight text-[#1C1C1C] active:bg-[#1C1C1C]/6 min-h-[44px] flex items-center px-2 -mx-2 rounded-xl transition-colors cursor-pointer leading-tight"
                                     >
                                         {item.name}
                                     </Link>
@@ -394,16 +444,16 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                         </div>
 
                         {/* Contact Info Buttons */}
-                        <div className="flex flex-col gap-2 sm:gap-2.5 pt-3 sm:pt-4 border-t border-[#1C1C1C]/10 font-[var(--font-inter)] shrink-0">
+                        <div className="flex flex-col gap-2.5 pt-3 sm:pt-4 border-t border-[#1C1C1C]/10 font-[var(--font-inter)] shrink-0">
                             <a
                                 href={`tel:${CONTACT_INFO.phone.replace(/\s/g, '')}`}
-                                className="w-full py-2.5 sm:py-3 px-4 rounded-xl font-[var(--font-inter)] font-bold text-sm sm:text-base flex items-center justify-center bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
+                                className="w-full min-h-[48px] py-3 px-4 rounded-xl font-[var(--font-inter)] font-bold text-sm sm:text-base flex items-center justify-center bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap"
                             >
                                 <span>{CONTACT_INFO.phone}</span>
                             </a>
                             <a
                                 href={`mailto:${CONTACT_INFO.email}`}
-                                className="w-full py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl font-[var(--font-inter)] font-bold text-[13px] sm:text-sm md:text-base flex items-center justify-center bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap tracking-tight sm:tracking-normal"
+                                className="w-full min-h-[48px] py-3 px-3 sm:px-4 rounded-xl font-[var(--font-inter)] font-bold text-[13px] sm:text-sm md:text-base flex items-center justify-center bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap tracking-tight sm:tracking-normal"
                             >
                                 <span>{CONTACT_INFO.email}</span>
                             </a>

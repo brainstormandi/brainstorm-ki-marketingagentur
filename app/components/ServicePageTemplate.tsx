@@ -11,6 +11,8 @@ import {
 } from 'lucide-react';
 import Navbar from './Navbar';
 import Process from './Process';
+import ServiceLoopPreview from './ServiceLoopPreview';
+import AISearchSimulator from './AISearchSimulator';
 import SubpagePricingSpotlight, { type SpotlightVariant } from './SubpagePricingSpotlight';
 import IndustryFAQ from './IndustryFAQ';
 import Contact from './Contact';
@@ -110,6 +112,43 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
     'webdesign-landingpages': 'webdesign',
   };
   const spotlightVariant = spotlightMap[data.slug];
+
+  const serviceMediaMap: Record<
+    string,
+    { video: string; poster: string; alt: string }
+  > = {
+    'webdesign-landingpages': {
+      video: '/video/services/webdesign.mp4',
+      poster: '/video/services/webdesign-poster.webp',
+      alt: 'Animierte Vorschau: Verkaufsstarke Webseite & Landingpage mit +80% mehr Conversion',
+    },
+    'social-recruiting': {
+      video: '/video/services/recruiting.mp4',
+      poster: '/video/services/recruiting-poster.webp',
+      alt: 'Animierte Vorschau: 60-Sekunden-Bewerbung im Social Recruiting mit +300% mehr Bewerbungen',
+    },
+    'seo-geo-ki-suche': {
+      video: '/video/services/seo-geo.mp4',
+      poster: '/video/services/seo-geo-poster.webp',
+      alt: 'Animierte Vorschau: Top-3-Platzierung bei Google sowie Empfehlung in ChatGPT und Perplexity',
+    },
+    'social-media-werbung': {
+      video: '/video/services/social-ads.mp4',
+      poster: '/video/services/social-ads-poster.webp',
+      alt: 'Animierte Vorschau: Lokale Zielgruppen-Ads mit +120% Reichweite und ROI',
+    },
+    'ki-videoproduktion': {
+      video: '/video/services/ki-video.mp4',
+      poster: '/video/services/ki-video-poster.webp',
+      alt: 'Animierte Vorschau: KI-Videoproduktion mit Timeline, Untertiteln und EU-AI-Act-Konformität',
+    },
+    'ki-automatisierung': {
+      video: '/video/services/ki-automatisierung.mp4',
+      poster: '/video/services/ki-automatisierung-poster.webp',
+      alt: 'Animierte Vorschau: Automatisierter KI-Workflow von Anfrage bis Kalender-Termin mit 15h Zeitersparnis',
+    },
+  };
+  const serviceMedia = serviceMediaMap[data.slug];
 
   return (
     <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
@@ -212,7 +251,6 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                         fill
                         className="object-cover object-top"
                         sizes="56px"
-                        priority
                       />
                     </div>
                     <div>
@@ -390,6 +428,9 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           </div>
         </section>
 
+        {/* ── LIVE-SIMULATOR (nur auf /seo-geo-ki-suche) ── */}
+        {data.slug === 'seo-geo-ki-suche' && <AISearchSimulator showServiceLink={false} />}
+
         {/* ── 4. WIRKUNG & VORTEILE (DUNKEL) ── */}
         <section className="py-20 md:py-28 bg-[#1C1C1C] text-white">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
@@ -429,6 +470,15 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
               </ScrollReveal>
 
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-7">
+                {serviceMedia && (
+                  <ServiceLoopPreview
+                    videoSrc={serviceMedia.video}
+                    posterSrc={serviceMedia.poster}
+                    alt={serviceMedia.alt}
+                    autoPlayInView
+                    className="mb-6"
+                  />
+                )}
                 <div className="grid grid-cols-1 sm:grid-cols-2 rounded-2xl border border-white/15 bg-white/15 gap-px overflow-hidden">
                   {data.impactSection.cells.map((cell) => (
                     <div key={cell.label} className="bg-[#1C1C1C] p-7">

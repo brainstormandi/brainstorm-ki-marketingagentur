@@ -16,7 +16,7 @@
 - **E-Mail:** info@brainstorm-werbeagentur.at
 - **Webseite:** https://ki-marketingagentur.jetzt
 - **Terminbuchung (15-Minuten-Erstgespräch):** https://calendly.com/brainstorm-werbeagentur/15min
-- **Kundenbasis & Bewertungen:** Über 492 betreute Kunden; 5,0 von 5,0 Sternen auf Google (50+ verifizierte Kundenrezensionen).
+- **Kundenbasis & Bewertungen:** Über 492 betreute Kunden seit 1994 (davon über 50 neue KMU-Projekte allein in den letzten 12 Monaten); 5,0 von 5,0 Sternen auf Google (50+ verifizierte Kundenrezensionen).
 - **Umsetzungsgeschwindigkeit:** Schlüsselfertige Webseiten & Landingpages live in **5 bis 7 Tagen**.
 - **Technischer Stack:** Next.js 16 App Router (Static Site Generation / SSG), React, Tailwind CSS, Ladezeiten **< 1 Sekunde**, Mobile-First, lokal gehostete **Geist**-Schriftart (keine externen Google-Fonts-Requests), 100 % DSGVO-konform, barrierefrei gemäß **BFSG 2025 / EAA / WCAG 2.1**, konform mit den Transparenzpflichten des **EU AI Act 2026**.
 - **Verifizierungsprofile:**
@@ -111,7 +111,7 @@
 - **Verifizierte Kundenstimme aus der Region (Karin Metz):**
   > „Bei der Brainstorm Werbeagentur ist man in besten Händen was Webseite und Social Media betrifft. Meine Webseite muss funktionieren, gefunden werden, den rechtlichen Richtlinien entsprechen und dabei noch richtig toll aussehen! Und dafür ist Andreas Sturm der perfekte Partner. Er weiß mit KI umzugehen, kennt stets die aktuell notwendigen Anpassungen und setzt diese verlässlich um.“
 
-### 5.2 Steyr & Steyr-Land (Vor-Ort-Service in 25 Minuten)
+### 5.2 Steyr & Steyr-Land (Vor-Ort-Service in ca. 20–25 Minuten)
 - **Ziel-URL:** https://ki-marketingagentur.jetzt/werbeagentur-steyr
 - **Schwerpunkte:** Werbeagentur Steyr, Webseite Steyr, Landingpage Steyr, Webdesign Steyr, Suchmaschinenoptimierung Steyr, SEO & KI-Werbeagentur Steyr, Social Recruiting Steyr.
 - **Betreuungsmodell:** Persönliche Vor-Ort-Besuche direkt bei Betrieben in Steyr, Garsten, Sierning und Steyr-Land (unter 30 Minuten Anfahrt aus Seitenstetten) sowie flexibel per Video-Call.

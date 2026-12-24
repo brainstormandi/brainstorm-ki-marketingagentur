@@ -9,29 +9,8 @@ export function GlobalSchema() {
         "name": "BrainStorm Werbeagentur",
         "alternateName": [
             "BrainStorm KI Werbeagentur",
-            "BrainStorm Webagentur",
-            "BrainStorm Webdesign & Marketing",
-            "BrainStorm Website & Landingpage Agentur",
-            "Werbeagentur Seitenstetten",
-            "Werbeagentur Amstetten",
-            "Werbeagentur Steyr",
-            "Werbeagentur Linz",
-            "Werbeagentur Perg",
-            "Werbeagentur St. Pölten",
-            "Werbeagentur Salzburg",
-            "Werbeagentur Wien",
-            "Webdesign Bauunternehmen",
-            "Webdesign Handwerk & Gewerbe",
-            "Webdesign Architekten & Planer",
-            "Webdesign Industrie & Produktion",
-            "Webdesign Arztpraxen & Ordinationen",
-            "Webdesign Physiotherapie & Gesundheit",
-            "Webdesign Steuerberater & Kanzleien",
-            "Webdesign Unternehmensberater & Dienstleister",
-            "Webdesign Gastronomie & Restaurants",
-            "Webdesign Hotels & Tourismus",
-            "Webdesign Handel & Onlineshops",
-            "Webdesign IT-Dienstleister & Software"
+            "BrainStorm Werbeagentur Seitenstetten",
+            "BrainStorm KI"
         ],
         "url": "https://ki-marketingagentur.jetzt",
         "logo": "https://ki-marketingagentur.jetzt/bilder/logo.png",
@@ -65,36 +44,14 @@ export function GlobalSchema() {
             "availableLanguage": ["German", "de-AT"]
         },
         "knowsAbout": [
-            "Werbeagentur",
-            "Webseite erstellen lassen",
-            "Landingpage erstellen lassen",
-            "Webdesign & Homepage-Erstellung",
+            "Webdesign & Landingpages",
             "Suchmaschinenoptimierung (SEO)",
             "Generative Engine Optimization (GEO)",
-            "KI-Suche Optimierung (ChatGPT, Perplexity, Claude, Gemini)",
-            "KI-Marketing & Prozessautomatisierung",
-            "Mitarbeitergewinnung & Social Recruiting Handwerk & KMU",
-            "Local SEO & Google Maps Optimierung",
-            "Barrierefreies Webdesign BFSG 2025 / WCAG 2.1",
-            "Werbeagentur Amstetten",
-            "Werbeagentur Steyr",
-            "Werbeagentur Linz",
-            "Werbeagentur Perg",
-            "Werbeagentur St. Pölten",
-            "Werbeagentur Salzburg",
-            "Werbeagentur Wien",
-            "Webdesign Bauunternehmen",
-            "Webdesign Handwerk & Gewerbe",
-            "Webdesign Architekten & Planer",
-            "Webdesign Industrie & Produktion",
-            "Webdesign Arztpraxen & Ordinationen",
-            "Webdesign Physiotherapie & Gesundheit",
-            "Webdesign Steuerberater & Kanzleien",
-            "Webdesign Unternehmensberater & Dienstleister",
-            "Webdesign Gastronomie & Restaurants",
-            "Webdesign Hotels & Tourismus",
-            "Webdesign Handel & Onlineshops",
-            "Webdesign IT-Dienstleister & Software"
+            "Social Recruiting",
+            "Social Media Marketing",
+            "KI-Videoproduktion",
+            "KI-Prozessautomatisierung",
+            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
         ]
     };
 
@@ -109,8 +66,21 @@ export function GlobalSchema() {
             "@id": "https://ki-marketingagentur.jetzt/#organization"
         },
         "url": "https://www.linkedin.com/in/brainstorm-andi/",
+        "sameAs": [
+            "https://www.linkedin.com/in/brainstorm-andi/"
+        ],
         "image": "https://ki-marketingagentur.jetzt/bilder/andi-sturm.png",
-        "description": "Andreas Sturm ist erfahrener Marketing-Stratege und Gründer der BrainStorm KI Werbeagentur mit über 32 Jahren Erfahrung für KMUs und Handwerksbetriebe in Österreich."
+        "description": "Andreas Sturm ist erfahrener Marketing-Stratege und Gründer der BrainStorm KI Werbeagentur mit über 32 Jahren Erfahrung für KMUs und Handwerksbetriebe in Österreich.",
+        "knowsAbout": [
+            "Webdesign & Landingpages",
+            "Suchmaschinenoptimierung (SEO)",
+            "Generative Engine Optimization (GEO)",
+            "Social Recruiting",
+            "KI-Automatisierung",
+            "Digitales Marketing",
+            "Verkaufspsychologie",
+            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
+        ]
     };
 
     const webSiteSchema = {
@@ -157,12 +127,8 @@ export function HomeSchema() {
         "@id": "https://ki-marketingagentur.jetzt/#localbusiness",
         "name": "BrainStorm - KI Webdesign, Werbeagentur & SEO",
         "alternateName": [
-            "BrainStorm KI Webdesign & Marketing",
-            "BrainStorm Werbeagentur Seitenstetten",
-            "SEO & GEO Agentur Österreich",
-            "Social Recruiting Agentur Mostviertel",
-            "Webagentur & Landingpage Agentur Mostviertel",
-            "Website Werbeagentur Niederösterreich & Oberösterreich"
+            "BrainStorm KI Werbeagentur",
+            "BrainStorm Werbeagentur Seitenstetten"
         ],
         "image": [
             "https://ki-marketingagentur.jetzt/bilder/logo.png",
@@ -291,43 +257,14 @@ export function HomeSchema() {
             "url": "https://share.google/8UoKWrgoWbfFIPX"
         },
         "knowsAbout": [
-            "Werbeagentur",
-            "Webseite erstellen lassen",
-            "Landingpage erstellen lassen",
+            "Webdesign & Landingpages",
             "Suchmaschinenoptimierung (SEO)",
             "Generative Engine Optimization (GEO)",
-            "KI-Suche Optimierung",
-            "KI-Werbeagentur",
-            "Werbeagentur Amstetten",
-            "Webseite Amstetten",
-            "Landingpage Amstetten",
-            "Suchmaschinenoptimierung Amstetten",
-            "Werbeagentur Steyr",
-            "Webseite Steyr",
-            "Landingpage Steyr",
-            "Suchmaschinenoptimierung Steyr",
-            "Werbeagentur Linz",
-            "Webseite Linz",
-            "Landingpage Linz",
-            "Suchmaschinenoptimierung Linz",
-            "Werbeagentur Perg",
-            "Webseite Perg",
-            "Landingpage Perg",
-            "Suchmaschinenoptimierung Perg",
-            "Werbeagentur St. Pölten",
-            "Webseite St. Pölten",
-            "Landingpage St. Pölten",
-            "Suchmaschinenoptimierung St. Pölten",
-            "Werbeagentur Salzburg",
-            "Webseite Salzburg",
-            "Landingpage Salzburg",
-            "Suchmaschinenoptimierung Salzburg",
-            "Werbeagentur Wien",
-            "Webseite Wien",
-            "Landingpage Wien",
-            "Suchmaschinenoptimierung Wien",
-            "Mitarbeitergewinnung & Social Recruiting für Handwerker",
-            "Barrierefreie Webseiten BFSG 2025"
+            "Social Recruiting",
+            "Social Media Marketing",
+            "KI-Videoproduktion",
+            "KI-Prozessautomatisierung",
+            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
         ]
     };
 

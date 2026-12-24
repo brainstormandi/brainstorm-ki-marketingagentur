@@ -1,4 +1,3 @@
-"use client";
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -7,25 +6,9 @@ import { ArrowRight } from 'lucide-react';
 
 // ally.co Section 4: "We believe making accessibility simple..." — BRIGHT YELLOW SECTION
 const Founder = () => {
-    const personSchema = {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
-        "name": "Andi Sturm",
-        "jobTitle": "Gründer & Visionär",
-        "worksFor": {
-            "@type": "Organization",
-            "@id": "https://ki-marketingagentur.jetzt/#organization",
-            "name": "BrainStorm KI Werbeagentur"
-        },
-        "sameAs": ["https://www.linkedin.com/in/brainstorm-andi/"],
-        "knowsAbout": ["Generative Engine Optimization (GEO)", "Web Development", "Digital Marketing", "Automation", "SEO Agentur Niederösterreich", "Werbeagentur Website", "Website Werbeagentur", "Suchmaschinenoptimierung Niederösterreich", "Webagentur"]
-    };
-
     return (
         <section id="agentur" className="scroll-mt-20 bg-[#F7C429] text-[#1C1C1C] pt-16 md:pt-24 pb-0 relative">
             <div id="about" className="sr-only" aria-hidden="true" />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }} />
 
             <div className="max-w-[1440px] mx-auto px-6 md:px-12 pb-0">
                 {/* ── TOP: BIG BELIEF STATEMENT ── */}
@@ -52,7 +35,6 @@ const Founder = () => {
                                 alt="Andi Sturm – Gründer BrainStorm KI Werbeagentur"
                                 fill
                                 className="object-cover object-top"
-                                priority
                                 sizes="(max-width: 768px) 100vw, 33vw"
                             />
                         </div>

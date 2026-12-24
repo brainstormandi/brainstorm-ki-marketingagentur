@@ -206,7 +206,6 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                         fill
                         className="object-cover object-top"
                         sizes="56px"
-                        priority
                       />
                     </div>
                     <div>

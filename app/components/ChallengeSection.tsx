@@ -1,16 +1,16 @@
-"use client";
 import React from 'react';
 import Link from 'next/link';
 import { Users, TrendingUp, Clock, ShieldCheck } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import CountUpStat from './CountUpStat';
 
 // ally.co Section 2: "Because Access Matters." — massive display headline + stats
 const ChallengeSection = () => {
     const stats = [
-        { value: '492', sup: '+', label: 'erfolgreiche Kunden' },
-        { value: '32',  sup: '',  label: 'Jahre Marketing-Erfahrung' },
-        { value: '5.0', sup: '',  label: 'Google Rating' },
-        { value: '<7',  sup: '',  label: 'Tage bis zu deinem Go-Live' },
+        { target: 492, prefix: '', decimals: 0, sup: '+', label: 'erfolgreiche Kunden' },
+        { target: 32,  prefix: '', decimals: 0, sup: '',  label: 'Jahre Marketing-Erfahrung' },
+        { target: 5.0, prefix: '', decimals: 1, sup: '',  label: 'Google Rating' },
+        { target: 7,   prefix: '<', decimals: 0, sup: '', label: 'Tage bis zu deinem Go-Live' },
     ];
 
     const challenges = [
@@ -44,22 +44,22 @@ const ChallengeSection = () => {
     ];
 
     return (
-        <section id="probleme" className="scroll-mt-20 bg-[#F5EFE6] py-20 md:py-28 lg:py-0 lg:min-h-screen lg:flex lg:flex-col lg:justify-center relative">
+        <section id="probleme" className="scroll-mt-20 bg-[#F5EFE6] py-14 md:py-20 relative">
             <div id="spielregeln" className="sr-only" aria-hidden="true" />
             <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── MASSIVE HEADLINE ── */}
                 <ScrollReveal animation="reveal-up">
                     <h2
-                        className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-[1.05] mb-16"
-                        style={{ fontSize: 'clamp(2rem, 7vw, 6rem)' }}
+                        className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-[1.05] mb-10 md:mb-12"
+                        style={{ fontSize: 'clamp(2rem, 5.2vw, 4.5rem)' }}
                     >
                         Weil <span className="text-underline-yellow">Wachstum</span> zählt.
                     </h2>
                 </ScrollReveal>
 
                 {/* ── WHY ROW ── */}
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start mb-20">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-14 items-start mb-12 md:mb-14">
 
                     {/* Left: descriptive block */}
                     <ScrollReveal animation="reveal-right" className="md:col-span-5">
@@ -84,7 +84,7 @@ const ChallengeSection = () => {
                     </ScrollReveal>
 
                     {/* Right: 3 styled challenge items (no boxes, no numbers, no lines) */}
-                    <div className="md:col-span-6 md:col-start-7 space-y-12">
+                    <div className="md:col-span-6 md:col-start-7 space-y-7">
                         {challenges.map((c, i) => (
                             <ScrollReveal key={i} delay={i * 100} animation="reveal-left">
                                 <div className="relative z-10 flex flex-col gap-4">
@@ -129,15 +129,16 @@ const ChallengeSection = () => {
                 </div>
 
                 {/* ── LARGE STATISTICS ── */}
-                <div className="border-t border-[#1C1C1C]/10 pt-14 grid grid-cols-2 lg:grid-cols-4 gap-10">
+                <div className="border-t border-[#1C1C1C]/10 pt-10 grid grid-cols-2 lg:grid-cols-4 gap-8">
                     {stats.map((s, i) => (
                         <ScrollReveal key={i} delay={i * 100} animation="reveal-up">
                             <div className="flex flex-col items-center text-center">
                                 <div
-                                    className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-none mb-3 flex items-baseline justify-center gap-1.5 tabular-nums tracking-[-0.03em]"
-                                    style={{ fontSize: 'clamp(2.25rem, 7vw, 5.5rem)' }}
+                                    className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-none mb-2.5 flex items-baseline justify-center gap-1.5 tabular-nums tracking-[-0.03em]"
+                                    style={{ fontSize: 'clamp(2rem, 5vw, 4rem)' }}
                                 >
-                                    {s.value}<sup className="text-[0.4em] align-super">{s.sup}</sup>
+                                    <CountUpStat target={s.target} prefix={s.prefix} decimals={s.decimals} />
+                                    {s.sup && <sup className="text-[0.4em] align-super">{s.sup}</sup>}
                                 </div>
                                 <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base md:text-lg leading-relaxed max-w-[220px] mx-auto">
                                     {s.label}

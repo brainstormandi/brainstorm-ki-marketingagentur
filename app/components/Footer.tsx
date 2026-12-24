@@ -1,4 +1,3 @@
-"use client";
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -58,6 +57,7 @@ const Footer = () => {
                                     src="/logo/logo.webp"
                                     alt="BrainStorm Webagentur - Website Werbeagentur Niederösterreich"
                                     fill
+                                    sizes="205px"
                                     className="object-contain object-left"
                                 />
                             </div>
@@ -105,7 +105,7 @@ const Footer = () => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     aria-label={s.label}
-                                    className="w-10 h-10 rounded-full border border-[#1C1C1C]/20 flex items-center justify-center text-[#1C1C1C]/80 hover:border-[#F7C429] hover:bg-[#F7C429] hover:text-[#1C1C1C] transition-all"
+                                    className="w-11 h-11 rounded-full border border-[#1C1C1C]/20 flex items-center justify-center text-[#1C1C1C]/80 hover:border-[#F7C429] hover:bg-[#F7C429] hover:text-[#1C1C1C] transition-all"
                                 >
                                     {s.icon}
                                 </a>
@@ -128,12 +128,12 @@ const Footer = () => {
                         <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Leistungen
                         </h2>
-                        <ul className="space-y-2.5">
+                        <ul className="space-y-0.5 sm:space-y-2.5">
                             {SERVICES_OVERVIEW.map((srv) => (
                                 <li key={srv.slug}>
                                     <Link
                                         href={srv.href}
-                                        className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
+                                        className="inline-flex items-center min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
                                     >
                                         {srv.name}
                                     </Link>
@@ -147,12 +147,12 @@ const Footer = () => {
                         <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Agentur
                         </h2>
-                        <ul className="space-y-2.5">
+                        <ul className="space-y-0.5 sm:space-y-2.5">
                             {AGENCY_LINKS.map((l) => (
                                 <li key={l.name}>
                                     <Link
                                         href={l.href}
-                                        className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
+                                        className="inline-flex items-center min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
                                     >
                                         {l.name}
                                     </Link>
@@ -166,12 +166,12 @@ const Footer = () => {
                         <h2 className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
                             Regionen
                         </h2>
-                        <ul className="grid grid-cols-2 gap-x-6 gap-y-2.5">
+                        <ul className="grid grid-cols-2 gap-x-6 gap-y-0.5 sm:gap-y-2.5">
                             {REGION_LINKS.map((r) => (
                                 <li key={r.href}>
                                     <Link
                                         href={r.href}
-                                        className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
+                                        className="inline-flex items-center min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/80 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
                                     >
                                         {r.name}
                                     </Link>
@@ -195,12 +195,12 @@ const Footer = () => {
                             <ArrowRight className="w-4 h-4 shrink-0" />
                         </Link>
                     </div>
-                    <div className="flex flex-wrap gap-x-7 gap-y-2.5">
+                    <div className="flex flex-wrap gap-x-6 gap-y-0.5 sm:gap-x-7 sm:gap-y-2.5">
                         {INDUSTRIES_OVERVIEW.map((item) => (
                             <Link
                                 key={item.slug}
                                 href={item.href}
-                                className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/75 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
+                                className="inline-flex items-center min-h-[40px] sm:min-h-0 py-1.5 sm:py-0 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/75 hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors no-underline"
                             >
                                 {FOOTER_INDUSTRY_LABELS[item.slug] || item.name}
                             </Link>
@@ -209,14 +209,14 @@ const Footer = () => {
                 </div>
 
                 {/* ── TIER 4: SLIM LEGAL BAR ── */}
-                <div className="pt-6 pb-12 border-t border-[#1C1C1C]/10 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
+                <div className="pt-6 pb-10 sm:pb-12 border-t border-[#1C1C1C]/10 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
                     <span className="tabular-nums">
                         © {year} BrainStorm KI Werbeagentur · Andreas Sturm
                     </span>
-                    <div className="flex flex-wrap gap-6">
-                        <Link href="/impressum" className="hover:text-[#1C1C1C] transition-colors">Impressum</Link>
-                        <Link href="/datenschutz" className="hover:text-[#1C1C1C] transition-colors">Datenschutz</Link>
-                        <a href="/bilder/AGB%20BrainStorm.pdf" target="_blank" rel="noopener noreferrer" className="hover:text-[#1C1C1C] transition-colors">AGB</a>
+                    <div className="flex flex-wrap gap-x-6 gap-y-1">
+                        <Link href="/impressum" className="inline-flex items-center min-h-[40px] sm:min-h-0 hover:text-[#1C1C1C] transition-colors">Impressum</Link>
+                        <Link href="/datenschutz" className="inline-flex items-center min-h-[40px] sm:min-h-0 hover:text-[#1C1C1C] transition-colors">Datenschutz</Link>
+                        <a href="/bilder/AGB%20BrainStorm.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center min-h-[40px] sm:min-h-0 hover:text-[#1C1C1C] transition-colors">AGB</a>
                     </div>
                 </div>
 

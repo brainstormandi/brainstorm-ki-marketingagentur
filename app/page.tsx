@@ -46,12 +46,10 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <ChallengeSection />
-
         <Services />
-        <Founder />
 
-        {/* ── ERFOLGE SECTION (ally: "Trusted by Industry Leaders") ── */}
-        <section id="erfolge" className="scroll-mt-20 bg-[#F5EFE6] pt-20 md:pt-28 pb-10 md:pb-14 relative">
+        {/* ── ERFOLGE SECTION (Social Proof directly before Lead-Magnet) ── */}
+        <section id="erfolge" className="scroll-mt-20 bg-[#F5EFE6] pt-20 md:pt-28 pb-16 md:pb-24 relative">
           <div id="success" className="sr-only" aria-hidden="true" />
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
@@ -73,7 +71,7 @@ export default function Home() {
               </ScrollReveal>
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-6 flex flex-col justify-end gap-6">
                 <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base leading-relaxed">
-                  Über 50 kleine und mittlere Betriebe haben sich in den letzten 12 Monaten mit uns an die Spitze gesetzt.
+                  Über 492 betreute Betriebe seit 1994 – davon haben sich allein in den letzten 12 Monaten über 50 KMUs mit uns digital an die Spitze gesetzt.
                 </p>
 
                 {/* Testimonial faces + CTA */}
@@ -107,12 +105,13 @@ export default function Home() {
           </div>
         </section>
 
-        <IndustryGrid />
-        <Process />
         <LeadMagnet />
-        <FAQ />
+        <Process />
+        <Founder />
+        <IndustryGrid />
         <Blog />
         <RegionalLocations />
+        <FAQ />
         <Contact />
         <IndustryMarquee />
       </main>

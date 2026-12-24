@@ -12,27 +12,30 @@ function ContactChannels() {
     const searchParams = useSearchParams();
     const paketParam = searchParams.get('paket') || '';
     const selectedPackage = INQUIRY_PACKAGES[paketParam] || '';
+    const rawCalc = searchParams.get('kalkulation') || '';
+    const customCalculation = rawCalc.trim().slice(0, 260);
+    const selectedSummary = customCalculation || selectedPackage;
 
     const whatsappPhone = CONTACT_INFO.phone.replace(/\D/g, '');
-    const whatsappMessage = selectedPackage
-        ? `Hallo Andi! Ich interessiere mich für: ${selectedPackage}. Wann passt dir ein kurzes Erstgespräch?`
+    const whatsappMessage = selectedSummary
+        ? `Hallo Andi! Ich interessiere mich für: ${selectedSummary}. Wann passt dir ein kurzes Erstgespräch?`
         : 'Hallo Andi! Ich habe eine Frage zu euren Webseiten- & Marketing-Paketen.';
     const whatsappHref = `https://wa.me/${whatsappPhone}?text=${encodeURIComponent(whatsappMessage)}`;
 
-    const mailHref = selectedPackage
-        ? `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(`Anfrage: ${selectedPackage}`)}`
+    const mailHref = selectedSummary
+        ? `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(`Anfrage: ${selectedSummary}`)}&body=${encodeURIComponent(`Hallo Andi,\n\nich interessiere mich für folgende Auswahl:\n${selectedSummary}\n\nWann passt dir ein kurzes Erstgespräch?\n\nViele Grüße`)}`
         : `mailto:${CONTACT_INFO.email}`;
 
     return (
         <>
-            {selectedPackage && (
+            {selectedSummary && (
                 <div className="mb-6 rounded-2xl bg-white border-2 border-[#F7C429] p-4 sm:p-5 flex items-start justify-between gap-4 shadow-xs">
                     <div>
                         <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.14em] text-[#1C1C1C]/70 block mb-1">
-                            Ausgewähltes Paket
+                            {customCalculation ? 'Deine Projekt-Kalkulation' : 'Ausgewähltes Paket'}
                         </span>
                         <p className="font-[var(--font-vollkorn)] font-bold text-lg text-[#1C1C1C] leading-snug">
-                            {selectedPackage}
+                            {selectedSummary}
                         </p>
                     </div>
                     <Link

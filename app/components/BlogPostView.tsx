@@ -8,9 +8,11 @@ import {
   Clock,
   ExternalLink,
   MapPin,
+  Sparkles,
   User,
 } from 'lucide-react';
 import type { BlogPost } from '../data/blogData';
+import { SERVICES_OVERVIEW } from '../data/servicesData';
 
 interface BlogPostViewProps {
   post: BlogPost;
@@ -231,8 +233,27 @@ export default function BlogPostView({
             ))}
           </div>
 
-          {/* Regional Services Links */}
+          {/* Service Pillar Links */}
           <div className="mt-14 pt-10 border-t border-[#1C1C1C]/10">
+            <div className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-4">
+              <Sparkles className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
+              Passende Leistungen &amp; Lösungen
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              {SERVICES_OVERVIEW.map((srv) => (
+                <Link
+                  key={srv.slug}
+                  href={srv.href}
+                  className="px-4 py-2 rounded-full bg-white border border-[#1C1C1C]/10 text-sm font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors"
+                >
+                  {srv.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          {/* Regional Services Links */}
+          <div className="mt-8 pt-8 border-t border-[#1C1C1C]/10">
             <div className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-4">
               <MapPin className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
               Unsere Leistungen in deiner Region

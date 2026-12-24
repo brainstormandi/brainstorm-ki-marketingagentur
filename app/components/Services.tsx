@@ -7,30 +7,9 @@ import ScrollReveal from './ScrollReveal';
 
 // ally.co Section 3: "We handle Everything for you." — dark section, numbered cards
 const Services = () => {
-    const servicesSchema = {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "@id": "https://ki-marketingagentur.jetzt/#services-list",
-        "itemListElement": SERVICES.map((service, index) => ({
-            "@type": "ListItem",
-            "position": index + 1,
-            "item": {
-                "@type": "Service",
-                "name": service.title,
-                "description": service.description,
-                "provider": {
-                    "@type": "LocalBusiness",
-                    "@id": "https://ki-marketingagentur.jetzt/#organization",
-                    "name": "BrainStorm KI Werbeagentur"
-                }
-            }
-        }))
-    };
-
     return (
         <section id="loesungen" className="scroll-mt-20 bg-[#1C1C1C] text-white py-24 md:py-32 lg:py-36 relative">
             <div id="services" className="sr-only" aria-hidden="true" />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema) }} />
 
             <div className="max-w-[1440px] mx-auto px-6 md:px-12">
 
@@ -53,25 +32,33 @@ const Services = () => {
                         </p>
                     </ScrollReveal>
                 </div>
-                           {/* ── NUMBERED SERVICE CARDS (3 columns, 1 and 3 highlighted subtly, giant numbers bottom-right) ── */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+
+                {/* ── NUMBERED SERVICE CARDS (compact stacked on mobile, 3-col grid on desktop) ── */}
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
                     {SERVICES.map((service, index) => {
                         const isHighlighted = index === 0 || index === 2 || index === 4;
                         return (
                             <ScrollReveal key={index} delay={index * 80} animation="reveal-up">
-                                <div className={`relative overflow-hidden p-7 md:p-8 flex flex-col h-full min-h-[250px] rounded-2xl transition-all duration-200 ${
-                                    isHighlighted
-                                        ? 'bg-[#2D2D2D] border border-transparent text-white hover:bg-[#363636]'
-                                        : 'bg-[#242424] border border-white/5 text-white hover:bg-[#2A2A2A] hover:border-white/10'
-                                }`}>
+                                <div
+                                    onPointerMove={(e) => {
+                                        const rect = e.currentTarget.getBoundingClientRect();
+                                        e.currentTarget.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
+                                        e.currentTarget.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
+                                    }}
+                                    className={`spotlight-card relative overflow-hidden p-5 sm:p-6 md:p-8 flex flex-col h-full md:min-h-[250px] rounded-2xl transition-all duration-200 ${
+                                        isHighlighted
+                                            ? 'bg-[#2D2D2D] border border-transparent text-white hover:bg-[#363636]'
+                                            : 'bg-[#242424] border border-white/5 text-white hover:bg-[#2A2A2A] hover:border-white/10'
+                                    }`}
+                                >
                                     {/* Faint giant background number in bottom-right */}
-                                    <span className="absolute -bottom-10 -right-6 font-[var(--font-vollkorn)] text-[220px] font-black pointer-events-none select-none leading-none z-0 text-white/[0.02]">
+                                    <span className="absolute -bottom-10 -right-6 font-[var(--font-vollkorn)] text-[170px] md:text-[220px] font-black pointer-events-none select-none leading-none z-0 text-white/[0.02]" aria-hidden="true">
                                         {index + 1}
                                     </span>
- 
+
                                     {/* Card Header with Icon & Title */}
-                                    <div className="flex items-center gap-3.5 mb-5 relative z-10">
-                                        <div className={`w-11 h-11 rounded-xl border flex items-center justify-center shrink-0 [&>svg]:w-5.5 [&>svg]:h-5.5 [&>svg]:text-[#F7C429] ${
+                                    <div className="flex items-center gap-3 mb-3.5 md:mb-5 relative z-10">
+                                        <div className={`w-10 h-10 md:w-11 md:h-11 rounded-xl border flex items-center justify-center shrink-0 [&>svg]:w-5 [&>svg]:h-5 md:[&>svg]:w-5.5 md:[&>svg]:h-5.5 [&>svg]:text-[#F7C429] ${
                                             isHighlighted ? 'border-transparent bg-[#F7C429]/10' : 'border-white/10 bg-white/5'
                                         }`}>
                                             {service.icon}
@@ -80,25 +67,25 @@ const Services = () => {
                                             {service.title}
                                         </h3>
                                     </div>
- 
+
                                     {/* Description */}
-                                    <p className="font-[var(--font-inter)] text-[15px] sm:text-base leading-relaxed flex-grow relative z-10 text-white/80">
+                                    <p className="font-[var(--font-inter)] text-[14.5px] sm:text-[15px] md:text-base leading-snug md:leading-relaxed flex-grow relative z-10 text-white/80">
                                         {service.description}
                                     </p>
- 
+
                                     {/* Stat Footer */}
                                     {service.stat && (
-                                        <div className="mt-6 pt-4 border-t border-white/15 relative z-10">
+                                        <div className="mt-4 pt-3.5 md:mt-6 md:pt-4 border-t border-white/15 relative z-10">
                                             <span className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-bold block text-[#F7C429] tabular-nums">
                                                 {service.stat.value}
                                             </span>
-                                            <span className="font-[var(--font-inter)] text-sm font-semibold uppercase tracking-wider block mt-1 text-white/70">
+                                            <span className="font-[var(--font-inter)] text-xs sm:text-sm font-semibold uppercase tracking-wider block mt-0.5 md:mt-1 text-white/70">
                                                 {service.stat.label}
                                             </span>
                                             {service.serviceHref && (
                                                 <Link
                                                     href={service.serviceHref}
-                                                    className="inline-flex items-center gap-1.5 mt-4 text-[15px] font-[var(--font-inter)] font-bold text-[#F7C429] hover:text-white transition-colors group"
+                                                    className="inline-flex items-center gap-1.5 mt-2 md:mt-3 min-h-[44px] md:min-h-0 text-[15px] font-[var(--font-inter)] font-bold text-[#F7C429] hover:text-white transition-colors group"
                                                 >
                                                     <span>{service.serviceLabel}</span>
                                                     <ArrowRight className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-1" />
@@ -107,7 +94,7 @@ const Services = () => {
                                             {service.guideLink && (
                                                 <Link
                                                     href={service.guideLink.href}
-                                                    className="inline-flex items-center gap-1.5 mt-2 block text-sm font-[var(--font-inter)] font-medium text-white/70 hover:text-white transition-colors group"
+                                                    className="inline-flex items-center gap-1.5 min-h-[40px] md:min-h-0 md:mt-2 text-sm font-[var(--font-inter)] font-medium text-white/70 hover:text-white transition-colors group"
                                                 >
                                                     <span>{service.guideLink.label}</span>
                                                     <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-1" />

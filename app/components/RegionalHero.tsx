@@ -32,6 +32,12 @@ export default function RegionalHero({
 
   return (
     <section className="w-full bg-[#F5EFE6] overflow-hidden flex flex-col relative pt-8 sm:pt-12 lg:pt-0 lg:h-[calc(100vh-96px)] lg:min-h-[680px]">
+      <link
+        rel="preload"
+        as="image"
+        href="/video/werbeagentur-ki-video-3-poster.webp"
+        type="image/webp"
+      />
       {/* Video Background - matches Startseite Hero.tsx */}
       <div className="relative w-full aspect-video lg:absolute lg:inset-0 lg:w-full lg:h-full lg:aspect-auto z-0 order-1 lg:order-none">
         <video
