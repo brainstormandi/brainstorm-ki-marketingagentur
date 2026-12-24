@@ -14,36 +14,20 @@ import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import WienFAQ from './WienFAQ';
-import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur & Webdesign Wien | Webseite, Landingpage, SEO & KI",
+  title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
   description: "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Innovative KI-Strategien, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO) in 5-7 Tagen!",
   keywords: [
     "werbeagentur wien",
-    "webseite wien",
-    "landingpage wien",
-    "landingpage erstellen lassen wien",
     "webdesign wien",
-    "homepage wien",
-    "webseite erstellen lassen wien",
-    "homepage erstellen lassen wien",
-    "webagentur wien",
-    "seo agentur wien",
-    "suchmaschinenoptimierung wien",
+    "webseite wien",
     "seo wien",
-    "geo wien",
-    "ki suche wien",
-    "ki werbeagentur wien",
-    "ki agentur wien",
-    "social recruiting wien",
-    "mitarbeitergewinnung wien",
-    "online marketing wien",
-    "werbeagentur mödling",
-    "werbeagentur schwechat"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur & Webdesign Wien | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
     description: "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Suchmaschinenoptimierung (SEO) & KI-Sichtbarkeit (GEO).",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-wien",
     siteName: "BrainStorm KI Werbeagentur",
@@ -53,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur & Webdesign Wien | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Wien & Umgebung.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -61,10 +45,10 @@ export const metadata: Metadata = {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-wien",
   },
   other: {
-    "geo.region": "AT-9",
-    "geo.placename": "Wien, Österreich",
-    "geo.position": "48.2082;16.3738",
-    "ICBM": "48.2082, 16.3738",
+    "geo.region": "AT-3",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Wien)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -91,12 +75,9 @@ export default function WerbeagenturWien() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Wien",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Wien",
-      "Webagentur Wien",
-      "SEO Agentur Wien",
-      "KI Werbeagentur Wien"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#localbusiness",
@@ -117,8 +98,8 @@ export default function WerbeagenturWien() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.2082,
-      "longitude": 16.3738
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -134,16 +115,12 @@ export default function WerbeagenturWien() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Wien",
-      "Webseite Wien",
-      "Landingpage Wien",
-      "Webdesign Wien",
-      "Homepage erstellen Wien",
-      "Suchmaschinenoptimierung (SEO) Wien",
-      "Generative Engine Optimization (GEO) Wien",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Wien",
-      "Social Recruiting & Mitarbeitergewinnung Wien"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -182,7 +159,7 @@ export default function WerbeagenturWien() {
     "@type": "WebPage",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#webpage",
     "url": "https://ki-marketingagentur.jetzt/werbeagentur-wien",
-    "name": "Werbeagentur & Webdesign Wien | Webseite, Landingpage, SEO & KI",
+    "name": "Werbeagentur & Webdesign Wien | BrainStorm KI",
     "description": "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Innovative KI-Strategien, Suchmaschinenoptimierung (SEO) und GEO.",
     "inLanguage": "de-AT",
     "isPartOf": {

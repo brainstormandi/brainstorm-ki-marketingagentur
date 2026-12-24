@@ -14,36 +14,20 @@ import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import LinzFAQ from './LinzFAQ';
-import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur Linz | Webseite, Landingpage, SEO & KI-Marketing",
+  title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
   description: "Deine KI-Werbeagentur für den Wirtschaftsraum Linz & OÖ. Wir kreieren Business-Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und GEO, die Besucher in Kunden und Fachkräfte verwandeln.",
   keywords: [
     "werbeagentur linz",
-    "webseite linz",
-    "landingpage linz",
-    "landingpage erstellen lassen linz",
     "webdesign linz",
-    "homepage linz",
-    "webseite erstellen lassen linz",
-    "homepage erstellen lassen linz",
-    "webagentur linz",
-    "seo agentur linz",
-    "suchmaschinenoptimierung linz",
+    "webseite linz",
     "seo linz",
-    "geo linz",
-    "ki suche linz",
-    "ki werbeagentur linz",
-    "ki agentur linz",
-    "social recruiting linz",
-    "mitarbeitergewinnung linz",
-    "online marketing linz",
-    "werbeagentur oberösterreich",
-    "werbeagentur linz-land"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur Linz | Webseite, Landingpage, SEO & KI-Marketing",
+    title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
     description: "Deine KI-Webagentur für den Wirtschaftsraum Linz. Business-Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO).",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-linz",
     siteName: "BrainStorm KI Werbeagentur",
@@ -53,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur Linz | Webseite, Landingpage, SEO & KI-Marketing",
+    title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Linz & Oberösterreich.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -61,10 +45,10 @@ export const metadata: Metadata = {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-linz",
   },
   other: {
-    "geo.region": "AT-4",
-    "geo.placename": "Linz, Oberösterreich",
-    "geo.position": "48.3069;14.2858",
-    "ICBM": "48.3069, 14.2858",
+    "geo.region": "AT-3",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Linz)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -91,12 +75,9 @@ export default function WerbeagenturLinz() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Linz",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Linz",
-      "Webagentur Linz",
-      "SEO Agentur Linz",
-      "KI Werbeagentur Linz"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-linz#localbusiness",
@@ -117,8 +98,8 @@ export default function WerbeagenturLinz() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.3069,
-      "longitude": 14.2858
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -139,16 +120,12 @@ export default function WerbeagenturLinz() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Linz",
-      "Webseite Linz",
-      "Landingpage Linz",
-      "Webdesign Linz",
-      "Homepage erstellen Linz",
-      "Suchmaschinenoptimierung (SEO) Linz",
-      "Generative Engine Optimization (GEO) Linz",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Linz",
-      "Social Recruiting & Mitarbeitergewinnung Linz"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

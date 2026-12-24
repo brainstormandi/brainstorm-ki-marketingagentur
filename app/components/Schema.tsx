@@ -6,9 +6,9 @@ export function GlobalSchema() {
         "@context": "https://schema.org",
         "@type": "AdvertisingAgency",
         "@id": "https://ki-marketingagentur.jetzt/#organization",
-        "name": "BrainStorm Werbeagentur",
+        "name": "BrainStorm KI Werbeagentur",
         "alternateName": [
-            "BrainStorm KI Werbeagentur",
+            "BrainStorm Werbeagentur",
             "BrainStorm Werbeagentur Seitenstetten",
             "BrainStorm KI"
         ],
@@ -125,9 +125,9 @@ export function HomeSchema() {
         "@context": "https://schema.org",
         "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
         "@id": "https://ki-marketingagentur.jetzt/#localbusiness",
-        "name": "BrainStorm - KI Webdesign, Werbeagentur & SEO",
+        "name": "BrainStorm KI Werbeagentur",
         "alternateName": [
-            "BrainStorm KI Werbeagentur",
+            "BrainStorm Werbeagentur",
             "BrainStorm Werbeagentur Seitenstetten"
         ],
         "image": [

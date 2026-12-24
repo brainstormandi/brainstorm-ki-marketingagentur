@@ -12,7 +12,7 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ki-marketingagentur.jetzt"),
-  title: "BrainStorm KI | Werbeagentur, Webseite, Landingpage, SEO & KI",
+  title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
   description: "Moderne Webseiten, verkaufsstarke Landingpages, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO & KI-Automatisierung für KMUs in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg & Wien. Live in 5-7 Tagen!",
   keywords: [
     "BrainStorm KI Werbeagentur",
@@ -28,19 +28,19 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Andreas Sturm" }],
   creator: "Andreas Sturm",
-  publisher: "BrainStorm Werbeagentur",
+  publisher: "BrainStorm KI Werbeagentur",
   openGraph: {
-    title: "BrainStorm KI | Werbeagentur, Webseite, Landingpage, SEO & KI",
+    title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
     description: "Moderne Webseiten, verkaufsstarke Landingpages, Social Recruiting, SEO/GEO & KI-Automatisierung für KMUs im Mostviertel, NÖ, OÖ, Salzburg & Wien. Live in 5-7 Tagen.",
     url: "https://ki-marketingagentur.jetzt",
-    siteName: "BrainStorm Werbeagentur",
+    siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BrainStorm KI | Werbeagentur, Webseite, Landingpage, SEO & KI",
+    title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
     description: "Moderne Webseiten, Landingpages, Social Recruiting, SEO/GEO & KI-Automatisierung für KMUs. Live in 5-7 Tagen.",
     creator: "@andi_sturm",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],

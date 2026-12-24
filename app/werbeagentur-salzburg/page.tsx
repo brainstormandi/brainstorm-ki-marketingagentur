@@ -17,33 +17,18 @@ import SalzburgFAQ from './SalzburgFAQ';
 import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur Salzburg | Webseite, Landingpage, SEO & KI-Marketing",
+  title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
   description: "Deine Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Salzburg. Live in 5-7 Tagen. Jetzt anfragen!",
   keywords: [
     "werbeagentur salzburg",
-    "webseite salzburg",
-    "landingpage salzburg",
-    "landingpage erstellen lassen salzburg",
     "webdesign salzburg",
-    "homepage salzburg",
-    "webseite erstellen lassen salzburg",
-    "homepage erstellen lassen salzburg",
-    "webagentur salzburg",
-    "seo agentur salzburg",
-    "suchmaschinenoptimierung salzburg",
+    "webseite salzburg",
     "seo salzburg",
-    "geo salzburg",
-    "ki suche salzburg",
-    "ki werbeagentur salzburg",
-    "ki agentur salzburg",
-    "social recruiting salzburg",
-    "mitarbeitergewinnung salzburg",
-    "online marketing salzburg",
-    "werbeagentur flachgau",
-    "werbeagentur hallein"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur Salzburg | Webseite, Landingpage, SEO & KI-Marketing",
+    title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
     description: "Deine Experten für Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Salzburg.",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
     siteName: "BrainStorm KI Werbeagentur",
@@ -53,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur Salzburg | Webseite, Landingpage, SEO & KI-Marketing",
+    title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Salzburg & Region.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -61,10 +46,10 @@ export const metadata: Metadata = {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
   },
   other: {
-    "geo.region": "AT-5",
-    "geo.placename": "Salzburg, Österreich",
-    "geo.position": "47.8095;13.0550",
-    "ICBM": "47.8095, 13.0550",
+    "geo.region": "AT-3",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Salzburg)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -91,12 +76,9 @@ export default function WerbeagenturSalzburg() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Salzburg",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Salzburg",
-      "Webagentur Salzburg",
-      "SEO Agentur Salzburg",
-      "KI Werbeagentur Salzburg"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg#localbusiness",
@@ -117,8 +99,8 @@ export default function WerbeagenturSalzburg() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 47.8095,
-      "longitude": 13.0550
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -139,16 +121,12 @@ export default function WerbeagenturSalzburg() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Salzburg",
-      "Webseite Salzburg",
-      "Landingpage Salzburg",
-      "Webdesign Salzburg",
-      "Homepage erstellen Salzburg",
-      "Suchmaschinenoptimierung (SEO) Salzburg",
-      "Generative Engine Optimization (GEO) Salzburg",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Salzburg",
-      "Social Recruiting & Mitarbeitergewinnung Salzburg"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

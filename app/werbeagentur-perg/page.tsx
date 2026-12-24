@@ -14,37 +14,20 @@ import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import PergFAQ from './PergFAQ';
-import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur Perg | Webseite, Landingpage, SEO & KI für das Mühlviertel",
+  title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
   description: "Deine KI-Werbeagentur für Perg, das Machland und das Mühlviertel! Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO). Jetzt anfragen!",
   keywords: [
     "werbeagentur perg",
-    "webseite perg",
-    "landingpage perg",
-    "landingpage erstellen lassen perg",
     "webdesign perg",
-    "homepage perg",
-    "webseite erstellen lassen perg",
-    "homepage erstellen lassen perg",
-    "webagentur perg",
-    "seo agentur perg",
-    "suchmaschinenoptimierung perg",
+    "webseite perg",
     "seo perg",
-    "geo perg",
-    "ki suche perg",
-    "ki werbeagentur perg",
-    "ki agentur perg",
-    "social recruiting perg",
-    "mitarbeitergewinnung perg",
-    "werbeagentur mühlviertel",
-    "werbeagentur machland",
-    "werbeagentur schwertberg",
-    "werbeagentur mauthausen"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur Perg | Webseite, Landingpage, SEO & KI für das Mühlviertel",
+    title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
     description: "Deine KI-Werbeagentur für das Machland und Perg! Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit.",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-perg",
     siteName: "BrainStorm KI Werbeagentur",
@@ -54,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur Perg | Webseite, Landingpage, SEO & KI für das Mühlviertel",
+    title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Perg & das Machland.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -62,10 +45,10 @@ export const metadata: Metadata = {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-perg",
   },
   other: {
-    "geo.region": "AT-4",
-    "geo.placename": "Perg, Mühlviertel, Oberösterreich",
-    "geo.position": "48.2505;14.6353",
-    "ICBM": "48.2505, 14.6353",
+    "geo.region": "AT-3",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Perg)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -92,12 +75,9 @@ export default function WerbeagenturPerg() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Perg",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Perg",
-      "Webagentur Perg",
-      "SEO Agentur Perg",
-      "KI Werbeagentur Perg"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-perg#localbusiness",
@@ -118,8 +98,8 @@ export default function WerbeagenturPerg() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.2505,
-      "longitude": 14.6353
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -145,16 +125,12 @@ export default function WerbeagenturPerg() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Perg",
-      "Webseite Perg",
-      "Landingpage Perg",
-      "Webdesign Perg",
-      "Homepage erstellen Perg",
-      "Suchmaschinenoptimierung (SEO) Perg",
-      "Generative Engine Optimization (GEO) Perg",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Perg",
-      "Social Recruiting & Mitarbeitergewinnung Perg"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

@@ -393,7 +393,86 @@ export default function PreisePage() {
               </h2>
             </ScrollReveal>
 
-            <div className="overflow-x-auto rounded-2xl border border-[#1C1C1C]/15 shadow-xs">
+            {/* Mobile Comparison View (zero horizontal scroll) */}
+            <div className="md:hidden">
+              <div className="grid grid-cols-3 gap-2 mb-4">
+                {PACKAGES.map((pkg) => {
+                  const isMiddle = Boolean(pkg.highlight);
+                  const shortLabel =
+                    pkg.id === 'sprint'
+                      ? 'Sprint'
+                      : pkg.id === 'kombi'
+                      ? 'Kombi'
+                      : 'Wachstum';
+                  return (
+                    <div
+                      key={pkg.id}
+                      className={`rounded-xl border p-2.5 text-center ${
+                        isMiddle
+                          ? 'bg-[#F7C429] border-[#F7C429] text-[#1C1C1C]'
+                          : 'bg-[#F5EFE6]/75 border-[#1C1C1C]/12 text-[#1C1C1C]'
+                      }`}
+                    >
+                      <span className="font-[var(--font-vollkorn)] text-[15px] font-bold block leading-tight">
+                        {shortLabel}
+                      </span>
+                      <span
+                        className={`font-[var(--font-inter)] text-xs font-bold tabular-nums mt-0.5 block ${
+                          isMiddle ? 'text-[#1C1C1C]' : 'text-[#1C1C1C]/70'
+                        }`}
+                      >
+                        {pkg.price}
+                      </span>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="space-y-3">
+                {COMPARISON_ROWS.map((row) => {
+                  const tiers = [
+                    { key: 'sprint', label: 'Sprint', price: PACKAGES[0].price, val: row.sprint, isMiddle: false },
+                    { key: 'kombi', label: 'Kombi', price: PACKAGES[1].price, val: row.kombi, isMiddle: true },
+                    { key: 'wachstum', label: 'Wachstum', price: PACKAGES[2].price, val: row.wachstum, isMiddle: false },
+                  ];
+                  return (
+                    <div
+                      key={row.label}
+                      className="rounded-2xl border border-[#1C1C1C]/15 bg-white overflow-hidden shadow-xs"
+                    >
+                      <div className="bg-[#F5EFE6]/75 px-4 py-3 border-b border-[#1C1C1C]/10 font-[var(--font-inter)] text-[14.5px] font-bold text-[#1C1C1C] leading-snug">
+                        {row.label}
+                      </div>
+                      <div className="divide-y divide-[#1C1C1C]/8">
+                        {tiers.map((tier) => (
+                          <div
+                            key={tier.key}
+                            className={`px-4 py-3 flex items-center justify-between gap-4 ${
+                              tier.isMiddle ? 'bg-[#F7C429]/15' : 'bg-white'
+                            }`}
+                          >
+                            <div className="shrink-0">
+                              <span className="font-[var(--font-inter)] text-[14px] font-bold text-[#1C1C1C] block leading-tight">
+                                {tier.label}
+                              </span>
+                              <span className="font-[var(--font-inter)] text-[11.5px] font-medium text-[#1C1C1C]/60 tabular-nums block mt-0.5">
+                                {tier.price} netto
+                              </span>
+                            </div>
+                            <div className="text-right min-w-0">
+                              {renderCell(tier.val, tier.isMiddle)}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Desktop Comparison Table */}
+            <div className="hidden md:block overflow-x-auto rounded-2xl border border-[#1C1C1C]/15 shadow-xs">
               <table className="w-full min-w-[700px] border-collapse text-left">
                 <thead>
                   <tr className="border-b border-[#1C1C1C]/15">

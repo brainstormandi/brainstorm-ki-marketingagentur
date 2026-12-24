@@ -14,36 +14,20 @@ import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import SteyrFAQ from './SteyrFAQ';
-import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur & Webdesign Steyr | Webseite, Landingpage, SEO & KI",
+  title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
   description: "Die Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Marketing in Steyr. Persönliche Vor-Ort-Betreuung & live in 5-7 Tagen. Jetzt Website anfragen!",
   keywords: [
     "werbeagentur steyr",
-    "webseite steyr",
-    "landingpage steyr",
-    "landingpage erstellen lassen steyr",
     "webdesign steyr",
-    "homepage steyr",
-    "webseite erstellen lassen steyr",
-    "homepage erstellen lassen steyr",
-    "webagentur steyr",
-    "seo agentur steyr",
-    "suchmaschinenoptimierung steyr",
+    "webseite steyr",
     "seo steyr",
-    "geo steyr",
-    "ki suche steyr",
-    "ki werbeagentur steyr",
-    "ki agentur steyr",
-    "social recruiting steyr",
-    "mitarbeitergewinnung steyr",
-    "online marketing steyr",
-    "werbeagentur steyr-land",
-    "werbeagentur garsten"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur & Webdesign Steyr | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
     description: "Die Experten für Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Steyr. Persönliche Vor-Ort-Betreuung!",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
     siteName: "BrainStorm KI Werbeagentur",
@@ -53,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur & Webdesign Steyr | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Steyr & Steyr-Land.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -61,10 +45,10 @@ export const metadata: Metadata = {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
   },
   other: {
-    "geo.region": "AT-4",
-    "geo.placename": "Steyr, Oberösterreich",
-    "geo.position": "48.0427;14.4213",
-    "ICBM": "48.0427, 14.4213",
+    "geo.region": "AT-3",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Steyr)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -91,12 +75,9 @@ export default function WerbeagenturSteyr() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Steyr",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Steyr",
-      "Webagentur Steyr",
-      "SEO Agentur Steyr",
-      "KI Werbeagentur Steyr"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-steyr#localbusiness",
@@ -117,8 +98,8 @@ export default function WerbeagenturSteyr() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.0427,
-      "longitude": 14.4213
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -139,16 +120,12 @@ export default function WerbeagenturSteyr() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Steyr",
-      "Webseite Steyr",
-      "Landingpage Steyr",
-      "Webdesign Steyr",
-      "Homepage erstellen Steyr",
-      "Suchmaschinenoptimierung (SEO) Steyr",
-      "Generative Engine Optimization (GEO) Steyr",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Steyr",
-      "Social Recruiting & Mitarbeitergewinnung Steyr"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

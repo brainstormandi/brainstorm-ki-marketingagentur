@@ -72,7 +72,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       publishedTime: isoDate,
       modifiedTime: modifiedIsoDate,
       locale: 'de_AT',
-      siteName: 'BrainStorm Werbeagentur',
+      siteName: 'BrainStorm KI Werbeagentur',
     },
     twitter: {
       card: 'summary_large_image',
@@ -158,7 +158,7 @@ export default async function BlogPostPage(props: Props) {
     "publisher": {
       "@type": "Organization",
       "@id": "https://ki-marketingagentur.jetzt/#organization",
-      "name": "BrainStorm Werbeagentur",
+      "name": "BrainStorm KI Werbeagentur",
       "url": "https://ki-marketingagentur.jetzt",
       "logo": {
         "@type": "ImageObject",

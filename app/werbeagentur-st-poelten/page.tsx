@@ -14,37 +14,20 @@ import ScrollReveal from '../components/ScrollReveal';
 import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import StPoeltenFAQ from './StPoeltenFAQ';
-import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur & Webdesign St. Pölten | Webseite, Landingpage, SEO & KI",
+  title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
   description: "Deine KI-Werbeagentur für St. Pölten & Niederösterreich. Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO) für mehr Kunden & Fachkräfte.",
   keywords: [
     "werbeagentur st. pölten",
-    "werbeagentur st pölten",
-    "webseite st. pölten",
-    "webseite st pölten",
-    "landingpage st. pölten",
-    "landingpage st pölten",
-    "landingpage erstellen lassen st. pölten",
     "webdesign st. pölten",
-    "homepage st. pölten",
-    "webseite erstellen lassen st. pölten",
-    "webagentur st. pölten",
-    "seo agentur st. pölten",
-    "suchmaschinenoptimierung st. pölten",
-    "suchmaschinenoptimierung st pölten",
+    "webseite st. pölten",
     "seo st. pölten",
-    "geo st. pölten",
-    "ki suche st. pölten",
-    "ki werbeagentur st. pölten",
-    "ki agentur st. pölten",
-    "social recruiting st. pölten",
-    "mitarbeitergewinnung st. pölten",
-    "werbeagentur niederösterreich"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur & Webdesign St. Pölten | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
     description: "Deine KI-Werbeagentur für St. Pölten & Umgebung. Moderne Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO).",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten",
     siteName: "BrainStorm KI Werbeagentur",
@@ -54,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur & Webdesign St. Pölten | Webseite, Landingpage, SEO & KI",
+    title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für St. Pölten & NÖ.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -63,9 +46,9 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "AT-3",
-    "geo.placename": "St. Pölten, Niederösterreich",
-    "geo.position": "48.2047;15.6256",
-    "ICBM": "48.2047, 15.6256",
+    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet St. Pölten)",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -92,12 +75,9 @@ export default function WerbeagenturStPoelten() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO St. Pölten",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur St. Pölten",
-      "Webagentur St. Pölten",
-      "SEO Agentur St. Pölten",
-      "KI Werbeagentur St. Pölten"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten#localbusiness",
@@ -118,8 +98,8 @@ export default function WerbeagenturStPoelten() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.2047,
-      "longitude": 15.6256
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -140,16 +120,12 @@ export default function WerbeagenturStPoelten() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur St. Pölten",
-      "Webseite St. Pölten",
-      "Landingpage St. Pölten",
-      "Webdesign St. Pölten",
-      "Homepage erstellen St. Pölten",
-      "Suchmaschinenoptimierung (SEO) St. Pölten",
-      "Generative Engine Optimization (GEO) St. Pölten",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung St. Pölten",
-      "Social Recruiting & Mitarbeitergewinnung St. Pölten"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",

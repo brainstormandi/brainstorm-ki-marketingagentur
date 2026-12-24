@@ -18,35 +18,18 @@ import { AMSTETTEN_FAQS } from './amstettenData';
 import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
-  title: "Werbeagentur Amstetten | Webseite, Landingpage, SEO & KI | BrainStorm",
+  title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
   description: "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. BrainStorm KI Werbeagentur: Dein lokaler Partner für Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel. Live in 5-7 Tagen!",
   keywords: [
     "werbeagentur amstetten",
-    "webseite amstetten",
-    "landingpage amstetten",
-    "landingpage erstellen lassen amstetten",
     "webdesign amstetten",
-    "homepage amstetten",
-    "webseite erstellen lassen amstetten",
-    "homepage erstellen lassen amstetten",
-    "webdesigner amstetten",
-    "webagentur amstetten",
-    "seo agentur amstetten",
-    "suchmaschinenoptimierung amstetten",
+    "webseite amstetten",
     "seo amstetten",
-    "geo amstetten",
-    "ki suche amstetten",
-    "ki werbeagentur amstetten",
-    "ki agentur amstetten",
-    "social recruiting amstetten",
-    "mitarbeitergewinnung amstetten",
-    "online marketing amstetten",
-    "werbeagentur mostviertel",
-    "werbeagentur seitenstetten",
-    "werbeagentur niederösterreich"
+    "geo ki suche",
+    "brainstorm ki werbeagentur"
   ],
   openGraph: {
-    title: "Werbeagentur Amstetten | Webseite, Landingpage, SEO & KI | BrainStorm",
+    title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
     description: "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel.",
     url: "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
     siteName: "BrainStorm KI Werbeagentur",
@@ -56,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Werbeagentur Amstetten | Webseite, Landingpage, SEO & KI | BrainStorm",
+    title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
     description: "Webseite & Landingpage in Amstetten erstellen lassen. SEO, GEO & KI-Marketing in 5-7 Tagen.",
     images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
   },
@@ -65,9 +48,9 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "AT-3",
-    "geo.placename": "Amstetten, Mostviertel, Niederösterreich",
-    "geo.position": "48.1219;14.8721",
-    "ICBM": "48.1219, 14.8721",
+    "geo.placename": "Seitenstetten, Bezirk Amstetten, Mostviertel",
+    "geo.position": "48.0353;14.6534",
+    "ICBM": "48.0353, 14.6534",
   },
 };
 
@@ -75,12 +58,9 @@ export default function WerbeagenturAmstetten() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur, Webdesign & SEO Amstetten",
+    "name": "BrainStorm KI Werbeagentur",
     "alternateName": [
-      "Werbeagentur Amstetten",
-      "Webagentur Amstetten",
-      "SEO Agentur Amstetten",
-      "KI Werbeagentur Amstetten"
+      "BrainStorm Werbeagentur"
     ],
     "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten#localbusiness",
@@ -101,8 +81,8 @@ export default function WerbeagenturAmstetten() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 48.1219,
-      "longitude": 14.8721
+      "latitude": 48.0353,
+      "longitude": 14.6534
     },
     "areaServed": [
       {
@@ -128,17 +108,12 @@ export default function WerbeagenturAmstetten() {
       }
     ],
     "knowsAbout": [
-      "Werbeagentur Amstetten",
-      "Webseite Amstetten",
-      "Landingpage Amstetten",
-      "Webdesign Amstetten",
-      "Homepage erstellen Amstetten",
-      "Suchmaschinenoptimierung (SEO) Amstetten",
-      "Generative Engine Optimization (GEO) Amstetten",
-      "KI-Suche Optimierung (ChatGPT, Perplexity, Gemini)",
-      "KI-Marketing & Prozessautomatisierung Amstetten",
-      "Social Recruiting & Mitarbeitergewinnung Mostviertel",
-      "Barrierefreie Webseiten BFSG 2025"
+      "Webdesign & Landingpages",
+      "Suchmaschinenoptimierung (SEO)",
+      "Generative Engine Optimization (GEO)",
+      "Social Recruiting",
+      "KI-Videoproduktion",
+      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -185,7 +160,7 @@ export default function WerbeagenturAmstetten() {
     "@type": "WebPage",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten#webpage",
     "url": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
-    "name": "Werbeagentur Amstetten | Webseite, Landingpage, SEO, GEO & KI | BrainStorm",
+    "name": "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
     "description": "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. Dein lokaler Partner für Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel.",
     "inLanguage": "de-AT",
     "isPartOf": {
