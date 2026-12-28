@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { blogPosts } from '../data/blogData';
+import { INDUSTRIES_OVERVIEW } from '../data/industriesData';
 
 interface NeighborLink {
   href: string;
@@ -93,21 +94,49 @@ export default function RegionalInternalLinks({
               >
                 {homeAnchor}
               </Link>
-              , vergleiche unsere{' '}
+              {' '}– von{' '}
+              <Link
+                href="/webdesign-landingpages"
+                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+              >
+                Webdesign &amp; Landingpages
+              </Link>{' '}
+              über{' '}
+              <Link
+                href="/ki-videoproduktion"
+                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+              >
+                KI-Videoproduktion
+              </Link>{' '}
+              bis zu unseren{' '}
               <Link
                 href="/preise"
                 className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
               >
-                transparenten Webdesign-Fixpreise
+                transparenten Webdesign-Fixpreisen
+              </Link>
+              . Lerne{' '}
+              <Link
+                href="/ueber-uns"
+                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+              >
+                unser Team &amp; 32 Jahre Erfahrung
               </Link>{' '}
-              oder sichere dir einen{' '}
+              kennen, sichere dir einen{' '}
               <Link
                 href="/#gratis-check"
                 className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
               >
                 kostenlosen Webseiten-Check
-              </Link>
-              .
+              </Link>{' '}
+              oder nimm{' '}
+              <Link
+                href="/kontakt"
+                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+              >
+                direkt Kontakt
+              </Link>{' '}
+              auf.
             </p>
           </div>
 
@@ -127,6 +156,24 @@ export default function RegionalInternalLinks({
                 </Link>
               ))}
             </div>
+          </div>
+        </div>
+
+        {/* Branchenlösungen für die Region */}
+        <div className="mt-8 pt-8 border-t border-[#1C1C1C]/10">
+          <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-widest text-[#1C1C1C]/70 block mb-3">
+            Branchenlösungen für {cityName}
+          </span>
+          <div className="flex flex-wrap gap-2.5">
+            {INDUSTRIES_OVERVIEW.map((item) => (
+              <Link
+                key={item.slug}
+                href={item.href}
+                className="px-3.5 py-1.5 rounded-full bg-white border border-[#1C1C1C]/10 text-[14px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors"
+              >
+                {item.name}
+              </Link>
+            ))}
           </div>
         </div>
       </div>

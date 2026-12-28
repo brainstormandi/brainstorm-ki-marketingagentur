@@ -186,50 +186,55 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                 />
                             </button>
 
-                            {openDropdown === 'leistungen' && (
-                                <div
-                                    role="menu"
-                                    aria-label="Leistungen"
-                                    className="absolute left-0 top-full pt-3 z-50 w-[400px]"
-                                >
-                                    <div className="bg-white rounded-2xl border border-[#1C1C1C]/12 shadow-[0_24px_50px_-18px_rgba(28,28,28,0.22)] p-4">
-                                        <div className="flex flex-col gap-1">
-                                            {SERVICES_OVERVIEW.map((srv) => (
-                                                <Link
-                                                    key={srv.slug}
-                                                    href={srv.href}
-                                                    role="menuitem"
-                                                    onClick={() => setOpenDropdown(null)}
-                                                    className="px-3.5 py-2.5 rounded-xl hover:bg-[#F5EFE6] transition-colors flex items-start justify-between gap-3 no-underline group/item"
-                                                >
-                                                    <div>
-                                                        <span className="font-[var(--font-inter)] text-[15px] font-semibold text-[#1C1C1C] block leading-snug">
-                                                            {srv.name}
-                                                        </span>
-                                                        <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 block mt-0.5 leading-snug">
-                                                            {srv.shortDesc}
-                                                        </span>
-                                                    </div>
-                                                    <ArrowRight className="w-4 h-4 text-[#F7C429] shrink-0 mt-1 opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all" />
-                                                </Link>
-                                            ))}
-                                        </div>
-                                        <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                                            <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
-                                                Aus einer Hand
-                                            </span>
+                            <div
+                                role="menu"
+                                aria-label="Leistungen"
+                                aria-hidden={openDropdown !== 'leistungen'}
+                                className={`absolute left-0 top-full pt-3 z-50 w-[400px] transition-all duration-150 ${
+                                    openDropdown === 'leistungen'
+                                        ? 'visible opacity-100 translate-y-0 pointer-events-auto'
+                                        : 'invisible opacity-0 -translate-y-1 pointer-events-none'
+                                }`}
+                            >
+                                <div className="bg-white rounded-2xl border border-[#1C1C1C]/12 shadow-[0_24px_50px_-18px_rgba(28,28,28,0.22)] p-4">
+                                    <div className="flex flex-col gap-1">
+                                        {SERVICES_OVERVIEW.map((srv) => (
                                             <Link
-                                                href="/#loesungen"
+                                                key={srv.slug}
+                                                href={srv.href}
+                                                role="menuitem"
+                                                tabIndex={openDropdown === 'leistungen' ? 0 : -1}
                                                 onClick={() => setOpenDropdown(null)}
-                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                                className="px-3.5 py-2.5 rounded-xl hover:bg-[#F5EFE6] transition-colors flex items-start justify-between gap-3 no-underline group/item"
                                             >
-                                                <span>Alle Leistungen auf der Startseite</span>
-                                                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                                                <div>
+                                                    <span className="font-[var(--font-inter)] text-[15px] font-semibold text-[#1C1C1C] block leading-snug">
+                                                        {srv.name}
+                                                    </span>
+                                                    <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 block mt-0.5 leading-snug">
+                                                        {srv.shortDesc}
+                                                    </span>
+                                                </div>
+                                                <ArrowRight className="w-4 h-4 text-[#F7C429] shrink-0 mt-1 opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all" />
                                             </Link>
-                                        </div>
+                                        ))}
+                                    </div>
+                                    <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
+                                        <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
+                                            Aus einer Hand
+                                        </span>
+                                        <Link
+                                            href="/#loesungen"
+                                            tabIndex={openDropdown === 'leistungen' ? 0 : -1}
+                                            onClick={() => setOpenDropdown(null)}
+                                            className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                        >
+                                            <span>Alle Leistungen auf der Startseite</span>
+                                            <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                                        </Link>
                                     </div>
                                 </div>
-                            )}
+                            </div>
                         </div>
 
                         {/* Branchen Dropdown */}
@@ -260,43 +265,48 @@ const Navbar = ({ theme = 'light' }: NavbarProps) => {
                                 />
                             </button>
 
-                            {openDropdown === 'branchen' && (
-                                <div
-                                    role="menu"
-                                    aria-label="Branchen-Lösungen"
-                                    className="absolute left-1/2 -translate-x-1/2 top-full pt-3 z-50 w-[560px]"
-                                >
-                                    <div className="bg-white rounded-2xl border border-[#1C1C1C]/12 shadow-[0_24px_50px_-18px_rgba(28,28,28,0.22)] p-4">
-                                        <div className="grid grid-cols-2 gap-1.5">
-                                            {INDUSTRIES_OVERVIEW.map((item) => (
-                                                <Link
-                                                    key={item.slug}
-                                                    href={item.href}
-                                                    role="menuitem"
-                                                    onClick={() => setOpenDropdown(null)}
-                                                    className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
-                                                >
-                                                    <span>{item.name}</span>
-                                                    <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all shrink-0" />
-                                                </Link>
-                                            ))}
-                                        </div>
-                                        <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                                            <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
-                                                Passgenaue Webseiten, SEO &amp; Recruiting
-                                            </span>
+                            <div
+                                role="menu"
+                                aria-label="Branchen-Lösungen"
+                                aria-hidden={openDropdown !== 'branchen'}
+                                className={`absolute left-1/2 -translate-x-1/2 top-full pt-3 z-50 w-[560px] transition-all duration-150 ${
+                                    openDropdown === 'branchen'
+                                        ? 'visible opacity-100 translate-y-0 pointer-events-auto'
+                                        : 'invisible opacity-0 -translate-y-1 pointer-events-none'
+                                }`}
+                            >
+                                <div className="bg-white rounded-2xl border border-[#1C1C1C]/12 shadow-[0_24px_50px_-18px_rgba(28,28,28,0.22)] p-4">
+                                    <div className="grid grid-cols-2 gap-1.5">
+                                        {INDUSTRIES_OVERVIEW.map((item) => (
                                             <Link
-                                                href="/#branchen"
+                                                key={item.slug}
+                                                href={item.href}
+                                                role="menuitem"
+                                                tabIndex={openDropdown === 'branchen' ? 0 : -1}
                                                 onClick={() => setOpenDropdown(null)}
-                                                className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                                className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
                                             >
-                                                <span>Alle 12 Branchen im Überblick</span>
-                                                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                                                <span>{item.name}</span>
+                                                <ArrowRight className="w-3.5 h-3.5 text-[#F7C429] opacity-0 -translate-x-1 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all shrink-0" />
                                             </Link>
-                                        </div>
+                                        ))}
+                                    </div>
+                                    <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
+                                        <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
+                                            Passgenaue Webseiten, SEO &amp; Recruiting
+                                        </span>
+                                        <Link
+                                            href="/#branchen"
+                                            tabIndex={openDropdown === 'branchen' ? 0 : -1}
+                                            onClick={() => setOpenDropdown(null)}
+                                            className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+                                        >
+                                            <span>Alle 12 Branchen im Überblick</span>
+                                            <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                                        </Link>
                                     </div>
                                 </div>
-                            )}
+                            </div>
                         </div>
 
                         <Link href="/preise" className={navLinkClass}>
