@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
 
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Als <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">BrainStorm KI Werbeagentur</a> begleiten wir seit über 32 Jahren Betriebe zwischen Mostviertel, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a> und <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>. In unzähligen Gesprächen hören wir denselben Frust: <em>„Wir haben 2.000 Euro für Stellenanzeigen bei Regionalzeitungen, AMS oder Willhaben ausgegeben – und das Ergebnis waren null qualifizierte Bewerbungen.“</em> Warum das so ist und wie du durch intelligentes Social Recruiting und verkaufspsychologische Landingpages den Spieß komplett umdrehst, erfährst du in diesem Praxis-Leitfaden.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-base font-bold text-[#1C1C1C] uppercase tracking-widest mb-4">Inhaltsverzeichnis</p>
         <ol class="space-y-2 text-[#1C1C1C] font-[var(--font-inter)] text-base sm:text-lg">
           <li>1. <a href="#paradoxon" class="underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Das Fachkräfte-Paradoxon: Warum alte Methoden scheitern</a></li>
@@ -44,7 +44,7 @@ export const blogPosts: BlogPost[] = [
         </ol>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] border border-white/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-[#161513] rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-sm font-bold text-[#F7C429] uppercase tracking-widest mb-5">Keypoints des Inhalts</p>
         <ul class="space-y-4">
           <li class="flex gap-3"><span class="text-white mt-1">→</span><p class="text-white/80 font-[var(--font-inter)] text-base leading-relaxed"><strong class="text-white">Gute Fachkräfte sind nicht arbeitslos:</strong> Wer nur auf Jobbörsen oder Zeitungen setzt, erreicht primär aktiv Suchende. Echte Top-Kräfte haben aber bereits einen Job und suchen nicht aktiv.</p></li>
@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">In kaum einer anderen Region wird Handwerk und Qualität so großgeschrieben wie in Niederösterreich und Oberösterreich. Doch genau dieser Fleiß führt viele Betriebe in eine gefährliche Sackgasse: Es gibt mehr Kundenanfragen, als mit dem vorhandenen Team realistisch abgearbeitet werden können.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Die Folge: Aufträge müssen verschoben oder abgesagt werden, bestehende Mitarbeiter sind überlastet, und der Chef arbeitet statt 40 plötzlich 60 Stunden pro Woche. Wer in dieser Situation wie vor 15 Jahren reagiert – mit einem Inserat im Bezirksblatt oder einer Anzeige beim AMS – verbrennt schlichtweg sein hart verdientes Geld.</p>
 
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ki-marketing-grundlagen-chancen-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI im Marketing: Grundlagen, strategische Chancen und Effizienz-Revolution für KMU</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ki-marketing-grundlagen-chancen-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI im Marketing: Grundlagen, strategische Chancen und Effizienz-Revolution für KMU</a></blockquote>
 
       <h2 id="warum-ams-versagt" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Der Denkfehler: Gute Leute sind nicht arbeitslos</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Warum bringen Stellenanzeigen auf herkömmlichen Plattformen kaum noch brauchbare Ergebnisse? Die Antwort ist so einfach wie schmerzhaft: <strong>Ein gelernter Tischler, Zimmerer, Installateur, Elektriker oder Techniker mit Berufserfahrung ist heute in Österreich faktisch nie arbeitslos.</strong></p>
@@ -80,16 +80,16 @@ export const blogPosts: BlogPost[] = [
       <h2 id="60-sekunden-bewerbung" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Schluss mit Lebenslauf-Bürokratie: Die 60-Sekunden-Smartphone-Bewerbung</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Selbst wenn ein unzufriedener Handwerker dein Jobangebot sieht und interessant findet, scheitert der Wechsel meist an der nächsten Hürde: dem traditionellen Bewerbungsprozess.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Der Vergleich: Alter Bewerbungsprozess vs. moderne 60-Sekunden-Lösung</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 font-[var(--font-inter)] text-base sm:text-lg">
-          <div class="p-5 rounded-xl bg-[#EDE7DB]/40 border border-[#1C1C1C]/10">
+          <div class="p-5 rounded-xl bg-[#EDE7DB]/65">
             <span class="text-red-600 font-bold uppercase tracking-wider text-xs block mb-2">✗ Der alte Weg (Abbruchquote &gt; 90 %)</span>
             <p class="text-[#1C1C1C]/75 text-sm leading-relaxed">
               PDF-Lebenslauf formatieren, Zeugnisse einscannen, förmliches Anschreiben tippen, E-Mail an office@ schicken. Ein Arbeiter, der den ganzen Tag körperlich gearbeitet hat, schaltet am Abend keinen PC ein. Die Bewerbung wird vertagt – und nie abgeschickt.
             </p>
           </div>
-          <div class="p-5 rounded-xl bg-[#F7C429]/15 border border-[#F7C429]/50">
+          <div class="p-5 rounded-xl bg-[#F7C429]/20">
             <span class="text-[#1C1C1C] font-bold uppercase tracking-wider text-xs block mb-2">✓ Der BrainStorm-Weg (Abschluss in 60 Sek.)</span>
             <p class="text-[#1C1C1C]/85 text-sm leading-relaxed">
               Direkt auf dem Smartphone 3 bis 4 einfache Multiple-Choice-Fragen anklicken (z. B. Führerschein, Erfahrung, Startzeitpunkt). Nur Vorname und Handynummer eintragen – Klick – fertig. Kein Lebenslauf, null Bürokratie.
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
       <h2 id="praxisbeispiel" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. Reales Praxisbeispiel: 13 Bewerbungen in 30 Tagen</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Dass dieser Ansatz in der Praxis exzellent funktioniert, beweisen die realen Rückmeldungen unserer Kunden. Stellvertretend dafür steht das Feedback eines Kunden auf Google:</p>
 
-      <div class="not-prose bg-[#EDE7DB]/60 border border-[#1C1C1C]/12 p-6 sm:p-8 my-8 rounded-2xl">
+      <div class="not-prose bg-[#EDE7DB]/80 p-6 sm:p-8 my-8 rounded-2xl">
         <p class="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-lg sm:text-xl leading-relaxed mb-4">
           „Haben mit Andreas eine Kampagne gestartet, um neue Mitarbeiter für unser Unternehmen zu gewinnen. Nach einem kurzen Videodreh und einer guten Social Media Kampagne haben wir innerhalb eines Monats 13 Bewerbungen bekommen!“
         </p>
@@ -130,10 +130,10 @@ export const blogPosts: BlogPost[] = [
       
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Mit unserem <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Kombi-System (2.890 € netto, Webseite + Social Media)</a> oder dem <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wachstumssystem (4.490 € netto)</a> machen wir deinen Betrieb in deiner Region zum begehrtesten Arbeitgeber – ohne bürokratisches Kauderwelsch, zum transparenten Fixpreis und mit persönlicher Betreuung direkt vor Ort. Und falls du noch keinen passenden Clip für deine Anzeigen hast: Über unsere <a href="/ki-videoproduktion" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI-Videoproduktion</a> bekommst du kurze Social-Media- &amp; Recruiting-Clips (10–15 Sek.) bereits ab 290 € netto bzw. im 3er-Paket ab 750 € netto – ganz ohne tagelangen Dreh.</p>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Brauchst du dringend Fachkräfte für deinen Betrieb?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Lass uns in einem unverbindlichen 15-Minuten-Gespräch prüfen, wie viele wechselwillige Fachkräfte es aktuell in deiner Region gibt und wie schnell wir deine Mitarbeitergewinnung aufsetzen können.</p>
-        <a href="/#kontakt" class="btn-primary text-base py-4 px-8 inline-flex items-center gap-3">Jetzt 15-Minuten-Gespräch sichern →</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt 15-Minuten-Gespräch sichern →</a>
       </div>
     `
   },
@@ -156,7 +156,7 @@ export const blogPosts: BlogPost[] = [
 
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Als <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">KI-Werbeagentur für Webdesign &amp; Marketing</a> wissen wir nach über 32 Jahren Erfahrung: Neue Regulierungen klingen oft nach viel Bürokratie und Angst. Doch mit der richtigen Vorbereitung wird das Ganze für Betriebe in <a href="/werbeagentur-st-poelten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">St. Pölten</a>, <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a> und ganz Österreich im Alltag leicht beherrschbar – und schafft durch Transparenz sogar neues Vertrauen bei deinen Kunden. Dieser Überblick zeigt dir unkompliziert, was du beim Einsatz von KI-Tools beachten musst.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-base font-bold text-[#1C1C1C] uppercase tracking-widest mb-4">Inhaltsverzeichnis</p>
         <ol class="space-y-2 text-[#1C1C1C] font-[var(--font-inter)] text-base sm:text-lg">
           <li>1. <a href="#4-saeulen" class="underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Die 4 Säulen der KI-Kennzeichnung</a></li>
@@ -170,7 +170,7 @@ export const blogPosts: BlogPost[] = [
         </ol>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] border border-white/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-[#161513] rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-sm font-bold text-[#F7C429] uppercase tracking-widest mb-5">Keypoints des Inhalts</p>
         <ul class="space-y-4">
           <li class="flex gap-3"><span class="text-white mt-1">→</span><p class="text-white/80 font-[var(--font-inter)] text-base leading-relaxed"><strong class="text-white">Die 4 Transparenz-Säulen:</strong> Kennzeichnungspflichten gelten vor allem für KI-Interaktionen (Chatbots), täuschend echte Deepfakes (Bilder/Video/Audio), unredigierte KI-Texte zur Information der Öffentlichkeit und biometrische Spezialsysteme.</p></li>
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Spezialsysteme melden:</strong> Nutzt du Systeme zur Emotionserkennung oder biometrischen Kategorisierung, musst du die betroffenen Personen vorab klar darüber informieren.</li>
       </ul>
 
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ki-marketing-grundlagen-chancen-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI im Marketing: Grundlagen, strategische Chancen und Effizienz-Revolution für KMU</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ki-marketing-grundlagen-chancen-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI im Marketing: Grundlagen, strategische Chancen und Effizienz-Revolution für KMU</a></blockquote>
 
       <h2 id="wer-wann" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Wer muss kennzeichnen – und wann gilt es?</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Die Pflichten treffen jeden, der KI beruflich, geschäftlich oder im Rahmen einer Behörde nutzt – vom Großkonzern über Onlineshops bis hin zu selbstständigen Freelancern und Bloggern. Reine private Spielereien (z. B. ein KI-Bild für die private Familien-WhatsApp-Gruppe) sind von den Regeln ausgenommen.</p>
@@ -232,7 +232,7 @@ export const blogPosts: BlogPost[] = [
       <h2 id="risiko-verstoss" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. Das Risiko: Was passiert bei Verstößen?</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wer die Augen vor den neuen Regeln verschließt, geht erhebliche finanzielle und rechtliche Risiken ein:</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">🚨 Die Risiken des AI Acts im Überblick:</p>
         <ul class="space-y-4 font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg">
           <li class="border-b border-[#1C1C1C]/10 pb-2"><strong>Astronomische Bußgelder:</strong> Die Behörden können Strafen von bis zu 15 Millionen Euro oder 3 % des weltweiten Jahresumsatzes verhängen.</li>
@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
         </ul>
       </div>
 
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Pflicht oder Chance? Warum Barrierefreiheit (EAA) 2025 jede Webseite betrifft</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Pflicht oder Chance? Warum Barrierefreiheit (EAA) 2025 jede Webseite betrifft</a></blockquote>
 
       <h2 id="checkliste-alltag" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">7. Checkliste für deinen Redaktionsalltag</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Damit du ab August 2026 auf der sicheren Seite bist, solltest du folgende Abläufe etablieren:</p>
@@ -262,10 +262,10 @@ export const blogPosts: BlogPost[] = [
       
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Nutze die Zeit bis August 2026, um deine Prozesse anzupassen und deine Grafiken oder Medien standardmäßig und gut sichtbar zu markieren. So bist du rechtlich abgesichert und baust gleichzeitig durch Transparenz zusätzliches Vertrauen bei deiner Zielgruppe auf. Bei unserer <a href="/ki-videoproduktion" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI-Videoproduktion</a> (Social-Media-Clips ab 290 €, Produktvideos ab 690 € und Imagevideos ab 990 € netto) ist eine saubere Kennzeichnung nach dem EU AI Act bereits von Anfang an mitgedacht.</p>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Sicher durch das Zeitalter der KI-Regulierungen</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Möchtest du sicherstellen, dass deine Webseite und dein KI-gestütztes Marketing zu 100 % rechtskonform sind? Wir bei BrainStorm prüfen deine Systeme und Webprojekte und machen sie fit für den AI Act und den European Accessibility Act.</p>
-        <a href="/#contact" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt kostenlose Erstberatung sichern</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt kostenlose Erstberatung sichern</a>
       </div>
     `
   },
@@ -289,7 +289,7 @@ export const blogPosts: BlogPost[] = [
 
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">In der Realität sind es für Klein- und Mittelbetriebe (KMU) oft hochpreisige, durch staatliche Förderungen künstlich aufgeblähte Webprojekte, die Unternehmen das meiste Geld, Zeit und Nerven kosten. Dieser Beitrag räumt mit dem Vorurteil auf, dass eine kosteneffiziente Direktinvestition mangelnde Qualität bedeutet, und zeigt, warum ein nachhaltiges System für KMU die wesentlich klügere Wahl ist.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-base font-bold text-[#1C1C1C] uppercase tracking-widest mb-4">Inhaltsverzeichnis</p>
         <ol class="space-y-2 text-[#1C1C1C] font-[var(--font-inter)] text-base sm:text-lg">
           <li>1. <a href="#irrglaube" class="underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der Irrglaube: Warum „günstig“ für KMU nicht automatisch teure Folgekosten bedeutet</a></li>
@@ -301,7 +301,7 @@ export const blogPosts: BlogPost[] = [
         </ol>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] border border-white/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-[#161513] rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-sm font-bold text-[#F7C429] uppercase tracking-widest mb-5">Keypoints des Inhalts</p>
         <ul class="space-y-4">
           <li class="flex gap-3"><span class="text-white mt-1">→</span><p class="text-white/80 font-[var(--font-inter)] text-base leading-relaxed"><strong class="text-white">Nicht jede günstige Website ist schlecht:</strong> Die Warnung vor teuren Folgekosten trifft vor allem auf veraltete Baukastensysteme zu, nicht aber auf moderne, mitwachsende und nachhaltige Lösungen.</p></li>
@@ -314,12 +314,12 @@ export const blogPosts: BlogPost[] = [
       <h2 id="irrglaube" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Der Irrglaube: Warum „günstig“ für KMU nicht automatisch teure Folgekosten bedeutet</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Viele Anbieter verkaufen teure Websites mit dem Argument, dass günstige Lösungen früher oder später neu gebaut werden müssen. Angeblich zahlt man als KMU doppelt: zuerst für die billige Lösung und später nochmals für die professionelle.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Dieses Argument ignoriert jedoch den Unterschied zwischen einer "Billig-Lösung" mit starren Templates und einem nachhaltigen Ansatz mit flexibler Struktur. Wenn man von Beginn an auf eine saubere Seitenstruktur und moderne Architektur setzt, schließt ein attraktiver Preis eine hohe Qualität nicht aus. Ein digitales System, das flexibel bleibt und mitwächst, muss nicht das Budget sprengen.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Verwandter Artikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a></blockquote>
 
       <h2 id="foerderungs-falle" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Die Förderungs-Falle: Ein konkretes Rechenbeispiel</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Aktuell wird massiv für die KMU.DIGITAL Umsetzungsförderung geworben, bei der für konkrete Digitalisierungsprojekte bis zu 6.000 € Umsetzungsförderung (und in Summe bis zu 7.400 €) winken. Was wie ein Geschenk klingt, entpuppt sich für viele Klein- und Mittelbetriebe als Kostenfalle. Um die eigentliche Website gefördert zu bekommen, müssen zwingend vorherige Beratungsschritte durchlaufen werden.</p>
       
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Ein konkretes Rechenbeispiel für eine Website im Wert von 3.000 €:</p>
         <ul class="space-y-4 font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg">
           <li class="border-b border-[#1C1C1C]/10 pb-2"><strong>Schritt 1: Potenzialanalyse</strong> (Gesamtaufwand ca. 500 €)
@@ -354,7 +354,7 @@ export const blogPosts: BlogPost[] = [
       <h2 id="fazit" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. Direktinvestition vs. Förderweg im kompakten Überblick</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Damit du für deinen Betrieb im Mostviertel, in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a> oder <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a> eine nüchterne Entscheidung treffen kannst, hier die wichtigsten Unterschiede auf einen Blick:</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm overflow-x-auto">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto">
         <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base">
           <thead>
             <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
@@ -384,10 +384,10 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Es ist ein Mythos, dass günstige Websites für KMU automatisch zur Kostenfalle werden – vielmehr sind es die bürokratischen Förderprojekte, die Unternehmen durch zwingende Vorab-Beratungen teuer zu stehen kommen. Eine direkte, kosteneffiziente Investition in ein nachhaltiges, mitwachsendes System ist die weitaus bessere Wahl.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Du sparst dir den administrativen Mehraufwand und erhältst durch unsere 32-jährige Marketing-Erfahrung eine psychologisch optimierte, verkaufsstarke Website, die blitzschnell, sicher und bereits heute für die KI-gestützte Zukunft (AIO) gerüstet ist.</p>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Bist du bereit für echte Leistung ohne Förder-Bürokratie?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Bist du neugierig, wie sichtbar dein Unternehmen in modernen KI-Systemen wirklich ist und welches Potenzial eine psychologisch optimierte Website für dich hat? Wir bieten dir eine unverbindliche Ersteinschätzung an!</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt Gespräch mit unseren Experten vereinbaren</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt Gespräch mit unseren Experten vereinbaren</a>
       </div>
     `
   },
@@ -411,7 +411,7 @@ export const blogPosts: BlogPost[] = [
 
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Besonders für kleine und mittlere Unternehmen (KMU) in Österreich bietet die KI-Revolution die Chance, mit deutlich geringerem Ressourceneinsatz Ergebnisse zu erzielen, die früher nur Großkonzernen vorbehalten waren. Ob als <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">KI-Werbeagentur Österreich</a> oder im Projekt für Kunden in <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Salzburg</a> und <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a>: Wie nutzt man diese Technologie strategisch, ohne die menschliche Komponente zu verlieren?</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-base font-bold text-[#1C1C1C] uppercase tracking-widest mb-4">Inhaltsverzeichnis</p>
         <ol class="space-y-2 text-[#1C1C1C] font-[var(--font-inter)] text-base sm:text-lg">
           <li>1. <a href="#was-ist-ki" class="underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Was versteht man unter KI im Marketing?</a></li>
@@ -423,7 +423,7 @@ export const blogPosts: BlogPost[] = [
         </ol>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] border border-white/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-[#161513] rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-sm font-bold text-[#F7C429] uppercase tracking-widest mb-5">Keypoints des Inhalts</p>
         <ul class="space-y-4">
           <li class="flex gap-3"><span class="text-white mt-1">→</span><p class="text-white/80 font-[var(--font-inter)] text-base leading-relaxed"><strong class="text-white">Die Webseite als Gehirn:</strong> Künstliche Intelligenz im Marketing nutzt die Webseite als zentrale Datendrehscheibe, um Muster zu erkennen und automatisierte Prozesse auszulösen.</p></li>
@@ -473,26 +473,26 @@ export const blogPosts: BlogPost[] = [
       <h2 id="brainstorm" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Wie wir KI bei BrainStorm einsetzen</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wir bauen keine gewöhnlichen Webseiten – wir entwickeln intelligente Vertriebskanäle. Die Symbiose macht den Unterschied: Die KI liefert uns die technische Geschwindigkeit und Datenanalyse, während unsere <a href="/ueber-uns" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">jahrzehntelange Erfahrung</a> im österreichischen Markt sicherstellt, dass deine Webseite deine Marke authentisch und stark repräsentiert.</p>
 
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a></blockquote>
 
       <h2 id="umsetzungsplan" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. 30-Tage-Umsetzungsplan für österreichische KMU</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Viele Betriebe in <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a> oder <a href="/werbeagentur-st-poelten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">St. Pölten</a> verlieren Wochen mit der Suche nach dem einen perfekten Tool. Dabei reicht ein pragmatischer 4-Wochen-Fahrplan:</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 font-[var(--font-inter)] text-sm sm:text-base">
-          <div class="p-5 rounded-xl bg-[#EDE7DB]/40 border border-[#1C1C1C]/10">
+          <div class="p-5 rounded-xl bg-[#EDE7DB]/65">
             <span class="font-bold uppercase tracking-wider text-xs text-[#1C1C1C]/75 block mb-2">Woche 1 – Fundament &amp; Daten</span>
             <p class="text-[#1C1C1C]/85 leading-relaxed">Alle Kundenfragen aus Telefonaten und E-Mails sammeln, Google-Profil bereinigen (<a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Local SEO</a>) und klären, welche Aufgaben die meiste Bürozeit fressen.</p>
           </div>
-          <div class="p-5 rounded-xl bg-[#EDE7DB]/40 border border-[#1C1C1C]/10">
+          <div class="p-5 rounded-xl bg-[#EDE7DB]/65">
             <span class="font-bold uppercase tracking-wider text-xs text-[#1C1C1C]/75 block mb-2">Woche 2 – Webseite &amp; GEO-Struktur</span>
             <p class="text-[#1C1C1C]/85 leading-relaxed">Zentrale Leistungsseiten klar strukturieren, strukturierte FAQ-Antworten ergänzen und eindeutige Kennzahlen sowie Kundenstimmen sichtbar machen, damit KI-Systeme dich korrekt zitieren.</p>
           </div>
-          <div class="p-5 rounded-xl bg-[#EDE7DB]/40 border border-[#1C1C1C]/10">
+          <div class="p-5 rounded-xl bg-[#EDE7DB]/65">
             <span class="font-bold uppercase tracking-wider text-xs text-[#1C1C1C]/75 block mb-2">Woche 3 – Workflow-Automatisierung</span>
             <p class="text-[#1C1C1C]/85 leading-relaxed">Erstkontakt über ein kurzes Anfrage- oder Bewerbungsformular vorqualifizieren, automatische Eingangsbestätigung einrichten und Terminbuchung direkt an den Kalender koppeln.</p>
           </div>
-          <div class="p-5 rounded-xl bg-[#F7C429]/15 border border-[#F7C429]/50">
+          <div class="p-5 rounded-xl bg-[#F7C429]/20">
             <span class="font-bold uppercase tracking-wider text-xs text-[#1C1C1C] block mb-2">Woche 4 – Recht, Qualität &amp; Messung</span>
             <p class="text-[#1C1C1C]/85 leading-relaxed">Kennzeichnungspflichten nach dem <a href="/blog/ai-act-eu-transparenzregeln-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">EU AI Act 2026</a> und <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">DSGVO</a> abhaken, redaktionelle Prüfung dokumentieren und Conversion-Raten vergleichen.</p>
           </div>
@@ -506,10 +506,10 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Der technologische Vorsprung, den KMU durch KI-optimierte Webseiten und Landingpages gewinnen können, ist historisch einmalig. Es geht darum, deine digitale Präsenz von wiederkehrenden administrativen Aufgaben zu befreien, damit mehr Zeit für das bleibt, was wirklich zählt: Die Beziehung zu deinen Kunden.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wer heute den Schritt in die intelligente Automatisierung und GEO-Optimierung seiner Webseite geht, sichert sich einen Marktvorteil, der kaum noch einzuholen sein wird. Dasselbe gilt für Bewegtbild: Mit unserer <a href="/ki-videoproduktion" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI-Videoproduktion</a> entstehen aufmerksamkeitsstarke Social-Media-Clips (10–15 Sek.) schon ab 290 €, Produkt- &amp; Erklärvideos (30–45 Sek.) ab 690 € und Image- &amp; Storytelling-Videos (45–60 Sek.) ab 990 € netto.</p>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Ist deine Webseite bereit für KI-Suche &amp; Automatisierung?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir begleiten dich mit Herz, Verstand und 32 Jahren Know-how in die Ära der intelligenten Kundenakquise.</p>
-        <a href="/#kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Hier klicken für deinen kostenlosen Webseiten-Check</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Hier klicken für deinen kostenlosen Webseiten-Check</a>
       </div>
     `
   },
@@ -533,7 +533,7 @@ export const blogPosts: BlogPost[] = [
       
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">In diesem umfassenden Praxis-Leitfaden bündeln wir die 10 entscheidenden Säulen aus über 32 Jahren Arbeit als <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">Webdesign &amp; KI-Werbeagentur</a> zwischen Mostviertel, <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a>, <a href="/werbeagentur-st-poelten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">St. Pölten</a> und <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a>. Jeder Baustein enthält konkrete Richtwerte, die du sofort auf deine eigene Firmenwebseite prüfen kannst.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-base font-bold text-[#1C1C1C] uppercase tracking-widest mb-4">Die 10 Säulen im Überblick</p>
         <ol class="grid sm:grid-cols-2 gap-2 text-[#1C1C1C] font-[var(--font-inter)] text-base">
           <li>1. <a href="#saeule-1" class="underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ladezeit &amp; Core Web Vitals</a></li>
@@ -551,45 +551,45 @@ export const blogPosts: BlogPost[] = [
       
       <h2 id="saeule-1" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Performance ist King: Die Ladezeit entscheidet</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Eine schöne Webseite bringt nichts, wenn niemand wartet, bis sie geladen ist. Eine Ladezeit von über 3 Sekunden führt mobil zu Absprungraten von über 50 %. Als Richtwerte für Google gelten: größtes sichtbares Element (LCP) unter 2,5 Sekunden, Reaktionszeit (INP) unter 200 ms und stabile Layouts ohne Springen (CLS unter 0,1). Konkrete Sofortmaßnahmen sind WebP-/AVIF-Bilder, Verzicht auf überladene Baukasten-Plugins und statisches Vorrendern mit Next.js.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/warum-ladezeit-wichtig-ist" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Warum die Ladezeit deiner Webseite über deinen Umsatz entscheidet</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/warum-ladezeit-wichtig-ist" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Warum die Ladezeit deiner Webseite über deinen Umsatz entscheidet</a></blockquote>
       
       <h2 id="saeule-2" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Mobile-First: Desktop ist zweitrangig</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Ein klassischer Fehler regionaler Betriebe: Die neue Webseite wird am großen Büromonitor abgenommen. Tatsächlich kommen bei Handwerk, Dienstleistung und Handel oft 70 bis 85 % der Anfragen über das Smartphone. Google bewertet im Mobile-First-Index primär die mobile Version. Prüfe deshalb immer zuerst: Sind Telefonnummer und Anfragebutton per Daumen sofort erreichbar? Sind Schriftgrößen mindestens 16 px? Lädt die Startseite im Mobilfunknetz flüssig?</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/mobile-first-design-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Mobile-First Design: Warum der Fokus auf Desktop-Webseiten KMUs schadet</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/mobile-first-design-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Mobile-First Design: Warum der Fokus auf Desktop-Webseiten KMUs schadet</a></blockquote>
 
       <h2 id="saeule-3" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Sichtbarkeit aufbauen: SEO &amp; GEO</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Klassische Suchmaschinenoptimierung (SEO) sorgt dafür, dass du bei Google für Suchanfragen wie „Tischler Amstetten“ oder „<a href="/webdesign-steuerberater" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steuerberater Linz</a>“ auf Seite 1 erscheinst. Parallel wächst <a href="/seo-geo-ki-suche" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Generative Engine Optimization (GEO)</a>: ChatGPT, Perplexity und Google Gemini empfehlen Betriebe, die klare Fakten, transparente Preise, echte Bewertungen, saubere Schema.org-Daten und tiefgehende Ratgeber liefern. Eine gute KMU-Seite verbindet beides ohne Keyword-Spam.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/wie-viel-kostet-seo-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Kostenfalle oder Investment? Wie viel SEO in Österreich wirklich kostet</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/wie-viel-kostet-seo-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Kostenfalle oder Investment? Wie viel SEO in Österreich wirklich kostet</a></blockquote>
 
       <h2 id="saeule-4" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Verkaufspsychologie (Conversion-Rate-Optimierung)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Deine Webseite ist kein digitales Lexikon, sondern dein verlässlichster Vertriebsmitarbeiter. In den ersten 3 bis 5 Sekunden oben auf der Seite müssen drei Fragen beantwortet sein: Was bietest du konkret an? Für wen ist es gedacht und warum soll man dir vertrauen? Was ist der nächste Schritt (z. B. „Kostenloses Erstgespräch buchen“ statt eines neutralen „Kontakt“)? Schon kleine Verbesserungen in der Klarheit – wie wir sie bei unseren <a href="/webdesign-landingpages" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Webdesign- &amp; Landingpage-Projekten</a> umsetzen – verdoppeln oft die Anfragenrate bei gleichem Traffic.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/verkaufspsychologie-conversion-rate-optimierung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Verkaufspsychologie: Warum deine Webseite keine Lexikon-Seite sein darf</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/verkaufspsychologie-conversion-rate-optimierung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Verkaufspsychologie: Warum deine Webseite keine Lexikon-Seite sein darf</a></blockquote>
 
       <h2 id="saeule-5" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Markenbindung durch Storytelling (Emotionen verkaufen)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Technische Perfektion und SEO bringen Besucher auf deine Seite. Die Kaufentscheidung fällt jedoch selten nur über Zahlen, sondern über Vertrauen und Sympathie. Zeige echte Projekte, den konkreten Ablauf, Mitarbeiterfotos und Stimmen zufriedener Kunden aus deiner Region. Authentische Geschichten verhindern, dass du allein über den billigsten Preis verglichen wirst.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Emotionale Geschichten: Der Schlüssel zu mehr Käufen!</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Emotionale Geschichten: Der Schlüssel zu mehr Käufen!</a></blockquote>
 
       <h2 id="saeule-6" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. KI &amp; Positionierung: Echtes Vertrauen im Zeitalter der KI</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Austauschbare Standardtexte gibt es heute per Knopfdruck. Umso wertvoller werden echte Praxiserfahrung, klare Meinungen und überprüfbare Ergebnisse (E-E-A-T). Nutze KI im Hintergrund für Struktur, Tempo und Datenanalyse – aber veredle jede Seite mit deiner eigenen Handschrift, realen Beispielen und transparenter Urheberschaft. Beachte dabei auch die seit August 2026 geltenden Transparenzregeln des <a href="/blog/ai-act-eu-transparenzregeln-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">EU AI Act</a>.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/warum-ki-im-marketing-dich-nicht-ersetzt" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Warum KI im Marketing dich nicht ersetzt – sondern unersetzlich macht</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/warum-ki-im-marketing-dich-nicht-ersetzt" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Warum KI im Marketing dich nicht ersetzt – sondern unersetzlich macht</a></blockquote>
 
       <h2 id="saeule-7" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">7. Barrierefreiheit (BaFG / European Accessibility Act)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Seit dem 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG) auf Basis des European Accessibility Acts. Starke Kontraste (mindestens 4,5:1), aussagekräftige Alternativtexte, Tastatur-Bedienbarkeit und saubere Überschriften-Hierarchien (H1–H3) sind nicht nur rechtlich entscheidend für viele Online-Dienste, sondern verbessern zugleich Lesbarkeit, Mobile-UX und das Auslesen durch Google und KI-Crawler.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Barrierefreiheit (EAA / BaFG): Pflicht, Chancen &amp; Checkliste für KMU</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Barrierefreiheit (EAA / BaFG): Pflicht, Chancen &amp; Checkliste für KMU</a></blockquote>
 
       <h2 id="saeule-8" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">8. Die Webseite als Recruiting-Maschine (Employer Branding)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Bevor sich eine gute Fachkraft bewirbt, prüft sie deine Website auf dem Handy. Eine eigene Karriereseite mit echten Arbeitsalltag-Fotos, klaren Benefits und einer 60-Sekunden-Kurzbewerbung ohne Lebenslauf-Upload verwandelt zufällige Besucher in Bewerber – ideal kombiniert mit regionalen Social-Recruiting-Kampagnen.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/die-webseite-als-recruiting-maschine" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Die Webseite als Recruiting-Maschine: Wie KMUs dem Fachkräftemangel entkommen</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/die-webseite-als-recruiting-maschine" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Die Webseite als Recruiting-Maschine: Wie KMUs dem Fachkräftemangel entkommen</a></blockquote>
 
       <h2 id="saeule-9" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">9. Schluss mit der Abmahn-Angst (DSGVO, TKG &amp; Sicherheit)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Lokal eingebundene Schriftarten, sauberes Impressum nach § 5 ECG, korrekte Datenschutzerklärung, ein echtes Ablehnen im Cookie-Banner (sofern Analyse- oder Marketing-Cookies eingesetzt werden) und moderne wartungsarme Technik schützen vor Abmahnungen und Hackern. Bei Verzicht auf unnötige Drittanbieter-Tracker entfällt sogar der lästige Cookie-Banner komplett.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Schluss mit Abmahn-Angst: Datenschutz und Sicherheit für KMUs leicht gemacht</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Schluss mit Abmahn-Angst: Datenschutz und Sicherheit für KMUs leicht gemacht</a></blockquote>
 
       <h2 id="saeule-10" class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">10. Lokale Dominanz (Google Business Profile &amp; Local SEO)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Gerade in Österreich beginnt die Kundensuche oft im Google-Maps-Local-Pack. Halte Name, Adresse und Telefonnummer (NAP) zwischen Website-Impressum, Google-Unternehmensprofil und Branchenverzeichnissen exakt einheitlich, pflege aktuelle Projektfotos und hole laufend echte Kundenbewertungen ein. Mehr zur Kosten-Nutzen-Rechnung von Website-Projekten findest du auch in unserem Beitrag <a href="/blog/mythos-billig-website-foerderung-kostenfalle-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Mythos Billig-Website &amp; Förderungs-Kostenfalle</a>.</p>
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Lokale Dominanz: Warum dein Google Maps Eintrag genauso wichtig ist wie deine Webseite</a></blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Vertiefender Artikel: <a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Lokale Dominanz: Warum dein Google Maps Eintrag genauso wichtig ist wie deine Webseite</a></blockquote>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Schnell-Checkliste: Braucht deine KMU-Website jetzt ein Upgrade?</p>
         <ul class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <li>✅ Lädt die Startseite am Smartphone in unter 2,5 Sekunden?</li>
@@ -601,10 +601,10 @@ export const blogPosts: BlogPost[] = [
         </ul>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Möchtest du eine solche Website für dein KMU?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Buche jetzt eine kostenlose Strategie-Beratung mit uns und wir analysieren dein aktuelles Potenzial. Wir bauen High-Performance Webseiten und verkaufsstarke Landingpages in 5–7 Tagen zu transparenten Fixpreisen.</p>
-        <a href="/#kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt Gespräch sichern</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt Gespräch sichern</a>
       </div>
     `
   },
@@ -634,7 +634,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Googles Core Web Vitals einfach erklärt</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Google misst die reale Ladegeschwindigkeit deiner Seite über echte Nutzerdaten (Chrome User Experience Report) anhand von drei Kennzahlen, den Core Web Vitals:</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm overflow-x-auto">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto">
         <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base">
           <thead>
             <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
@@ -679,12 +679,12 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Wie schnell sollte eine neue Firmenwebseite laden?</strong> Unser Ziel für jede KMU-Website liegt mobil bei einem LCP unter 2,0 bis 2,5 Sekunden – auch bei mittelmäßigem Empfang im ländlichen Mostviertel oder im Pendlerzug zwischen Linz und Wien.</li>
       </ul>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammengefasst: Ein schnelles Setup ist die Grundvoraussetzung. Mehr zur ganzheitlichen Strategie beim Webdesign liest du in unserem Hauptartikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammengefasst: Ein schnelles Setup ist die Grundvoraussetzung. Mehr zur ganzheitlichen Strategie beim Webdesign liest du in unserem Hauptartikel: <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Der ultimative Guide für KMU-Webseiten in Österreich</a>.</blockquote>
       
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Teste deine eigene Seite jetzt!</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Gefühlt ist deine Seite schnell, aber wie sieht Google sie wirklich? Lass uns zusammen deine Performance-Werte durchgehen und die größten Speed-Bremsen finden.</p>
-        <a href="/#kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Zum kostenlosen Website Check</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Zum kostenlosen Website Check</a>
       </div>
     `
   },
@@ -712,7 +712,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Realistische SEO-Preise in Österreich (2026)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Je nach Wettbewerbsintensität und Zielgebiet unterscheiden sich die monatlichen Kosten deutlich:</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm overflow-x-auto">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto">
         <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base">
           <thead>
             <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
@@ -731,23 +731,23 @@ export const blogPosts: BlogPost[] = [
         </table>
       </div>
 
-      <div class="not-prose bg-white border-2 border-[#F7C429] rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 mb-2">Transparente Fixpreise bei BrainStorm KI</p>
         <p class="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-[#1C1C1C] mb-3">Unser SEO- &amp; KI-Optimierungs-Angebot (GEO)</p>
         <p class="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-5">Für nachhaltige Sichtbarkeit in klassischen Suchmaschinen (Google, Bing &amp; Co.) und modernen KI-Antworten (ChatGPT, Gemini, Perplexity &amp; Co.) bieten wir klare Fixpreise (netto zzgl. 20 % USt.):</p>
         <div class="grid sm:grid-cols-2 gap-4 mb-5">
-          <div class="bg-[#F5EFE6] rounded-xl p-4 border border-[#1C1C1C]/10">
+          <div class="bg-[#F5EFE6] rounded-xl p-4">
             <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Einmaliges Fundament — 690 € netto</p>
             <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Technische Prüfung &amp; Korrektur, Schema.org / JSON-LD, Google-Unternehmensprofil &amp; KI-Lesbarkeit.</p>
           </div>
-          <div class="bg-[#F5EFE6] rounded-xl p-4 border border-[#1C1C1C]/10">
+          <div class="bg-[#F5EFE6] rounded-xl p-4">
             <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Laufende Betreuung — 290 € / Monat netto</p>
             <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Optional: Pflege der Vertrauenssignale, laufende Schema- &amp; Inhaltsanpassungen im Monatsrahmen.</p>
           </div>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a href="/preise#bausteine" class="inline-flex items-center justify-center bg-[#F7C429] text-[#1C1C1C] font-bold text-sm px-5 py-2.5 rounded-xl border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C] transition-colors no-underline">Alle Bausteine &amp; Preise ansehen →</a>
-          <a href="/seo-geo-ki-suche" class="inline-flex items-center justify-center bg-transparent text-[#1C1C1C] font-bold text-sm px-5 py-2.5 rounded-xl border-2 border-[#1C1C1C]/25 hover:border-[#1C1C1C] transition-colors no-underline">Mehr zu SEO &amp; GEO</a>
+          <a href="/preise#bausteine" class="inline-flex items-center justify-center bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm px-5 py-3 rounded-2xl hover:bg-[#1C1C1C] hover:text-[#F7C429] transition-colors no-underline">Alle Bausteine &amp; Preise ansehen →</a>
+          <a href="/seo-geo-ki-suche" class="inline-flex items-center justify-center bg-[#EDE7DB] text-[#1C1C1C] font-[var(--font-geist)] font-bold text-sm px-5 py-3 rounded-2xl border border-transparent hover:border-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-[#F5EFE6] transition-colors no-underline">Mehr zu SEO &amp; GEO</a>
         </div>
       </div>
 
@@ -778,12 +778,12 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Kann ich SEO komplett selbst übernehmen?</strong> Die Grundlagen (Google-Profil, Bewertungen, klare Leistungsbeschreibungen) auf jeden Fall. Sobald es um Technik, strukturierte Daten, Sitemaps und gezielte Content-Architektur geht, spart ein erfahrener Partner viel Lehrgeld und Monate an Wartezeit.</li>
       </ul>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Warum wir oft als ersten Baustein auf eine schlanke, moderne Seitenarchitektur setzen, erfährst du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen Guide für KMU-Webseiten</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Warum wir oft als ersten Baustein auf eine schlanke, moderne Seitenarchitektur setzen, erfährst du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen Guide für KMU-Webseiten</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Lass uns deine SEO- &amp; GEO-Chancen prüfen!</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Buche jetzt eine kostenlose Erstanalyse. Wir zeigen dir ehrlich, wo du bei Google &amp; KI stehst und welches Budget sich für deinen Markt wirklich rechnet.</p>
-        <a href="/#kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt kostenloses Strategiegespräch sichern</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt kostenloses Strategiegespräch sichern</a>
       </div>
     `
   },
@@ -822,7 +822,7 @@ export const blogPosts: BlogPost[] = [
       </ul>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Mobile-First in der Praxis: Ein kurzer Selbsttest</h2>
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Der 60-Sekunden-Handytest für Unternehmer</p>
         <ol class="space-y-3 font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg list-decimal pl-5">
           <li>Öffne deine Website im Inkognito-Tab auf deinem Handy über mobiles Internet (WLAN aus!).</li>
@@ -846,12 +846,12 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">7. Fazit: Wer das Smartphone gewinnt, gewinnt den Markt</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Mobile-First ist kein Design-Trend, sondern schlicht der Alltag deiner Kunden. Wenn du deine <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">Webseite erstellen lassen</a> willst, sorgt eine schnelle, klar gegliederte Mobilansicht mit großen Touch-Zielen, sauberer Schrift und direktem Anruf- oder Terminbutton für spürbar bessere Google-Rankings, Barrierefreiheit und Conversion-Rates.</p>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Mobile-First ist zusammen mit dem schnellen Page-Speed einer der Grundpfeiler, den wir in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a> in den Fokus stellen.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Mobile-First ist zusammen mit dem schnellen Page-Speed einer der Grundpfeiler, den wir in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a> in den Fokus stellen.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Lust auf ein mobiles Upgrade?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir bauen Landingpages und Webseiten, die auf dem Smartphone blitzschnell laden und aus mobilen Besuchern echte Anfragen machen.</p>
-        <a href="/#kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Kostenlosen Mobile-Check anfragen</a>
+        <a href="/#kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Kostenlosen Mobile-Check anfragen</a>
       </div>
     `
   },
@@ -885,7 +885,7 @@ export const blogPosts: BlogPost[] = [
       </ul>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Fünf bewährte Prinzipien der Verkaufspsychologie auf Landingpages</h2>
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <div class="space-y-4 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <p><strong>1. Social Proof (Soziale Bewährtheit):</strong> Echte Kundenbewertungen mit Namen und Bild, konkrete Projektzahlen und bekannte regionale Partner bauen Zweifel schneller ab als jedes Eigenlob.</p>
           <p><strong>2. Risikoreduktion:</strong> Ein unverbindliches 15-Minuten-Gespräch, ein kostenloser Check oder transparente Fixpreise nehmen die Angst vor einem Fehlkauf oder unangenehmen Verkaufsgesprächen.</p>
@@ -901,7 +901,7 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Denselben Mechanismus nutzen wir auch auf <a href="/blog/die-webseite-als-recruiting-maschine" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Recruiting-Seiten</a>: Wer Bewerbern klar zeigt, warum der Job besser ist als der aktuelle, bekommt spürbar mehr Rückmeldungen. Wie du Fakten mit echten Gefühlen verbindest, liest du in <a href="/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Emotionale Geschichten: Der Schlüssel zu mehr Käufen</a>.</p>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Die 5-Punkte-CRO-Checkliste für deine Startseite</h2>
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <ul class="space-y-3 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <li>✅ <strong>Eindeutige Überschrift:</strong> Nenne Leistung, Zielgruppe und Nutzen statt leerer Werbeslogans.</li>
           <li>✅ <strong>Ein klares Hauptziel pro Seite:</strong> Vermeide fünf konkurrierende Buttons im oberen Bereich.</li>
@@ -918,12 +918,12 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">7. Fazit: Erst konvertieren, dann mehr Traffic einkaufen</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Bevor du mehr Geld in Google Ads oder SEO steckst, prüfe zuerst die Conversion-Rate deiner Zielseite. Wenn du die Anfragequote von 1,5 % auf 3,5 % steigerst, verdoppelst du deinen Ertrag mit genau denselben Besuchern – und jede künftige Werbeinvestition rechnet sich ab dem ersten Tag deutlich schneller.</p>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Die Verkaufspsychologie ist neben SEO und Performance der entscheidende Baustein für deinen Erfolg. Lies den kompletten Hub dazu in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Die Verkaufspsychologie ist neben SEO und Performance der entscheidende Baustein für deinen Erfolg. Lies den kompletten Hub dazu in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Verliert deine Webseite Kunden?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir analysieren deine aktuelle Webseite kostenlos auf blinde Flecken in der Verkaufslogik und zeigen dir die 3 größten Hebel für mehr Anfragen.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Kostenlosen Website-Check anfordern</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Kostenlosen Website-Check anfordern</a>
       </div>
     `
   },
@@ -976,7 +976,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong><a href="/ki-automatisierung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Automatisierung</a>:</strong> Wir nehmen dir die Fleißarbeit ab. Von Terminbuchungen bis zum Recruiting-Workflow – wir sparen dir wöchentlich massiv Zeit.</li>
       </ul>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Wie du dich mit echtem Expertenwissen und modernster Technologie als Marktführer positionierst, liest du detailliert in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Wie du dich mit echtem Expertenwissen und modernster Technologie als Marktführer positionierst, liest du detailliert in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">Der Mensch-plus-KI-Workflow für KMU</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Die erfolgreichsten Betriebe in Österreich – egal ob in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a> oder <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Salzburg</a> – trennen sauber zwischen Vorarbeit und Verantwortung:</p>
@@ -986,7 +986,7 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Storytelling schafft Bindung:</strong> Fakten allein bleiben austauschbar – erst deine echte Geschichte macht dich unvergleichbar (<a href="/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Storytelling im Marketing</a>).</li>
       </ul>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Positionierungs-Checkliste: Bist du durch KI austauschbar?</p>
         <ul class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <li>✅ Nennst du auf deiner Webseite konkrete Zahlen, Lieferzeiten oder Fixpreise?</li>
@@ -997,10 +997,10 @@ export const blogPosts: BlogPost[] = [
         </ul>
       </div>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Bereit für deinen KI-Fahrplan in nur 7 Tagen?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir machen keine langwierigen Theorie-Projekte: Nach unserem Strategie-Check setzen wir deinen neuen KI-Fahrplan in der Regel innerhalb von 5 bis 7 Werktagen um. Sichere dir jetzt dein kostenloses Erstgespräch!</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt Erstgespräch vereinbaren</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt Erstgespräch vereinbaren</a>
       </div>
     `
   },
@@ -1035,7 +1035,7 @@ export const blogPosts: BlogPost[] = [
       </ol>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Drei Praxisbeispiele aus Handwerk, B2B &amp; Dienstleistung</h2>
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm space-y-5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 space-y-5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
         <div class="border-b border-[#1C1C1C]/10 pb-4">
           <p class="font-bold text-lg mb-1">Beispiel 1 – Tischlerei / Handwerk</p>
           <p class="text-[#1C1C1C]/80 leading-relaxed">Statt „Maßgefertigte Küchen seit 1995“: Eine kurze Vorher/Nachher-Geschichte einer Familie aus <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a> mit zu wenig Stauraum im Altbau, dem gemeinsamen 3D-Planungstermin und dem fertigen Ergebnis in 4 Wochen – inklusive Zitat der Kundin.</p>
@@ -1073,9 +1073,9 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Das Schöne daran: Diese echten Antworten kann keine KI der Welt erfinden. Sie unterscheiden dich sofort von jedem austauschbaren Mitbewerber und machen auch für Suchmaschinen klar sichtbar, dass hinter deinem Angebot echte Praxiserfahrung steckt.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Tipp für den Alltag: Notiere dir ab sofort nach jedem gelungenen Auftrag zwei Sätze im Handy – einmal die Ausgangslage des Kunden und einmal sein Feedback beim Abschluss. Nach drei Monaten hast du eine wertvolle Sammlung echter Kurzgeschichten für deine Website, deine Google-Beiträge, Social Media und Verkaufsgespräche, ohne dir jemals wieder den Kopf über leere Texte zerbrechen zu müssen.</p>
 
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Die vollständige Strategie für eine umsatzstarke und psychologisch optimierte Seite findest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Die vollständige Strategie für eine umsatzstarke und psychologisch optimierte Seite findest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
-      <div class="not-prose bg-white border-2 border-[#F7C429]/60 rounded-2xl p-6 sm:p-8 my-10 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-10">
         <p class="text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-2">Praxis-Tipp · Storytelling als Video</p>
         <p class="text-xl sm:text-2xl font-bold text-[#1C1C1C] font-[var(--font-vollkorn)] mb-3">Deine Geschichte wirkt als kurzes Video noch stärker</p>
         <p class="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-5">Mit unserer <a href="/ki-videoproduktion" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C]">KI-Videoproduktion</a> bringen wir deine Kundenstorys, Produkte und deinen Betrieb ohne tagelangen Dreh auf den Bildschirm – inklusive Skript, Voiceover (AT/DE) und EU-AI-Act-Kennzeichnung:</p>
@@ -1087,10 +1087,10 @@ export const blogPosts: BlogPost[] = [
         <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70"><a href="/preise#bausteine" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C]">Alle Video-Details &amp; Bausteine auf der Preisseite ansehen →</a></p>
       </div>
       
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Bereit für Texte, die im Kopf bleiben?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir bringen deine echten Stärken und Kundengeschichten auf den Punkt – für Webseiten, Landingpages und Kampagnen mit spürbar mehr Anfragen.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt Erstgespräch vereinbaren</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt Erstgespräch vereinbaren</a>
       </div>
     `
   },
@@ -1132,7 +1132,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Warum Barrierefreiheit dein SEO- &amp; GEO-Verbündeter ist</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Genau dieselben Maßnahmen, die Screenreadern das Vorlesen erleichtern, helfen auch Googlebot und KI-Assistenten (ChatGPT, Perplexity, Gemini) beim Verstehen deiner Seite: eindeutige HTML-Struktur, saubere Überschriften, beschreibende Linktexte statt „hier klicken“, starke Alt-Texte und schnelle Ladezeiten. Kombiniert mit einem sauberen <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">DSGVO-Setup</a> und den Transparenzpflichten des <a href="/blog/ai-act-eu-transparenzregeln-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">EU AI Act</a> bist du rechtlich wie technisch bestens aufgestellt.</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Schnell-Check für deine Website</p>
         <ul class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <li>✅ Kannst du deine Startseite nur mit der Tab- und Enter-Taste bedienen?</li>
@@ -1151,12 +1151,12 @@ export const blogPosts: BlogPost[] = [
         <li><strong>Welche Rolle spielen gute Überschriften für Screenreader und Google?</strong> Eine sehr große. Menschen mit Screenreader springen gezielt von Überschrift zu Überschrift, um den Artikel zu überfliegen. Genau dieselbe klare Gliederung (eine H1, logische H2 und H3 ohne Sprünge) nutzen Suchmaschinen und KI-Assistenten, um deine Inhalte korrekt zu verstehen und zu zitieren.</li>
       </ul>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammen mit Mobile-First und Performance bildet Barrierefreiheit das Fundament einer zukunftssicheren Firmenwebsite. Die ganze Strategie liest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammen mit Mobile-First und Performance bildet Barrierefreiheit das Fundament einer zukunftssicheren Firmenwebsite. Die ganze Strategie liest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Ist deine Webseite fit für das BaFG?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir prüfen Kontraste, Semantik, Tastaturbedienung und Mobile-UX als <a href="/" class="underline text-white">Webdesign- &amp; SEO-Agentur</a> für Betriebe in <a href="/werbeagentur-amstetten" class="underline text-white">Amstetten</a>, <a href="/werbeagentur-linz" class="underline text-white">Linz</a>, <a href="/werbeagentur-st-poelten" class="underline text-white">St. Pölten</a> und ganz Österreich – direkt im Code statt mit Flickwerk-Widgets.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Accessibility Check vereinbaren</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Accessibility Check vereinbaren</a>
       </div>
     `
   },
@@ -1184,7 +1184,7 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Auf den meisten Firmenwebseiten sieht der Bereich „Jobs“ so aus: ein PDF mit „Wir suchen ab sofort…“, leere Phrasen wie „leistungsgerechte Bezahlung“ und ganz unten „Bitte senden Sie Ihre aussagekräftigen Unterlagen an office@…“. Für einen erfahrenen Techniker, Tischler oder Elektriker – ebenso wie in <a href="/webdesign-industrie" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Industriebetrieben</a> oder <a href="/webdesign-steuerberater" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steuerberatungskanzleien</a> –, der bereits einen Job hat, ist das ein sofortiger Grund zum Schließen des Tabs. Deine Karriereseite muss sich an denselben Maßstäben messen lassen wie eine gute Verkaufsseite (<a href="/blog/verkaufspsychologie-conversion-rate-optimierung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Verkaufspsychologie</a>).</p>
       
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Der perfekte Aufbau einer KMU-Karriereseite (7 Bausteine)</h2>
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm space-y-4 font-[var(--font-inter)] text-[#1C1C1C] text-base">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 space-y-4 font-[var(--font-inter)] text-[#1C1C1C] text-base">
         <p><strong>1. Klares Versprechen ganz oben:</strong> Für welche Stelle suchst du, wo liegt der Arbeitsort (z. B. <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Perg</a> oder <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>) und warum ist der Wechsel zu dir attraktiv? Wie wir das technisch umsetzen, siehst du auf unserer <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">Webagentur-Startseite</a>.</p>
         <p><strong>2. Echte Einblicke statt Stockfotos:</strong> Zeige Werkstatt, Baustelle, Büro, Fuhrpark und vor allem echte Gesichter aus deinem Team. Authentizität schlägt jede gestellte Hochglanz-Broschüre.</p>
         <p><strong>3. Konkrete Benefits ohne Floskeln:</strong> Statt „gutes Arbeitsklima“ nenne Fakten: 4-Tage-Woche oder kurzer Freitag, pünktlicher Feierabend, modernes Werkzeug, Fahrtkostenzuschuss, Weiterbildungen oder gemeinsames Mittagessen.</p>
@@ -1219,12 +1219,12 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">6. Fazit: Erst das Fundament, dann die Reichweite</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Jeder Euro in Stellenanzeigen oder Social-Media-Werbung verpufft, wenn die Karriereseite dahinter nicht überzeugt. Mit einer schnellen, ehrlichen und mobil optimierten Seite baust du dir ein dauerhaftes System auf, das nicht nur heute offene Stellen besetzt, sondern auch morgen die besten Fachkräfte aus deiner Umgebung anzieht.</p>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammen mit den technischen Pfeilern wie Ladezeit und Mobile-First baut eine hervorragende Karriere-Seite extremes Vertrauen auf. Das Gesamtbild liest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Zusammen mit den technischen Pfeilern wie Ladezeit und Mobile-First baut eine hervorragende Karriere-Seite extremes Vertrauen auf. Das Gesamtbild liest du in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Lass uns deine Recruiting-Probleme lösen!</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir verwandeln deine Webseite in einen Mitarbeiter-Magneten mit mobil optimiertem 60-Sekunden-Bewerbungsprozess. Sprich jetzt mit unserem Team in Seitenstetten.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Erstgespräch zum Thema Recruiting buchen</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Erstgespräch zum Thema Recruiting buchen</a>
       </div>
     `
   },
@@ -1260,7 +1260,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Neue Pflichten im Blick: BaFG &amp; EU AI Act</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Zum klassischen Datenschutz sind zwei weitere Bereiche hinzugekommen, die jedes KMU kennen sollte: die digitale Barrierefreiheit nach dem Barrierefreiheitsgesetz (<a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">BaFG / EAA Leitfaden</a>) sowie die seit August 2026 geltenden Transparenzregeln für KI-Bilder, Chatbots und unredigierte KI-Texte (<a href="/blog/ai-act-eu-transparenzregeln-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">EU AI Act 2026</a>).</p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Pragmatische Sicherheits- &amp; DSGVO-Checkliste</p>
         <ul class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
           <li>✅ Aktuelles SSL/HTTPS-Zertifikat sowie sichere HTTP-Header (z. B. HSTS, Content-Security-Policy).</li>
@@ -1288,12 +1288,12 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Wie die BrainStorm KI Werbeagentur dich absichert</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wir bauen von Grund auf schlanke, wartungsarme Webseiten ohne aufgeblähte Plugin-Abhängigkeiten. Als erfahrene <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">KI-Werbeagentur für Webdesign &amp; SEO</a> sind lokale Schriftarten, strenge Sicherheits-Header und Datensparsamkeit bei uns Standard – damit du dich in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Perg</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a> oder <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a> auf dein Kerngeschäft konzentrieren kannst.</p>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Sicherheit und Ladezeiten bedingen einander. Wer technisch sauber arbeitet, ist schnell und geschützt unterwegs. Lies dazu das gesamte Architekturbild in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen Guide für KMU-Webseiten</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Sicherheit und Ladezeiten bedingen einander. Wer technisch sauber arbeitet, ist schnell und geschützt unterwegs. Lies dazu das gesamte Architekturbild in unserem <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen Guide für KMU-Webseiten</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Möchtest du wieder ruhig schlafen können?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir prüfen deine Website auf typische technische DSGVO- und Sicherheitslücken und geben dir klare, umsetzbare Empfehlungen.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Sicherheits-Check anfragen</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Sicherheits-Check anfragen</a>
       </div>
     `
   },
@@ -1333,7 +1333,7 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Zusammenspiel aus Google Maps und regionalen Landingpages</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Dein Google-Profil ist nur so stark wie die Website dahinter. Wenn du mehrere Regionen in Österreich bedienst, lohnen sich eigenständige, inhaltlich starke Standortseiten mit lokalem Bezug, echten Kundenstimmen und passenden FAQs – wie zum Beispiel für <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Webdesign Amstetten</a>, <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">SEO Linz</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Perg</a>, <a href="/werbeagentur-st-poelten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">St. Pölten</a>, <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Salzburg</a> oder <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a>. Das stärkt zugleich unsere gesamte <a href="/seo-geo-ki-suche" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">SEO- &amp; GEO-Strategie</a>. Was laufendes Local SEO in Österreich realistisch kostet, liest du in <a href="/blog/wie-viel-kostet-seo-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wie viel kostet SEO in Österreich?</a></p>
 
-      <div class="not-prose bg-white border border-[#1C1C1C]/10 rounded-2xl p-6 sm:p-8 my-8 shadow-sm">
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
         <p class="text-lg font-bold text-[#1C1C1C] mb-4">Local-SEO-Checkliste (sofort umsetzbar)</p>
         <ol class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base list-decimal pl-5">
           <li>Name, Adresse und Telefonnummer exakt mit dem Website-Impressum abgleichen.</li>
@@ -1357,12 +1357,12 @@ export const blogPosts: BlogPost[] = [
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Moderne KI-Antworten greifen nicht nur auf deine eigene Website zu, sondern gleichen deine Daten quer über das Web ab: Google Business Profile, WKO-Eintrag, Gemeindeseiten, LinkedIn und Presseartikel. Je einheitlicher und glaubwürdiger dieses Gesamtbild ist, desto häufiger wirst du bei lokalen Fragen in Google AI Overviews, Perplexity und ChatGPT direkt empfohlen.</p>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Deshalb lohnt sich ein klarer Monatsrhythmus: 10 Minuten für neue Fotos und einen kurzen Beitrag, 5 Minuten für Antworten auf frische Rezensionen und ein kurzer Check, ob Telefonnummer, Öffnungszeiten und Links auf deiner Website noch exakt zusammenpassen. So baust du dir Stück für Stück einen regionalen Vorsprung auf, den Mitbewerber kaum noch aufholen können.</p>
       
-      <blockquote class="border-l-4 border-[#1C1C1C]/10 pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Local SEO und deine Webseite sind ein geschlossener Kreislauf: Google Maps fängt den lokalen Kunden ab und deine Webseite verwandelt ihn in eine Anfrage. Mehr zum Gesamtkonzept findest du im <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
+      <blockquote class="border-l-4 border-[#F7C429] pl-6 my-8 font-[var(--font-inter)] text-[#1C1C1C]/75">Local SEO und deine Webseite sind ein geschlossener Kreislauf: Google Maps fängt den lokalen Kunden ab und deine Webseite verwandelt ihn in eine Anfrage. Mehr zum Gesamtkonzept findest du im <a href="/blog/ultimativer-guide-kmu-webseiten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Ultimativen KMU-Webseiten Guide</a>.</blockquote>
 
-      <div class="not-prose bg-[#1C1C1C] p-8 sm:p-12 rounded-3xl mt-16 mb-8 relative overflow-hidden shadow-[0_16px_40px_-16px_rgba(28,28,28,0.35)]">
+      <div class="not-prose bg-[#161513] p-8 sm:p-12 rounded-2xl mt-16 mb-8 relative overflow-hidden">
         <p class="text-2xl sm:text-3xl font-semibold text-white font-[var(--font-vollkorn)] tracking-tight mb-4 leading-[1.1] py-1">Möchtest du das „Local Pack“ in deiner Region dominieren?</p>
         <p class="text-white/80 font-[var(--font-inter)] mb-8 text-base">Wir bringen dein Google-Maps-Profil auf Vordermann und verknüpfen es mit einer hochperformanten Web-Architektur für nachhaltige Anfragen aus deiner Umgebung.</p>
-        <a href="/kontakt" class="inline-block mt-4 bg-white text-[#1C1C1C] font-semibold font-[var(--font-vollkorn)] tracking-widest text-xs uppercase py-4 px-8 rounded-full hover:bg-white/90 transition-all">Jetzt lokales SEO-Audit anfordern</a>
+        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 mt-4 bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm sm:text-base py-3.5 px-7 rounded-2xl hover:bg-[#FFF3C9] transition-colors no-underline">Jetzt lokales SEO-Audit anfordern</a>
       </div>
     `
   }

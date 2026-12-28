@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     siteName: 'BrainStorm KI Werbeagentur',
     locale: 'de_AT',
     type: 'website',
-    images: [`${BASE_URL}/bilder/logo.png`],
+    images: [`${BASE_URL}/bilder/og-image.jpg`],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Über uns | Andi Sturm & BrainStorm KI',
     description: '32 Jahre Marketing-Handwerk, modernste KI & echte Handschlagqualität.',
-    images: [`${BASE_URL}/bilder/logo.png`],
+    images: [`${BASE_URL}/bilder/og-image.jpg`],
   },
   alternates: {
     canonical: `${BASE_URL}/ueber-uns`,
@@ -135,7 +135,7 @@ export default function UeberUnsPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
+    <div className="min-h-screen relative z-10 text-[#1C1C1C]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -143,32 +143,42 @@ export default function UeberUnsPage() {
       <Navbar />
 
       <main id="main-content">
-        {/* ── HERO ── */}
-        <section className="bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-16 md:pb-20">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        {/* ── HERO (AGENCY DARK) ── */}
+        <section className="relative min-h-[calc(86svh-88px)] flex items-center bg-gradient-to-r from-[#11100E]/82 via-[#11100E]/48 to-[#11100E]/18 text-[#F5EFE6] pt-20 sm:pt-24 lg:pt-28 pb-24 sm:pb-28 lg:pb-32 overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_38%,rgba(247,196,41,0.18),transparent_50%),radial-gradient(circle_at_16%_86%,rgba(181,132,18,0.11),transparent_42%)]"
+          />
+          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12">
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-geist)] text-[14px] font-medium text-[#F5EFE6]/68">
                 <li>
-                  <Link href="/" className="hover:text-[#1C1C1C] transition-colors">Startseite</Link>
+                  <Link href="/" className="hover:text-[#F7C429] transition-colors">Startseite</Link>
                 </li>
                 <li aria-hidden="true">/</li>
-                <li className="text-[#1C1C1C] font-semibold" aria-current="page">Über uns</li>
+                <li className="text-[#F5EFE6] font-semibold" aria-current="page">Über uns</li>
               </ol>
             </nav>
 
             <div className="max-w-4xl">
-              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
-                Über BrainStorm KI · Seitenstetten / Mostviertel
-              </span>
+              <div className="inline-flex items-center gap-2.5 mb-4">
+                <span
+                  aria-hidden="true"
+                  className="w-3 h-3 rounded-full border-2 border-[#F7C429] shadow-[0_0_10px_rgba(247,196,41,0.65)] shrink-0"
+                />
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#F5EFE6]/84">
+                  Über BrainStorm KI · Seitenstetten / Mostviertel
+                </span>
+              </div>
               <h1
-                className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em] mb-6"
+                className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-6"
                 style={{ fontSize: 'clamp(2.1rem, 4.5vw, 3.8rem)' }}
               >
                 32 Jahre Marketing-Handwerk.{' '}
-                <span className="text-underline-yellow">Modernste KI.</span>{' '}
+                <span className="text-[#F7C429]">Modernste KI.</span>{' '}
                 Echte Handschlagqualität.
               </h1>
-              <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed max-w-[64ch]">
+              <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] md:text-[18px] leading-relaxed max-w-[64ch]">
                 Seit über drei Jahrzehnten unterstützen wir österreichische Unternehmen dabei, klarer aufzutreten, besser gefunden zu werden und verlässlich Kunden sowie Mitarbeiter zu gewinnen – direkt, ehrlich und ohne Agentur-Blabla.
               </p>
             </div>
@@ -182,33 +192,40 @@ export default function UeberUnsPage() {
         <section className="py-20 md:py-24 bg-[#F5EFE6]">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <ScrollReveal className="mb-12 max-w-2xl">
-              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
+              <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#1C1C1C]/62 mb-3 block">
                 Wofür wir stehen
               </span>
               <h2
-                className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+                className="font-[var(--font-geist)] font-semibold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em]"
                 style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
               >
                 Vier Grundsätze, auf die du dich{' '}
-                <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                <span className="font-normal text-[#1C1C1C]/58">
                   verlassen kannst.
                 </span>
               </h2>
             </ScrollReveal>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               {VALUES.map((val, idx) => (
                 <ScrollReveal key={val.title} animation="reveal-up" delay={idx * 70} className="h-full">
-                  <div className="h-full bg-white rounded-2xl border border-[#D6CFC5] p-7 flex flex-col">
-                    <div className="w-12 h-12 rounded-xl bg-[#1C1C1C] flex items-center justify-center mb-5 shrink-0">
-                      {val.icon}
+                  <div className="group h-full rounded-2xl bg-white p-7 sm:p-8 flex flex-col justify-between border border-transparent hover:border-[#11100E] hover:bg-[#11100E] hover:text-[#F5EFE6] transition-all duration-300 shadow-[0_12px_32px_-20px_rgba(17,16,14,0.12)]">
+                    <div>
+                      <div className="flex items-center justify-between gap-3 mb-7">
+                        <span className="font-[var(--font-geist)] text-xs font-bold tracking-[0.22em] text-[#B58412] group-hover:text-[#F7C429] tabular-nums transition-colors">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <div className="w-11 h-11 rounded-xl bg-[#11100E] group-hover:bg-[#F7C429]/14 group-hover:border group-hover:border-[#F7C429]/35 flex items-center justify-center shrink-0 transition-colors">
+                          {val.icon}
+                        </div>
+                      </div>
+                      <h3 className="font-[var(--font-geist)] text-xl font-semibold text-[#1C1C1C] group-hover:text-[#F5EFE6] tracking-[-0.02em] leading-snug mb-3 transition-colors">
+                        {val.title}
+                      </h3>
+                      <p className="font-[var(--font-geist)] text-[15px] text-[#1C1C1C]/74 group-hover:text-[#F5EFE6]/78 leading-relaxed transition-colors">
+                        {val.text}
+                      </p>
                     </div>
-                    <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] leading-snug mb-3">
-                      {val.title}
-                    </h3>
-                    <p className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/75 leading-relaxed">
-                      {val.text}
-                    </p>
                   </div>
                 </ScrollReveal>
               ))}
@@ -217,17 +234,21 @@ export default function UeberUnsPage() {
         </section>
 
         {/* ── KENNZAHLEN ── */}
-        <section className="py-16 md:py-20 bg-[#1C1C1C] text-white">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <section className="py-16 md:py-20 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(247,196,41,0.09),transparent_55%)]"
+          />
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-5 text-center">
             {STATS.map((s) => (
-              <div key={s.label}>
+              <div key={s.label} className="rounded-2xl bg-[#161513]/82 backdrop-blur-md px-5 py-7">
                 <span
-                  className="font-[var(--font-vollkorn)] font-bold text-[#F7C429] tabular-nums block leading-none mb-3"
-                  style={{ fontSize: 'clamp(2.25rem, 5.5vw, 4.25rem)' }}
+                  className="font-[var(--font-geist)] font-bold text-[#F7C429] tabular-nums block leading-none mb-3 tracking-[-0.03em]"
+                  style={{ fontSize: 'clamp(2.25rem, 5.2vw, 4rem)' }}
                 >
                   {s.value}
                 </span>
-                <span className="font-[var(--font-inter)] text-[15px] sm:text-base text-white/80">
+                <span className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#F5EFE6]/78">
                   {s.label}
                 </span>
               </div>
@@ -235,20 +256,30 @@ export default function UeberUnsPage() {
           </div>
         </section>
 
-        {/* ── KUNDENSTIMMEN ── */}
-        <section className="py-20 md:py-24 bg-[#F5EFE6]">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        {/* ── KUNDENSTIMMEN (ORVANTE DARK BAND) ── */}
+        <section className="relative py-20 md:py-24 bg-[#11100E]/72 text-[#F5EFE6] overflow-x-clip">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_20%,rgba(247,196,41,0.12),transparent_48%),radial-gradient(circle_at_15%_85%,rgba(181,132,18,0.08),transparent_42%)]"
+          />
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
               <div>
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
-                  Verifizierte Stimmen
-                </span>
+                <div className="inline-flex items-center gap-2.5 mb-3">
+                  <span
+                    aria-hidden="true"
+                    className="w-3 h-3 rounded-full border-2 border-[#F7C429] shadow-[0_0_10px_rgba(247,196,41,0.65)] shrink-0"
+                  />
+                  <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#F7C429]">
+                    Verifizierte Stimmen
+                  </span>
+                </div>
                 <h2
-                  className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.08] tracking-[-0.03em]"
                   style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
                 >
                   Was unsere Kunden{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                  <span className="font-normal text-[#F5EFE6]/58">
                     über uns sagen.
                   </span>
                 </h2>
@@ -257,7 +288,7 @@ export default function UeberUnsPage() {
                 href={GOOGLE_REVIEW_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-secondary text-[15px] py-2.5 px-5 shrink-0"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-transparent bg-[#161513]/88 px-5 py-3 font-[var(--font-geist)] text-[15px] font-semibold text-[#F7C429] hover:border-[#F7C429] hover:bg-[#F7C429] hover:text-[#11100E] transition-all shrink-0"
               >
                 <span>Google Rezensionen</span>
                 <ArrowRight className="w-4 h-4 shrink-0" />

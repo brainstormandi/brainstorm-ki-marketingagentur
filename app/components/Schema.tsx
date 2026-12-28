@@ -529,13 +529,13 @@ export function HomeSchema() {
         },
         "primaryImageOfPage": {
             "@type": "ImageObject",
-            "url": "https://ki-marketingagentur.jetzt/bilder/logo.png"
+            "url": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg"
         },
-        "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
+        "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
         "inLanguage": "de-AT",
         "speakable": {
             "@type": "SpeakableSpecification",
-            "cssSelector": ["h1", "h2", "p"]
+            "cssSelector": ["h1", "#geo-fakten h2", "#geo-fakten p"]
         }
     };
 

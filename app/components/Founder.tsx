@@ -31,7 +31,7 @@ const Founder = () => {
                     <ScrollReveal animation="reveal-right" className="md:col-span-5 self-end">
                         <div className="relative aspect-[3/4] overflow-hidden rounded-t-2xl">
                             <Image
-                                src="/bilder/andi-sturm.png"
+                                src="/bilder/andi-sturm.webp"
                                 alt="Andi Sturm – Gründer BrainStorm KI Werbeagentur"
                                 fill
                                 className="object-cover object-top"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 import { GlobalSchema } from "./components/Schema";
+import GlobalAmbrelBackdrop from "./components/agency-home/GlobalAmbrelBackdrop";
 import StickyCTA from "./components/StickyCTA";
 
 const geist = Geist({
@@ -36,14 +37,21 @@ export const metadata: Metadata = {
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
+    images: [
+      {
+        url: "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "BrainStorm KI Werbeagentur – Webdesign, SEO & KI-Suche (GEO)",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
     description: "Moderne Webseiten, Landingpages, Social Recruiting, SEO/GEO & KI-Automatisierung für KMUs. Live in 5-7 Tagen.",
     creator: "@andi_sturm",
-    images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
+    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
   },
   icons: {
     icon: "/bilder/logo.png",
@@ -89,6 +97,7 @@ export default function RootLayout({
           Zum Hauptinhalt springen
         </a>
         <GlobalSchema />
+        <GlobalAmbrelBackdrop />
         {children}
         <StickyCTA />
       </body>

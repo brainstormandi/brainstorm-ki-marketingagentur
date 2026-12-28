@@ -15,36 +15,45 @@ export const metadata: Metadata = {
 
 export default function ImpressumPage() {
     return (
-        <div className="min-h-screen bg-[#F5EFE6] font-[var(--font-inter)] text-[#1C1C1C]">
+        <div className="min-h-screen relative z-10 font-[var(--font-inter)] text-[#1C1C1C]">
             <Navbar />
 
-            <main className="pt-28 sm:pt-32 pb-20">
-                <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12">
-                    <div className="mb-12">
-                        <Link
-                            href="/"
-                            className="inline-flex items-center gap-2 text-[#1C1C1C]/75 hover:text-[#1C1C1C] transition-colors font-bold uppercase tracking-widest text-sm"
-                        >
-                            <ArrowLeft className="w-4 h-4" />
-                            Zurück zur Startseite
-                        </Link>
-                    </div>
-
-                    <header className="mb-16">
-                        <div className="inline-flex items-center px-6 py-2 rounded-full bg-transparent text-[#1C1C1C]/75 font-bold text-xs mb-8 uppercase tracking-widest border border-[#1C1C1C]/20">
-                            Rechtliches
+            <main>
+                <section className="relative bg-gradient-to-r from-[#11100E]/82 via-[#11100E]/48 to-[#11100E]/18 text-[#F5EFE6] pt-20 sm:pt-24 pb-16 sm:pb-20 overflow-hidden">
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_35%,rgba(247,196,41,0.14),transparent_48%)]"
+                    />
+                    <div className="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 lg:px-12">
+                        <div className="mb-8">
+                            <Link
+                                href="/"
+                                className="inline-flex items-center gap-2 text-[#F5EFE6]/78 hover:text-[#F7C429] transition-colors font-bold uppercase tracking-widest text-sm"
+                            >
+                                <ArrowLeft className="w-4 h-4" />
+                                Zurück zur Startseite
+                            </Link>
                         </div>
-                        <h1 className="text-4xl sm:text-5xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-4 uppercase tracking-tight">
-                            Impressum
-                        </h1>
-                        <p className="text-xl text-[#1C1C1C]/75 font-body">
-                            Rechtliche Informationen & Kontakt
-                        </p>
-                    </header>
+
+                        <header>
+                            <div className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-[#F7C429]/14 text-[#F7C429] font-bold text-xs mb-6 uppercase tracking-[0.18em]">
+                                Rechtliches
+                            </div>
+                            <h1 className="text-4xl sm:text-5xl font-[var(--font-geist)] font-semibold text-[#F5EFE6] mb-3 tracking-[-0.03em]">
+                                Impressum
+                            </h1>
+                            <p className="text-lg sm:text-xl text-[#F5EFE6]/78">
+                                Rechtliche Informationen & Kontakt
+                            </p>
+                        </header>
+                    </div>
+                </section>
+
+                <div className="bg-[#F5EFE6]"><div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 py-16 sm:py-20">
 
                     <div className="space-y-16">
                         {/* Kontakt Sektion */}
-                        <section className="bg-white border border-[#1C1C1C]/10 p-8 sm:p-12 rounded-2xl">
+                        <section className="bg-white p-8 sm:p-12 rounded-2xl shadow-xs">
                             <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-8">Kontakt</h2>
                             <div className="grid sm:grid-cols-2 gap-10">
                                 <div>
@@ -99,7 +108,7 @@ export default function ImpressumPage() {
                             </div>
                         </section>
                     </div>
-                </div>
+                </div></div>
             </main>
 
             <Footer />

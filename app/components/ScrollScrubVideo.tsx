@@ -258,7 +258,7 @@ const ScrollScrubVideo = ({
       ref={containerRef}
       onPointerMove={handlePointerMove}
       style={sheenVars}
-      className={`group relative aspect-video w-full overflow-hidden rounded-2xl bg-[#1C1C1C] border border-white/12 shadow-[0_24px_58px_-20px_rgba(0,0,0,0.68)] ${className}`}
+      className={`group relative aspect-video w-full overflow-hidden rounded-2xl bg-[#1C1C1C] shadow-[0_24px_58px_-20px_rgba(0,0,0,0.68)] ${className}`}
     >
       {/* Crisp start-frame poster underneath (zero flash, zero initial MP4 fetch) */}
       <Image
@@ -300,7 +300,7 @@ const ScrollScrubVideo = ({
         onClick={() => setUserPaused((prev) => !prev)}
         aria-label={shouldPlay ? "Animation pausieren" : "Animation abspielen"}
         aria-pressed={!shouldPlay}
-        className="absolute bottom-2.5 right-2.5 min-h-[40px] sm:min-h-[36px] px-3 rounded-full flex items-center gap-1.5 backdrop-blur-sm bg-[#1C1C1C]/80 border border-white/20 text-white/90 hover:border-[#F7C429]/70 hover:text-[#F7C429] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] z-10"
+        className="absolute bottom-2.5 right-2.5 min-h-[40px] sm:min-h-[36px] px-3 rounded-full flex items-center gap-1.5 backdrop-blur-sm bg-[#1C1C1C]/80 border border-transparent text-white/90 hover:border-[#F7C429]/70 hover:text-[#F7C429] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] z-10"
       >
         {shouldPlay ? (
           <Pause className="w-3 h-3 fill-current" aria-hidden="true" />

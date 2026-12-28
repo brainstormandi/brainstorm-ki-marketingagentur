@@ -304,7 +304,7 @@ export default function ProjectCalculator({
           {/* LEFT: 3 Steps */}
           <div className="lg:col-span-7 space-y-6">
             {/* Step 01: Basissystem */}
-            <div className="bg-white rounded-2xl border border-[#D6CFC5] p-5 sm:p-7 shadow-xs">
+            <div className="bg-white rounded-2xl p-5 sm:p-7 shadow-xs">
               <div className="flex items-center gap-3 mb-5">
                 <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#1C1C1C] text-[#F7C429] font-[var(--font-inter)] text-xs font-bold tabular-nums shrink-0">
                   01
@@ -338,8 +338,8 @@ export default function ProjectCalculator({
                         isWide ? 'sm:col-span-2' : ''
                       } ${
                         isSelected
-                          ? 'bg-[#F5EFE6] border-[#F7C429] shadow-[0_8px_20px_-14px_rgba(28,28,28,0.28)]'
-                          : 'bg-white border-[#1C1C1C]/12 hover:border-[#1C1C1C]/35 hover:bg-[#F5EFE6]/50'
+                          ? 'bg-[#F7C429]/20 border-[#F7C429] shadow-[0_8px_20px_-14px_rgba(28,28,28,0.22)]'
+                          : 'bg-[#F5EFE6]/55 border-transparent hover:border-[#F7C429] hover:bg-[#F5EFE6]'
                       }`}
                     >
                       <div className="flex items-start justify-between gap-3">
@@ -385,7 +385,7 @@ export default function ProjectCalculator({
             </div>
 
             {/* Step 02: Optionale Bausteine & KI-Video */}
-            <div className="bg-white rounded-2xl border border-[#D6CFC5] p-5 sm:p-7 shadow-xs">
+            <div className="bg-white rounded-2xl p-5 sm:p-7 shadow-xs">
               <div className="flex items-center gap-3 mb-5">
                 <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#1C1C1C] text-[#F7C429] font-[var(--font-inter)] text-xs font-bold tabular-nums shrink-0">
                   02
@@ -409,8 +409,8 @@ export default function ProjectCalculator({
                     onClick={addon.onToggle}
                     className={`w-full text-left rounded-xl border-2 p-4 transition-all duration-200 cursor-pointer flex items-start sm:items-center justify-between gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] ${
                       addon.active
-                        ? 'bg-[#F5EFE6] border-[#F7C429]'
-                        : 'bg-white border-[#1C1C1C]/12 hover:border-[#1C1C1C]/35 hover:bg-[#F5EFE6]/40'
+                        ? 'bg-[#F7C429]/20 border-[#F7C429]'
+                        : 'bg-[#F5EFE6]/55 border-transparent hover:border-[#F7C429] hover:bg-[#F5EFE6]'
                     }`}
                   >
                     <div className="flex items-start gap-3 min-w-0">
@@ -471,7 +471,7 @@ export default function ProjectCalculator({
                         className={`min-h-[40px] px-3.5 py-2 rounded-xl font-[var(--font-inter)] text-[13.5px] font-semibold border transition-all cursor-pointer inline-flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] ${
                           isActive
                             ? 'bg-[#1C1C1C] text-[#F7C429] border-[#1C1C1C] shadow-xs'
-                            : 'bg-[#F5EFE6]/70 text-[#1C1C1C]/85 border-[#1C1C1C]/12 hover:bg-[#F5EFE6] hover:border-[#1C1C1C]/35'
+                            : 'bg-[#F5EFE6]/70 text-[#1C1C1C]/85 border-transparent hover:bg-[#F5EFE6] hover:border-[#F7C429]'
                         }`}
                       >
                         <span>{vid.label}</span>
@@ -492,7 +492,7 @@ export default function ProjectCalculator({
             </div>
 
             {/* Step 03: Live ROI & Amortisations-Check */}
-            <div className="bg-white rounded-2xl border border-[#D6CFC5] p-5 sm:p-7 shadow-xs">
+            <div className="bg-white rounded-2xl p-5 sm:p-7 shadow-xs">
               <div className="flex items-center gap-3 mb-5">
                 <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#F7C429] text-[#1C1C1C] font-[var(--font-inter)] text-xs font-bold tabular-nums shrink-0">
                   03
@@ -542,9 +542,9 @@ export default function ProjectCalculator({
 
           {/* RIGHT: Sticky Dark Live Summary Panel */}
           <div className="lg:col-span-5 lg:sticky lg:top-28">
-            <div className="rounded-2xl bg-[#1C1C1C] text-white p-6 sm:p-8 shadow-[0_24px_56px_-20px_rgba(28,28,28,0.4)] border border-white/10">
+            <div className="rounded-2xl bg-[#11100E] text-white p-6 sm:p-8 shadow-[0_24px_56px_-20px_rgba(17,16,14,0.4)]">
               {/* Top Row */}
-              <div className="flex items-center justify-between gap-3 mb-5 pb-4 border-b border-white/12">
+              <div className="flex items-center justify-between gap-3 mb-5 pb-2">
                 <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#F7C429]">
                   Deine Live-Kalkulation
                 </span>
@@ -579,14 +579,14 @@ export default function ProjectCalculator({
               </div>
 
               {/* Go-Live Pill */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/8 border border-white/12 font-[var(--font-inter)] text-sm font-semibold text-white mb-6">
+              <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/8 font-[var(--font-inter)] text-sm font-semibold text-white mb-6">
                 <Clock className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" />
                 <span>Geschätzter Start:</span>
                 <span className="text-[#F7C429]">{selectedBase.goLive}</span>
               </div>
 
               {/* Selected Items */}
-              <div className="mb-6 pb-5 border-b border-white/12">
+              <div className="mb-6 pb-2">
                 <p className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.14em] text-white/55 mb-3">
                   Enthalten in deiner Auswahl
                 </p>
@@ -675,7 +675,7 @@ export default function ProjectCalculator({
                 </a>
                 <Link
                   href={kontaktHref}
-                  className="w-full py-3.5 px-5 rounded-xl bg-transparent text-white border-2 border-white/25 hover:bg-white hover:text-[#1C1C1C] hover:border-white font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors text-center"
+                  className="w-full py-3.5 px-5 rounded-xl bg-[#1B1916] text-white border border-transparent hover:border-[#F7C429] hover:text-[#F7C429] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors text-center"
                 >
                   <span>Unverbindliches Erstgespräch anfragen</span>
                   <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />

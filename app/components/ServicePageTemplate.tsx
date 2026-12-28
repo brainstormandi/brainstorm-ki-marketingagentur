@@ -151,7 +151,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
   const serviceMedia = serviceMediaMap[data.slug];
 
   return (
-    <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
+    <div className="min-h-screen relative z-10 text-[#1C1C1C]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
@@ -168,25 +168,29 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
       <Navbar />
 
       <main id="main-content">
-        {/* ── 1. HERO ── */}
-        <section className="relative bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-20 md:pb-24 border-b border-[#1C1C1C]/10">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        {/* ── 1. HERO (AGENCY DARK) ── */}
+        <section className="relative min-h-[calc(86svh-88px)] flex items-center bg-gradient-to-r from-[#11100E]/82 via-[#11100E]/48 to-[#11100E]/18 text-[#F5EFE6] pt-20 sm:pt-24 lg:pt-28 pb-24 sm:pb-28 lg:pb-32 overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_38%,rgba(247,196,41,0.18),transparent_50%),radial-gradient(circle_at_16%_86%,rgba(181,132,18,0.11),transparent_42%)]"
+          />
+          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12">
             {/* Breadcrumb */}
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-geist)] text-[14px] font-medium text-[#F5EFE6]/68">
                 <li>
-                  <Link href="/" className="hover:text-[#1C1C1C] transition-colors">
+                  <Link href="/" className="hover:text-[#F7C429] transition-colors">
                     Startseite
                   </Link>
                 </li>
                 <li aria-hidden="true">/</li>
                 <li>
-                  <Link href="/#loesungen" className="hover:text-[#1C1C1C] transition-colors">
+                  <Link href="/#loesungen" className="hover:text-[#F7C429] transition-colors">
                     Leistungen
                   </Link>
                 </li>
                 <li aria-hidden="true">/</li>
-                <li className="text-[#1C1C1C] font-semibold" aria-current="page">
+                <li className="text-[#F5EFE6] font-semibold" aria-current="page">
                   {data.serviceName}
                 </li>
               </ol>
@@ -195,19 +199,25 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
               {/* Left Copy */}
               <div className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
-                  {data.eyebrow}
-                </span>
+                <div className="inline-flex items-center gap-2.5 mb-4">
+                  <span
+                    aria-hidden="true"
+                    className="w-3 h-3 rounded-full border-2 border-[#F7C429] shadow-[0_0_10px_rgba(247,196,41,0.65)] shrink-0"
+                  />
+                  <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#F5EFE6]/84">
+                    {data.eyebrow}
+                  </span>
+                </div>
 
                 <h1
-                  className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em] mb-6"
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-6"
                   style={{ fontSize: 'clamp(2.1rem, 4.4vw, 3.75rem)' }}
                 >
                   {data.h1Lead}{' '}
-                  <span className="text-underline-yellow">{data.h1Highlight}</span>
+                  <span className="text-[#F7C429]">{data.h1Highlight}</span>
                 </h1>
 
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-8 max-w-[62ch]">
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] md:text-[18px] leading-relaxed mb-8 max-w-[62ch]">
                   {data.heroSubcopy}
                 </p>
 
@@ -215,7 +225,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                   {data.heroBadges.map((badge) => (
                     <span
                       key={badge}
-                      className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-[#1C1C1C]/10 text-[#1C1C1C] font-[var(--font-inter)] font-semibold text-sm shadow-xs"
+                      className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#161513]/82 text-[#F5EFE6] font-[var(--font-geist)] font-semibold text-sm backdrop-blur-sm"
                     >
                       <ShieldCheck className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" />
                       <span>{badge}</span>
@@ -226,14 +236,14 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                 <div className="flex flex-col sm:flex-row gap-3.5">
                   <Link
                     href="/#gratis-check"
-                    className="btn-primary py-3.5 px-6 sm:px-7 text-[15px] sm:text-base justify-center"
+                    className="inline-flex items-center justify-center gap-2.5 bg-[#F7C429] text-[#11100E] hover:bg-[#FFF3C9] font-[var(--font-geist)] font-bold text-[15px] sm:text-base py-3.5 px-6 sm:px-7 rounded-2xl transition-colors no-underline shadow-[0_14px_34px_-12px_rgba(247,196,41,0.55)]"
                   >
                     <span>Kostenlosen Webseiten-Check sichern</span>
                     <ArrowRight className="w-4 h-4 shrink-0" />
                   </Link>
                   <Link
                     href="/kontakt"
-                    className="btn-secondary py-3.5 px-6 text-[15px] sm:text-base justify-center"
+                    className="inline-flex items-center justify-center gap-2 bg-[#161513]/86 border border-transparent hover:border-[#F7C429] text-[#F5EFE6] font-[var(--font-geist)] font-semibold text-[15px] sm:text-base py-3.5 px-6 rounded-2xl transition-colors no-underline"
                   >
                     <span>15-Min.-Erstgespräch</span>
                   </Link>
@@ -242,9 +252,9 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
 
               {/* Right Trust Card */}
               <div className="lg:col-span-5">
-                <div className="bg-white rounded-2xl border border-[#D6CFC5] p-6 sm:p-8 shadow-[0_18px_40px_-20px_rgba(28,28,28,0.12)]">
-                  <div className="flex items-center gap-4 pb-5 mb-5 border-b border-[#1C1C1C]/10">
-                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#F7C429] shrink-0 bg-[#EDE7DB]">
+                <div className="bg-[#151310]/86 backdrop-blur-md rounded-2xl p-6 sm:p-8 shadow-[0_32px_70px_-24px_rgba(0,0,0,0.72)]">
+                  <div className="flex items-center gap-4 pb-5 mb-5">
+                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#F7C429] shrink-0 bg-[#1B1916]">
                       <Image
                         src="/bilder/andi-sturm.png"
                         alt="Andi Sturm – Gründer BrainStorm KI Werbeagentur"
@@ -254,10 +264,10 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                       />
                     </div>
                     <div>
-                      <p className="font-[var(--font-vollkorn)] font-bold text-lg text-[#1C1C1C] leading-tight">
+                      <p className="font-[var(--font-geist)] font-bold text-lg text-[#F5EFE6] leading-tight">
                         Andi Sturm
                       </p>
-                      <p className="font-[var(--font-inter)] text-sm font-medium text-[#1C1C1C]/70 mt-0.5">
+                      <p className="font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/70 mt-0.5">
                         BrainStorm KI · Seitenstetten / Mostviertel
                       </p>
                       <div className="flex items-center gap-1.5 mt-1.5">
@@ -266,35 +276,35 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                             <Star key={i} className="w-3.5 h-3.5 fill-[#F7C429] text-[#F7C429]" />
                           ))}
                         </div>
-                        <span className="font-[var(--font-inter)] text-sm font-bold text-[#1C1C1C] tabular-nums">
+                        <span className="font-[var(--font-geist)] text-sm font-bold text-[#F5EFE6] tabular-nums">
                           5,0 Google
                         </span>
                       </div>
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-3 gap-3 pb-5 mb-5 border-b border-[#1C1C1C]/10 text-center">
-                    <div className="bg-[#F5EFE6] rounded-xl py-3 px-2">
-                      <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
+                  <div className="grid grid-cols-3 gap-3 pb-5 mb-3 text-center">
+                    <div className="bg-[#1B1916] rounded-xl py-3 px-2">
+                      <span className="font-[var(--font-geist)] font-bold text-2xl text-[#F5EFE6] tabular-nums block leading-none">
                         492+
                       </span>
-                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-geist)] text-sm text-[#F5EFE6]/68 mt-1 block">
                         Kunden
                       </span>
                     </div>
-                    <div className="bg-[#F5EFE6] rounded-xl py-3 px-2">
-                      <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
+                    <div className="bg-[#1B1916] rounded-xl py-3 px-2">
+                      <span className="font-[var(--font-geist)] font-bold text-2xl text-[#F5EFE6] tabular-nums block leading-none">
                         32
                       </span>
-                      <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-1 block">
+                      <span className="font-[var(--font-geist)] text-sm text-[#F5EFE6]/68 mt-1 block">
                         Jahre Praxis
                       </span>
                     </div>
                     <div className="bg-[#F7C429] rounded-xl py-3 px-2">
-                      <span className="font-[var(--font-vollkorn)] font-bold text-2xl text-[#1C1C1C] tabular-nums block leading-none">
+                      <span className="font-[var(--font-geist)] font-bold text-2xl text-[#11100E] tabular-nums block leading-none">
                         &lt; 7 T.
                       </span>
-                      <span className="font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C]/85 mt-1 block">
+                      <span className="font-[var(--font-geist)] text-sm font-semibold text-[#11100E]/82 mt-1 block">
                         Go-Live
                       </span>
                     </div>
@@ -304,7 +314,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     {data.trustChecklist.map((point) => (
                       <li
                         key={point}
-                        className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/85"
+                        className="flex items-start gap-2.5 font-[var(--font-geist)] text-[15px] text-[#F5EFE6]/86"
                       >
                         <CheckCircle2 className="w-4 h-4 text-[#F7C429] shrink-0 mt-0.5" aria-hidden="true" />
                         <span>{point}</span>
@@ -317,55 +327,53 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           </div>
         </section>
 
-        {/* ── 2. ANSATZ & PROBLEMVERSTÄNDNIS ── */}
-        <section className="py-20 md:py-28 bg-[#EDE7DB] border-b border-[#1C1C1C]/10">
+        {/* ── 2. ANSATZ & PROBLEMVERSTÄNDNIS (ORVANTE DARK CARDS) ── */}
+        <section className="py-20 sm:py-24 bg-[#11100E]/68 text-[#F5EFE6]">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-12 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#F7C429] mb-4 block">
                   {data.approachSection.eyebrow}
                 </span>
                 <h2
-                  className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.08] tracking-[-0.03em]"
                   style={{ fontSize: 'clamp(1.9rem, 3.8vw, 3.25rem)' }}
                 >
                   {data.approachSection.title}{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                  <span className="font-[var(--font-geist)] font-normal text-[#F5EFE6]/60">
                     {data.approachSection.titleAccent}
                   </span>
                 </h2>
               </ScrollReveal>
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-5">
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base sm:text-[17px] leading-relaxed">
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/78 text-base sm:text-[17px] leading-relaxed">
                   {data.approachSection.intro}
                 </p>
               </ScrollReveal>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-              {data.approachSection.cards.map((card, idx) => (
-                <ScrollReveal key={card.title} animation="reveal-up" delay={idx * 80} className="h-full">
-                  <div className="h-full bg-white rounded-2xl border border-[#1C1C1C]/10 p-7 flex flex-col shadow-xs">
-                    <span className="font-[var(--font-inter)] text-[13px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 tabular-nums block mb-3">
-                      {card.eyebrow}
-                    </span>
-                    <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] leading-snug mb-3">
-                      {card.title}
-                    </h3>
-                    <p className="font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/75 leading-relaxed">
-                      {card.description}
-                    </p>
-                  </div>
-                </ScrollReveal>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
+              {data.approachSection.cards.map((card) => (
+                <div key={card.title} className="rounded-2xl bg-[#161513]/84 backdrop-blur-md p-7 sm:p-8 flex flex-col border border-transparent hover:border-[#F7C429]/70 transition-colors">
+                  <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.18em] text-[#F7C429] tabular-nums block mb-3">
+                    {card.eyebrow}
+                  </span>
+                  <h3 className="font-[var(--font-geist)] text-xl font-bold text-[#F5EFE6] leading-snug tracking-[-0.02em] mb-3">
+                    {card.title}
+                  </h3>
+                  <p className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#F5EFE6]/76 leading-relaxed">
+                    {card.description}
+                  </p>
+                </div>
               ))}
             </div>
 
             <ScrollReveal animation="reveal-up">
-              <blockquote className="border-l-[3px] border-[#F7C429] pl-6 py-2 max-w-3xl">
-                <p className="font-[var(--font-vollkorn)] italic text-[#1C1C1C] text-xl sm:text-2xl leading-snug">
+              <blockquote className="border-l-2 border-[#F7C429] pl-6 py-2 max-w-3xl">
+                <p className="font-[var(--font-geist)] italic text-[#F5EFE6]/92 text-xl sm:text-2xl leading-snug">
                   {data.approachSection.quote}
                 </p>
-                <footer className="font-[var(--font-inter)] text-sm font-bold uppercase tracking-widest text-[#1C1C1C]/70 mt-3">
+                <footer className="font-[var(--font-geist)] text-xs font-bold uppercase tracking-[0.18em] text-[#F7C429] mt-3">
                   — {data.approachSection.quoteAuthor}
                 </footer>
               </blockquote>
@@ -373,54 +381,65 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           </div>
         </section>
 
-        {/* ── 3. DIE 6 LEISTUNGSBAUSTEINE ── */}
-        <section className="py-20 md:py-28 bg-[#F5EFE6]">
+        {/* ── 3. DIE 6 LEISTUNGSBAUSTEINE (ORVANTE 01–06 EDITORIAL INDEX) ── */}
+        <section className="py-20 sm:py-24 bg-[#F5EFE6] text-[#1C1C1C]">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-14 items-end">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-12 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 mb-2.5 block">
                   {data.deliverablesSection.eyebrow}
                 </span>
                 <h2
-                  className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+                  className="font-[var(--font-geist)] font-semibold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em]"
                   style={{ fontSize: 'clamp(1.9rem, 3.8vw, 3.25rem)' }}
                 >
                   {data.deliverablesSection.title}{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                  <span className="font-[var(--font-geist)] font-normal text-[#1C1C1C]/58">
                     {data.deliverablesSection.titleAccent}
                   </span>
                 </h2>
               </ScrollReveal>
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-5">
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base sm:text-[17px] leading-relaxed">
+                <p className="font-[var(--font-geist)] text-[#1C1C1C]/78 text-base sm:text-[17px] leading-relaxed">
                   {data.deliverablesSection.intro}
                 </p>
               </ScrollReveal>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="border-b border-[#1C1C1C]/15">
               {data.deliverablesSection.items.map((item, idx) => (
-                <ScrollReveal key={item.number} animation="reveal-up" delay={idx * 60} className="h-full">
-                  <div className="h-full bg-white rounded-2xl border border-[#D6CFC5] p-7 hover:border-[#F7C429] transition-colors flex flex-col">
-                    <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#1C1C1C] text-[#F7C429] font-[var(--font-inter)] text-sm font-bold tabular-nums mb-5 shrink-0">
-                      {item.number}
-                    </span>
-                    <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] leading-snug mb-3">
-                      {item.title}
-                    </h3>
-                    <p className="font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/75 leading-relaxed">
-                      {item.description}
-                    </p>
-                    {item.points && item.points.length > 0 && (
-                      <ul className="mt-4 pt-4 border-t border-[#1C1C1C]/10 space-y-2 font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/85">
-                        {item.points.map((pt) => (
-                          <li key={pt} className="flex items-start gap-2">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#F7C429] shrink-0 mt-2" aria-hidden="true" />
-                            <span>{pt}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
+                <ScrollReveal key={item.number} animation="reveal-up" delay={idx * 40}>
+                  <div className="group border-t border-[#1C1C1C]/15 px-4 sm:px-6 py-6 sm:py-7 grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-6 items-start transition-colors duration-200 hover:bg-[#11100E] hover:text-[#F5EFE6]">
+                    <div className="md:col-span-1">
+                      <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-transparent bg-white text-[#1C1C1C] group-hover:border-[#F7C429]/55 group-hover:bg-[#F7C429] group-hover:text-[#11100E] font-[var(--font-geist)] text-[13px] font-bold tabular-nums transition-colors shrink-0 shadow-xs">
+                        {item.number}
+                      </span>
+                    </div>
+
+                    <div className="md:col-span-4">
+                      <h3 className="font-[var(--font-geist)] text-[20px] sm:text-[22px] font-bold tracking-[-0.02em] leading-snug text-[#1C1C1C] group-hover:text-[#F5EFE6] transition-colors">
+                        {item.title}
+                      </h3>
+                    </div>
+
+                    <div className="md:col-span-7">
+                      <p className="font-[var(--font-geist)] text-[15px] sm:text-[15.5px] leading-relaxed text-[#1C1C1C]/76 group-hover:text-[#F5EFE6]/82 transition-colors">
+                        {item.description}
+                      </p>
+                      {item.points && item.points.length > 0 && (
+                        <ul className="mt-4 pt-3.5 border-t border-[#1C1C1C]/10 group-hover:border-white/12 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-[14px] sm:text-[14.5px] font-[var(--font-geist)] text-[#1C1C1C]/82 group-hover:text-[#F5EFE6]/86 transition-colors">
+                          {item.points.map((pt) => (
+                            <li key={pt} className="flex items-start gap-2">
+                              <CheckCircle2
+                                className="w-4 h-4 text-[#F7C429] shrink-0 mt-0.5"
+                                aria-hidden="true"
+                              />
+                              <span>{pt}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
                   </div>
                 </ScrollReveal>
               ))}
@@ -432,36 +451,40 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
         {data.slug === 'seo-geo-ki-suche' && <AISearchSimulator showServiceLink={false} />}
 
         {/* ── 4. WIRKUNG & VORTEILE (DUNKEL) ── */}
-        <section className="py-20 md:py-28 bg-[#1C1C1C] text-white">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        <section className="py-20 md:py-28 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_25%,rgba(247,196,41,0.10),transparent_44%)]"
+          />
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <ScrollReveal animation="reveal-right" className="lg:col-span-5">
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-4 block">
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#F7C429] mb-4 block">
                   {data.impactSection.eyebrow}
                 </span>
                 <h2
-                  className="font-[var(--font-vollkorn)] font-semibold text-white leading-tight mb-5"
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.08] tracking-[-0.03em] mb-5"
                   style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}
                 >
                   {data.impactSection.title}{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-white/75">
+                  <span className="font-[var(--font-geist)] font-normal text-[#F5EFE6]/62">
                     {data.impactSection.titleAccent}
                   </span>
                 </h2>
-                <p className="font-[var(--font-inter)] text-white/80 text-base sm:text-[17px] leading-relaxed mb-8">
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/78 text-base sm:text-[17px] leading-relaxed mb-8">
                   {data.impactSection.intro}
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {data.impactSection.kpis.map((kpi) => (
-                    <div key={kpi.label} className="rounded-2xl border border-white/15 bg-white/5 p-5">
-                      <span className="font-[var(--font-vollkorn)] font-bold text-4xl text-[#F7C429] tabular-nums block leading-none mb-2">
+                    <div key={kpi.label} className="rounded-2xl bg-[#161513]/84 backdrop-blur-md p-5">
+                      <span className="font-[var(--font-geist)] font-bold text-4xl text-[#F7C429] tabular-nums block leading-none mb-2 tracking-[-0.03em]">
                         {kpi.value}
                       </span>
-                      <span className="font-[var(--font-inter)] text-[15px] font-semibold text-white block leading-snug">
+                      <span className="font-[var(--font-geist)] text-[15px] font-semibold text-[#F5EFE6] block leading-snug">
                         {kpi.label}
                       </span>
-                      <span className="font-[var(--font-inter)] text-sm text-white/70 block mt-1.5">
+                      <span className="font-[var(--font-geist)] text-sm text-[#F5EFE6]/68 block mt-1.5">
                         {kpi.source}
                       </span>
                     </div>
@@ -479,16 +502,16 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     className="mb-6"
                   />
                 )}
-                <div className="grid grid-cols-1 sm:grid-cols-2 rounded-2xl border border-white/15 bg-white/15 gap-px overflow-hidden">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {data.impactSection.cells.map((cell) => (
-                    <div key={cell.label} className="bg-[#1C1C1C] p-7">
-                      <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#F7C429] mb-2 block">
+                    <div key={cell.label} className="rounded-2xl bg-[#161513]/84 backdrop-blur-md p-7 border border-transparent hover:border-[#F7C429]/70 transition-colors">
+                      <span className="font-[var(--font-geist)] text-xs font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-2 block">
                         {cell.label}
                       </span>
-                      <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-white leading-snug mb-2.5">
+                      <h3 className="font-[var(--font-geist)] text-xl font-bold text-[#F5EFE6] leading-snug tracking-[-0.02em] mb-2.5">
                         {cell.title}
                       </h3>
-                      <p className="font-[var(--font-inter)] text-[15px] sm:text-base text-white/80 leading-relaxed">
+                      <p className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#F5EFE6]/78 leading-relaxed">
                         {cell.text}
                       </p>
                     </div>
@@ -499,26 +522,26 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
           </div>
         </section>
 
-        {/* ── 5. ECHTE KUNDENSTIMMEN ── */}
-        <section className="py-20 md:py-24 bg-[#F5EFE6]">
+        {/* ── 5. ECHTE KUNDENSTIMMEN (ORVANTE DARK BAND) ── */}
+        <section className="py-20 sm:py-24 bg-[#11100E]/70 text-[#F5EFE6]">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14 items-end">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-end">
               <ScrollReveal animation="reveal-right" className="lg:col-span-7">
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#F7C429] mb-4 block">
                   {data.referencesSection.eyebrow}
                 </span>
                 <h2
-                  className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.08] tracking-[-0.03em]"
                   style={{ fontSize: 'clamp(1.9rem, 3.8vw, 3.25rem)' }}
                 >
                   {data.referencesSection.title}{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                  <span className="font-[var(--font-geist)] font-normal text-[#F5EFE6]/60">
                     {data.referencesSection.titleAccent}
                   </span>
                 </h2>
               </ScrollReveal>
               <ScrollReveal animation="reveal-left" delay={100} className="lg:col-span-5 flex flex-col gap-5">
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base sm:text-[17px] leading-relaxed">
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/78 text-base sm:text-[17px] leading-relaxed">
                   {data.referencesSection.intro}
                 </p>
                 <div className="flex flex-wrap items-center gap-4">
@@ -526,7 +549,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     {CUSTOMER_FACES.map((src) => (
                       <div
                         key={src}
-                        className="w-9 h-9 rounded-full border-2 border-[#F5EFE6] overflow-hidden relative shrink-0"
+                        className="w-9 h-9 rounded-full border-2 border-[#161513] overflow-hidden relative shrink-0"
                       >
                         <Image src={src} alt="" fill className="object-cover object-top" sizes="36px" />
                       </div>
@@ -536,7 +559,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     href={GOOGLE_REVIEW_LINK}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-secondary text-[15px] xl:text-[17px] py-2.5 px-5"
+                    className="inline-flex items-center gap-2 rounded-2xl border border-transparent bg-[#161513]/88 hover:border-[#F7C429] text-[#F5EFE6] hover:text-[#F7C429] font-[var(--font-geist)] font-semibold text-[15px] py-2.5 px-5 transition-colors no-underline"
                   >
                     <span>Alle Google Rezensionen</span>
                     <ArrowRight className="w-4 h-4 shrink-0" />
@@ -545,48 +568,60 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
               </ScrollReveal>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {data.referencesSection.cards.map((card, idx) => {
                 const isHighlight = Boolean(card.highlight);
                 return (
                   <ScrollReveal key={card.name} animation="reveal-up" delay={idx * 80} className="h-full">
                     <div
-                      className={`relative h-full rounded-2xl border p-7 flex flex-col justify-between ${
+                      className={`relative h-full rounded-2xl border p-6 sm:p-7 flex flex-col justify-between ${
                         isHighlight
-                          ? 'bg-[#F7C429] border-[#F7C429] text-[#1C1C1C] shadow-[0_20px_40px_-15px_rgba(28,28,28,0.16)]'
-                          : 'bg-white border-[#D6CFC5] text-[#1C1C1C] shadow-xs'
+                          ? 'bg-[#F7C429] border-[#F7C429] text-[#11100E]'
+                          : 'bg-[#161513]/84 border-transparent text-[#F5EFE6] hover:border-[#F7C429]/70'
                       }`}
                     >
                       <Quote
                         className={`w-10 h-10 absolute top-6 right-6 rotate-180 pointer-events-none ${
-                          isHighlight ? 'text-[#1C1C1C]/10' : 'text-[#F7C429]/25'
+                          isHighlight ? 'text-[#11100E]/12' : 'text-[#F7C429]/35'
                         }`}
                         aria-hidden="true"
                       />
                       <div>
                         <span
-                          className={`inline-block text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full mb-5 ${
+                          className={`inline-block text-[11px] font-[var(--font-geist)] font-bold uppercase tracking-[0.14em] px-2.5 py-1 rounded-lg mb-5 ${
                             isHighlight
-                              ? 'bg-[#1C1C1C] text-[#F7C429]'
-                              : 'bg-[#1C1C1C]/8 text-[#1C1C1C]/75'
+                              ? 'bg-[#11100E] text-[#F7C429]'
+                              : 'bg-white/10 text-[#F7C429]'
                           }`}
                         >
                           {card.tag}
                         </span>
-                        <p className="font-[var(--font-inter)] text-[15px] sm:text-base leading-relaxed text-[#1C1C1C] mb-6 relative z-10">
+                        <p
+                          className={`font-[var(--font-geist)] text-[15px] sm:text-base leading-relaxed mb-6 relative z-10 ${
+                            isHighlight ? 'text-[#11100E]' : 'text-[#F5EFE6]/84'
+                          }`}
+                        >
                           „{card.quote}“
                         </p>
                       </div>
                       <div
-                        className={`pt-4 border-t flex items-center justify-between gap-3 ${
-                          isHighlight ? 'border-[#1C1C1C]/15' : 'border-[#1C1C1C]/10'
+                        className={`pt-4 flex items-center justify-between gap-3 ${
+                          isHighlight ? 'border-t border-[#11100E]/15' : ''
                         }`}
                       >
                         <div>
-                          <p className="font-[var(--font-vollkorn)] font-bold text-base text-[#1C1C1C] leading-tight">
+                          <p
+                            className={`font-[var(--font-geist)] font-bold text-base leading-tight ${
+                              isHighlight ? 'text-[#11100E]' : 'text-[#F5EFE6]'
+                            }`}
+                          >
                             {card.name}
                           </p>
-                          <p className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 mt-0.5">
+                          <p
+                            className={`font-[var(--font-geist)] text-sm mt-0.5 ${
+                              isHighlight ? 'text-[#11100E]/75' : 'text-[#F5EFE6]/65'
+                            }`}
+                          >
                             {card.sourceLabel}
                           </p>
                         </div>
@@ -596,7 +631,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                               key={s}
                               className={`w-3.5 h-3.5 ${
                                 isHighlight
-                                  ? 'fill-[#1C1C1C] text-[#1C1C1C]'
+                                  ? 'fill-[#11100E] text-[#11100E]'
                                   : 'fill-[#F7C429] text-[#F7C429]'
                               }`}
                             />
@@ -632,20 +667,20 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
         />
 
         {/* ── 8. INTERNE VERNETZUNG (BLOG, WEITERE LEISTUNGEN, BRANCHEN, REGIONEN) ── */}
-        <section className="py-20 bg-white border-t border-[#1C1C1C]/10">
+        <section className="py-20 bg-[#F5EFE6] text-[#1C1C1C] border-t border-[#1C1C1C]/10">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
               <div>
-                <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 block mb-2">
                   Wissen &amp; Praxis-Guides
                 </span>
-                <h2 className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C]">
+                <h2 className="font-[var(--font-geist)] text-3xl sm:text-4xl font-semibold text-[#1C1C1C] tracking-[-0.025em]">
                   Vertiefende Ratgeber zu {data.serviceName}
                 </h2>
               </div>
               <Link
                 href="/blog"
-                className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors shrink-0"
+                className="inline-flex items-center gap-2 text-sm font-[var(--font-geist)] font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors shrink-0"
               >
                 <span>Zum gesamten Blog</span>
                 <ArrowRight className="w-4 h-4 text-[#F7C429]" />
@@ -657,22 +692,22 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                 <Link
                   key={guide.slug}
                   href={`/blog/${guide.slug}`}
-                  className="group bg-[#F5EFE6]/60 rounded-2xl p-6 border border-[#1C1C1C]/10 hover:border-[#F7C429] hover:bg-[#F5EFE6] transition-all flex flex-col justify-between"
+                  className="group bg-white rounded-2xl p-6 border border-transparent hover:border-[#F7C429] transition-all flex flex-col justify-between shadow-xs"
                 >
                   <div>
                     {guide.category && (
-                      <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/65 mb-3">
+                      <span className="inline-block text-xs font-[var(--font-geist)] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/60 mb-3">
                         {guide.category}
                       </span>
                     )}
-                    <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-xl leading-snug mb-2 line-clamp-3">
+                    <h3 className="font-[var(--font-geist)] font-bold text-[#1C1C1C] text-lg sm:text-xl leading-snug mb-2 line-clamp-3">
                       {guide.title}
                     </h3>
-                    <p className="font-[var(--font-inter)] text-[15px] text-[#1C1C1C]/75 leading-relaxed mb-4 line-clamp-3">
+                    <p className="font-[var(--font-geist)] text-[15px] text-[#1C1C1C]/75 leading-relaxed mb-4 line-clamp-3">
                       {guide.excerpt}
                     </p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-sm font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 group-hover:decoration-[#1C1C1C] transition-colors mt-auto">
+                  <span className="inline-flex items-center gap-1.5 text-sm font-[var(--font-geist)] font-bold uppercase tracking-wider text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 group-hover:decoration-[#1C1C1C] transition-colors mt-auto">
                     <span>Artikel lesen</span>
                     <ArrowRight className="w-4 h-4 text-[#F7C429]" />
                   </span>
@@ -680,9 +715,9 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
               ))}
             </div>
 
-            <div className="mt-12 pt-8 border-t border-[#1C1C1C]/10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="mt-12 pt-8 border-t border-[#1C1C1C]/12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-6">
-                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 block mb-3">
+                <span className="font-[var(--font-geist)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 block mb-3">
                   Weitere Leistungen
                 </span>
                 <div className="flex flex-wrap gap-2.5 mb-5">
@@ -690,20 +725,20 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     <Link
                       key={srv.slug}
                       href={srv.href}
-                      className="px-4 py-2 rounded-full bg-[#F5EFE6] border border-[#1C1C1C]/10 text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/20 transition-colors"
+                      className="px-4 py-2 rounded-xl bg-white border border-transparent text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
                     >
                       {srv.name}
                     </Link>
                   ))}
                   <Link
                     href="/preise"
-                    className="px-4 py-2 rounded-full bg-[#1C1C1C] text-white text-[15px] font-semibold hover:bg-[#F7C429] hover:text-[#1C1C1C] transition-colors"
+                    className="px-4 py-2 rounded-xl bg-[#11100E] text-[#F5EFE6] text-[15px] font-semibold hover:bg-[#F7C429] hover:text-[#11100E] transition-colors"
                   >
                     Preise &amp; Pakete
                   </Link>
                 </div>
 
-                <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 block mb-3">
+                <span className="font-[var(--font-geist)] text-xs font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 block mb-3">
                   Besonders gefragt in diesen Branchen
                 </span>
                 <div className="flex flex-wrap gap-2.5">
@@ -711,7 +746,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     <Link
                       key={ind.slug}
                       href={ind.href}
-                      className="px-4 py-2 rounded-full bg-white border border-[#1C1C1C]/12 text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors"
+                      className="px-4 py-2 rounded-xl bg-white border border-transparent text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
                     >
                       {ind.name}
                     </Link>
@@ -720,7 +755,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
               </div>
 
               <div className="lg:col-span-6">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1C1C1C]/70 mb-3">
+                <div className="flex items-center gap-2 text-xs font-[var(--font-geist)] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-3">
                   <MapPin className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
                   <span>Regional persönlich &amp; österreichweit</span>
                 </div>
@@ -729,7 +764,7 @@ export default function ServicePageTemplate({ data }: ServicePageTemplateProps) 
                     <Link
                       key={region.href}
                       href={region.href}
-                      className="px-4 py-2 rounded-full bg-[#F5EFE6] border border-[#1C1C1C]/10 text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/20 transition-colors"
+                      className="px-4 py-2 rounded-xl bg-white border border-transparent text-[15px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
                     >
                       {region.label}
                     </Link>

@@ -3,7 +3,12 @@ import React, { useEffect, useState, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Star } from 'lucide-react';
 import { TESTIMONIALS, GOOGLE_REVIEW_LINK } from '../constants';
 
-const TestimonialSlider = () => {
+interface TestimonialSliderProps {
+    theme?: 'agency' | 'classic';
+}
+
+const TestimonialSlider = ({ theme = 'agency' }: TestimonialSliderProps) => {
+    const isAgency = theme === 'agency';
     const [activeIndex, setActiveIndex] = useState(0);
     const [isHovered, setIsHovered] = useState(false);
     const [isMobile, setIsMobile] = useState(true);
@@ -176,17 +181,31 @@ const TestimonialSlider = () => {
                                         setActiveIndex(index);
                                     }
                                 }}
-                                className={`absolute inset-0 p-6 md:p-7 flex flex-col justify-between rounded-2xl border transition-all duration-500 ease-out shadow-sm ${
-                                    isCenter
-                                        ? 'bg-[#F7C429] border-[#F7C429] text-[#1C1C1C]'
-                                        : 'bg-white border-[#D6CFC5] text-[#1C1C1C] hover:border-[#1C1C1C]/35'
+                                className={`absolute inset-0 p-6 md:p-7 flex flex-col justify-between rounded-2xl border transition-all duration-500 ease-out ${
+                                    isAgency
+                                        ? isCenter
+                                            ? 'bg-[#F7C429] border-[#F7C429] text-[#11100E] shadow-[0_24px_60px_-20px_rgba(247,196,41,0.28)]'
+                                            : 'bg-[#161513]/88 backdrop-blur-md border-transparent text-[#F5EFE6] hover:border-[#F7C429]/75 shadow-[0_20px_50px_-24px_rgba(0,0,0,0.75)]'
+                                        : isCenter
+                                        ? 'bg-[#F7C429] border-[#F7C429] text-[#1C1C1C] shadow-sm'
+                                        : 'bg-white border-[#D6CFC5] text-[#1C1C1C] hover:border-[#1C1C1C]/35 shadow-sm'
                                 }`}
                                 aria-label={`Google Bewertung von ${t.name} lesen`}
                             >
                                 {/* Giant watermark closing quote */}
-                                <span className={`absolute bottom-6 right-8 font-[var(--font-vollkorn)] text-[120px] font-bold pointer-events-none select-none leading-none z-0 ${
-                                    isCenter ? 'text-[#1C1C1C]/[0.05]' : 'text-[#1C1C1C]/[0.03]'
-                                }`}>
+                                <span
+                                    className={`absolute bottom-6 right-8 ${
+                                        isAgency ? 'font-[var(--font-geist)]' : 'font-[var(--font-vollkorn)]'
+                                    } text-[120px] font-bold pointer-events-none select-none leading-none z-0 ${
+                                        isAgency
+                                            ? isCenter
+                                                ? 'text-[#11100E]/[0.06]'
+                                                : 'text-white/[0.04]'
+                                            : isCenter
+                                            ? 'text-[#1C1C1C]/[0.05]'
+                                            : 'text-[#1C1C1C]/[0.03]'
+                                    }`}
+                                >
                                     ”
                                 </span>
 
@@ -195,39 +214,99 @@ const TestimonialSlider = () => {
                                         {/* Card Top Header */}
                                         <div className="flex items-center justify-between gap-4 mb-4">
                                             {/* Quote Icon Square */}
-                                            <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${
-                                                isCenter ? 'bg-[#1C1C1C]/10 text-[#1C1C1C]' : 'bg-[#F7C429]/10 text-[#F7C429]'
-                                            }`}>
-                                                <span className="font-[var(--font-vollkorn)] text-2xl font-black leading-none mt-1.5">“</span>
+                                            <div
+                                                className={`w-9 h-9 rounded-xl flex items-center justify-center ${
+                                                    isAgency
+                                                        ? isCenter
+                                                            ? 'bg-[#11100E]/12 text-[#11100E]'
+                                                            : 'bg-[#F7C429]/14 text-[#F7C429]'
+                                                        : isCenter
+                                                        ? 'bg-[#1C1C1C]/10 text-[#1C1C1C]'
+                                                        : 'bg-[#F7C429]/10 text-[#F7C429]'
+                                                }`}
+                                            >
+                                                <span
+                                                    className={`${
+                                                        isAgency ? 'font-[var(--font-geist)]' : 'font-[var(--font-vollkorn)]'
+                                                    } text-2xl font-black leading-none mt-1.5`}
+                                                >
+                                                    “
+                                                </span>
                                             </div>
 
                                             {/* Verified Pill */}
-                                            <span className={`px-2.5 py-0.5 rounded-full border text-xs font-bold uppercase tracking-widest ${
-                                                isCenter ? 'border-[#1C1C1C]/25 text-[#1C1C1C]/80' : 'border-[#1C1C1C]/15 text-[#1C1C1C]/70'
-                                            }`}>
+                                            <span
+                                                className={`px-2.5 py-0.5 ${
+                                                    isAgency ? 'rounded-lg font-[var(--font-geist)]' : 'rounded-full'
+                                                } border text-xs font-bold uppercase tracking-widest ${
+                                                    isAgency
+                                                        ? isCenter
+                                                            ? 'bg-[#11100E] text-[#F7C429] border-[#11100E]'
+                                                            : 'border-transparent bg-white/8 text-[#F5EFE6]/72'
+                                                        : isCenter
+                                                        ? 'border-[#1C1C1C]/25 text-[#1C1C1C]/80'
+                                                        : 'border-[#1C1C1C]/15 text-[#1C1C1C]/70'
+                                                }`}
+                                            >
                                                 • Google Verified
                                             </span>
                                         </div>
 
-                                        {/* Quote Text (larger on center card, color set to solid #1C1C1C) */}
-                                        <p className={`font-[var(--font-inter)] leading-relaxed text-[#1C1C1C] ${
-                                            isCenter 
-                                                ? 'text-[14.5px] sm:text-[15.5px] md:text-[16px] line-clamp-[7]' 
-                                                : 'text-sm sm:text-[15px] line-clamp-[8]'
-                                        }`}>
+                                        {/* Quote Text */}
+                                        <p
+                                            className={`${
+                                                isAgency ? 'font-[var(--font-geist)]' : 'font-[var(--font-inter)]'
+                                            } leading-relaxed ${
+                                                isAgency
+                                                    ? isCenter
+                                                        ? 'text-[#11100E]'
+                                                        : 'text-[#F5EFE6]/84'
+                                                    : 'text-[#1C1C1C]'
+                                            } ${
+                                                isCenter
+                                                    ? 'text-[14.5px] sm:text-[15.5px] md:text-[16px] line-clamp-[7]'
+                                                    : 'text-sm sm:text-[15px] line-clamp-[8]'
+                                            }`}
+                                        >
                                             „{t.quote}“
                                         </p>
                                     </div>
 
                                     {/* Footer (Author + Stars) */}
-                                    <div className="mt-4 pt-4 border-t border-[#1C1C1C]/10 flex items-end justify-between">
+                                    <div
+                                        className={`mt-4 pt-3 flex items-end justify-between ${
+                                            isAgency
+                                                ? ''
+                                                : 'border-t border-[#1C1C1C]/10'
+                                        }`}
+                                    >
                                         <div>
-                                            <span className="font-[var(--font-inter)] text-[15px] font-bold text-[#1C1C1C] block leading-tight">
+                                            <span
+                                                className={`${
+                                                    isAgency ? 'font-[var(--font-geist)]' : 'font-[var(--font-inter)]'
+                                                } text-[15px] font-bold block leading-tight ${
+                                                    isAgency
+                                                        ? isCenter
+                                                            ? 'text-[#11100E]'
+                                                            : 'text-[#F5EFE6]'
+                                                        : 'text-[#1C1C1C]'
+                                                }`}
+                                            >
                                                 {t.name}
                                             </span>
-                                            <span className={`font-[var(--font-inter)] text-xs font-bold uppercase tracking-wider block mt-1 tabular-nums ${
-                                                isCenter ? 'text-[#1C1C1C]/75' : 'text-[#1C1C1C]/65'
-                                            }`}>
+                                            <span
+                                                className={`${
+                                                    isAgency ? 'font-[var(--font-geist)]' : 'font-[var(--font-inter)]'
+                                                } text-xs font-bold uppercase tracking-wider block mt-1 tabular-nums ${
+                                                    isAgency
+                                                        ? isCenter
+                                                            ? 'text-[#11100E]/72'
+                                                            : 'text-[#F5EFE6]/55'
+                                                        : isCenter
+                                                        ? 'text-[#1C1C1C]/75'
+                                                        : 'text-[#1C1C1C]/65'
+                                                }`}
+                                            >
                                                 VOR {index % 3 === 0 ? '6' : index % 3 === 1 ? '4' : '12'} MONATEN • GOOGLE
                                             </span>
                                         </div>
@@ -238,7 +317,11 @@ const TestimonialSlider = () => {
                                                 <Star
                                                     key={s}
                                                     className={`w-3.5 h-3.5 ${
-                                                        isCenter ? 'fill-[#1C1C1C] text-[#1C1C1C]' : 'fill-[#F7C429] text-[#F7C429]'
+                                                        isCenter
+                                                            ? isAgency
+                                                                ? 'fill-[#11100E] text-[#11100E]'
+                                                                : 'fill-[#1C1C1C] text-[#1C1C1C]'
+                                                            : 'fill-[#F7C429] text-[#F7C429]'
                                                     }`}
                                                 />
                                             ))}
@@ -257,7 +340,11 @@ const TestimonialSlider = () => {
                 <button
                     type="button"
                     onClick={() => setActiveIndex((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length)}
-                    className="w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer"
+                    className={
+                        isAgency
+                            ? 'w-11 h-11 rounded-xl border border-transparent bg-[#161513]/88 flex items-center justify-center text-[#F5EFE6] hover:border-[#F7C429] hover:text-[#F7C429] active:scale-95 transition-all cursor-pointer'
+                            : 'w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer'
+                    }
                     aria-label="Vorherige Bewertung"
                 >
                     <ChevronLeft className="w-5 h-5" />
@@ -283,7 +370,13 @@ const TestimonialSlider = () => {
                             >
                                 <span
                                     className={`h-1.5 rounded-full transition-all duration-300 ${
-                                        idx === activeIndex ? 'bg-[#1C1C1C] w-4' : 'bg-[#1C1C1C]/30 w-1.5 hover:bg-[#1C1C1C]/55'
+                                        isAgency
+                                            ? idx === activeIndex
+                                                ? 'bg-[#F7C429] w-5'
+                                                : 'bg-white/25 w-1.5 hover:bg-white/50'
+                                            : idx === activeIndex
+                                            ? 'bg-[#1C1C1C] w-4'
+                                            : 'bg-[#1C1C1C]/30 w-1.5 hover:bg-[#1C1C1C]/55'
                                     }`}
                                 />
                             </button>
@@ -295,7 +388,11 @@ const TestimonialSlider = () => {
                 <button
                     type="button"
                     onClick={() => setActiveIndex((prev) => (prev + 1) % TESTIMONIALS.length)}
-                    className="w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer"
+                    className={
+                        isAgency
+                            ? 'w-11 h-11 rounded-xl border border-transparent bg-[#161513]/88 flex items-center justify-center text-[#F5EFE6] hover:border-[#F7C429] hover:text-[#F7C429] active:scale-95 transition-all cursor-pointer'
+                            : 'w-11 h-11 rounded-full border border-[#1C1C1C]/25 flex items-center justify-center text-[#1C1C1C] hover:bg-[#1C1C1C]/5 active:scale-95 transition-all cursor-pointer'
+                    }
                     aria-label="Nächste Bewertung"
                 >
                     <ChevronRight className="w-5 h-5" />

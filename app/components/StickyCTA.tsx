@@ -1,12 +1,16 @@
 "use client";
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { PhoneCall, ArrowRight } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 
 // Docked, safe-area-aware mobile action bar that auto-hides over forms & footer
 // so it never overlaps submit buttons, map legends, or footer links.
 const StickyCTA = () => {
+  const pathname = usePathname();
+  const isHiddenPage =
+    (pathname?.startsWith('/archiv-startseite') || pathname?.startsWith('/preview-agency')) ?? false;
   const [pastHero, setPastHero] = useState(false);
   const [overBlockedSection, setOverBlockedSection] = useState(false);
 
@@ -45,6 +49,10 @@ const StickyCTA = () => {
     targets.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, []);
+
+  if (isHiddenPage) {
+    return null;
+  }
 
   const isVisible = pastHero && !overBlockedSection;
 

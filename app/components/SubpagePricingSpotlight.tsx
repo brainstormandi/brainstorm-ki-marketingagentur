@@ -36,8 +36,12 @@ interface SubpagePricingSpotlightProps {
 export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotlightProps) {
   if (variant === 'video') {
     return (
-      <section className="py-16 md:py-20 bg-[#1C1C1C] text-white border-t border-white/10">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+      <section className="py-16 md:py-20 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_20%,rgba(247,196,41,0.10),transparent_44%)]"
+        />
+        <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
             <ScrollReveal animation="reveal-right" className="lg:col-span-7">
               <span className="inline-flex items-center gap-2 font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-3">
@@ -62,18 +66,18 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
             {ADDON_VIDEO.tiers.map((tier, idx) => (
               <ScrollReveal key={tier.id} animation="reveal-up" delay={idx * 80} className="h-full">
                 <div
-                  className={`h-full rounded-2xl p-7 sm:p-8 flex flex-col justify-between ${
+                  className={`h-full rounded-2xl p-7 sm:p-8 flex flex-col justify-between border border-transparent hover:border-[#F7C429]/75 transition-colors ${
                     tier.highlight
-                      ? 'border border-[#F7C429]/60 bg-white/[0.06]'
-                      : 'border border-white/15 bg-white/[0.04]'
+                      ? 'bg-[#1B1916]/90'
+                      : 'bg-[#161513]/82'
                   }`}
                 >
                   <div>
                     <span
-                      className={`inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-5 ${
+                      className={`inline-block px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider mb-5 ${
                         tier.highlight
-                          ? 'bg-[#F7C429] text-[#1C1C1C]'
-                          : 'bg-white/10 text-white'
+                          ? 'bg-[#F7C429] text-[#11100E]'
+                          : 'bg-white/10 text-[#F5EFE6]'
                       }`}
                     >
                       {tier.duration}
@@ -81,7 +85,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
                     <h3 className="font-[var(--font-vollkorn)] text-2xl font-bold text-white mb-2">
                       {tier.title}
                     </h3>
-                    <div className="flex flex-wrap items-baseline gap-2 mb-3 pb-4 border-b border-white/15">
+                    <div className="flex flex-wrap items-baseline gap-2 mb-3 pb-2">
                       <span
                         className={`font-[var(--font-vollkorn)] text-4xl font-bold tabular-nums leading-none ${
                           tier.highlight ? 'text-[#F7C429]' : 'text-white'
@@ -94,7 +98,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
                       </span>
                     </div>
                     {tier.bundleNote && (
-                      <p className="inline-block px-3 py-1.5 rounded-lg bg-[#F7C429]/15 border border-[#F7C429]/40 font-[var(--font-inter)] text-sm font-semibold text-[#F7C429] mb-4">
+                      <p className="inline-block px-3 py-1.5 rounded-lg bg-[#F7C429]/14 font-[var(--font-inter)] text-sm font-semibold text-[#F7C429] mb-4">
                         {tier.bundleNote}
                       </p>
                     )}
@@ -118,7 +122,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
             ))}
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/15">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4">
             <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-white/75 max-w-2xl">
               {ADDON_VIDEO.transparencyNote}
             </p>
@@ -129,7 +133,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
               </Link>
               <Link
                 href="/preise#bausteine"
-                className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-2xl border-2 border-white/25 text-white font-[var(--font-inter)] font-bold text-[14px] hover:border-[#F7C429] hover:text-[#F7C429] transition-colors"
+                className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-2xl border border-transparent bg-[#161513]/88 text-white font-[var(--font-inter)] font-bold text-[14px] hover:border-[#F7C429] hover:text-[#F7C429] transition-colors"
               >
                 <span>Zur Preisseite</span>
               </Link>
@@ -142,8 +146,12 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
 
   if (variant === 'seo-geo') {
     return (
-      <section className="py-16 md:py-20 bg-[#1C1C1C] text-white border-t border-white/10">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+      <section className="py-16 md:py-20 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_20%,rgba(247,196,41,0.10),transparent_44%)]"
+        />
+        <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
             <ScrollReveal animation="reveal-right" className="lg:col-span-7">
               <span className="inline-flex items-center gap-2 font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#F7C429] mb-3">
@@ -166,15 +174,15 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             <ScrollReveal animation="reveal-up" className="h-full">
-              <div className="h-full rounded-2xl border border-[#F7C429]/60 bg-white/[0.06] p-7 sm:p-8 flex flex-col justify-between">
+              <div className="h-full rounded-2xl border border-transparent hover:border-[#F7C429]/75 bg-[#1B1916]/90 p-7 sm:p-8 flex flex-col justify-between transition-colors">
                 <div>
-                  <span className="inline-block px-3 py-1 rounded-full bg-[#F7C429] text-[#1C1C1C] text-xs font-bold uppercase tracking-wider mb-5">
+                  <span className="inline-block px-3 py-1 rounded-lg bg-[#F7C429] text-[#11100E] text-xs font-bold uppercase tracking-wider mb-5">
                     Einmaliges Paket
                   </span>
                   <h3 className="font-[var(--font-vollkorn)] text-2xl font-bold text-white mb-2">
                     {ADDON_SEO_GEO.fundament.title}
                   </h3>
-                  <div className="flex flex-wrap items-baseline gap-2 mb-4 pb-4 border-b border-white/15">
+                  <div className="flex flex-wrap items-baseline gap-2 mb-4 pb-2">
                     <span className="font-[var(--font-vollkorn)] text-4xl font-bold text-[#F7C429] tabular-nums leading-none">
                       {ADDON_SEO_GEO.fundament.price}
                     </span>
@@ -201,15 +209,15 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
             </ScrollReveal>
 
             <ScrollReveal animation="reveal-up" delay={100} className="h-full">
-              <div className="h-full rounded-2xl border border-white/15 bg-white/[0.04] p-7 sm:p-8 flex flex-col justify-between">
+              <div className="h-full rounded-2xl border border-transparent hover:border-[#F7C429]/75 bg-[#161513]/82 p-7 sm:p-8 flex flex-col justify-between transition-colors">
                 <div>
-                  <span className="inline-block px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold uppercase tracking-wider mb-5">
+                  <span className="inline-block px-3 py-1 rounded-lg bg-white/10 text-[#F5EFE6] text-xs font-bold uppercase tracking-wider mb-5">
                     Optional erweiterbar
                   </span>
                   <h3 className="font-[var(--font-vollkorn)] text-2xl font-bold text-white mb-2">
                     {ADDON_SEO_GEO.betreuung.title}
                   </h3>
-                  <div className="flex flex-wrap items-baseline gap-2 mb-4 pb-4 border-b border-white/15">
+                  <div className="flex flex-wrap items-baseline gap-2 mb-4 pb-2">
                     <span className="font-[var(--font-vollkorn)] text-4xl font-bold text-white tabular-nums leading-none">
                       {ADDON_SEO_GEO.betreuung.price}
                     </span>
@@ -236,7 +244,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
             </ScrollReveal>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/15">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-4">
             <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-white/75 max-w-2xl">
               Hinweis: Unsere Web-Pakete enthalten bereits eine saubere SEO- &amp; KI-Basis (Kombi &amp; Wachstumssystem inkl. Google-Unternehmensprofil &amp; Schema). Alle Preise netto zzgl. 20 % USt.
             </p>
@@ -247,7 +255,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
               </Link>
               <Link
                 href="/preise"
-                className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-2xl border-2 border-white/25 text-white font-[var(--font-inter)] font-bold text-[14px] hover:border-[#F7C429] hover:text-[#F7C429] transition-colors"
+                className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-2xl border border-transparent bg-[#161513]/88 text-white font-[var(--font-inter)] font-bold text-[14px] hover:border-[#F7C429] hover:text-[#F7C429] transition-colors"
               >
                 <span>Zur Preisseite</span>
               </Link>
@@ -260,12 +268,12 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
 
   if (variant === 'shop') {
     return (
-      <section className="py-16 md:py-20 bg-white border-t border-[#1C1C1C]/10">
+      <section className="py-16 md:py-20 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12">
           <ScrollReveal animation="reveal-up">
-            <div className="rounded-3xl bg-[#F5EFE6] border-2 border-[#F7C429] p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="rounded-2xl bg-white p-7 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center shadow-xs">
               <div className="lg:col-span-5">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1C1C1C] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-5">
+                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#11100E] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-5">
                   <ShoppingBag className="w-3.5 h-3.5" aria-hidden="true" />
                   Schlüsselfertiges Shop-Paket
                 </span>
@@ -297,14 +305,14 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
                 </div>
               </div>
 
-              <div className="lg:col-span-7 bg-white rounded-2xl border border-[#D6CFC5] p-6 sm:p-8">
+              <div className="lg:col-span-7 bg-[#F5EFE6] rounded-2xl p-6 sm:p-8">
                 <ul className="space-y-3 mb-5">
                   {ADDON_SHOP.features.map((feat) => (
                     <li
                       key={feat}
                       className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/85 leading-relaxed"
                     >
-                      <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                      <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
                       <span>{feat}</span>
                     </li>
                   ))}
@@ -349,14 +357,14 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
     ];
 
     return (
-      <section className="py-14 md:py-16 bg-white border-t border-[#1C1C1C]/10">
+      <section className="py-14 md:py-16 bg-[#EDE7DB] border-t border-[#1C1C1C]/10">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
-              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-2">
+              <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 block mb-2">
                 Sinnvolle Ergänzungen
               </span>
-              <h2 className="font-[var(--font-vollkorn)] text-2xl sm:text-3xl font-semibold text-[#1C1C1C]">
+              <h2 className="font-[var(--font-geist)] text-2xl sm:text-3xl font-semibold text-[#1C1C1C] tracking-[-0.025em]">
                 Passende Bausteine für deine neue Webseite
               </h2>
             </div>
@@ -370,19 +378,19 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
             {items.map((item) => (
               <div
                 key={item.title}
-                className="rounded-2xl bg-[#F5EFE6] border border-[#D6CFC5] p-6 flex flex-col justify-between"
+                className="rounded-2xl bg-white border border-transparent hover:border-[#F7C429] p-6 flex flex-col justify-between transition-colors shadow-xs"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-xl bg-[#1C1C1C] flex items-center justify-center mb-4">
+                  <div className="w-10 h-10 rounded-xl bg-[#11100E] flex items-center justify-center mb-4">
                     {item.icon}
                   </div>
-                  <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C] mb-1">
+                  <h3 className="font-[var(--font-geist)] text-xl font-bold text-[#1C1C1C] mb-1 tracking-[-0.02em]">
                     {item.title}
                   </h3>
-                  <p className="font-[var(--font-vollkorn)] text-2xl font-bold text-[#1C1C1C] tabular-nums mb-3">
+                  <p className="font-[var(--font-geist)] text-2xl font-bold text-[#1C1C1C] tabular-nums mb-3">
                     {item.price}
                   </p>
-                  <p className="font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/75 leading-relaxed">
+                  <p className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#1C1C1C]/76 leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -438,7 +446,7 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
           };
 
   return (
-    <section className="py-12 md:py-14 bg-[#1C1C1C] border-t border-white/10">
+    <section className="py-12 md:py-14 bg-[#11100E]/74">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
         <ScrollReveal animation="reveal-up">
           <div className="rounded-2xl bg-[#F7C429] p-7 sm:p-9 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
@@ -470,14 +478,14 @@ export default function SubpagePricingSpotlight({ variant }: SubpagePricingSpotl
               <div className="flex flex-wrap gap-2.5">
                 <Link
                   href={`/kontakt?paket=${config.paketKey}`}
-                  className="inline-flex items-center justify-center gap-2 py-3 px-6 rounded-xl bg-[#1C1C1C] text-white font-[var(--font-inter)] font-bold text-[15px] hover:bg-white hover:text-[#1C1C1C] transition-colors whitespace-nowrap"
+                  className="inline-flex items-center justify-center gap-2 py-3 px-6 rounded-2xl bg-[#11100E] text-[#F7C429] font-[var(--font-geist)] font-bold text-[15px] hover:bg-[#1C1C1C] transition-colors whitespace-nowrap"
                 >
                   <span>{config.cta}</span>
                   <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                 </Link>
                 <Link
                   href="/preise"
-                  className="inline-flex items-center justify-center py-3 px-4 rounded-xl border-2 border-[#1C1C1C]/40 text-[#1C1C1C] font-[var(--font-inter)] font-bold text-[15px] hover:border-[#1C1C1C] transition-colors whitespace-nowrap"
+                  className="inline-flex items-center justify-center py-3 px-4 rounded-2xl border-2 border-[#11100E]/40 text-[#11100E] font-[var(--font-geist)] font-bold text-[15px] hover:border-[#11100E] transition-colors whitespace-nowrap"
                 >
                   <span>Alle Preise</span>
                 </Link>

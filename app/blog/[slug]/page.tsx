@@ -173,7 +173,7 @@ export default async function BlogPostPage(props: Props) {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F5EFE6] text-[#1C1C1C]">
+    <div className="min-h-screen flex flex-col relative z-10 text-[#1C1C1C]">
       <script
         id="blog-breadcrumb-schema"
         type="application/ld+json"

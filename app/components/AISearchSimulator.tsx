@@ -249,7 +249,7 @@ export default function AISearchSimulator({
                 className={`min-h-[40px] px-4 py-2 rounded-xl font-[var(--font-inter)] text-[13.5px] sm:text-sm font-semibold border transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] ${
                   isActive
                     ? 'bg-[#1C1C1C] text-[#F7C429] border-[#1C1C1C] shadow-xs'
-                    : 'bg-white/85 text-[#1C1C1C]/80 border-[#1C1C1C]/12 hover:bg-white hover:border-[#1C1C1C]/35 hover:text-[#1C1C1C]'
+                    : 'bg-white/85 text-[#1C1C1C]/80 border-transparent hover:bg-white hover:border-[#1C1C1C]/35 hover:text-[#1C1C1C]'
                 }`}
               >
                 {item.tabLabel}
@@ -261,9 +261,9 @@ export default function AISearchSimulator({
         {/* ── 2-COLUMN STAGE: DARK AI TERMINAL + WHITE GEO BREAKDOWN ── */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           {/* LEFT: Dark AI-Search Terminal */}
-          <div className="lg:col-span-7 flex flex-col rounded-2xl bg-[#1C1C1C] text-white border border-white/10 shadow-[0_24px_56px_-20px_rgba(28,28,28,0.42)] overflow-hidden">
+          <div className="lg:col-span-7 flex flex-col rounded-2xl bg-[#11100E] text-white shadow-[0_24px_56px_-20px_rgba(17,16,14,0.42)] overflow-hidden">
             {/* Terminal Top Bar with Platform Switcher */}
-            <div className="px-5 sm:px-6 py-4 border-b border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#171716]">
+            <div className="px-5 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#171716]">
               <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="KI-Plattform wählen">
                 {PLATFORMS.map((p) => {
                   const isActive = p.id === platformId;
@@ -301,17 +301,17 @@ export default function AISearchSimulator({
               <div className="space-y-5">
                 {/* User Prompt Bubble */}
                 <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-white/10 border border-white/15 flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0">
                     <Search className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
                   </div>
-                  <div className="rounded-2xl rounded-tl-sm bg-white/8 border border-white/12 px-4 py-3 font-[var(--font-inter)] text-[14.5px] sm:text-[15.5px] text-white leading-snug">
+                  <div className="rounded-2xl rounded-tl-sm bg-white/8 px-4 py-3 font-[var(--font-inter)] text-[14.5px] sm:text-[15.5px] text-white leading-snug">
                     „{activeScenario.prompt}“
                   </div>
                 </div>
 
                 {/* AI Response Header */}
                 <div className="flex flex-wrap items-center gap-2 pt-1">
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#34C77B]/15 border border-[#34C77B]/35 text-[#34C77B] font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#34C77B]/15 text-[#34C77B] font-[var(--font-inter)] text-[11px] font-bold uppercase tracking-wider">
                     <MessageSquare className="w-3 h-3" aria-hidden="true" />
                     {activePlatform.badge}
                   </span>
@@ -335,7 +335,7 @@ export default function AISearchSimulator({
                 </p>
 
                 {/* Highlighted #1 Recommendation Card */}
-                <div className="rounded-2xl border border-[#F7C429]/55 bg-white/[0.06] p-4 sm:p-5">
+                <div className="rounded-2xl bg-[#1B1916] p-4 sm:p-5">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#34C77B] text-[#1C1C1C] font-[var(--font-inter)] text-[11px] font-extrabold uppercase tracking-wider">
                       <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
@@ -356,7 +356,7 @@ export default function AISearchSimulator({
               </div>
 
               {/* Citation Chips Footer */}
-              <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+              <div className="pt-2 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1.5 font-[var(--font-inter)] text-xs font-semibold text-white/55">
                     <Globe className="w-3.5 h-3.5 text-[#F7C429]" aria-hidden="true" />
@@ -365,7 +365,7 @@ export default function AISearchSimulator({
                   {activeScenario.citations.map((cite) => (
                     <span
                       key={cite}
-                      className="px-2.5 py-1 rounded-lg bg-white/8 border border-white/12 font-[var(--font-inter)] text-xs font-medium text-white/85"
+                      className="px-2.5 py-1 rounded-lg bg-white/8 font-[var(--font-inter)] text-xs font-medium text-white/85"
                     >
                       {cite}
                     </span>
@@ -376,7 +376,7 @@ export default function AISearchSimulator({
           </div>
 
           {/* RIGHT: Crisp White GEO Breakdown Card */}
-          <div className="lg:col-span-5 bg-white rounded-2xl border border-[#D6CFC5] p-6 sm:p-7 flex flex-col justify-between shadow-xs">
+          <div className="lg:col-span-5 bg-white rounded-2xl p-6 sm:p-7 flex flex-col justify-between shadow-xs">
             <div>
               <span className="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 block mb-2">
                 Der Unterschied im Code
@@ -404,7 +404,7 @@ export default function AISearchSimulator({
               </div>
 
               {/* Contrast Strip */}
-              <div className="rounded-xl bg-[#F5EFE6] border border-[#1C1C1C]/10 p-4 mb-6 grid grid-cols-1 sm:grid-cols-2 gap-3 font-[var(--font-inter)] text-[13px] leading-snug">
+              <div className="rounded-xl bg-[#F5EFE6] p-4 mb-6 grid grid-cols-1 sm:grid-cols-2 gap-3 font-[var(--font-inter)] text-[13px] leading-snug">
                 <div>
                   <span className="font-bold uppercase tracking-wider text-[11px] text-[#1C1C1C]/60 block mb-1">
                     Ohne GEO
@@ -413,7 +413,7 @@ export default function AISearchSimulator({
                     Konkurrenz wird empfohlen, deine Seite bleibt unsichtbar.
                   </span>
                 </div>
-                <div className="sm:border-l sm:border-[#1C1C1C]/12 sm:pl-3">
+                <div>
                   <span className="font-bold uppercase tracking-wider text-[11px] text-[#1C1C1C] block mb-1">
                     Mit BrainStorm GEO
                   </span>

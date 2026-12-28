@@ -55,14 +55,14 @@ export const metadata: Metadata = {
     siteName: 'BrainStorm KI Werbeagentur',
     locale: 'de_AT',
     type: 'website',
-    images: [`${BASE_URL}/bilder/logo.png`],
+    images: [`${BASE_URL}/bilder/og-image.jpg`],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Preise & Fixpreis-Pakete | BrainStorm KI',
     description:
       'Sprint-Webseite 1.790 €, Kombi-System 2.890 €, Wachstumssystem 4.490 € – plus Onlineshop, Wartung & SEO/GEO.',
-    images: [`${BASE_URL}/bilder/logo.png`],
+    images: [`${BASE_URL}/bilder/og-image.jpg`],
   },
   alternates: {
     canonical: `${BASE_URL}/preise`,
@@ -253,8 +253,8 @@ export default function PreisePage() {
     if (val === true) {
       return (
         <span
-          className={`inline-flex items-center justify-center w-7 h-7 rounded-full ${
-            isMiddle ? 'bg-[#1C1C1C] text-[#F7C429]' : 'bg-[#F7C429]/25 text-[#1C1C1C]'
+          className={`inline-flex items-center justify-center w-7 h-7 rounded-lg ${
+            isMiddle ? 'bg-[#11100E] text-[#F7C429]' : 'bg-[#F7C429]/25 text-[#1C1C1C]'
           }`}
           aria-label="Enthalten"
         >
@@ -284,7 +284,7 @@ export default function PreisePage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
+    <div className="min-h-screen relative z-10 text-[#1C1C1C]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(offerCatalogSchema) }}
@@ -301,35 +301,45 @@ export default function PreisePage() {
       <Navbar />
 
       <main id="main-content">
-        {/* ── HERO ── */}
-        <section className="bg-[#F5EFE6] pt-24 sm:pt-28 lg:pt-32 pb-14 md:pb-18 border-b border-[#1C1C1C]/10">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+        {/* ── HERO (AGENCY DARK) ── */}
+        <section className="relative min-h-[calc(86svh-88px)] flex items-center bg-gradient-to-r from-[#11100E]/82 via-[#11100E]/48 to-[#11100E]/18 text-[#F5EFE6] pt-20 sm:pt-24 lg:pt-28 pb-24 sm:pb-28 lg:pb-32 overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_38%,rgba(247,196,41,0.18),transparent_50%),radial-gradient(circle_at_16%_86%,rgba(181,132,18,0.11),transparent_42%)]"
+          />
+          <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12">
             <nav aria-label="Breadcrumb" className="mb-8">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
+              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-geist)] text-[14px] font-medium text-[#F5EFE6]/68">
                 <li>
-                  <Link href="/" className="hover:text-[#1C1C1C] transition-colors">
+                  <Link href="/" className="hover:text-[#F7C429] transition-colors">
                     Startseite
                   </Link>
                 </li>
                 <li aria-hidden="true">/</li>
-                <li className="text-[#1C1C1C] font-semibold" aria-current="page">
+                <li className="text-[#F5EFE6] font-semibold" aria-current="page">
                   Preise &amp; Pakete
                 </li>
               </ol>
             </nav>
 
             <div className="max-w-3xl">
-              <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-4 block">
-                Transparente Fixpreise · Kein Stundensatz-Risiko
-              </span>
+              <div className="inline-flex items-center gap-2.5 mb-4">
+                <span
+                  aria-hidden="true"
+                  className="w-3 h-3 rounded-full border-2 border-[#F7C429] shadow-[0_0_10px_rgba(247,196,41,0.65)] shrink-0"
+                />
+                <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#F5EFE6]/84">
+                  Transparente Fixpreise · Kein Stundensatz-Risiko
+                </span>
+              </div>
               <h1
-                className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em] mb-6"
+                className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-6"
                 style={{ fontSize: 'clamp(2.1rem, 4.4vw, 3.75rem)' }}
               >
                 Klare Pakete.{' '}
-                <span className="text-underline-yellow">Faire Fixpreise.</span>
+                <span className="text-[#F7C429]">Faire Fixpreise.</span>
               </h1>
-              <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-8 max-w-[62ch]">
+              <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] md:text-[18px] leading-relaxed mb-8 max-w-[62ch]">
                 Du weißt vor dem ersten Klick, was du bekommst und was es kostet – ohne versteckte Nebenkosten, ohne Knebelverträge und mit klaren Grenzen für beide Seiten.
               </p>
 
@@ -342,22 +352,28 @@ export default function PreisePage() {
                 ].map((badge) => (
                   <span
                     key={badge}
-                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-[#1C1C1C]/10 text-[#1C1C1C] font-[var(--font-inter)] font-semibold text-[15px] shadow-xs"
+                    className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#161513]/82 text-[#F5EFE6] font-[var(--font-geist)] font-semibold text-[14px] sm:text-[15px] backdrop-blur-sm"
                   >
                     <ShieldCheck className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" />
                     <span>{badge}</span>
                   </span>
                 ))}
               </div>
-              <p className="mt-5 font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/65">
+              <p className="mt-5 font-[var(--font-geist)] text-sm sm:text-[15px] text-[#F5EFE6]/68">
                 Alle Preise sind netto zzgl. 20 % USt. und richten sich an Unternehmen.
               </p>
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <a href="#kalkulator" className="btn-primary py-3 px-6 text-[15px]">
+              <div className="mt-7 flex flex-wrap items-center gap-3.5">
+                <a
+                  href="#kalkulator"
+                  className="inline-flex items-center justify-center gap-2 bg-[#F7C429] text-[#11100E] hover:bg-[#FFF3C9] font-[var(--font-geist)] font-bold py-3 px-6 text-[15px] rounded-2xl transition-colors no-underline shadow-[0_14px_34px_-12px_rgba(247,196,41,0.55)]"
+                >
                   <span>Projekt-Kalkulator öffnen</span>
                   <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                 </a>
-                <a href="#bausteine" className="btn-secondary py-3 px-5 text-[15px]">
+                <a
+                  href="#bausteine"
+                  className="inline-flex items-center justify-center bg-[#161513]/86 border border-transparent hover:border-[#F7C429] text-[#F5EFE6] font-[var(--font-geist)] font-semibold py-3 px-5 text-[15px] rounded-2xl transition-colors no-underline"
+                >
                   <span>Alle Bausteine ansehen</span>
                 </a>
               </div>
@@ -387,7 +403,7 @@ export default function PreisePage() {
                 style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
               >
                 Alle drei Systeme im{' '}
-                <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                <span className="font-[var(--font-geist)] font-normal text-[#1C1C1C]/62">
                   direkten Vergleich.
                 </span>
               </h2>
@@ -438,7 +454,7 @@ export default function PreisePage() {
                   return (
                     <div
                       key={row.label}
-                      className="rounded-2xl border border-[#1C1C1C]/15 bg-white overflow-hidden shadow-xs"
+                      className="rounded-2xl bg-[#F5EFE6]/45 overflow-hidden"
                     >
                       <div className="bg-[#F5EFE6]/75 px-4 py-3 border-b border-[#1C1C1C]/10 font-[var(--font-inter)] text-[14.5px] font-bold text-[#1C1C1C] leading-snug">
                         {row.label}
@@ -472,7 +488,7 @@ export default function PreisePage() {
             </div>
 
             {/* Desktop Comparison Table */}
-            <div className="hidden md:block overflow-x-auto rounded-2xl border border-[#1C1C1C]/15 shadow-xs">
+            <div className="hidden md:block overflow-x-auto rounded-2xl bg-white shadow-[0_12px_32px_-20px_rgba(17,16,14,0.14)]">
               <table className="w-full min-w-[700px] border-collapse text-left">
                 <thead>
                   <tr className="border-b border-[#1C1C1C]/15">
@@ -545,7 +561,7 @@ export default function PreisePage() {
                   style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
                 >
                   Eigene Bausteine &amp;{' '}
-                  <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                  <span className="font-[var(--font-geist)] font-normal text-[#1C1C1C]/62">
                     Add-ons.
                   </span>
                 </h2>
@@ -561,13 +577,13 @@ export default function PreisePage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 xl:gap-8 mb-8">
               {/* Onlineshop Kompakt */}
               <ScrollReveal animation="reveal-up" className="h-full">
-                <div className="h-full bg-white rounded-2xl border border-[#D6CFC5] p-7 sm:p-9 flex flex-col justify-between hover:border-[#F7C429] transition-colors">
+                <div className="h-full bg-white rounded-2xl border border-transparent p-7 sm:p-9 flex flex-col justify-between hover:border-[#F7C429] transition-colors shadow-xs">
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-6">
                       <div className="w-12 h-12 rounded-xl bg-[#1C1C1C] flex items-center justify-center shrink-0">
                         <ShoppingBag className="w-5.5 h-5.5 text-[#F7C429]" aria-hidden="true" />
                       </div>
-                      <span className="px-3 py-1 rounded-full bg-[#1C1C1C]/8 text-[#1C1C1C]/80 text-xs font-bold uppercase tracking-wider">
+                      <span className="px-3 py-1 rounded-lg bg-[#1C1C1C]/8 text-[#1C1C1C]/80 text-xs font-bold uppercase tracking-wider">
                         {ADDON_SHOP.badge}
                       </span>
                     </div>
@@ -594,14 +610,14 @@ export default function PreisePage() {
                           key={feat}
                           className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/85 leading-relaxed"
                         >
-                          <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                          <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
                           <span>{feat}</span>
                         </li>
                       ))}
                     </ul>
 
                     {ADDON_SHOP.optionalNote && (
-                      <div className="rounded-xl bg-[#F5EFE6] border border-[#1C1C1C]/10 px-4 py-3 mb-7 font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/80 leading-relaxed">
+                      <div className="rounded-xl bg-[#F5EFE6] px-4 py-3 mb-7 font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/80 leading-relaxed">
                         <strong className="text-[#1C1C1C] font-bold">
                           {ADDON_SHOP.optionalNote.split(':')[0]}:
                         </strong>
@@ -622,13 +638,13 @@ export default function PreisePage() {
 
               {/* Wartung & Hosting */}
               <ScrollReveal animation="reveal-up" delay={100} className="h-full">
-                <div className="h-full bg-white rounded-2xl border border-[#D6CFC5] p-7 sm:p-9 flex flex-col justify-between hover:border-[#F7C429] transition-colors">
+                <div className="h-full bg-white rounded-2xl border border-transparent p-7 sm:p-9 flex flex-col justify-between hover:border-[#F7C429] transition-colors shadow-xs">
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-6">
                       <div className="w-12 h-12 rounded-xl bg-[#1C1C1C] flex items-center justify-center shrink-0">
                         <Server className="w-5.5 h-5.5 text-[#F7C429]" aria-hidden="true" />
                       </div>
-                      <span className="px-3 py-1 rounded-full bg-[#1C1C1C]/8 text-[#1C1C1C]/80 text-xs font-bold uppercase tracking-wider">
+                      <span className="px-3 py-1 rounded-lg bg-[#1C1C1C]/8 text-[#1C1C1C]/80 text-xs font-bold uppercase tracking-wider">
                         {ADDON_MAINTENANCE.badge}
                       </span>
                     </div>
@@ -655,7 +671,7 @@ export default function PreisePage() {
                           key={feat}
                           className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/85 leading-relaxed"
                         >
-                          <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                          <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
                           <span>{feat}</span>
                         </li>
                       ))}
@@ -675,10 +691,10 @@ export default function PreisePage() {
 
             {/* Full-width Dark Feature Block: SEO & KI-Optimierung (GEO) */}
             <ScrollReveal animation="reveal-up">
-              <div className="rounded-3xl bg-[#1C1C1C] text-white p-7 sm:p-10 xl:p-12 border border-[#1C1C1C]">
+              <div className="rounded-2xl bg-[#11100E] text-[#F5EFE6] p-7 sm:p-10 xl:p-12 relative overflow-hidden">
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
                   <div className="max-w-3xl">
-                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F7C429] text-[#1C1C1C] text-xs font-bold uppercase tracking-wider mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#F7C429] text-[#11100E] text-xs font-bold uppercase tracking-wider mb-4">
                       <Search className="w-3.5 h-3.5" aria-hidden="true" />
                       {ADDON_SEO_GEO.badge}
                     </span>
@@ -704,11 +720,11 @@ export default function PreisePage() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                   {/* Einmaliges Fundament */}
-                  <div className="rounded-2xl border border-[#F7C429]/60 bg-white/[0.06] p-6 sm:p-7 flex flex-col">
+                  <div className="rounded-2xl border border-transparent hover:border-[#F7C429]/75 bg-[#1B1916] p-6 sm:p-7 flex flex-col transition-colors">
                     <h4 className="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-white mb-2">
                       {ADDON_SEO_GEO.fundament.title}
                     </h4>
-                    <div className="flex flex-wrap items-baseline gap-2 pb-4 mb-4 border-b border-white/15">
+                    <div className="flex flex-wrap items-baseline gap-2 pb-2 mb-3">
                       <span className="font-[var(--font-vollkorn)] text-4xl font-bold text-[#F7C429] tabular-nums leading-none">
                         {ADDON_SEO_GEO.fundament.price}
                       </span>
@@ -730,11 +746,11 @@ export default function PreisePage() {
                   </div>
 
                   {/* Laufende Betreuung */}
-                  <div className="rounded-2xl border border-white/15 bg-white/[0.04] p-6 sm:p-7 flex flex-col">
+                  <div className="rounded-2xl border border-transparent hover:border-[#F7C429]/75 bg-[#161513] p-6 sm:p-7 flex flex-col transition-colors">
                     <h4 className="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-white mb-2">
                       {ADDON_SEO_GEO.betreuung.title}
                     </h4>
-                    <div className="flex flex-wrap items-baseline gap-2 pb-4 mb-4 border-b border-white/15">
+                    <div className="flex flex-wrap items-baseline gap-2 pb-2 mb-3">
                       <span className="font-[var(--font-vollkorn)] text-4xl font-bold text-white tabular-nums leading-none">
                         {ADDON_SEO_GEO.betreuung.price}
                       </span>
@@ -756,7 +772,7 @@ export default function PreisePage() {
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-6 border-t border-white/15">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
                   <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-white/75">
                     Alle Preise sind netto zzgl. 20 % USt. und auch unabhängig von einem Website-Neubau buchbar.
                   </p>
@@ -770,10 +786,10 @@ export default function PreisePage() {
 
             {/* Full-width White Feature Block: KI-Videoproduktion & Storytelling */}
             <ScrollReveal animation="reveal-up">
-              <div className="mt-8 rounded-3xl bg-white text-[#1C1C1C] p-7 sm:p-10 xl:p-12 border border-[#D6CFC5]">
+              <div className="mt-8 rounded-2xl bg-white text-[#1C1C1C] p-7 sm:p-10 xl:p-12 shadow-xs">
                 <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
                   <div className="max-w-3xl">
-                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1C1C1C] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-[#11100E] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-4">
                       <Video className="w-3.5 h-3.5" aria-hidden="true" />
                       {ADDON_VIDEO.badge}
                     </span>
@@ -803,15 +819,15 @@ export default function PreisePage() {
                       key={tier.id}
                       className={`rounded-2xl p-6 sm:p-7 flex flex-col ${
                         tier.highlight
-                          ? 'bg-[#F5EFE6] border-2 border-[#F7C429]'
-                          : 'bg-[#F5EFE6]/70 border border-[#D6CFC5]'
+                          ? 'bg-[#F7C429]/18'
+                          : 'bg-[#F5EFE6]/70'
                       }`}
                     >
                       <span
-                        className={`inline-block self-start px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 ${
+                        className={`inline-block self-start px-3 py-1 rounded-lg text-xs font-bold uppercase tracking-wider mb-4 ${
                           tier.highlight
                             ? 'bg-[#F7C429] text-[#1C1C1C]'
-                            : 'bg-white border border-[#1C1C1C]/10 text-[#1C1C1C]/80'
+                            : 'bg-white text-[#1C1C1C]/80'
                         }`}
                       >
                         {tier.duration}
@@ -828,7 +844,7 @@ export default function PreisePage() {
                         </span>
                       </div>
                       {tier.bundleNote && (
-                        <p className="inline-block self-start px-3 py-1.5 rounded-lg bg-[#F7C429]/25 border border-[#F7C429]/60 font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C] mb-4">
+                        <p className="inline-block self-start px-3 py-1.5 rounded-lg bg-[#F7C429]/25 font-[var(--font-inter)] text-sm font-semibold text-[#1C1C1C] mb-4">
                           Optional: {tier.bundleNote.replace(/^Optional als /, '')}
                         </p>
                       )}
@@ -841,7 +857,7 @@ export default function PreisePage() {
                             key={pt}
                             className="flex items-start gap-2.5 font-[var(--font-inter)] text-[15px] sm:text-base text-[#1C1C1C]/85 leading-relaxed"
                           >
-                            <Check className="w-4 h-4 text-[#10b981] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                            <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
                             <span>{pt}</span>
                           </li>
                         ))}
@@ -882,7 +898,7 @@ export default function PreisePage() {
                 style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
               >
                 Was immer{' '}
-                <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                <span className="font-[var(--font-geist)] font-normal text-[#1C1C1C]/62">
                   fair geregelt ist.
                 </span>
               </h2>
@@ -891,7 +907,7 @@ export default function PreisePage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {TRANSPARENCY_POINTS.map((point, idx) => (
                 <ScrollReveal key={point.title} animation="reveal-up" delay={idx * 80} className="h-full">
-                  <div className="h-full bg-white rounded-2xl border border-[#D6CFC5] p-7 sm:p-8 flex flex-col">
+                  <div className="h-full bg-white rounded-2xl p-7 sm:p-8 flex flex-col shadow-xs">
                     <div className="w-12 h-12 rounded-xl bg-[#1C1C1C] flex items-center justify-center mb-5 shrink-0">
                       {TRANSPARENCY_ICONS[point.icon]}
                     </div>
@@ -920,15 +936,15 @@ export default function PreisePage() {
                 style={{ fontSize: 'clamp(1.85rem, 3.6vw, 3rem)' }}
               >
                 In 4 einfachen Schritten{' '}
-                <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+                <span className="font-[var(--font-geist)] font-normal text-[#1C1C1C]/62">
                   zum Ergebnis.
                 </span>
               </h2>
             </ScrollReveal>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 rounded-2xl border border-[#1C1C1C]/15 bg-[#1C1C1C]/12 gap-px overflow-hidden shadow-xs">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
               {WORKFLOW_STEPS.map((step) => (
-                <div key={step.number} className="bg-[#F5EFE6]/50 p-7 flex flex-col">
+                <div key={step.number} className="rounded-2xl bg-[#F5EFE6]/75 p-7 flex flex-col">
                   <div className="flex items-center justify-between gap-2 mb-5">
                     <span className="font-[var(--font-vollkorn)] text-2xl font-bold text-[#1C1C1C] tabular-nums">
                       {step.number}

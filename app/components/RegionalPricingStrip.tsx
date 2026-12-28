@@ -10,19 +10,23 @@ interface RegionalPricingStripProps {
 
 export default function RegionalPricingStrip({ cityName }: RegionalPricingStripProps) {
   return (
-    <section className="py-16 md:py-20 bg-white border-t border-[#1C1C1C]/10">
-      <div className="max-w-[1440px] mx-auto px-6 md:px-12">
+    <section className="py-16 md:py-20 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_20%,rgba(247,196,41,0.10),transparent_44%)]"
+      />
+      <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <ScrollReveal animation="reveal-right" className="max-w-2xl">
-            <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 block mb-3">
+            <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.2em] text-[#F7C429] block mb-3">
               Transparente Fixpreise · {cityName}
             </span>
             <h2
-              className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] leading-tight"
+              className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.08] tracking-[-0.03em]"
               style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.75rem)' }}
             >
               Klare Pakete ohne{' '}
-              <span className="font-[var(--font-vollkorn)] italic font-normal text-[#1C1C1C]/70">
+              <span className="font-normal text-[#F5EFE6]/62">
                 Stundensatz-Risiko.
               </span>
             </h2>
@@ -30,7 +34,7 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
           <ScrollReveal animation="reveal-left" delay={80}>
             <Link
               href="/preise"
-              className="btn-secondary text-[15px] sm:text-base py-2.5 px-5 shrink-0 justify-center"
+              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-transparent bg-[#161513]/88 hover:border-[#F7C429] text-[#F5EFE6] hover:text-[#F7C429] font-[var(--font-geist)] font-semibold text-[15px] py-2.5 px-5 shrink-0 transition-colors no-underline"
             >
               <span>Alle Leistungen &amp; Vergleich ansehen</span>
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
@@ -46,20 +50,24 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
                 <div
                   className={`h-full rounded-2xl border p-6 sm:p-7 flex flex-col justify-between transition-colors ${
                     isMiddle
-                      ? 'bg-[#F7C429] border-[#F7C429] text-[#1C1C1C] shadow-[0_14px_30px_-14px_rgba(28,28,28,0.18)]'
-                      : 'bg-[#F5EFE6] border-[#D6CFC5] text-[#1C1C1C] hover:border-[#F7C429]'
+                      ? 'bg-[#F7C429] border-[#F7C429] text-[#11100E] shadow-[0_20px_44px_-18px_rgba(247,196,41,0.28)]'
+                      : 'bg-[#161513]/84 border-transparent text-[#F5EFE6] hover:border-[#F7C429]/75'
                   }`}
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-4">
-                      <h3 className="font-[var(--font-vollkorn)] text-xl font-bold text-[#1C1C1C]">
+                      <h3
+                        className={`font-[var(--font-geist)] text-xl font-bold tracking-[-0.02em] ${
+                          isMiddle ? 'text-[#11100E]' : 'text-[#F5EFE6]'
+                        }`}
+                      >
                         {pkg.title}
                       </h3>
                       <span
-                        className={`text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full ${
+                        className={`text-[11px] font-bold uppercase tracking-[0.14em] px-2.5 py-1 rounded-lg ${
                           isMiddle
-                            ? 'bg-[#1C1C1C] text-[#F7C429]'
-                            : 'bg-white border border-[#1C1C1C]/10 text-[#1C1C1C]/80'
+                            ? 'bg-[#11100E] text-[#F7C429]'
+                            : 'bg-white/10 text-[#F7C429]'
                         }`}
                       >
                         {pkg.badge}
@@ -67,12 +75,16 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
                     </div>
 
                     <div className="flex flex-wrap items-baseline gap-2 mb-3">
-                      <span className="font-[var(--font-vollkorn)] text-3xl sm:text-4xl font-bold text-[#1C1C1C] tabular-nums leading-none">
+                      <span
+                        className={`font-[var(--font-geist)] text-3xl sm:text-4xl font-bold tabular-nums leading-none tracking-[-0.03em] ${
+                          isMiddle ? 'text-[#11100E]' : 'text-[#F5EFE6]'
+                        }`}
+                      >
                         {pkg.price}
                       </span>
                       <span
-                        className={`font-[var(--font-inter)] text-sm font-semibold uppercase tracking-wide ${
-                          isMiddle ? 'text-[#1C1C1C]/80' : 'text-[#1C1C1C]/65'
+                        className={`font-[var(--font-geist)] text-sm font-semibold uppercase tracking-wide ${
+                          isMiddle ? 'text-[#11100E]/78' : 'text-[#F5EFE6]/64'
                         }`}
                       >
                         {pkg.priceNote}
@@ -80,8 +92,8 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
                     </div>
 
                     <p
-                      className={`font-[var(--font-inter)] text-[15px] sm:text-base leading-relaxed mb-5 ${
-                        isMiddle ? 'text-[#1C1C1C]/90' : 'text-[#1C1C1C]/75'
+                      className={`font-[var(--font-geist)] text-[15px] leading-relaxed mb-5 ${
+                        isMiddle ? 'text-[#11100E]/85' : 'text-[#F5EFE6]/74'
                       }`}
                     >
                       {pkg.id === 'sprint'
@@ -92,10 +104,10 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
 
                   <Link
                     href="/preise"
-                    className={`inline-flex items-center gap-1.5 text-[15px] font-[var(--font-inter)] font-bold underline underline-offset-4 transition-colors ${
+                    className={`inline-flex items-center gap-1.5 text-[15px] font-[var(--font-geist)] font-bold underline underline-offset-4 transition-colors ${
                       isMiddle
-                        ? 'text-[#1C1C1C] decoration-[#1C1C1C]/50 hover:decoration-[#1C1C1C]'
-                        : 'text-[#1C1C1C] decoration-[#F7C429] hover:decoration-[#1C1C1C]'
+                        ? 'text-[#11100E] decoration-[#11100E]/50 hover:decoration-[#11100E]'
+                        : 'text-[#F7C429] decoration-[#F7C429]/50 hover:text-[#FFF3C9]'
                     }`}
                   >
                     <span>Details &amp; Leistungen ansehen</span>
@@ -107,14 +119,14 @@ export default function RegionalPricingStrip({ cityName }: RegionalPricingStripP
           })}
         </div>
 
-        <p className="mt-6 font-[var(--font-inter)] text-sm sm:text-[15px] text-[#1C1C1C]/70 leading-relaxed">
-          <strong className="text-[#1C1C1C]">Weitere Bausteine:</strong>{' '}
+        <p className="mt-6 font-[var(--font-geist)] text-sm sm:text-[15px] text-[#F5EFE6]/72 leading-relaxed">
+          <strong className="text-[#F7C429]">Weitere Bausteine:</strong>{' '}
           <span className="tabular-nums">
             {ADDON_SHOP.title} ({ADDON_SHOP.price}) · {ADDON_MAINTENANCE.title} ({ADDON_MAINTENANCE.price}/Monat) ·{' '}
             SEO-/GEO-Fundament ({ADDON_SEO_GEO.fundament.price}) · Laufende SEO-/GEO-Betreuung ({ADDON_SEO_GEO.betreuung.price}/Monat) ·{' '}
             <Link
               href="/ki-videoproduktion"
-              className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors"
+              className="font-semibold text-[#F5EFE6] underline decoration-[#F7C429] decoration-2 underline-offset-4 hover:text-[#F7C429] transition-colors"
             >
               KI-Videoproduktion
             </Link>{' '}

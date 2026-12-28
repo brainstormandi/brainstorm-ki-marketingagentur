@@ -23,43 +23,48 @@ export default function RegionalFactsGrid({
   items,
 }: RegionalFactsGridProps) {
   return (
-    <section className="py-20 md:py-28 bg-white border-t border-[#1C1C1C]/10 relative">
+    <section id="geo-fakten" className="scroll-mt-24 py-20 md:py-28 bg-[#F5EFE6] text-[#1C1C1C] border-y border-[#1C1C1C]/12 relative">
       <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-        <ScrollReveal animation="reveal-up" className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#F7C429]/15 text-[#1C1C1C] font-bold text-xs sm:text-[13px] mb-4 uppercase tracking-[0.14em] border border-[#F7C429]/40">
-            <Sparkles className="w-4 h-4 text-[#1C1C1C] shrink-0" aria-hidden="true" />
+        <ScrollReveal animation="reveal-up" className="max-w-3xl mb-14">
+          <div className="inline-flex items-center gap-2 font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#1C1C1C]/62 mb-3.5">
+            <Sparkles className="w-4 h-4 text-[#B58412] shrink-0" aria-hidden="true" />
             <span>{eyebrow}</span>
           </div>
           <h2
-            className="font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] tracking-tight leading-tight mb-4"
+            className="font-[var(--font-geist)] font-semibold text-[#1C1C1C] tracking-[-0.03em] leading-[1.08] mb-4"
             style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3rem)' }}
           >
             {title}
           </h2>
-          <p className="font-[var(--font-inter)] text-[#1C1C1C]/75 text-base sm:text-lg leading-relaxed">
+          <p className="font-[var(--font-geist)] text-[#1C1C1C]/74 text-base sm:text-lg leading-relaxed">
             {subtitle}
           </p>
         </ScrollReveal>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {items.map((item) => (
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {items.map((item, idx) => (
             <div
               key={item.title}
-              className="p-7 bg-[#F5EFE6] rounded-2xl border border-[#D6CFC5] hover:border-[#F7C429] flex flex-col justify-between transition-colors"
+              className="group rounded-2xl bg-white p-7 flex flex-col justify-between border border-transparent hover:border-[#11100E] hover:bg-[#11100E] hover:text-[#F5EFE6] transition-all duration-300 shadow-[0_12px_32px_-20px_rgba(17,16,14,0.12)]"
             >
               <div>
-                <span className="inline-block text-xs sm:text-[13px] font-bold uppercase tracking-wider text-[#1C1C1C]/75 bg-white px-3 py-1 rounded-full mb-3.5 border border-[#1C1C1C]/10">
-                  {item.badge}
-                </span>
-                <h3 className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] text-lg sm:text-xl leading-snug mb-3">
+                <div className="flex items-center justify-between gap-3 mb-5">
+                  <span className="font-[var(--font-geist)] text-xs font-bold tracking-[0.22em] text-[#B58412] group-hover:text-[#F7C429] tabular-nums transition-colors">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <span className="inline-block text-[11px] font-[var(--font-geist)] font-semibold uppercase tracking-[0.14em] text-[#1C1C1C]/72 bg-[#F5EFE6] group-hover:bg-[#F7C429]/14 group-hover:text-[#F7C429] px-2.5 py-1 rounded-lg transition-colors">
+                    {item.badge}
+                  </span>
+                </div>
+                <h3 className="font-[var(--font-geist)] font-semibold text-[#1C1C1C] group-hover:text-[#F5EFE6] text-lg sm:text-xl leading-snug tracking-[-0.02em] mb-3 transition-colors">
                   {item.title}
                 </h3>
-                <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base leading-relaxed mb-5">
+                <p className="font-[var(--font-geist)] text-[#1C1C1C]/74 group-hover:text-[#F5EFE6]/78 text-[15px] leading-relaxed mb-6 transition-colors">
                   {item.answer}
                 </p>
               </div>
-              <div className="pt-3.5 border-t border-[#1C1C1C]/10 flex items-center gap-2 text-sm sm:text-[15px] font-bold text-[#1C1C1C]">
-                <CheckCircle2 className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" />
+              <div className="pt-3.5 border-t border-[#1C1C1C]/10 group-hover:border-white/12 flex items-center gap-2 text-sm font-[var(--font-geist)] font-semibold text-[#1C1C1C] group-hover:text-[#F5EFE6] transition-colors">
+                <CheckCircle2 className="w-4 h-4 text-[#B58412] group-hover:text-[#F7C429] shrink-0 transition-colors" aria-hidden="true" />
                 <span>{item.highlight}</span>
               </div>
             </div>

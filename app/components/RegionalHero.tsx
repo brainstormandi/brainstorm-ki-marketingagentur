@@ -31,146 +31,119 @@ export default function RegionalHero({
   ];
 
   return (
-    <section className="w-full bg-[#F5EFE6] overflow-hidden flex flex-col relative pt-8 sm:pt-12 lg:pt-0 lg:h-[calc(100vh-96px)] lg:min-h-[680px]">
-      <link
-        rel="preload"
-        as="image"
-        href="/video/werbeagentur-ki-video-3-poster.webp"
-        type="image/webp"
+    <section className="relative min-h-[calc(86svh-88px)] flex items-center w-full bg-gradient-to-r from-[#11100E]/82 via-[#11100E]/48 to-[#11100E]/18 text-[#F5EFE6] pt-20 sm:pt-24 lg:pt-28 pb-24 sm:pb-28 lg:pb-32 overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_38%,rgba(247,196,41,0.18),transparent_50%),radial-gradient(circle_at_16%_86%,rgba(181,132,18,0.11),transparent_42%)]"
       />
-      {/* Video Background - matches Startseite Hero.tsx */}
-      <div className="relative w-full aspect-video lg:absolute lg:inset-0 lg:w-full lg:h-full lg:aspect-auto z-0 order-1 lg:order-none">
-        <video
-          autoPlay
-          muted
-          playsInline
-          preload="metadata"
-          poster="/video/werbeagentur-ki-video-3-poster.webp"
-          aria-hidden="true"
-          className="w-full h-full object-cover object-[75%_center] sm:object-center"
-        >
-          <source src="/video/werbeagentur-ki-video-3.webm" type="video/webm" />
-          <source src="/video/werbeagentur-ki-video-3.mp4" type="video/mp4" />
-        </video>
-        <div
-          className="hidden lg:block absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(to right, #F5EFE5 0%, #F5EFE5 32%, rgba(245, 239, 229, 0.95) 48%, rgba(245, 239, 229, 0.62) 72%, transparent 100%)',
-          }}
-        />
-        <span className="absolute bottom-3 right-3 sm:bottom-4 sm:right-6 px-2 py-0.5 rounded bg-black/35 backdrop-blur-xs text-[10px] font-[var(--font-inter)] font-normal text-white/65 border border-white/10 tracking-wider select-none z-10 pointer-events-none">
-          KI-generiert
-        </span>
-      </div>
 
       {/* Content Container */}
-      <div className="relative z-10 w-full flex flex-col justify-start pt-8 pb-16 lg:absolute lg:inset-0 lg:h-full lg:justify-center lg:py-0 order-2 lg:order-none">
-        <div className="max-w-[1440px] mx-auto px-6 md:px-12 w-full">
-          <div className="max-w-3xl">
-            <nav aria-label="Breadcrumb" className="mb-5">
-              <ol className="flex flex-wrap items-center gap-2 font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/65">
-                <li>
-                  <Link href="/" className="hover:text-[#1C1C1C] transition-colors">
-                    Startseite
-                  </Link>
-                </li>
-                <li aria-hidden="true">/</li>
-                <li>
-                  <Link href="/#standorte" className="hover:text-[#1C1C1C] transition-colors">
-                    Standorte
-                  </Link>
-                </li>
-                <li aria-hidden="true">/</li>
-                <li className="text-[#1C1C1C] font-semibold" aria-current="page">
-                  {breadcrumbLabel}
-                </li>
-              </ol>
-            </nav>
+      <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12">
+        <div className="max-w-3xl">
+          <nav aria-label="Breadcrumb" className="mb-6">
+            <ol className="flex flex-wrap items-center gap-2 font-[var(--font-geist)] text-[14px] font-medium text-[#F5EFE6]/68">
+              <li>
+                <Link href="/" className="hover:text-[#F7C429] transition-colors">
+                  Startseite
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li>
+                <Link href="/#standorte" className="hover:text-[#F7C429] transition-colors">
+                  Standorte
+                </Link>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li className="text-[#F5EFE6] font-semibold" aria-current="page">
+                {breadcrumbLabel}
+              </li>
+            </ol>
+          </nav>
 
-            <span className="font-[var(--font-inter)] text-xs sm:text-[13px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/70 mb-3 block">
+          <div className="inline-flex items-center gap-2.5 mb-4">
+            <span
+              aria-hidden="true"
+              className="w-3 h-3 rounded-full border-2 border-[#F7C429] shadow-[0_0_10px_rgba(247,196,41,0.65)] shrink-0"
+            />
+            <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.2em] text-[#F5EFE6]/84">
               {eyebrow}
             </span>
+          </div>
 
-            <h1
-              className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-[1.08] tracking-[-0.03em] mb-5"
-              style={{ fontSize: 'clamp(1.85rem, 4.1vw, 3.6rem)' }}
-            >
-              {h1Lead} <br className="hidden sm:block" />
-              <span className="text-underline-yellow">{h1Highlight}</span>
-            </h1>
+          <h1
+            className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-5"
+            style={{ fontSize: 'clamp(2.05rem, 4.4vw, 3.85rem)' }}
+          >
+            {h1Lead} <br className="hidden sm:block" />
+            <span className="text-[#F7C429]">{h1Highlight}</span>
+          </h1>
 
-            <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[16px] md:text-[18px] lg:text-[19px] leading-relaxed mb-6 max-w-[62ch]">
-              {description}
-            </p>
+          <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] md:text-[18px] leading-relaxed mb-7 max-w-[62ch]">
+            {description}
+          </p>
 
-            <div className="flex flex-wrap gap-2.5 mb-8">
-              {chips.map((label, idx) => (
-                <span
-                  key={label}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-[#1C1C1C]/10 text-[#1C1C1C] font-[var(--font-inter)] font-semibold text-[15px] shadow-xs"
-                >
-                  {chipIcons[idx]}
-                  <span>{label}</span>
-                </span>
-              ))}
-            </div>
-
-            <div className="flex flex-col items-center sm:items-start gap-2.5">
-              <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto">
-                <a
-                  href="#kontakt"
-                  className="btn-primary text-center !whitespace-normal sm:!whitespace-nowrap text-sm sm:text-base py-4 px-6 sm:px-8 flex items-center justify-center gap-3 w-full sm:w-auto"
-                >
-                  <span>{ctaLabel}</span>
-                  <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
-                </a>
-                <Link
-                  href="/preise"
-                  className="btn-secondary text-center !whitespace-nowrap text-sm sm:text-base py-4 px-6 flex items-center justify-center gap-2 w-full sm:w-auto"
-                >
-                  <span>Preise ansehen</span>
-                  <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-                </Link>
-              </div>
-              <p className="text-sm sm:text-[15px] text-[#1C1C1C]/70 font-[var(--font-inter)] font-medium text-center sm:text-left">
-                {regionNote}
-              </p>
-            </div>
-
-            {/* Unified Trust Elements */}
-            <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-9 pt-6 border-t border-[#1C1C1C]/12 font-[var(--font-inter)] text-sm xl:text-[15px] font-bold uppercase tracking-[0.08em] text-[#1C1C1C]/75">
-              <a
-                href={GOOGLE_REVIEW_LINK}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2.5 hover:text-[#1C1C1C] transition-colors"
+          <div className="flex flex-wrap gap-2.5 mb-8">
+            {chips.map((label, idx) => (
+              <span
+                key={label}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#161513]/82 text-[#F5EFE6] font-[var(--font-geist)] font-semibold text-[14px] sm:text-[15px] backdrop-blur-sm"
               >
-                <div className="flex text-[#F7C429] gap-0.5 text-[15px]" aria-hidden="true">
-                  <span>★</span>
-                  <span>★</span>
-                  <span>★</span>
-                  <span>★</span>
-                  <span>★</span>
-                </div>
-                <span className="text-[#1C1C1C] font-extrabold text-[15px] tabular-nums">5.0</span>
-                <span>Google Rezensionen</span>
+                {chipIcons[idx]}
+                <span>{label}</span>
+              </span>
+            ))}
+          </div>
+
+          <div className="flex flex-col items-center sm:items-start gap-2.5">
+            <div className="flex flex-wrap items-center gap-3.5 w-full sm:w-auto">
+              <a
+                href="#kontakt"
+                className="inline-flex items-center justify-center gap-2.5 bg-[#F7C429] text-[#11100E] hover:bg-[#FFF3C9] font-[var(--font-geist)] font-bold text-[15px] sm:text-[16px] py-4 px-7 rounded-2xl transition-colors no-underline shadow-[0_14px_34px_-12px_rgba(247,196,41,0.55)] w-full sm:w-auto"
+              >
+                <span>{ctaLabel}</span>
+                <ArrowRight className="w-5 h-5 shrink-0" aria-hidden="true" />
               </a>
+              <Link
+                href="/preise"
+                className="inline-flex items-center justify-center gap-2 bg-[#161513]/86 border border-transparent hover:border-[#F7C429] text-[#F5EFE6] font-[var(--font-geist)] font-semibold text-[15px] py-4 px-6 rounded-2xl transition-colors no-underline w-full sm:w-auto"
+              >
+                <span>Preise ansehen</span>
+                <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </Link>
+            </div>
+            <p className="text-[13px] sm:text-[14px] text-[#F5EFE6]/72 font-[var(--font-geist)] font-medium text-center sm:text-left">
+              {regionNote}
+            </p>
+          </div>
 
-              <div className="flex items-center gap-2">
-                <div
-                  className="w-5 h-5 rounded-full bg-[#1C1C1C] flex items-center justify-center text-[#F7C429] text-[11px] shrink-0 font-sans"
-                  aria-hidden="true"
-                >
-                  ✓
-                </div>
-                <span>100% DSGVO &amp; BFSG 2025</span>
-              </div>
+          {/* Unified Dark Trust Bar */}
+          <div className="flex flex-col sm:flex-row items-start sm:items-center flex-wrap gap-5 sm:gap-6 mt-9 pt-2 font-[var(--font-geist)] text-[12px] sm:text-[12.5px] font-bold uppercase tracking-[0.09em] text-[#F5EFE6]/82">
+            <a
+              href={GOOGLE_REVIEW_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 hover:text-[#F7C429] transition-colors"
+            >
+              <span className="text-[#F7C429] tracking-tight" aria-hidden="true">
+                ★★★★★
+              </span>
+              <span className="text-[#F5EFE6] font-extrabold tabular-nums">5,0</span>
+              <span className="text-[#F5EFE6]/70">Google Rezensionen</span>
+            </a>
 
-              <div className="flex items-center gap-2">
-                <span className="text-[#1C1C1C] font-extrabold text-[15px] tabular-nums">32</span>
-                <span>Jahre Erfahrung</span>
-              </div>
+            <div className="flex items-center gap-2">
+              <span
+                className="w-4 h-4 rounded-full bg-[#F7C429] flex items-center justify-center text-[#11100E] text-[10px] font-black shrink-0"
+                aria-hidden="true"
+              >
+                ✓
+              </span>
+              <span>100 % DSGVO &amp; BFSG 2025</span>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <span className="text-[#F7C429] font-extrabold tabular-nums">32</span>
+              <span className="text-[#F5EFE6]/70">Jahre Erfahrung</span>
             </div>
           </div>
         </div>

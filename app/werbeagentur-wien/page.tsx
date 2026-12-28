@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
+    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Wien & Umgebung.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/logo.png"],
+    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
   },
   alternates: {
     canonical: "https://ki-marketingagentur.jetzt/werbeagentur-wien",
@@ -79,7 +79,7 @@ export default function WerbeagenturWien() {
     "alternateName": [
       "BrainStorm Werbeagentur"
     ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/logo.png",
+    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
     "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#localbusiness",
     "url": "https://ki-marketingagentur.jetzt/werbeagentur-wien",
     "telephone": "+43 660 520 3171",
@@ -207,7 +207,7 @@ export default function WerbeagenturWien() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F5EFE6] text-[#1C1C1C]">
+    <div className="min-h-screen relative z-10 text-[#1C1C1C]">
       <Navbar />
       <main>
         <RegionalHero
@@ -254,72 +254,79 @@ export default function WerbeagenturWien() {
           ]}
         />
 
-        <section className="py-20 md:py-28 bg-[#F5EFE6] relative">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-               <ScrollReveal animation="reveal-right">
-                  <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#1C1C1C] tracking-tight leading-[1.1] py-1 mb-8">
-<span className="font-sans block">Digital erfolgreich</span>
-<span className="font-sans block text-[#1C1C1C] pb-2">im Großraum Wien</span>
-</h2>
-                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-6">
-                     Egal ob in der Stadt selbst oder im vitalen Speckgürtel im Wiener Becken: Du konkurrierst digital um die besten Fachkräfte und die lukrativsten Kundenaufträge. Eine gewöhnliche Firmenwebseite ohne <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">SEO- und GEO-Strategie</Link> fällt hier sofort durchs Raster.
-                  </p>
-                  <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-lg leading-relaxed mb-8">
-                     Als schlagkräftige <Link href="/" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> haben wir unseren Service digitalisiert. Von der Planung in Videocalls bis zu <Link href="/blog/warum-ladezeit-wichtig-ist" className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C] transition-colors">blitzschnellen Landingpages</Link> – wir sorgen dafür, dass dein Unternehmen im Großraum Wien sofort gefunden wird und überzeugt.
-                  </p>
-                  
-                  <div className="flex flex-col gap-4 mb-10">
-                     <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
-                           <TrendingUp className="w-7 h-7 text-[#1C1C1C]" />
-                        </div>
-                        <div>
-                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Mitarbeitergewinnung</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Automatisierte Recruiting-Webseiten für den Wiener Arbeitsmarkt.</span>
-                        </div>
-                     </div>
-                     <div className="flex items-center gap-4">
-                        <div className="w-14 h-14 rounded-xl bg-[#F7C429]/20 border border-[#F7C429]/40 flex items-center justify-center shrink-0">
-                           <Globe className="w-7 h-7 text-[#1C1C1C]" />
-                        </div>
-                        <div>
-                           <h3 className="font-bold text-[#1C1C1C] text-lg font-sans">Lokales SEO</h3>
-                           <span className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-[15px] sm:text-base">Mach deinen Betrieb im passenden Wiener Bezirk online zum Platzhirsch.</span>
-                        </div>
-                     </div>
-                  </div>
-               </ScrollReveal>
+        <section className="relative py-20 md:py-28 bg-[#11100E]/72 text-[#F5EFE6] overflow-hidden">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_22%,rgba(247,196,41,0.11),transparent_48%),radial-gradient(circle_at_12%_86%,rgba(181,132,18,0.08),transparent_42%)]"
+          />
+          <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
+            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+              <ScrollReveal animation="reveal-right">
+                <h2
+                  className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] tracking-[-0.03em] leading-[1.08] mb-7"
+                  style={{ fontSize: 'clamp(1.9rem, 3.6vw, 3.1rem)' }}
+                >
+                  <span className="block">Digital erfolgreich</span>
+                  <span className="block text-[#F7C429]">im Großraum Wien</span>
+                </h2>
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/78 text-[16px] sm:text-[17px] leading-relaxed mb-6">
+                  Egal ob in der Stadt selbst oder im vitalen Speckgürtel im Wiener Becken: Du konkurrierst digital um die besten Fachkräfte und die lukrativsten Kundenaufträge. Eine gewöhnliche Firmenwebseite ohne <Link href="/blog/wie-viel-kostet-seo-oesterreich" className="font-semibold text-[#F5EFE6] underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors">SEO- und GEO-Strategie</Link> fällt hier sofort durchs Raster.
+                </p>
+                <p className="font-[var(--font-geist)] text-[#F5EFE6]/78 text-[16px] sm:text-[17px] leading-relaxed mb-8">
+                  Als schlagkräftige <Link href="/" className="font-semibold text-[#F5EFE6] underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors">KI-Werbeagentur für Webdesign &amp; SEO</Link> haben wir unseren Service digitalisiert. Von der Planung in Videocalls bis zu <Link href="/blog/warum-ladezeit-wichtig-ist" className="font-semibold text-[#F5EFE6] underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors">blitzschnellen Landingpages</Link> – wir sorgen dafür, dass dein Unternehmen im Großraum Wien sofort gefunden wird und überzeugt.
+                </p>
 
-               <ScrollReveal animation="reveal-left" delay={200}>
-                  <div className="bg-white rounded-3xl p-8 sm:p-10 border border-[#1C1C1C]/10 shadow-sm relative">
-                     <Quote className="w-16 h-16 text-[#F7C429]/20 absolute top-6 right-8 rotate-180" />
-                     
-                     <div className="flex items-center gap-4 mb-6">
-                         <div className="w-20 h-20 rounded-full bg-[#EDE7DB] overflow-hidden shrink-0 border-4 border-white shadow-md relative">
-                             <Image src="/bilder/testimonial-wien.jpg" alt="Susanne Wolfsohn Kundenstimme" fill className="object-cover object-top" sizes="80px" />
-                         </div>
-                         <div>
-                             <div className="flex text-[#F7C429] mb-1">
-                                 {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-[#F7C429]" />)}
-                             </div>
-                             <h3 className="font-bold text-[#1C1C1C] leading-tight">Susanne Wolfsohn</h3>
-                             <span className="text-sm text-[#1C1C1C]/75">Verifizierte Kundenbewertung</span>
-                         </div>
-                     </div>
+                <div className="flex flex-col gap-3.5">
+                  <div className="rounded-xl bg-[#161513]/82 backdrop-blur-md p-4 flex items-center gap-4">
+                    <div className="w-12 h-12 rounded-xl bg-[#F7C429]/12 flex items-center justify-center shrink-0">
+                      <TrendingUp className="w-6 h-6 text-[#F7C429]" aria-hidden="true" />
+                    </div>
+                    <div>
+                      <h3 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] text-lg">Mitarbeitergewinnung</h3>
+                      <span className="font-[var(--font-geist)] text-[#F5EFE6]/72 text-[14.5px] sm:text-[15px]">Automatisierte Recruiting-Webseiten für den Wiener Arbeitsmarkt.</span>
+                    </div>
+                  </div>
+                  <div className="rounded-xl bg-[#161513]/82 backdrop-blur-md p-4 flex items-center gap-4">
+                    <div className="w-12 h-12 rounded-xl bg-[#F7C429]/12 flex items-center justify-center shrink-0">
+                      <Globe className="w-6 h-6 text-[#F7C429]" aria-hidden="true" />
+                    </div>
+                    <div>
+                      <h3 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] text-lg">Lokales SEO</h3>
+                      <span className="font-[var(--font-geist)] text-[#F5EFE6]/72 text-[14.5px] sm:text-[15px]">Mach deinen Betrieb im passenden Wiener Bezirk online zum Platzhirsch.</span>
+                    </div>
+                  </div>
+                </div>
+              </ScrollReveal>
 
-                     <blockquote className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed relative z-10">
-                        „Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!“
-                     </blockquote>
+              <ScrollReveal animation="reveal-left" delay={200}>
+                <div className="rounded-2xl bg-[#151310]/86 backdrop-blur-md p-8 sm:p-10 shadow-[0_24px_60px_-28px_rgba(0,0,0,0.72)] relative">
+                  <Quote className="w-16 h-16 text-[#F7C429]/18 absolute top-6 right-8 rotate-180" aria-hidden="true" />
+
+                  <div className="flex items-center gap-4 mb-6">
+                    <div className="w-20 h-20 rounded-full bg-[#1B1916] overflow-hidden shrink-0 border-2 border-[#F7C429] shadow-[0_0_24px_rgba(247,196,41,0.2)] relative">
+                      <Image src="/bilder/testimonial-wien.jpg" alt="Susanne Wolfsohn Kundenstimme" fill className="object-cover object-top" sizes="80px" />
+                    </div>
+                    <div>
+                      <div className="flex text-[#F7C429] mb-1.5">
+                        {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-[#F7C429]" />)}
+                      </div>
+                      <h3 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] text-lg leading-tight">Susanne Wolfsohn</h3>
+                      <span className="font-[var(--font-geist)] text-xs uppercase tracking-[0.14em] text-[#F7C429]/85">Verifizierte Kundenbewertung</span>
+                    </div>
                   </div>
 
-                  <div className="mt-8 flex justify-center w-full">
-                     <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-8 py-4 bg-white border border-[#1C1C1C]/10 rounded-xl font-bold text-lg text-[#1C1C1C]/80 shadow-sm hover:bg-[#EDE7DB] hover:border-[#1C1C1C]/30 hover:text-[#1C1C1C] transition-all group scale-100 hover:scale-[1.02]">
-                        Besuche unser Google Profil
-                        <ExternalLink className="w-5 h-5 text-[#1C1C1C]/75 group-hover:text-[#1C1C1C] transition-transform group-hover:translate-x-1" />
-                     </a>
-                  </div>
-               </ScrollReveal>
+                  <blockquote className="font-[var(--font-geist)] text-[#F5EFE6]/84 text-base leading-relaxed relative z-10">
+                    „Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!“
+                  </blockquote>
+                </div>
+
+                <div className="mt-6 flex justify-center w-full">
+                  <a href="https://www.google.com/search?q=BrainStorm+KI+Werbeagentur" target="_blank" rel="noopener noreferrer" className="inline-flex w-full justify-center items-center gap-2 px-7 py-4 rounded-2xl border border-transparent bg-[#161513]/88 font-[var(--font-geist)] font-semibold text-[15px] text-[#F7C429] hover:border-[#F7C429] hover:bg-[#F7C429] hover:text-[#11100E] transition-all group">
+                    Besuche unser Google Profil
+                    <ExternalLink className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  </a>
+                </div>
+              </ScrollReveal>
             </div>
           </div>
         </section>
@@ -368,8 +375,6 @@ export default function WerbeagenturWien() {
           ]}
         />
 
-        <RegionalPricingStrip cityName="Wien & Umgebung" />
-
         <RegionalInternalLinks
           cityName="Wien & Umgebung"
           regionSubtitle="Strategien zu SEO-Kosten, EU AI Act, KI-Automatisierung und Ladezeit für Unternehmen im Großraum Wien."
@@ -386,6 +391,8 @@ export default function WerbeagenturWien() {
             { href: '/werbeagentur-salzburg', label: 'Webdesign Salzburg' },
           ]}
         />
+
+        <RegionalPricingStrip cityName="Wien & Umgebung" />
 
         <Services />
         <WienFAQ />

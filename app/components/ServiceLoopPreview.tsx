@@ -98,7 +98,7 @@ const ServiceLoopPreview = ({
   return (
     <div
       ref={containerRef}
-      className={`relative aspect-video w-full overflow-hidden rounded-2xl bg-[#181817] border border-white/12 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] ${className}`}
+      className={`relative aspect-video w-full overflow-hidden rounded-2xl bg-[#181817] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] ${className}`}
     >
       {/* Crisp poster always rendered underneath (zero flash, zero initial MP4 fetch) */}
       <Image
@@ -128,7 +128,7 @@ const ServiceLoopPreview = ({
         onClick={() => setUserPaused((prev) => !prev)}
         aria-label={shouldPlay ? "Animation pausieren" : "Animation abspielen"}
         aria-pressed={!shouldPlay}
-        className="absolute bottom-3 right-3 h-8 px-2.5 rounded-full flex items-center gap-1.5 backdrop-blur-sm bg-[#1C1C1C]/80 border border-white/20 text-white/90 hover:border-[#F7C429]/70 hover:text-[#F7C429] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429]"
+        className="absolute bottom-3 right-3 h-8 px-2.5 rounded-full flex items-center gap-1.5 backdrop-blur-sm bg-[#1C1C1C]/80 border border-transparent text-white/90 hover:border-[#F7C429]/70 hover:text-[#F7C429] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429]"
       >
         {shouldPlay ? (
           <Pause className="w-3 h-3 fill-current" aria-hidden="true" />

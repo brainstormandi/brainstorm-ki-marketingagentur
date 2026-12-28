@@ -67,11 +67,18 @@ const itemLinks: Record<string, string> = {
     "Niederösterreich": "/werbeagentur-st-poelten",
 };
 
-const IndustryMarquee = () => {
+interface IndustryMarqueeProps {
+    theme?: 'agency' | 'classic';
+}
+
+const IndustryMarquee = ({ theme = 'agency' }: IndustryMarqueeProps) => {
+    const isAgency = theme === 'agency';
+
     const renderItem = (item: string) => {
         const href = itemLinks[item] || "/#loesungen";
-        const baseClass =
-            "font-[var(--font-inter)] font-semibold text-sm text-[#1C1C1C]/70 uppercase tracking-[0.2em] whitespace-nowrap hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors duration-200 px-6 sm:px-10 cursor-pointer no-underline";
+        const baseClass = isAgency
+            ? "font-[var(--font-geist)] font-semibold text-xs sm:text-[13px] text-[#F5EFE6]/68 uppercase tracking-[0.22em] whitespace-nowrap hover:text-[#F7C429] transition-colors duration-200 px-6 sm:px-10 cursor-pointer no-underline"
+            : "font-[var(--font-inter)] font-semibold text-sm text-[#1C1C1C]/70 uppercase tracking-[0.2em] whitespace-nowrap hover:text-[#1C1C1C] hover:underline decoration-[#F7C429] decoration-2 underline-offset-4 transition-colors duration-200 px-6 sm:px-10 cursor-pointer no-underline";
 
         return (
             <Link href={href} className={baseClass} tabIndex={-1}>
@@ -81,7 +88,13 @@ const IndustryMarquee = () => {
     };
 
     return (
-        <div className="py-6 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 w-full overflow-hidden relative">
+        <div
+            className={
+                isAgency
+                    ? "py-6 bg-[#11100E]/82 w-full overflow-hidden relative"
+                    : "py-6 bg-[#EDE7DB] border-y border-[#1C1C1C]/10 w-full overflow-hidden relative"
+            }
+        >
             <h2 id="marquee-heading" className="sr-only">Branchen, Leistungen &amp; Regionen, die wir betreuen</h2>
             <div className="sr-only">
                 Wir betreuen folgende Branchen, Leistungen und Regionen:{' '}
@@ -93,8 +106,20 @@ const IndustryMarquee = () => {
                 ))}
             </div>
 
-            <div className="absolute left-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-r from-[#EDE7DB] to-transparent z-10 pointer-events-none"></div>
-            <div className="absolute right-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-l from-[#EDE7DB] to-transparent z-10 pointer-events-none"></div>
+            <div
+                className={
+                    isAgency
+                        ? "absolute left-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-r from-[#11100E] to-transparent z-10 pointer-events-none"
+                        : "absolute left-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-r from-[#EDE7DB] to-transparent z-10 pointer-events-none"
+                }
+            />
+            <div
+                className={
+                    isAgency
+                        ? "absolute right-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-l from-[#11100E] to-transparent z-10 pointer-events-none"
+                        : "absolute right-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-l from-[#EDE7DB] to-transparent z-10 pointer-events-none"
+                }
+            />
 
             <div aria-hidden="true" className="flex flex-nowrap w-max animate-marquee hover:[animation-play-state:paused] items-center">
                 {/* First Set of Items */}
@@ -102,7 +127,7 @@ const IndustryMarquee = () => {
                     {items.map((item, index) => (
                         <div key={`set1-${index}`} className="flex items-center justify-center">
                             {renderItem(item)}
-                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/25"></span>
+                            <span className={isAgency ? "w-1 h-1 rounded-full bg-[#F7C429]/55" : "w-1 h-1 rounded-full bg-[#1C1C1C]/25"} />
                         </div>
                     ))}
                 </div>
@@ -111,7 +136,7 @@ const IndustryMarquee = () => {
                     {items.map((item, index) => (
                         <div key={`set2-${index}`} className="flex items-center justify-center">
                             {renderItem(item)}
-                            <span className="w-1 h-1 rounded-full bg-[#1C1C1C]/25"></span>
+                            <span className={isAgency ? "w-1 h-1 rounded-full bg-[#F7C429]/55" : "w-1 h-1 rounded-full bg-[#1C1C1C]/25"} />
                         </div>
                     ))}
                 </div>
