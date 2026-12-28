@@ -233,36 +233,31 @@ export default function UeberUnsPage() {
           </div>
         </section>
 
-        {/* ── KENNZAHLEN ── */}
-        <section className="py-16 md:py-20 bg-[#11100E]/74 text-[#F5EFE6] relative overflow-hidden">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(247,196,41,0.09),transparent_55%)]"
-          />
-          <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-2 lg:grid-cols-4 gap-5 text-center">
-            {STATS.map((s) => (
-              <div key={s.label} className="rounded-2xl bg-[#161513]/82 backdrop-blur-md px-5 py-7">
-                <span
-                  className="font-[var(--font-geist)] font-bold text-[#F7C429] tabular-nums block leading-none mb-3 tracking-[-0.03em]"
-                  style={{ fontSize: 'clamp(2.25rem, 5.2vw, 4rem)' }}
-                >
-                  {s.value}
-                </span>
-                <span className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#F5EFE6]/78">
-                  {s.label}
-                </span>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* ── KUNDENSTIMMEN (ORVANTE DARK BAND) ── */}
+        {/* ── KENNZAHLEN & KUNDENSTIMMEN (UNIFIED ORVANTE DARK BAND) ── */}
         <section className="relative py-20 md:py-24 bg-[#11100E]/72 text-[#F5EFE6] overflow-x-clip">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_20%,rgba(247,196,41,0.12),transparent_48%),radial-gradient(circle_at_15%_85%,rgba(181,132,18,0.08),transparent_42%)]"
           />
           <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
+            {/* Kennzahlen */}
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 text-center mb-16 md:mb-20">
+              {STATS.map((s) => (
+                <div key={s.label} className="rounded-2xl bg-[#161513]/82 backdrop-blur-md px-5 py-7">
+                  <span
+                    className="font-[var(--font-geist)] font-bold text-[#F7C429] tabular-nums block leading-none mb-3 tracking-[-0.03em]"
+                    style={{ fontSize: 'clamp(2.25rem, 5.2vw, 4rem)' }}
+                  >
+                    {s.value}
+                  </span>
+                  <span className="font-[var(--font-geist)] text-[15px] sm:text-base text-[#F5EFE6]/78">
+                    {s.label}
+                  </span>
+                </div>
+              ))}
+            </div>
+
+            {/* Verifizierte Stimmen */}
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
               <div>
                 <div className="inline-flex items-center gap-2.5 mb-3">

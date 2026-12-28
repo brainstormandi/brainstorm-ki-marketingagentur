@@ -128,11 +128,7 @@ export default function BlogIndex() {
         </section>
 
         {/* Dark Translucent Agency Blog Grid over Ambrel Fibres */}
-        <section className="relative bg-[#11100E]/70 text-[#F5EFE6] py-20 sm:py-24 overflow-hidden">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_12%,rgba(247,196,41,0.08),transparent_42%)]"
-          />
+        <section className="relative bg-[#11100E]/74 text-[#F5EFE6] py-20 sm:py-24 overflow-hidden">
           <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
               {blogPosts.map((post) => (
@@ -182,22 +178,22 @@ export default function BlogIndex() {
           </div>
         </section>
 
-        {/* Warm Cream Contrast Band: Interne Verlinkung zurück zur Startseite & allen 7 regionalen Landingpages */}
-        <section className="bg-[#F5EFE6] text-[#1C1C1C] py-16 sm:py-20">
+        {/* Seamless Dark Agency Band: Interne Verlinkung zurück zur Startseite & allen 7 regionalen Landingpages */}
+        <section className="relative bg-[#11100E]/74 text-[#F5EFE6] pt-4 pb-16 sm:pb-20">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
               <div>
-                <div className="flex items-center gap-2 font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/68 mb-2">
+                <div className="flex items-center gap-2 font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#F5EFE6]/72 mb-2">
                   <MapPin className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
                   Regionale Standorte &amp; Leistungen
                 </div>
-                <h2 className="font-[var(--font-geist)] text-2xl sm:text-3xl font-semibold tracking-[-0.028em] text-[#1C1C1C]">
+                <h2 className="font-[var(--font-geist)] text-2xl sm:text-3xl font-semibold tracking-[-0.028em] text-[#F5EFE6]">
                   Webdesign, SEO &amp; KI-Marketing in deiner Region
                 </h2>
               </div>
               <Link
                 href="/"
-                className="inline-flex items-center gap-2 font-[var(--font-geist)] text-sm font-semibold uppercase tracking-[0.12em] text-[#1C1C1C] hover:text-[#B58412] transition-colors shrink-0"
+                className="inline-flex items-center gap-2 font-[var(--font-geist)] text-sm font-semibold uppercase tracking-[0.12em] text-[#F7C429] hover:text-[#FFF3C9] transition-colors shrink-0"
               >
                 Zur Startseite (KI-Werbeagentur)
                 <ArrowRight className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
@@ -216,7 +212,7 @@ export default function BlogIndex() {
                 <Link
                   key={region.href}
                   href={region.href}
-                  className="px-4 py-2 rounded-xl bg-white border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
+                  className="px-4 py-2.5 rounded-xl bg-[#161513]/84 backdrop-blur-md border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/88 hover:border-[#F7C429]/75 hover:bg-[#1B1916] hover:text-[#F7C429] transition-colors"
                 >
                   {region.label}
                 </Link>

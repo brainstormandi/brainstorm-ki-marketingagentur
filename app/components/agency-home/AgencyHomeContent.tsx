@@ -12,13 +12,13 @@ import {
   MapPin,
   MessageCircle,
   PhoneCall,
-  Quote,
   Star,
 } from 'lucide-react';
-import { CONTACT_INFO, FAQS, GOOGLE_REVIEW_LINK, SERVICES, TESTIMONIALS } from '../../constants';
+import { CONTACT_INFO, FAQS, GOOGLE_REVIEW_LINK, SERVICES } from '../../constants';
 import { PACKAGES } from '../../data/pricingData';
 import { INDUSTRIES_OVERVIEW } from '../../data/industriesData';
 import AgencyHomeLeadMagnet from './AgencyHomeLeadMagnet';
+import TestimonialSlider from '../TestimonialSlider';
 
 interface FeaturedBlogCard {
   slug: string;
@@ -47,8 +47,6 @@ const CUSTOMER_AVATARS = [
   { src: '/bilder/testimonial-kmu-08.webp', alt: 'Zufriedener KMU-Kunde aus Österreich 8' },
   { src: '/bilder/testimonial-kmu-09.webp', alt: 'Zufriedener KMU-Kunde aus Österreich 9' },
 ];
-
-const FEATURED_QUOTES = [TESTIMONIALS[1], TESTIMONIALS[2], TESTIMONIALS[7]];
 
 const REGIONS = [
   { label: 'Amstetten & Mostviertel', href: '/werbeagentur-amstetten' },
@@ -172,7 +170,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
         <div className="max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <div className="max-w-2xl">
-              <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 block mb-2.5">
+              <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/75 block mb-2.5">
                 Leistungsspektrum
               </span>
               <h2
@@ -180,7 +178,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                 style={{ fontSize: 'clamp(1.9rem, 3.8vw, 3.25rem)' }}
               >
                 Sechs Hebel für mehr Anfragen,{' '}
-                <span className="text-[#1C1C1C]/58 font-normal">Sichtbarkeit &amp; Teamstärke.</span>
+                <span className="text-[#1C1C1C]/72 font-normal">Sichtbarkeit &amp; Teamstärke.</span>
               </h2>
             </div>
             <Link
@@ -198,7 +196,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                 key={srv.serviceHref}
                 className="group border-t border-[#1C1C1C]/15 px-3 sm:px-6 py-6 sm:py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-center transition-colors duration-200 hover:bg-[#1C1C1C] hover:text-[#F5EFE6]"
               >
-                <span className="md:col-span-1 font-[var(--font-geist)] text-[13px] font-bold tabular-nums text-[#1C1C1C]/55 group-hover:text-[#F7C429] transition-colors">
+                <span className="md:col-span-1 font-[var(--font-geist)] text-[13px] font-bold tabular-nums text-[#1C1C1C]/75 group-hover:text-[#F7C429] transition-colors">
                   0{idx + 1}
                 </span>
 
@@ -211,7 +209,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                       {srv.title}
                     </h3>
                   </Link>
-                  <span className="inline-block mt-1.5 text-[12px] font-bold uppercase tracking-wider text-[#1C1C1C]/65 group-hover:text-[#F7C429] transition-colors tabular-nums">
+                  <span className="inline-block mt-1.5 text-[12px] font-bold uppercase tracking-wider text-[#1C1C1C]/75 group-hover:text-[#F7C429] transition-colors tabular-nums">
                     {srv.stat.value} · {srv.stat.label}
                   </span>
                 </div>
@@ -250,7 +248,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
       <section
         id="erfolge"
         ref={trustRef}
-        className="scroll-mt-24 bg-[#11100E]/70 py-20 sm:py-24 px-4 sm:px-6 md:px-10"
+        className="scroll-mt-24 bg-[#11100E]/74 py-20 sm:py-24 px-4 sm:px-6 md:px-10 overflow-x-clip"
       >
         <div className="max-w-[1440px] mx-auto px-2 sm:px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
@@ -348,7 +346,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                   <span className="font-[var(--font-geist)] text-[14px] font-medium text-[#1C1C1C]/75 block mt-2">
                     Begleitete KMUs seit 1994
                   </span>
-                  <span className="font-[var(--font-geist)] text-[12px] text-[#1C1C1C]/58 block mt-1.5">
+                  <span className="font-[var(--font-geist)] text-[12px] text-[#1C1C1C]/75 block mt-1.5">
                     Handwerk · Dienstleistung · Industrie · Handel
                   </span>
                 </div>
@@ -366,7 +364,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                   <span className="font-[var(--font-geist)] text-[14px] font-semibold text-[#F5EFE6] block mt-2">
                     Google Bewertung
                   </span>
-                  <span className="font-[var(--font-geist)] text-[12px] text-[#F5EFE6]/60 block mt-0.5">
+                  <span className="font-[var(--font-geist)] text-[12px] text-[#F5EFE6]/75 block mt-0.5">
                     Verifizierte Kundenstimmen
                   </span>
                 </div>
@@ -448,32 +446,9 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
             </div>
           </div>
 
-          {/* 3 verified Google client quotes */}
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
-            {FEATURED_QUOTES.map((item) => (
-              <div
-                key={item.name}
-                className="rounded-2xl bg-[#161513]/84 backdrop-blur-md p-6 border border-transparent hover:border-[#F7C429]/70 transition-colors flex flex-col justify-between gap-4"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <div className="flex gap-0.5" aria-label="5 von 5 Sternen">
-                      {[...Array(5)].map((_, s) => (
-                        <Star key={s} className="w-3.5 h-3.5 fill-[#F7C429] text-[#F7C429]" />
-                      ))}
-                    </div>
-                    <Quote className="w-4 h-4 text-[#F7C429]/60" aria-hidden="true" />
-                  </div>
-                  <p className="font-[var(--font-geist)] text-[14px] leading-relaxed text-[#F5EFE6]/84">
-                    „{item.quote}“
-                  </p>
-                </div>
-                <div className="pt-2 flex items-center justify-between gap-2 text-[12px]">
-                  <span className="font-[var(--font-geist)] font-bold text-[#F5EFE6]">{item.name}</span>
-                  <span className="text-[#F7C429]/85">{item.company}</span>
-                </div>
-              </div>
-            ))}
+          {/* Verified Google client reviews slider (consistent with /ueber-uns) */}
+          <div className="mt-14 sm:mt-16">
+            <TestimonialSlider theme="agency" initialAuthor="Marion Bald" />
           </div>
         </div>
       </section>
@@ -481,7 +456,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
       {/* ── 7. FIXPREIS-PAKETE & ZUSATZBAUSTEINE (fibres glow behind!) ── */}
       <section
         id="preise"
-        className="scroll-mt-24 bg-[#11100E]/74 text-[#F5EFE6] pb-20 sm:pb-24"
+        className="scroll-mt-24 bg-[#11100E]/74 text-[#F5EFE6] pt-14 sm:pt-20 pb-20 sm:pb-24"
       >
         <div className="max-w-[1440px] mx-auto px-6 md:px-12">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
@@ -494,7 +469,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                 style={{ fontSize: 'clamp(1.9rem, 3.8vw, 3.25rem)' }}
               >
                 Klare Pakete.{' '}
-                <span className="text-[#F5EFE6]/62 font-normal">Ohne versteckte Kosten.</span>
+                <span className="text-[#F5EFE6]/75 font-normal">Ohne versteckte Kosten.</span>
               </h2>
             </div>
             <p className="font-[var(--font-geist)] text-[15px] text-[#F5EFE6]/74 max-w-md">
@@ -525,7 +500,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                       </span>
                       <span
                         className={`text-[12px] font-medium ${
-                          isHighlight ? 'text-[#11100E]/75' : 'text-[#F5EFE6]/64'
+                          isHighlight ? 'text-[#11100E]/75' : 'text-[#F5EFE6]/75'
                         }`}
                       >
                         {pkg.priceNote}
@@ -623,7 +598,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
             {/* Oberer Block: Zitierfähiges Kurzprofil */}
             <div className="p-6 sm:p-10 pb-7 sm:pb-8">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
-                <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65">
+                <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/75">
                   Kurzprofil für Entscheider
                 </span>
                 <span className="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-lg bg-[#F7C429]/22 text-[#1C1C1C] font-[var(--font-geist)] text-[12px] font-bold">
@@ -691,7 +666,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 space-y-16">
           <div>
             <div className="mb-8">
-              <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 block mb-2">
+              <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/75 block mb-2">
                 Branchen-Expertise
               </span>
               <h2
@@ -721,7 +696,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
           </div>
 
           <div id="standorte" className="scroll-mt-24 pt-10 border-t border-[#1C1C1C]/12">
-            <div className="flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/65 mb-4">
+            <div className="flex items-center gap-2 text-[12px] font-bold uppercase tracking-[0.18em] text-[#1C1C1C]/75 mb-4">
               <MapPin className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
               <span>Persönlich im Mostviertel &amp; österreichweit</span>
             </div>
@@ -741,7 +716,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
           <div className="pt-10 border-t border-[#1C1C1C]/12">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
               <div>
-                <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/65 block mb-2">
+                <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.2em] text-[#1C1C1C]/75 block mb-2">
                   Wissen &amp; Ratgeber
                 </span>
                 <h2
@@ -767,7 +742,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                   className="group bg-white border border-transparent hover:border-[#F7C429] rounded-xl p-5 flex flex-col justify-between gap-4 transition-colors no-underline shadow-xs"
                 >
                   <div>
-                    <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/60 block mb-2">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/75 block mb-2">
                       {post.category}
                     </span>
                     <h3 className="font-[var(--font-geist)] text-[16px] font-bold text-[#1C1C1C] leading-snug line-clamp-3">
@@ -806,9 +781,11 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
               return (
                 <div key={faq.question}>
                   <button
+                    id={`faq-q-${idx}`}
                     type="button"
                     onClick={() => setOpenFaq(isOpen ? null : idx)}
                     aria-expanded={isOpen}
+                    aria-controls={`faq-a-${idx}`}
                     className="w-full py-5 flex items-center justify-between gap-4 text-left cursor-pointer bg-transparent border-0"
                   >
                     <h3 className="font-[var(--font-geist)] text-[16px] sm:text-[18px] font-semibold text-[#F5EFE6]">
@@ -822,9 +799,11 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                     />
                   </button>
                   <div
+                    id={`faq-a-${idx}`}
                     role="region"
+                    aria-labelledby={`faq-q-${idx}`}
                     className={`grid transition-all duration-200 ease-in-out ${
-                      isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                      isOpen ? 'grid-rows-[1fr] opacity-100 visible' : 'grid-rows-[0fr] opacity-0 invisible'
                     }`}
                   >
                     <div className="overflow-hidden">
@@ -839,6 +818,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                               <Link
                                 key={item.href}
                                 href={item.href}
+                                tabIndex={isOpen ? 0 : -1}
                                 className="inline-flex items-center gap-1 font-semibold text-[#F5EFE6] underline decoration-[#F7C429]/70 underline-offset-4 hover:text-[#F7C429] transition-colors"
                               >
                                 <span>{item.label}</span>
@@ -857,7 +837,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
 
           {/* Topic FAQ deep links */}
           <div className="mt-8 flex flex-wrap items-center gap-2.5">
-            <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#F5EFE6]/60 mr-2">
+            <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#F5EFE6]/75 mr-2">
               Mehr Fachfragen:
             </span>
             {TOPIC_FAQ_LINKS.map((t) => (
@@ -874,7 +854,7 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
       </section>
 
       {/* ── 11. DIREKTKONTAKT INKL. WHATSAPP & RECHTSSICHERER AT-FOOTER (Iris blooms behind!) ── */}
-      <footer id="kontakt" className="scroll-mt-24 bg-[#11100E]/78 backdrop-blur-[2px] text-[#F5EFE6]">
+      <footer id="kontakt" className="scroll-mt-24 bg-[#11100E]/74 text-[#F5EFE6]">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-20 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
           <div className="lg:col-span-7">
             <span className="font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.22em] text-[#F7C429] block mb-4">
@@ -940,12 +920,12 @@ export default function AgencyHomeContent({ featuredPosts }: AgencyHomeContentPr
                 <span>{CONTACT_INFO.email}</span>
               </a>
             </div>
-            <p className="text-[14px] text-[#F5EFE6]/65">Am Ziegelfeld 8, 3353 Seitenstetten, Österreich</p>
+            <p className="text-[14px] text-[#F5EFE6]/75">Am Ziegelfeld 8, 3353 Seitenstetten, Österreich</p>
           </div>
         </div>
 
         <div className="bg-[#11100E]/90">
-          <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-[13px] font-[var(--font-geist)] text-[#F5EFE6]/68">
+          <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 text-[13px] font-[var(--font-geist)] text-[#F5EFE6]/75">
             <span>© {new Date().getFullYear()} BrainStorm KI Werbeagentur · Andreas Sturm · Seitenstetten, Österreich</span>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
               <Link href="/impressum" className="hover:text-[#F7C429] transition-colors no-underline text-[#F5EFE6]/75">

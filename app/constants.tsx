@@ -106,45 +106,9 @@ export const PROCESS_STEPS = PACKAGES.map(p => ({
 
 export const TESTIMONIALS = [
     {
-        name: "Andreas Hofer",
-        company: "Google Rezension",
-        quote: "Andreas Sturm ist sehr kompetent. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann ist bestens weiter empfehlen!",
-        rating: 5
-    },
-    {
-        name: "Karin Metz",
-        company: "Google Rezension",
-        quote: "Bei der Brainstorm Werbeagentur ist man in besten Händen was Webseite und Social Media betrifft. Meine Webseite muss funktionieren, gefunden werden, den rechtlichen Richtlinien entsprechen und dabei noch richtig toll aussehen! Und dafür ist Andreas Sturm der perfekte Partner.",
-        rating: 5
-    },
-    {
         name: "Marion Bald",
         company: "Google Rezension",
         quote: "Brainstorm KI Werbeagentur zählt zu den TOP Adressen wenn es um innovative Lösungen geht. 100% zuverlässig und 100% am neuesten Stand. Zudem äußerst serviceorientiert, was für mich den selben Stellenwert hat wie technisches Know how. Bei Brainstorm kann man sich entspannt zurücklehnen und sicher sein, dass die beste individuelle Lösung gefunden wird. 100 Prozent Weiterempfehlung :-)",
-        rating: 5
-    },
-    {
-        name: "Sebastian Schrey",
-        company: "Google Rezension",
-        quote: "Das Preis-/Leistungsverhältnis ist einfach unschlagbar!",
-        rating: 5
-    },
-    {
-        name: "Volkan Teker",
-        company: "Google Rezension",
-        quote: "Toller Mensch sehr kreativ und iddenreich. Langjährige erfahrung Was will man mehr. Sehr empfehlenswert!",
-        rating: 5
-    },
-    {
-        name: "Kfzbauer Bauer",
-        company: "Google Rezension",
-        quote: "Andi von der Brainstorm Werbeargentur leistet großartige Arbeit! Du hast immer kreative Ideen und setzt diese professionell um. Deine zuverlässigkeit und persönliche Betreuung sind unübertroffen.",
-        rating: 5
-    },
-    {
-        name: "Marco Zehetgruber",
-        company: "Google Rezension",
-        quote: "Andreas half mir beim reDesign meines Firmenauftritts. Vom Logo Design über die Erstellung und Finalisierung meiner neuen Website. Andi hat mir fast alle Schritte abgenommen. Auf das Ergebnis bin ich sehr stolz.",
         rating: 5
     },
     {
@@ -154,9 +118,9 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Thomas Hinterreiter",
+        name: "Karin Metz",
         company: "Google Rezension",
-        quote: "Die Jobpage und die dazugehörigen Bewerbungen funktionieren perfekt! Immer schnell und professionell!",
+        quote: "Bei der Brainstorm Werbeagentur ist man in besten Händen was Webseite und Social Media betrifft. Meine Webseite muss funktionieren, gefunden werden, den rechtlichen Richtlinien entsprechen und dabei noch richtig toll aussehen! Und dafür ist Andreas Sturm der perfekte Partner.",
         rating: 5
     },
     {
@@ -166,27 +130,9 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Susanne Wolfsohn",
+        name: "Marco Zehetgruber",
         company: "Google Rezension",
-        quote: "Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung.",
-        rating: 5
-    },
-    {
-        name: "Daniel",
-        company: "Google Rezension",
-        quote: "Danke für die angenehme und kompetente Zusammenarbeit! Wir sind begeistert von unserer neuen Homepage!",
-        rating: 5
-    },
-    {
-        name: "Nicole Leidinger",
-        company: "Google Rezension",
-        quote: "Perfekte Umsetzung der HP und super schnelle Bearbeitung von Anfragen.",
-        rating: 5
-    },
-    {
-        name: "Rudolf Korntheuer",
-        company: "Google Rezension",
-        quote: "„Die richtigen Leute zu richtigen Arbeit“. Die Fachliche Abstimmung wurde im Hintergrund von Andreas zu 100% auf- und übernommen und somit dieses geniale Ergebnis erreicht.",
+        quote: "Andreas half mir beim reDesign meines Firmenauftritts. Vom Logo Design über die Erstellung und Finalisierung meiner neuen Website. Andi hat mir fast alle Schritte abgenommen. Auf das Ergebnis bin ich sehr stolz.",
         rating: 5
     },
     {
@@ -196,27 +142,93 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Thomas Jungreuthmayer",
+        name: "Andreas Hofer",
         company: "Google Rezension",
-        quote: "Tolle, kompetente und zeitnahe Umsetzung unserer neuen Homepage mit der wir sehr zufrieden sind. Hat uns sehr professionell bei der Weiterentwicklung unserer Etiketten unterstützt.",
+        quote: "Andreas Sturm ist sehr kompetent. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann ist bestens weiter empfehlen!",
         rating: 5
     },
     {
-        name: "Walter B.",
+        name: "Susanne Wolfsohn",
         company: "Google Rezension",
-        quote: "Tolles Zusammenarbeiten!! Von der Idee bis zur Umsetzung unserer website und social media. Kompetente Beratung und sehr viel Geduld mit dem Kunden.",
+        quote: "Andreas Sturm ist sehr kompetent, erledigt Aufträge zu meiner größten Zufriedenheit und rasch. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung.",
         rating: 5
     },
     {
-        name: "Bianca Für",
+        name: "Christian Fuchs",
         company: "Google Rezension",
-        quote: "Unsere Webseite ist super modern geworden! Vielen Dank für die tolle Umsetzung und die gute Zusammenarbeit!",
+        quote: "Schnell, effizient und am Puls der Zeit. Die KI-Integration spart uns im Alltag massiv viel Zeit. Top Service!",
+        rating: 5
+    },
+    {
+        name: "Markus Schmid",
+        company: "Google Rezension",
+        quote: "Dank der Automatisierung sparen wir wöchentlich massiv Zeit. Ein absoluter Gamechanger für meinen Betrieb in Seitenstetten.",
         rating: 5
     },
     {
         name: "Roland Berger",
         company: "Google Rezension",
         quote: "Besten Dank für die rasche Auffrischung unserer Webseite. Sie funktioniert jetzt einwandfrei, ist bestens bedienbar und spürbar schneller geworden. lg Roland",
+        rating: 5
+    },
+    {
+        name: "Sabine Weber",
+        company: "Google Rezension",
+        quote: "Sehr innovative Agentur. Sie finden für jedes Problem eine smarte Lösung. Die neue Website zieht deutlich mehr Kunden an.",
+        rating: 5
+    },
+    {
+        name: "Daniela K.",
+        company: "Google Rezension",
+        quote: "Endlich eine Webseite, die nicht nur gut aussieht, sondern auch Kunden bringt. Danke für die tolle Arbeit!",
+        rating: 5
+    },
+    {
+        name: "Thomas Jungreuthmayer",
+        company: "Google Rezension",
+        quote: "Tolle, kompetente und zeitnahe Umsetzung unserer neuen Homepage mit der wir sehr zufrieden sind. Hat uns sehr professionell bei der Weiterentwicklung unserer Etiketten unterstützt.",
+        rating: 5
+    },
+    {
+        name: "Rudolf Korntheuer",
+        company: "Google Rezension",
+        quote: "„Die richtigen Leute zu richtigen Arbeit“. Die Fachliche Abstimmung wurde im Hintergrund von Andreas zu 100% auf- und übernommen und somit dieses geniale Ergebnis erreicht.",
+        rating: 5
+    },
+    {
+        name: "Kfzbauer Bauer",
+        company: "Google Rezension",
+        quote: "Andi von der Brainstorm Werbeargentur leistet großartige Arbeit! Du hast immer kreative Ideen und setzt diese professionell um. Deine zuverlässigkeit und persönliche Betreuung sind unübertroffen.",
+        rating: 5
+    },
+    {
+        name: "Thomas Hinterreiter",
+        company: "Google Rezension",
+        quote: "Die Jobpage und die dazugehörigen Bewerbungen funktionieren perfekt! Immer schnell und professionell!",
+        rating: 5
+    },
+    {
+        name: "Petra Jetzinger",
+        company: "Google Rezension",
+        quote: "Kompetente Beratung und kreative Köpfe. Wer in Niederösterreich eine moderne Agentur sucht, kommt an Brainstorm nicht vorbei.",
+        rating: 5
+    },
+    {
+        name: "Gerhard Pichler",
+        company: "Google Rezension",
+        quote: "Unsere neue PWA App macht die Kommunikation mit den Kunden viel einfacher. Brainstorm versteht, was KMUs wirklich brauchen.",
+        rating: 5
+    },
+    {
+        name: "Klaus R.",
+        company: "Google Rezension",
+        quote: "Top Service, faire Preise und echte Handschlagqualität. So wünscht man sich eine Zusammenarbeit.",
+        rating: 5
+    },
+    {
+        name: "Walter B.",
+        company: "Google Rezension",
+        quote: "Tolles Zusammenarbeiten!! Von der Idee bis zur Umsetzung unserer website und social media. Kompetente Beratung und sehr viel Geduld mit dem Kunden.",
         rating: 5
     },
     {
@@ -232,21 +244,9 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Gerald Hochstrasser",
+        name: "Ingrid Teufel",
         company: "Google Rezension",
-        quote: "Sehr kompetente Beratung, schnelle Umsetzung und kreative Ideen! Kann man nur weiterempfehlen!",
-        rating: 5
-    },
-    {
-        name: "Petra Jetzinger",
-        company: "Google Rezension",
-        quote: "Kompetente Beratung und kreative Köpfe. Wer in Niederösterreich eine moderne Agentur sucht, kommt an Brainstorm nicht vorbei.",
-        rating: 5
-    },
-    {
-        name: "Christian Fuchs",
-        company: "Google Rezension",
-        quote: "Schnell, effizient und am Puls der Zeit. Die KI-Integration spart uns im Alltag massiv viel Zeit. Top Service!",
+        quote: "Hervorragende Betreuung von Anfang bis Ende. Andi Sturm nimmt sich Zeit und liefert Qualität. Klare 5 Sterne!",
         rating: 5
     },
     {
@@ -256,27 +256,9 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Gerhard Pichler",
+        name: "Gerald Hochstrasser",
         company: "Google Rezension",
-        quote: "Unsere neue PWA App macht die Kommunikation mit den Kunden viel einfacher. Brainstorm versteht, was KMUs wirklich brauchen.",
-        rating: 5
-    },
-    {
-        name: "Sabine Weber",
-        company: "Google Rezension",
-        quote: "Sehr innovative Agentur. Sie finden für jedes Problem eine smarte Lösung. Die neue Website zieht deutlich mehr Kunden an.",
-        rating: 5
-    },
-    {
-        name: "Markus Schmid",
-        company: "Google Rezension",
-        quote: "Dank der Automatisierung sparen wir wöchentlich massiv Zeit. Ein absoluter Gamechanger für meinen Betrieb in Seitenstetten.",
-        rating: 5
-    },
-    {
-        name: "Ingrid Teufel",
-        company: "Google Rezension",
-        quote: "Hervorragende Betreuung von Anfang bis Ende. Andi Sturm nimmt sich Zeit und liefert Qualität. Klare 5 Sterne!",
+        quote: "Sehr kompetente Beratung, schnelle Umsetzung und kreative Ideen! Kann man nur weiterempfehlen!",
         rating: 5
     },
     {
@@ -286,15 +268,33 @@ export const TESTIMONIALS = [
         rating: 5
     },
     {
-        name: "Daniela K.",
+        name: "Bianca Für",
         company: "Google Rezension",
-        quote: "Endlich eine Webseite, die nicht nur gut aussieht, sondern auch Kunden bringt. Danke für die tolle Arbeit!",
+        quote: "Unsere Webseite ist super modern geworden! Vielen Dank für die tolle Umsetzung und die gute Zusammenarbeit!",
         rating: 5
     },
     {
-        name: "Klaus R.",
+        name: "Daniel",
         company: "Google Rezension",
-        quote: "Top Service, faire Preise und echte Handschlagqualität. So wünscht man sich eine Zusammenarbeit.",
+        quote: "Danke für die angenehme und kompetente Zusammenarbeit! Wir sind begeistert von unserer neuen Homepage!",
+        rating: 5
+    },
+    {
+        name: "Volkan Teker",
+        company: "Google Rezension",
+        quote: "Toller Mensch sehr kreativ und iddenreich. Langjährige erfahrung Was will man mehr. Sehr empfehlenswert!",
+        rating: 5
+    },
+    {
+        name: "Nicole Leidinger",
+        company: "Google Rezension",
+        quote: "Perfekte Umsetzung der HP und super schnelle Bearbeitung von Anfragen.",
+        rating: 5
+    },
+    {
+        name: "Sebastian Schrey",
+        company: "Google Rezension",
+        quote: "Das Preis-/Leistungsverhältnis ist einfach unschlagbar!",
         rating: 5
     }
 ];

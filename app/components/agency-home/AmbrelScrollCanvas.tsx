@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 
 const MAP_S = [0, 2.5, 3.0, 10.5, 11.1, 18.0];
 const MAP_T = [3.2, 5.7, 7.0, 14.5, 15.7, 22.6];
@@ -668,17 +668,33 @@ const rndF = (seed: number) => {
 
 export default function AmbrelScrollCanvas() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const [canvasReady, setCanvasReady] = useState(false);
 
   useEffect(() => {
     const canvasEl = canvasRef.current;
     if (!canvasEl) return;
+
+    // Mobile viewports use the zero-JS CSS/SVG Ambrel backdrop so TBT/INP stay near 0 ms
+    if (window.innerWidth <= 768) return;
 
     const rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const gl = canvasEl.getContext('webgl2', {
       antialias: false,
       alpha: false,
       premultipliedAlpha: false,
+      failIfMajorPerformanceCaveat: true,
     });
+    if (!gl) return;
+
+    // Skip heavy shader compilation on software renderers (SwiftShader / llvmpipe / headless / Subzero)
+    const softwareRe = /swiftshader|llvmpipe|software|mesa offscreen|subzero/i;
+    const baseRenderer = String(gl.getParameter(gl.RENDERER) || '');
+    if (softwareRe.test(baseRenderer)) return;
+    const debugInfo = gl.getExtension('WEBGL_debug_renderer_info');
+    if (debugInfo) {
+      const renderer = String(gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL) || '');
+      if (softwareRe.test(renderer)) return;
+    }
 
     const hasFloat = gl ? Boolean(gl.getExtension('EXT_color_buffer_float')) : false;
     const isMobile = () => window.innerWidth <= 768;
@@ -1207,6 +1223,8 @@ export default function AmbrelScrollCanvas() {
     let startTime = 0;
     let lastTime = 0;
     let lastRenderTime = 0;
+    let slowFrames = 0;
+    let revealed = false;
     let sSmooth = 0;
     let active = true;
     let idleHandle: number | null = null;
@@ -1234,7 +1252,26 @@ export default function AmbrelScrollCanvas() {
       const mobileCap = isMobile();
       if (glReady && (!mobileCap || now - lastRenderTime >= 32)) {
         lastRenderTime = now;
+        const t0 = performance.now();
         renderGL(tau, introT, now / 1000, sSmooth);
+        const renderMs = performance.now() - t0;
+
+        // Runtime circuit breaker: bail out to crisp static SVG/CSS if GPU/CPU is struggling
+        if (renderMs > 65) {
+          slowFrames += 1;
+          if (slowFrames >= 3) {
+            active = false;
+            rafId = 0;
+            setCanvasReady(false);
+            return;
+          }
+        } else {
+          slowFrames = 0;
+          if (!revealed) {
+            revealed = true;
+            setCanvasReady(true);
+          }
+        }
       }
 
       rafId = window.requestAnimationFrame(frame);
@@ -1297,9 +1334,36 @@ export default function AmbrelScrollCanvas() {
 
   return (
     <div className="fixed inset-0 z-0 pointer-events-none bg-[#11100E]" aria-hidden="true">
-      {/* CSS fallback radial gold glow if WebGL2 is unavailable */}
+      {/* Instant CSS radial gold glow (Frame 0, mobile & software-WebGL fallback) */}
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_45%,rgba(247,196,41,0.16),transparent_48%),radial-gradient(circle_at_22%_82%,rgba(181,132,18,0.12),transparent_44%)]" />
-      <canvas ref={canvasRef} className="h-full w-full block" />
+      {/* Zero-JS static curved golden Ambrel fibres for mobile & desktop software-renderer fallback */}
+      <svg
+        viewBox="0 0 1600 900"
+        preserveAspectRatio="xMidYMid slice"
+        fill="none"
+        className={`pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-500 ${
+          canvasReady ? 'opacity-0' : 'opacity-60'
+        }`}
+      >
+        <g strokeLinecap="round">
+          <path d="M1680 120 C 1280 190, 960 360, 520 560" stroke="#FFF3C9" strokeWidth="1.2" strokeOpacity="0.40" />
+          <path d="M1700 180 C 1260 260, 920 430, 440 650" stroke="#F7C429" strokeWidth="1.5" strokeOpacity="0.42" />
+          <path d="M1710 245 C 1250 325, 880 510, 380 740" stroke="#F7C429" strokeWidth="1.1" strokeOpacity="0.34" />
+          <path d="M1680 315 C 1220 390, 820 580, 320 820" stroke="#B58412" strokeWidth="1.4" strokeOpacity="0.38" />
+          <path d="M1690 390 C 1210 460, 780 640, 260 890" stroke="#F7C429" strokeWidth="1.0" strokeOpacity="0.28" />
+          <path d="M1700 450 C 1260 470, 880 600, 420 790" stroke="#FFF3C9" strokeWidth="1.1" strokeOpacity="0.28" />
+          <path d="M1680 520 C 1280 530, 920 670, 500 880" stroke="#B58412" strokeWidth="1.4" strokeOpacity="0.32" />
+          <path d="M1690 590 C 1310 590, 980 720, 620 920" stroke="#F7C429" strokeWidth="1.0" strokeOpacity="0.25" />
+          <path d="M1700 60 C 1340 130, 1060 280, 680 460" stroke="#B58412" strokeWidth="1.1" strokeOpacity="0.30" />
+          <path d="M1710 15 C 1390 85, 1140 215, 790 390" stroke="#F7C429" strokeWidth="0.9" strokeOpacity="0.24" />
+        </g>
+      </svg>
+      <canvas
+        ref={canvasRef}
+        className={`hidden md:block h-full w-full transition-opacity duration-500 ${
+          canvasReady ? 'opacity-100' : 'opacity-0'
+        }`}
+      />
     </div>
   );
 }

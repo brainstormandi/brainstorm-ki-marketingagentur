@@ -157,7 +157,7 @@ export default function AgencyHomeLeadMagnet() {
                           ? 'bg-[#F7C429]/14 border-[#F7C429]/75 text-[#F5EFE6]'
                           : isCompleted
                             ? 'bg-[#1B1916]/90 border-transparent text-[#F5EFE6]/90 hover:border-[#F7C429]/60'
-                            : 'bg-[#161513]/80 border-transparent text-[#F5EFE6]/62 hover:border-[#F7C429]/60 hover:text-[#F5EFE6]'
+                            : 'bg-[#161513]/80 border-transparent text-[#F5EFE6]/76 hover:border-[#F7C429]/60 hover:text-[#F5EFE6]'
                       }`}
                     >
                       <span
@@ -166,7 +166,7 @@ export default function AgencyHomeLeadMagnet() {
                             ? 'bg-[#F7C429] text-[#11100E]'
                             : isCompleted
                               ? 'bg-[#F7C429]/22 text-[#F7C429]'
-                              : 'bg-white/10 text-[#F5EFE6]/65'
+                              : 'bg-white/10 text-[#F5EFE6]/76'
                         }`}
                       >
                         {stage.num}
@@ -262,7 +262,7 @@ export default function AgencyHomeLeadMagnet() {
                         onChange={(e) => setUrl(e.target.value)}
                         placeholder="z. B. meine-seite.at"
                         required
-                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/45 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
+                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/68 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
                       />
                     </div>
 
@@ -283,7 +283,7 @@ export default function AgencyHomeLeadMagnet() {
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="deine@email.at"
                         required
-                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/45 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
+                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/68 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
                       />
                     </div>
 
@@ -318,7 +318,7 @@ export default function AgencyHomeLeadMagnet() {
                 )}
               </div>
 
-              <div className="pt-4 mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[12px] font-[var(--font-geist)] text-[#F5EFE6]/68">
+              <div className="pt-4 mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[12px] font-[var(--font-geist)] text-[#F5EFE6]/76">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-[#F7C429] shrink-0" aria-hidden="true" />
                   <span>Persönlich geprüft von Andi Sturm · Kein Spam</span>

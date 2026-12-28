@@ -6,7 +6,6 @@ import {
   CheckCircle2,
   MapPin,
   ShieldCheck,
-  Sparkles,
   Star,
   Quote,
 } from 'lucide-react';
@@ -441,11 +440,10 @@ export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps
                     <h3 className="font-[var(--font-geist)] text-xl font-bold text-[#1C1C1C] pb-4 mb-5 border-b-2 border-[#F7C429]/65 tracking-[-0.02em]">
                       {col.category}
                     </h3>
-                    <ul className="space-y-3 font-[var(--font-geist)] text-[15px] sm:text-base text-[#1C1C1C]/84">
+                    <ul className="list-none space-y-3 font-[var(--font-geist)] text-[15px] sm:text-base text-[#1C1C1C]/84">
                       {col.queries.map((query) => (
-                        <li key={query} className="flex items-start gap-2.5 leading-snug">
-                          <Sparkles className="w-3.5 h-3.5 text-[#F7C429] shrink-0 mt-1" aria-hidden="true" />
-                          <span>„{query}“</span>
+                        <li key={query} className="leading-snug">
+                          „{query}“
                         </li>
                       ))}
                     </ul>

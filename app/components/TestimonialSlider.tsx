@@ -5,11 +5,15 @@ import { TESTIMONIALS, GOOGLE_REVIEW_LINK } from '../constants';
 
 interface TestimonialSliderProps {
     theme?: 'agency' | 'classic';
+    initialAuthor?: string;
 }
 
-const TestimonialSlider = ({ theme = 'agency' }: TestimonialSliderProps) => {
+const TestimonialSlider = ({ theme = 'agency', initialAuthor }: TestimonialSliderProps) => {
     const isAgency = theme === 'agency';
-    const [activeIndex, setActiveIndex] = useState(0);
+    const startIdx = initialAuthor
+        ? Math.max(0, TESTIMONIALS.findIndex((t) => t.name === initialAuthor))
+        : 0;
+    const [activeIndex, setActiveIndex] = useState(startIdx);
     const [isHovered, setIsHovered] = useState(false);
     const [isMobile, setIsMobile] = useState(true);
     const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
@@ -174,6 +178,7 @@ const TestimonialSlider = ({ theme = 'agency' }: TestimonialSliderProps) => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={style}
+                                tabIndex={isCenter ? 0 : -1}
                                 onClick={(e) => {
                                     // If clicking side card, move to it instead of navigating to Google
                                     if (!isCenter) {
@@ -301,10 +306,10 @@ const TestimonialSlider = ({ theme = 'agency' }: TestimonialSliderProps) => {
                                                     isAgency
                                                         ? isCenter
                                                             ? 'text-[#11100E]/72'
-                                                            : 'text-[#F5EFE6]/55'
+                                                            : 'text-[#F5EFE6]/75'
                                                         : isCenter
                                                         ? 'text-[#1C1C1C]/75'
-                                                        : 'text-[#1C1C1C]/65'
+                                                        : 'text-[#1C1C1C]/75'
                                                 }`}
                                             >
                                                 VOR {index % 3 === 0 ? '6' : index % 3 === 1 ? '4' : '12'} MONATEN • GOOGLE

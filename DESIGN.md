@@ -71,15 +71,16 @@ Es kombiniert die atmosphärische **Ambrel**-WebGL2-Lichtfaser-Dramaturgie mit d
 
 ---
 
-## 4. Eckenradien-System
+## 4. Eckenradien-System — „Editorial Sharp“ (`@theme` in `globals.css`)
 
-| Elementtyp | Tailwind-Klasse | Wert |
+| Elementtyp | Tailwind-Klasse / Token | Wert |
 | :--- | :--- | :--- |
-| **Primäre & sekundäre Buttons (CTAs, inkl. Blog-Artikel)** | `rounded-2xl` | `1rem` (`16px`) |
-| **Haupt-Panels, Preiskarten, Form-Card, Dropdowns, Artikel-Boxen** | `rounded-2xl` | `1rem` (`16px`) |
-| **Inputs, Chips, Region-Links, Themen-FAQs, Scan-Phasen** | `rounded-xl` | `0.75rem` (`12px`) |
-| **Kleine Badges, Nummern-Tags, Icon-Boxen** | `rounded-lg` | `0.5rem` (`8px`) |
-| **Header-Logo Claim-Pill (`kreativ. intelligent. echt.`)** | `rounded-[6px]` | `0.375rem` (`6px`) |
+| **Primäre & sekundäre Buttons (CTAs, inkl. Blog-Artikel)** | `rounded-2xl` / `.btn-*` | `6px` |
+| **Haupt-Panels, Preiskarten, Form-Card, Dropdowns, Artikel-Boxen** | `rounded-2xl` / `rounded-3xl` | `6px` |
+| **Inputs, Chips, Region-Links, Themen-FAQs, Scan-Phasen** | `rounded-xl` / `rounded-md` | `4px` |
+| **Kleine Badges, Nummern-Tags, Icon-Boxen** | `rounded-lg` | `4px` |
+| **Header-Logo Claim-Pill (`kreativ. intelligent. echt.`)** | `rounded-[4px]` | `4px` |
+| **Feine Akzent-Elemente** | `rounded-sm` / `rounded-xs` | `3px` / `2px` |
 | **Runde Kunden-Avatare & kleine Statuspunkte** | `rounded-full` | `9999px` *(nur hier erlaubt!)* |
 
 ---
@@ -98,11 +99,11 @@ Es kombiniert die atmosphärische **Ambrel**-WebGL2-Lichtfaser-Dramaturgie mit d
 4. **Manifesto & 3 KMU-Engpässe (`#manifesto`)** — `bg-[#11100E]/64`, Wort-für-Wort Scroll-Fill + rahmenloses 3-Spalten-Grid (Gold-Hover).
 5. **Wachstums-Cockpit (`#cockpit`)** — `bg-[#11100E]/68`, transluzentes Panel `#151310/88` mit KPIs, Fixpreis-Streifen, Balken-Visual, Live-Signalen & 4 Service-Tiles.
 6. **Leistungsspektrum 01–06 (`#loesungen`)** — **Heller Kontrast:** `bg-[#F5EFE6]`, horizontale Index-Zeilen mit Dark-Hover-Invertierung (`hover:bg-[#1C1C1C]`).
-7. **Trust-Panel, Andi Sturm & 3 Google-Reviews (`#erfolge`)** — `bg-[#11100E]/70`, rahmenlos über den Lichtfasern:
+7. **Trust-Panel, Andi Sturm & `TestimonialSlider` (`#erfolge`)** — `bg-[#11100E]/74`, rahmenlos über den Lichtfasern (`overflow-x-clip`):
    - **Card 1 (`492+`):** `#F5EFE6`-Card mit **15 Kunden-Avataren im 3×5-Raster** (`grid-cols-3`, 6 regionale + `testimonial-kmu-01..09.webp`), Branchenzeile (*Handwerk · Dienstleistung · Industrie · Handel*).
    - **Card 2 (`5,0 ★`):** `#22201D`-Proof-Card mit 5-Sterne-Anzeige, vollem Gold-Balken (`5,0 / 5,0`), 3 Proof-Punkten & `Google Profil ansehen`-Link.
    - **Card 3:** Gründer-Portrait `/bilder/andi-sturm.webp` mit Direktlink `/ueber-uns`.
-   - Darunter 3 verifizierte Google-Kundenstimmen.
+   - Darunter der interaktive **`TestimonialSlider` (`theme="agency"`)** — einheitlich mit `/ueber-uns`.
 8. **Fixpreis-Pakete (`#preise`)** — `bg-[#11100E]/74`, 3-Spalten-Grid (Highlight-Paket in `#F7C429`) + Zusatzbausteine-Streifen.
 9. **Kostenloser Webseiten- & KI-Check (`#gratis-check`)** — `bg-[#11100E]/72`, transluzentes Panel mit `ScrollScrubVideo`, Gold-Phasen-Buttons (`01–03`) & dunkler Editorial-Form-Card.
 10. **GEO-Kurzprofil & Direktvergleich (`#geo-fakten`)** — **Heller Kontrast:** `bg-[#EDE7DB]`, **eine vereinte weiße Card** mit Kurzprofil (`Stand: Dezember 2026`, ohne redundante 6er-Faktenkacheln) + semantischer HTML-Vergleichstabelle (BrainStorm-Spalte vollflächig in **`#F7C429`** mit `#11100E`-Text hervorgehoben), direkt vor Branchen-Expertise.
@@ -117,7 +118,7 @@ Es kombiniert die atmosphärische **Ambrel**-WebGL2-Lichtfaser-Dramaturgie mit d
   - Einspaltiger dunkler Artikel-Hero (Titelbild entfernt).
   - Titelbild als rahmen- und schattenfreies `rounded-2xl`-`<figure>` im hellen Lesebereich (`bg-[#F5EFE6]`, ohne `priority` für schnelles Hero-H1-LCP).
   - Alle 15 Artikel komplett ohne Box-Rahmen und ohne Schatten, Blockquotes mit `#F7C429`-Akzentlinie, einheitliche gelbe `rounded-2xl`-CTAs.
-  - Dunkle Autoren-/Weiterlesen-Sektion ohne radiales Verlaufsoverlay; darunter **solider flacher `#11100E`-Bereich** ohne Hintergrundverlauf für *„Passende Leistungen & Lösungen“* und *„Unsere Leistungen in deiner Region“*.
+  - Eine einheitliche dunkle Sektion (`bg-[#11100E]/74`, ohne radiales Verlaufsoverlay und ohne Trennkanten) vereint Autoren-Box, *„Weiterlesen“* (4 Karten), *„Passende Leistungen & Lösungen“* und *„Unsere Leistungen in deiner Region“* (`bg-[#161513]/84`-Chips) und geht nahtlos in den `bg-[#11100E]/74`-Footer über.
 - **Über uns, Preise & Kontakt:** Große Heroes, rahmenlose `01–04`-Grundwerte, Agency-gestylter `TestimonialSlider` & `RegionalLocations` (`theme="classic"` bleibt exklusiv auf `/archiv-startseite`), ununterbrochener Kontakt-Flow (`Contact` → `AgencyHomeLeadMagnet` → `IndustryFAQ` → dunkler regionaler Linkstreifen).
 
 ---
@@ -130,7 +131,7 @@ Es kombiniert die atmosphärische **Ambrel**-WebGL2-Lichtfaser-Dramaturgie mit d
   - Offene Desktop-Links (`Leistungen`- & `Branchen`-Dropdowns immer SSR-gerendert im DOM, `Preise`, `Über uns`, `Blog`), `#F7C429`-Underline auf Hover; rechts `Gratis-Check` + gelber `Kontakt`-Button (`rounded-2xl`).
   - Separater **`3px` `#F7C429` Fortschrittsbalken** fixiert am unteren Viewport-Rand (`fixed left-0 right-0 bottom-0 z-50`).
 - **Dunkler Footer (`Footer.tsx`, `variant="agency"`):**
-  - Nutzt das gestapelte **`/logo/logo-dark.webp`** (weißes Symbol + weißer Text, gelber Slogan-Balken im Original erhalten) direkt auf dem transluzenten `#11100E/78`-Footer.
+  - Nutzt das gestapelte **`/logo/logo-dark.webp`** (weißes Symbol + weißer Text, gelber Slogan-Balken im Original erhalten) direkt auf dem nahtlosen `#11100E/74`-Footer (ohne radiales Overlay oder Blur-Kante).
 - **Kontakt & Erstgespräch (`Contact.tsx`, `variant="agency"`):**
   - Transluzentes Editorial-Panel über laufenden Ambrel-Lichtfasern, 50/50 Split mit direkten `rounded-2xl`-Kontaktbuttons & dunkler Online-Kalender-Card (`variant="classic"` bleibt auf `/archiv-startseite`).
 - **Gratis-Check (`AgencyHomeLeadMagnet.tsx`):**

@@ -148,7 +148,7 @@ export default function BlogPostView({
       </div>
 
       {/* Unified Dark Translucent Agency Band: Author Box + Related 4 Articles over Ambrel Fibres */}
-      <section className="relative bg-[#11100E]/72 text-[#F5EFE6] py-20 sm:py-24 overflow-hidden">
+      <section className="relative bg-[#11100E]/74 text-[#F5EFE6] py-20 sm:py-24 overflow-hidden">
         <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
           {/* Author Box (E-E-A-T Orvante Dark Panel) */}
           <div className="mb-16 sm:mb-20 rounded-2xl bg-[#161513]/84 backdrop-blur-md p-6 sm:p-9 flex flex-col sm:flex-row gap-6 items-start sm:items-center">
@@ -242,14 +242,9 @@ export default function BlogPostView({
               </Link>
             ))}
           </div>
-        </div>
-      </section>
 
-      {/* Solid Dark Band: Service Pillar & Regional Links (no background gradient) */}
-      <section className="relative bg-[#11100E] text-[#F5EFE6] py-14 sm:py-16">
-        <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
-          {/* Service Pillar Links */}
-          <div>
+          {/* Service Pillar Links (same unified bg-[#11100E]/74 section as Weiterlesen & Footer) */}
+          <div className="mt-16 sm:mt-20">
             <div className="flex items-center gap-2 font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#F5EFE6]/72 mb-4">
               <Sparkles className="w-4 h-4 text-[#F7C429]" aria-hidden="true" />
               Passende Leistungen &amp; Lösungen
@@ -259,7 +254,7 @@ export default function BlogPostView({
                 <Link
                   key={srv.slug}
                   href={srv.href}
-                  className="px-4 py-2.5 rounded-xl bg-[#1B1916] border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/88 hover:border-[#F7C429]/75 hover:bg-[#221F1B] hover:text-[#F7C429] transition-colors"
+                  className="px-4 py-2.5 rounded-xl bg-[#161513]/84 backdrop-blur-md border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/88 hover:border-[#F7C429]/75 hover:bg-[#1B1916] hover:text-[#F7C429] transition-colors"
                 >
                   {srv.name}
                 </Link>
@@ -278,7 +273,7 @@ export default function BlogPostView({
                 <Link
                   key={region.href}
                   href={region.href}
-                  className="px-4 py-2.5 rounded-xl bg-[#1B1916] border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/88 hover:border-[#F7C429]/75 hover:bg-[#221F1B] hover:text-[#F7C429] transition-colors"
+                  className="px-4 py-2.5 rounded-xl bg-[#161513]/84 backdrop-blur-md border border-transparent font-[var(--font-geist)] text-sm font-medium text-[#F5EFE6]/88 hover:border-[#F7C429]/75 hover:bg-[#1B1916] hover:text-[#F7C429] transition-colors"
                 >
                   {region.name}
                 </Link>

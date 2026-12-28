@@ -15,6 +15,15 @@
   --font-sans:    var(--font-geist), system-ui, sans-serif;
   --font-display: var(--font-geist), system-ui, sans-serif;
   --font-body:    var(--font-geist), system-ui, sans-serif;
+
+  /* Editorial Sharp global corner radius scale */
+  --radius-xs:  2px;
+  --radius-sm:  3px;
+  --radius-md:  4px;
+  --radius-lg:  4px;
+  --radius-xl:  4px;
+  --radius-2xl: 6px;
+  --radius-3xl: 6px;
 }
 
 /* ── GLOBAL BASE ── */
@@ -113,7 +122,7 @@ body {
   padding: 0.8rem 1.75rem;
   background-color: #F7C429;
   color: #1C1C1C;
-  border-radius: 1rem;
+  border-radius: 6px;
   font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
@@ -141,7 +150,7 @@ body {
   padding: 0.8rem 1.75rem;
   background-color: transparent;
   color: #1C1C1C;
-  border-radius: 1rem;
+  border-radius: 6px;
   font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
@@ -167,7 +176,7 @@ body {
   padding: 0.8rem 1.75rem;
   background-color: transparent;
   color: #fff;
-  border-radius: 1rem;
+  border-radius: 6px;
   font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;
@@ -193,7 +202,7 @@ body {
   padding: 0.8rem 1.75rem;
   background-color: #1C1C1C;
   color: #fff;
-  border-radius: 1rem;
+  border-radius: 6px;
   font-family: var(--font-geist), system-ui, sans-serif;
   font-weight: 700;
   font-size: 15px;

@@ -123,7 +123,7 @@ export default function AgencyHomeNavbar() {
                 type="button"
                 onClick={() => setOpenDropdown((prev) => (prev === 'leistungen' ? null : 'leistungen'))}
                 aria-expanded={openDropdown === 'leistungen'}
-                aria-haspopup="menu"
+                aria-controls="nav-dropdown-leistungen"
                 className={`inline-flex items-center gap-1 ${navLinkClass} ${
                   openDropdown === 'leistungen' ? 'underline' : ''
                 }`}
@@ -138,9 +138,7 @@ export default function AgencyHomeNavbar() {
               </button>
 
               <div
-                role="menu"
-                aria-label="Leistungen"
-                aria-hidden={openDropdown !== 'leistungen'}
+                id="nav-dropdown-leistungen"
                 className={`absolute left-0 top-full pt-3 z-50 w-[400px] transition-all duration-150 ${
                   openDropdown === 'leistungen'
                     ? 'visible opacity-100 translate-y-0 pointer-events-auto'
@@ -153,7 +151,6 @@ export default function AgencyHomeNavbar() {
                       <Link
                         key={srv.slug}
                         href={srv.href}
-                        role="menuitem"
                         tabIndex={openDropdown === 'leistungen' ? 0 : -1}
                         onClick={() => setOpenDropdown(null)}
                         className="px-3.5 py-2.5 rounded-xl hover:bg-[#F5EFE6] transition-colors flex items-start justify-between gap-3 no-underline group/item"
@@ -162,7 +159,7 @@ export default function AgencyHomeNavbar() {
                           <span className="font-[var(--font-inter)] text-[15px] font-semibold text-[#1C1C1C] block leading-snug">
                             {srv.name}
                           </span>
-                          <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/70 block mt-0.5 leading-snug">
+                          <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 block mt-0.5 leading-snug">
                             {srv.shortDesc}
                           </span>
                         </div>
@@ -171,7 +168,7 @@ export default function AgencyHomeNavbar() {
                     ))}
                   </div>
                   <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                    <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
+                    <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75">
                       Aus einer Hand
                     </span>
                     <a
@@ -198,7 +195,7 @@ export default function AgencyHomeNavbar() {
                 type="button"
                 onClick={() => setOpenDropdown((prev) => (prev === 'branchen' ? null : 'branchen'))}
                 aria-expanded={openDropdown === 'branchen'}
-                aria-haspopup="menu"
+                aria-controls="nav-dropdown-branchen"
                 className={`inline-flex items-center gap-1 ${navLinkClass} ${
                   openDropdown === 'branchen' ? 'underline' : ''
                 }`}
@@ -213,9 +210,7 @@ export default function AgencyHomeNavbar() {
               </button>
 
               <div
-                role="menu"
-                aria-label="Branchen-Lösungen"
-                aria-hidden={openDropdown !== 'branchen'}
+                id="nav-dropdown-branchen"
                 className={`absolute left-1/2 -translate-x-1/2 top-full pt-3 z-50 w-[560px] transition-all duration-150 ${
                   openDropdown === 'branchen'
                     ? 'visible opacity-100 translate-y-0 pointer-events-auto'
@@ -228,7 +223,6 @@ export default function AgencyHomeNavbar() {
                       <Link
                         key={item.slug}
                         href={item.href}
-                        role="menuitem"
                         tabIndex={openDropdown === 'branchen' ? 0 : -1}
                         onClick={() => setOpenDropdown(null)}
                         className="px-3.5 py-2.5 rounded-xl font-[var(--font-inter)] text-[15px] font-medium text-[#1C1C1C]/85 hover:text-[#1C1C1C] hover:bg-[#F5EFE6] transition-colors flex items-center justify-between gap-2 no-underline group/item"
@@ -239,7 +233,7 @@ export default function AgencyHomeNavbar() {
                     ))}
                   </div>
                   <div className="mt-3 pt-3 border-t border-[#1C1C1C]/10 flex items-center justify-between px-2">
-                    <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/65">
+                    <span className="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75">
                       Passgenaue Webseiten, SEO &amp; Recruiting
                     </span>
                     <a

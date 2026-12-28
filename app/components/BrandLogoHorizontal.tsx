@@ -38,7 +38,7 @@ export default function BrandLogoHorizontal({ theme = 'light' }: BrandLogoHorizo
           <span className="font-normal">brainstorm </span>
           <span className="font-bold">ki agentur</span>
         </span>
-        <span className="mt-1.5 inline-flex items-center rounded-[6px] bg-[#F7C429] px-2.5 sm:px-3 py-[4px] font-[var(--font-geist)] text-[11px] sm:text-[12.5px] lg:text-[13.5px] font-medium tracking-[0.01em] leading-none text-[#11100E] whitespace-nowrap">
+        <span className="mt-1.5 inline-flex items-center rounded-[4px] bg-[#F7C429] px-2.5 sm:px-3 py-[4px] font-[var(--font-geist)] text-[11px] sm:text-[12.5px] lg:text-[13.5px] font-medium tracking-[0.01em] leading-none text-[#11100E] whitespace-nowrap">
           kreativ. intelligent. echt.
         </span>
       </span>

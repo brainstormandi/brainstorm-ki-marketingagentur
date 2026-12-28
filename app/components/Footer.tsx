@@ -52,17 +52,10 @@ const Footer = ({ variant = 'agency' }: FooterProps) => {
         <footer
             className={`relative z-10 overflow-hidden ${
                 isAgency
-                    ? 'bg-[#11100E]/78 backdrop-blur-[2px] text-[#F5EFE6]'
+                    ? 'bg-[#11100E]/74 text-[#F5EFE6]'
                     : 'bg-[#F5EFE6] border-t border-[#1C1C1C]/10 text-[#1C1C1C]'
             }`}
         >
-            {isAgency && (
-                <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_82%_20%,rgba(247,196,41,0.12),transparent_44%),radial-gradient(circle_at_12%_90%,rgba(181,132,18,0.09),transparent_42%)]"
-                />
-            )}
-
             <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
 
                 {/* ── TIER 1: OPEN BRAND & DIRECT CONTACT ── */}

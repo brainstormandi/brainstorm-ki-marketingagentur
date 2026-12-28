@@ -144,11 +144,11 @@ export default function AgencyHomeHero() {
           el.style.color = isAccent ? '#F7C429' : '#F5EFE6';
           el.style.opacity = '1';
         } else if (t <= 0.01) {
-          el.style.color = '#6E6962';
-          el.style.opacity = '0.88';
+          el.style.color = '#948E85';
+          el.style.opacity = '1';
         } else {
           el.style.color = isAccent ? '#F7C429' : '#F5EFE6';
-          el.style.opacity = String(0.35 + t * 0.65);
+          el.style.opacity = String(0.55 + t * 0.45);
         }
       }
     };
@@ -337,7 +337,7 @@ export default function AgencyHomeHero() {
 
           <p className="mt-10 sm:mt-12 font-[var(--font-geist)] text-[18px] sm:text-[22px] leading-snug tracking-[-0.015em] text-[#F5EFE6]">
             32 Jahre Marketing-Handwerk, verbunden mit modernster KI.{' '}
-            <span className="text-[#F5EFE6]/60">Persönlich. Direkt. Ohne Agentur-Blabla.</span>
+            <span className="text-[#F5EFE6]/74">Persönlich. Direkt. Ohne Agentur-Blabla.</span>
           </p>
         </div>
 
@@ -357,7 +357,7 @@ export default function AgencyHomeHero() {
                         <span className="w-9 h-9 rounded-lg bg-[#F7C429]/12 text-[#F7C429] flex items-center justify-center shrink-0">
                           <Icon className="w-4 h-4" aria-hidden="true" />
                         </span>
-                        <span className="font-[var(--font-geist)] text-[12px] font-bold tabular-nums text-[#F5EFE6]/55">
+                        <span className="font-[var(--font-geist)] text-[12px] font-bold tabular-nums text-[#F5EFE6]/74">
                           {item.num}
                         </span>
                       </div>
@@ -473,7 +473,7 @@ export default function AgencyHomeHero() {
                     key={kpi.label}
                     className="rounded-xl bg-[#1B1916]/90 px-4 py-3"
                   >
-                    <span className="font-[var(--font-geist)] text-[11px] uppercase tracking-[0.12em] text-[#F5EFE6]/58 block mb-1">
+                    <span className="font-[var(--font-geist)] text-[11px] uppercase tracking-[0.12em] text-[#F5EFE6]/74 block mb-1">
                       {kpi.label}
                     </span>
                     <span className="font-[var(--font-geist)] font-bold text-xl sm:text-2xl text-[#F5EFE6] tabular-nums">
@@ -520,7 +520,7 @@ export default function AgencyHomeHero() {
                       <h3 className="font-[var(--font-geist)] text-[14px] font-semibold text-[#F5EFE6]">
                         Anfragen-Wachstum
                       </h3>
-                      <p className="font-[var(--font-geist)] text-[12px] text-[#F5EFE6]/58">
+                      <p className="font-[var(--font-geist)] text-[12px] text-[#F5EFE6]/74">
                         Entwicklung nach Launch &amp; SEO/GEO
                       </p>
                     </div>
@@ -538,7 +538,7 @@ export default function AgencyHomeHero() {
                           className="w-full rounded-t-md bg-gradient-to-t from-[#B58412] via-[#F7C429] to-[#FFF3C9]"
                           style={{ height: `${bar.height}%` }}
                         />
-                        <span className="text-[11px] text-[#F5EFE6]/58">{bar.label}</span>
+                        <span className="text-[11px] text-[#F5EFE6]/74">{bar.label}</span>
                       </div>
                     ))}
                   </div>
@@ -560,7 +560,7 @@ export default function AgencyHomeHero() {
                         <p className="text-[13px] font-semibold text-[#F5EFE6]">
                           ChatGPT &amp; Perplexity Zitierung
                         </p>
-                        <p className="text-[12px] text-[#F5EFE6]/62 mt-0.5">
+                        <p className="text-[12px] text-[#F5EFE6]/74 mt-0.5">
                           Top-Empfehlung in NÖ, OÖ, Wien &amp; Salzburg
                         </p>
                       </div>
@@ -571,7 +571,7 @@ export default function AgencyHomeHero() {
                         <p className="text-[13px] font-semibold text-[#F5EFE6]">
                           60-Sekunden-Recruiting
                         </p>
-                        <p className="text-[12px] text-[#F5EFE6]/62 mt-0.5">
+                        <p className="text-[12px] text-[#F5EFE6]/74 mt-0.5">
                           +300 % mehr Bewerbungen über Smartphone
                         </p>
                       </div>
