@@ -29,7 +29,7 @@ const INDUSTRY_META: Record<
   handwerk: { icon: Wrench, focus: 'Anfragen 24/7', category: 'bau-handwerk' },
   architekten: { icon: Compass, focus: 'Projekt-Portfolio', category: 'bau-handwerk' },
   industrie: { icon: Factory, focus: 'B2B & GEO', category: 'bau-handwerk' },
-  arztpraxen: { icon: Stethoscope, focus: 'BFSG 2025', category: 'gesundheit-kanzleien' },
+  arztpraxen: { icon: Stethoscope, focus: 'BaFG 2025', category: 'gesundheit-kanzleien' },
   physiotherapie: { icon: Activity, focus: 'Online-Termin', category: 'gesundheit-kanzleien' },
   steuerberater: { icon: Scale, focus: 'Kanzlei-Karriere', category: 'gesundheit-kanzleien' },
   unternehmensberater: { icon: Briefcase, focus: 'Erstgespräche', category: 'gesundheit-kanzleien' },

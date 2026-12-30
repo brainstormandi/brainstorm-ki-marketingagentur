@@ -325,9 +325,9 @@ export default function WerbeagenturSalzburg() {
             },
             {
               badge: "Speed & Barrierefreiheit",
-              title: "Sind internationale Gäste & BFSG 2025 berücksichtigt?",
-              answer: "Ja. Gerade im Salzburger Tourismus & Handel zählt Tempo am Smartphone: Next.js-Ladezeiten unter 1 Sekunde, DSGVO-Basis und Barrierefreiheit nach WCAG 2.1 / BFSG 2025.",
-              highlight: "Top-Speed, DSGVO & BFSG 2025"
+              title: "Sind internationale Gäste & BaFG 2025 berücksichtigt?",
+              answer: "Ja. Gerade im Salzburger Tourismus & Handel zählt Tempo am Smartphone: Next.js-Ladezeiten unter 1 Sekunde, DSGVO-Basis und Barrierefreiheit nach WCAG 2.1 / BaFG 2025.",
+              highlight: "Top-Speed, DSGVO & BaFG 2025"
             },
             {
               badge: "AT + DE Sichtbarkeit",

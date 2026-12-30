@@ -187,7 +187,7 @@ export default function WerbeagenturStPoelten() {
           chips={[
             'NÖ Landeshauptstadt',
             'Sprint-Webseite in 5–7 Tagen',
-            'Local SEO & BFSG 2025',
+            'Local SEO & BaFG 2025',
           ]}
           ctaLabel="Projekt in St. Pölten starten"
           regionNote="Über Westbahn & A1 direkt verbunden · Video-Call oder Vor-Ort in NÖ Mitte"
@@ -206,7 +206,7 @@ export default function WerbeagenturStPoelten() {
             },
             {
               title: 'Kanzleien, Praxen & B2B',
-              desc: 'Seriöse, barrierefreie Auftritte (BFSG 2025), die Vertrauen aufbauen und sofort zu Anfragen führen.',
+              desc: 'Seriöse, barrierefreie Auftritte (BaFG 2025), die Vertrauen aufbauen und sofort zu Anfragen führen.',
               iconKey: 'monitor',
             },
             {
@@ -330,7 +330,7 @@ export default function WerbeagenturStPoelten() {
             },
             {
               badge: "Recht & Barrierefreiheit",
-              title: "Sind BaFG/BFSG 2025 & EU AI Act berücksichtigt?",
+              title: "Sind BaFG 2025 & EU AI Act berücksichtigt?",
               answer: "Ja. Alle Projekte erfüllen die gesetzliche Barrierefreiheits-Basis (WCAG 2.1 / BaFG), sind 100 % DSGVO-konform und berücksichtigen die Transparenzpflichten des EU AI Act.",
               highlight: "BaFG, DSGVO & AI-Act-ready"
             },

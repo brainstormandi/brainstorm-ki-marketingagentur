@@ -138,7 +138,7 @@ export default function RegionalHero({
               >
                 ✓
               </span>
-              <span>100 % DSGVO &amp; BFSG 2025</span>
+              <span>100 % DSGVO &amp; BaFG 2025</span>
             </div>
 
             <div className="flex items-center gap-2">

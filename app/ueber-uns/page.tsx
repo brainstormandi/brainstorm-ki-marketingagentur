@@ -64,7 +64,7 @@ const VALUES = [
   {
     icon: <ShieldCheck className="w-6 h-6 text-[#F7C429]" aria-hidden="true" />,
     title: 'Rechtssicher & zukunftsfähig',
-    text: 'DSGVO, Barrierefreiheit nach BFSG 2025, lokal gehostete Schriften und bewusster Umgang mit dem EU AI Act 2026 gehören bei uns zum Standard.',
+    text: 'DSGVO, Barrierefreiheit nach BaFG 2025, lokal gehostete Schriften und bewusster Umgang mit dem EU AI Act 2026 gehören bei uns zum Standard.',
   },
 ];
 

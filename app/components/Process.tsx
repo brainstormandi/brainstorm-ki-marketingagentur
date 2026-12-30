@@ -1,9 +1,9 @@
 "use client";
 import React from 'react';
 import Link from 'next/link';
-import { Rocket, Sparkles, TrendingUp, Check, ArrowRight, Info } from 'lucide-react';
+import { Rocket, Sparkles, TrendingUp, Check, ArrowRight, Info, ShieldCheck } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
-import { PACKAGES, ADDON_SHOP, ADDON_MAINTENANCE, ADDON_SEO_GEO } from '../data/pricingData';
+import { PACKAGES, ADDON_SHOP, ADDON_MAINTENANCE, ADDON_SEO_GEO, ADDON_TURBO_CHECK } from '../data/pricingData';
 
 interface ProcessProps {
   variant?: 'compact' | 'detailed';
@@ -317,7 +317,7 @@ const Process = ({
                       )}
 
                       <Link
-                        href={`/kontakt?paket=${pkg.id}`}
+                        href={`/kontakt?paket=${pkg.id}#kontakt`}
                         className={`w-full py-3.5 px-4 rounded-2xl text-center text-[15px] sm:text-base font-bold flex items-center justify-center gap-2 whitespace-nowrap transition-all duration-200 cursor-pointer shadow-sm hover:-translate-y-0.5 no-underline ${
                           isMiddle
                             ? 'bg-[#11100E] text-[#F7C429] border-2 border-[#11100E] hover:bg-[#1C1C1C]'
@@ -349,6 +349,41 @@ const Process = ({
               </ScrollReveal>
             );
           })}
+        </div>
+
+        {/* ── RISK-REVERSAL & EINSTIEG TRUST BAR ── */}
+        <div
+          className={`mt-10 rounded-2xl p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 border ${
+            isAgency
+              ? 'bg-[#1B1916]/90 border-[#F7C429]/30 text-[#F5EFE6]'
+              : 'bg-[#F7C429]/14 border-[#F7C429]/50 text-[#1C1C1C]'
+          }`}
+        >
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 font-[var(--font-geist)] text-[14.5px] sm:text-[15px]">
+            <span className="inline-flex items-center gap-2 font-bold">
+              <ShieldCheck className="w-4.5 h-4.5 text-[#F7C429] shrink-0" aria-hidden="true" />
+              <span>50 % bei Start · 50 % erst nach Freigabe beim Go-Live</span>
+            </span>
+            <span className={isAgency ? 'text-[#F5EFE6]/78' : 'text-[#1C1C1C]/80'}>
+              • 2 Korrekturschleifen inklusive
+            </span>
+            <span className={isAgency ? 'text-[#F5EFE6]/90 font-semibold' : 'text-[#1C1C1C] font-semibold'}>
+              • Einstieg ab {ADDON_TURBO_CHECK.price} (100 % anrechenbar)
+            </span>
+          </div>
+          {!hideFooterLink && (
+            <Link
+              href="/preise#bausteine"
+              className={`inline-flex items-center gap-1.5 font-[var(--font-geist)] text-sm font-bold underline underline-offset-4 shrink-0 transition-colors ${
+                isAgency
+                  ? 'text-[#F7C429] hover:text-[#FFF3C9]'
+                  : 'text-[#1C1C1C] decoration-[#F7C429] hover:text-[#B58412]'
+              }`}
+            >
+              <span>Sichtbarkeits-Turbo ansehen</span>
+              <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+            </Link>
+          )}
         </div>
 
         {/* ── FOOTER STRIP ── */}

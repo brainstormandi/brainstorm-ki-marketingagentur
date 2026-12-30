@@ -95,7 +95,7 @@ export default function WerbeagenturAmstetten() {
           "itemOffered": {
             "@type": "Service",
             "name": "Webseite & Landingpage erstellen lassen in Amstetten",
-            "description": "Verkaufsstarke Firmen-Webseiten und High-Converting Landingpages in 5-7 Tagen (Next.js, Mobile-First, BFSG-barrierefrei)."
+            "description": "Verkaufsstarke Firmen-Webseiten und High-Converting Landingpages in 5-7 Tagen (Next.js, Mobile-First, BaFG-barrierefrei)."
           }
         },
         {
@@ -346,7 +346,7 @@ export default function WerbeagenturAmstetten() {
             {
               badge: "Google Maps & KI-Suche",
               title: "Wie werden wir in Amstetten bei Google & ChatGPT gefunden?",
-              answer: "Durch starkes Local SEO für den Bezirk Amstetten & das Ybbstal, gepflegtes Google-Unternehmensprofil, BFSG-2025-Basis sowie GEO (Schema.org & Antwortblöcke) für direkte Empfehlungen in ChatGPT, Perplexity und Gemini.",
+              answer: "Durch starkes Local SEO für den Bezirk Amstetten & das Ybbstal, gepflegtes Google-Unternehmensprofil, BaFG-2025-Basis sowie GEO (Schema.org & Antwortblöcke) für direkte Empfehlungen in ChatGPT, Perplexity und Gemini.",
               highlight: "Local SEO & GEO fürs Mostviertel"
             }
           ]}

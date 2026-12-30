@@ -17,12 +17,13 @@ import {
   ADDON_MAINTENANCE,
   ADDON_SEO_GEO,
   ADDON_SHOP,
+  ADDON_TURBO_CHECK,
   ADDON_VIDEO,
   PACKAGES,
 } from '../data/pricingData';
 import ScrollReveal from './ScrollReveal';
 
-type BaseId = 'sprint' | 'kombi' | 'wachstum' | 'onlineshop' | 'optimierung';
+type BaseId = 'turbo' | 'sprint' | 'kombi' | 'wachstum' | 'onlineshop' | 'optimierung';
 type VideoId = 'none' | 'reel' | 'reel3' | 'produkt' | 'image';
 
 interface BaseOption {
@@ -50,6 +51,14 @@ const produktVideoTier = ADDON_VIDEO.tiers.find((t) => t.id === 'produkt');
 const imageVideoTier = ADDON_VIDEO.tiers.find((t) => t.id === 'image');
 
 const BASE_OPTIONS: BaseOption[] = [
+  {
+    id: 'turbo',
+    title: ADDON_TURBO_CHECK.title,
+    price: ADDON_TURBO_CHECK.priceNumeric,
+    goLive: 'ca. 2–3 Tage',
+    shortNote: 'Einstieg – 100 % auf Website anrechenbar',
+    badge: 'Einstieg',
+  },
   {
     id: 'sprint',
     title: sprintPkg?.title ?? 'Sprint-Webseite',
@@ -218,7 +227,7 @@ export default function ProjectCalculator({
 
   const kontaktHref = `/kontakt?paket=${paketQueryKey}&kalkulation=${encodeURIComponent(
     summaryText
-  )}`;
+  )}#kontakt`;
 
   const whatsappPhone = CONTACT_INFO.phone.replace(/\D/g, '');
   const whatsappText = hasSelection
@@ -326,7 +335,7 @@ export default function ProjectCalculator({
               >
                 {BASE_OPTIONS.map((opt) => {
                   const isSelected = baseId === opt.id;
-                  const isWide = opt.id === 'optimierung';
+                  const isWide = false;
                   return (
                     <button
                       key={opt.id}

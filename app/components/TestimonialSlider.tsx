@@ -318,7 +318,7 @@ const TestimonialSlider = ({ theme = 'agency', initialAuthor }: TestimonialSlide
                                                         : 'text-[#1C1C1C]/75'
                                                 }`}
                                             >
-                                                VOR {index % 3 === 0 ? '6' : index % 3 === 1 ? '4' : '12'} MONATEN • GOOGLE
+                                                VERIFIZIERTE GOOGLE-BEWERTUNG
                                             </span>
                                         </div>
 

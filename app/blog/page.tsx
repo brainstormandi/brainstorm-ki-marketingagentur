@@ -201,6 +201,9 @@ export default function BlogIndex() {
             </div>
             <div className="flex flex-wrap gap-2.5">
               {[
+                { label: 'Werbeagentur Niederösterreich', href: '/werbeagentur-niederoesterreich' },
+                { label: 'Werbeagentur Oberösterreich', href: '/werbeagentur-oberoesterreich' },
+                { label: 'SEO Agentur Amstetten', href: '/seo-agentur-amstetten' },
                 { label: 'Webdesign Amstetten', href: '/werbeagentur-amstetten' },
                 { label: 'SEO & Werbeagentur Linz', href: '/werbeagentur-linz' },
                 { label: 'Webdesign Steyr', href: '/werbeagentur-steyr' },

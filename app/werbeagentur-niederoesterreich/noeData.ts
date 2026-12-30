@@ -22,7 +22,7 @@ export const NOE_FAQS: FAQItem[] = [
   {
     question: 'Wie schnell geht unser neues NÖ-Webprojekt live?',
     answer:
-      'Durch moderne Next.js-Architektur und eingespielte KI-Workflows ist deine neue Firmenwebseite in der Regel innerhalb von 5 bis 7 Tagen schlüsselfertig online – inklusive verkaufsstarker Texte, Mobile-First-Design, DSGVO-Grundschutz und Barrierefreiheit nach BFSG/BaFG.',
+      'Durch moderne Next.js-Architektur und eingespielte KI-Workflows ist deine neue Firmenwebseite in der Regel innerhalb von 5 bis 7 Tagen schlüsselfertig online – inklusive verkaufsstarker Texte, Mobile-First-Design, DSGVO-Grundschutz und Barrierefreiheit nach BaFG.',
   },
   {
     question: 'Hilft eure Optimierung auch bei Google Maps und in ChatGPT?',

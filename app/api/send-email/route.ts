@@ -83,12 +83,12 @@ export async function POST(req: Request) {
             from: senderFrom,
             to: 'brainstorm.werbeagentur@gmail.com',
             replyTo: rawEmailStr,
-            subject: `📆 Neuer KI-Termin (${isOnline ? 'Online Google Meet' : 'Telefontermin'}): ${stripHeaderInjection(rawName || 'Interessent', 80)}`,
+            subject: `📆 Neue Terminanfrage (${isOnline ? 'Online Google Meet' : 'Telefontermin'}): ${stripHeaderInjection(rawName || 'Interessent', 80)}`,
             html: `
                 <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; padding: 24px; color: #1C1C1C; max-width: 600px; background: #ffffff; border-radius: 12px; border: 1px solid #e5e7eb;">
                     <div style="border-bottom: 2px solid #F7C429; padding-bottom: 16px; margin-bottom: 20px;">
-                        <h2 style="color: #1C1C1C; margin: 0 0 6px 0; font-size: 22px;">Neuer Termin über Susi KI vereinbart</h2>
-                        <p style="color: #6b7280; margin: 0; font-size: 14px;">Eingegangen über den AI-Assistenten auf brainstorm-werbeagentur.at</p>
+                        <h2 style="color: #1C1C1C; margin: 0 0 6px 0; font-size: 22px;">Neue Online-Terminanfrage vereinbart</h2>
+                        <p style="color: #6b7280; margin: 0; font-size: 14px;">Eingegangen über die Online-Terminanfrage auf brainstorm-werbeagentur.at</p>
                     </div>
 
                     <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
@@ -133,7 +133,7 @@ export async function POST(req: Request) {
                     `}
 
                     <p style="color: #9ca3af; font-size: 12px; margin-top: 24px; border-top: 1px solid #f3f4f6; pt-4;">
-                        Automatisch generiert durch Susi KI • BrainStorm Werbeagentur
+                        Online-Terminanfrage • BrainStorm KI Werbeagentur
                     </p>
                 </div>
             `,
@@ -148,7 +148,7 @@ export async function POST(req: Request) {
                 <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1C1C1C; padding: 28px; border: 1px solid #e5e7eb; border-radius: 16px; max-width: 600px; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
                     <div style="margin-bottom: 24px; border-bottom: 2px solid #F7C429; padding-bottom: 16px;">
                         <h2 style="margin: 0 0 8px 0; color: #1C1C1C; font-size: 24px;">Terminbestätigung</h2>
-                        <p style="margin: 0; color: #6b7280; font-size: 15px;">Hallo ${clientName}, vielen Dank für deine Terminanfrage über unsere KI-Assistentin Susi!</p>
+                        <p style="margin: 0; color: #6b7280; font-size: 15px;">Hallo ${clientName}, vielen Dank für deine Online-Terminanfrage!</p>
                     </div>
 
                     <p style="font-size: 15px; line-height: 1.6; color: #374151;">
@@ -182,7 +182,7 @@ export async function POST(req: Request) {
 
                     <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #f3f4f6;">
                         <p style="font-size: 15px; margin: 0; color: #1C1C1C; font-weight: 600;">Andi Sturm & das BrainStorm Team</p>
-                        <p style="font-size: 13px; color: #6b7280; margin: 4px 0 0 0;">BrainStorm Werbeagentur • www.brainstorm-werbeagentur.at</p>
+                        <p style="font-size: 13px; color: #6b7280; margin: 4px 0 0 0;">BrainStorm KI Werbeagentur • https://brainstorm-werbeagentur.at</p>
                     </div>
                 </div>
             `,

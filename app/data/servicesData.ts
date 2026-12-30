@@ -102,7 +102,7 @@ export const SERVICES_OVERVIEW: ServiceOverviewItem[] = [
   {
     slug: 'webdesign-landingpages',
     name: 'Webdesign & Landingpages',
-    shortDesc: 'Verkaufsstarke Firmen-Webseiten & Sprint-Landingpages in 5–7 Tagen – mobil blitzschnell & BFSG-konform.',
+    shortDesc: 'Verkaufsstarke Firmen-Webseiten & Sprint-Landingpages in 5–7 Tagen – mobil blitzschnell & BaFG-konform.',
     href: '/webdesign-landingpages',
   },
   {
@@ -143,14 +143,14 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     serviceName: 'Webdesign & Landingpages',
     seoTitle: 'Webdesign & Landingpages Österreich | BrainStorm KI',
     seoDescription:
-      'Verkaufsstarke Webseite oder Landingpage erstellen lassen: live in 5–7 Tagen, Mobile-First, DSGVO- & BFSG-konform zum klaren Fixpreis ab 1.790 € netto.',
+      'Verkaufsstarke Webseite oder Landingpage erstellen lassen: live in 5–7 Tagen, Mobile-First, DSGVO- & BaFG-konform zum klaren Fixpreis ab 1.790 € netto.',
     keywords: [
       'webdesign österreich kmu',
       'webseite erstellen lassen niederösterreich',
       'landingpage erstellen lassen österreich',
       'sprint webseite 7 tage',
       'verkaufsstarke landingpage',
-      'barrierefreie website bfsg 2025',
+      'barrierefreie website bafg 2025',
       'mobile first webdesign',
       'homepage erstellen lassen fixpreis',
     ],
@@ -158,11 +158,11 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     h1Lead: 'Webseiten, die nicht nur gut aussehen –',
     h1Highlight: 'sondern verkaufen.',
     heroSubcopy:
-      'Die meisten Firmen-Webseiten sind teure Online-Visitenkarten: hübsch verpackt, langsam auf dem Smartphone und ohne klare Kundenführung. Wir verbinden 32 Jahre Marketing-Erfahrung, Verkaufspsychologie und modernste Next.js-Technologie zu deiner stärksten digitalen Vertriebsmaschine – schlüsselfertig in 5 bis 7 Tagen, DSGVO-konform und barrierefrei nach BFSG 2025.',
+      'Die meisten Firmen-Webseiten sind teure Online-Visitenkarten: hübsch verpackt, langsam auf dem Smartphone und ohne klare Kundenführung. Wir verbinden 32 Jahre Marketing-Erfahrung, Verkaufspsychologie und modernste Next.js-Technologie zu deiner stärksten digitalen Vertriebsmaschine – schlüsselfertig in 5 bis 7 Tagen, DSGVO-konform und barrierefrei nach BaFG 2025.',
     heroBadges: [
       'Go-Live in 5–7 Tagen',
       '80 % mehr Conversion-Potenzial',
-      'DSGVO & BFSG 2025 inklusive',
+      'DSGVO & BaFG 2025 inklusive',
     ],
     trustChecklist: [
       '100 % Fixpreis ohne versteckte Stundensätze',
@@ -193,7 +193,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
           eyebrow: '03 · Tempo & Rechtssicherheit',
           title: 'In einer Woche statt sechs Monaten online',
           description:
-            'Durch klare Strukturen und effiziente KI-Workflows überspringen wir endlose Agenturschleifen. Du erhältst sofort eine zeitgemäße, barrierefreie (BFSG/BaFG 2025) und DSGVO-saubere Plattform.',
+            'Durch klare Strukturen und effiziente KI-Workflows überspringen wir endlose Agenturschleifen. Du erhältst sofort eine zeitgemäße, barrierefreie (BaFG 2025) und DSGVO-saubere Plattform.',
         },
       ],
       quote:
@@ -239,7 +239,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
         },
         {
           number: '05',
-          title: 'DSGVO & Barrierefreiheit (BFSG / BaFG 2025)',
+          title: 'DSGVO & Barrierefreiheit (BaFG 2025)',
           description:
             'Starke Farbkontraste, Tastaturnavigation, ARIA-Struktur, saubere Formulare und datensparsamer Aufbau schützen deinen Betrieb vor unnötigen Abmahnrisiken und öffnen deinen Auftritt für alle Menschen.',
         },
@@ -328,7 +328,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       title: 'Ehrliche Antworten',
       titleAccent: 'vor deinem Projektstart.',
       subtitle:
-        'Alles Wichtige zu 7-Tage-Umsetzung, Barrierefreiheit (BFSG 2025), mobiler Geschwindigkeit, Kosten und Pflege.',
+        'Alles Wichtige zu 7-Tage-Umsetzung, Barrierefreiheit (BaFG 2025), mobiler Geschwindigkeit, Kosten und Pflege.',
       faqs: [
         origFaq(1),
         origFaq(11),

@@ -10,6 +10,7 @@ import {
   Server,
   ShieldCheck,
   ShoppingBag,
+  Sparkles,
   Video,
 } from 'lucide-react';
 import Navbar from '../components/Navbar';
@@ -23,6 +24,7 @@ import {
   ADDON_MAINTENANCE,
   ADDON_SEO_GEO,
   ADDON_SHOP,
+  ADDON_TURBO_CHECK,
   ADDON_VIDEO,
   COMPARISON_ROWS,
   PACKAGES,
@@ -129,6 +131,22 @@ export default function PreisePage() {
           description: pkg.description,
         },
       })),
+      {
+        '@type': 'Offer',
+        price: ADDON_TURBO_CHECK.priceNumeric,
+        priceCurrency: 'EUR',
+        priceSpecification: {
+          '@type': 'PriceSpecification',
+          price: ADDON_TURBO_CHECK.priceNumeric,
+          priceCurrency: 'EUR',
+          valueAddedTaxIncluded: false,
+        },
+        itemOffered: {
+          '@type': 'Service',
+          name: ADDON_TURBO_CHECK.title,
+          description: ADDON_TURBO_CHECK.subtitle,
+        },
+      },
       {
         '@type': 'Offer',
         price: ADDON_SHOP.priceNumeric,
@@ -346,6 +364,7 @@ export default function PreisePage() {
               <div className="flex flex-wrap gap-2.5">
                 {[
                   'Fixpreis vor Projektstart',
+                  '50 % Start · 50 % erst bei Freigabe',
                   '2 Korrekturschleifen inklusive',
                   'Keine Knebelverträge · Volle Zugänge',
                   'Go-Live in ca. 5–7 Tagen',
@@ -573,6 +592,66 @@ export default function PreisePage() {
               </ScrollReveal>
             </div>
 
+            {/* Prominent Foot-in-the-Door Einstiegs-Angebot Card */}
+            <ScrollReveal animation="reveal-up">
+              <div className="mb-8 rounded-2xl bg-white border-2 border-[#F7C429] p-7 sm:p-10 shadow-[0_18px_40px_-20px_rgba(247,196,41,0.35)]">
+                <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-7">
+                  <div className="max-w-3xl">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#11100E] text-[#F7C429] text-xs font-bold uppercase tracking-wider mb-4">
+                      <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
+                      {ADDON_TURBO_CHECK.badge}
+                    </span>
+                    <h3
+                      className="font-[var(--font-vollkorn)] font-bold text-[#1C1C1C] leading-tight mb-2"
+                      style={{ fontSize: 'clamp(1.6rem, 2.8vw, 2.25rem)' }}
+                    >
+                      {ADDON_TURBO_CHECK.title}
+                    </h3>
+                    <p className="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-5">
+                      {ADDON_TURBO_CHECK.subtitle}
+                    </p>
+                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2.5 mb-5">
+                      {ADDON_TURBO_CHECK.features.map((feat) => (
+                        <li
+                          key={feat}
+                          className="flex items-start gap-2.5 font-[var(--font-inter)] text-[14.5px] sm:text-[15px] text-[#1C1C1C]/88 leading-snug"
+                        >
+                          <Check className="w-4 h-4 text-[#F7C429] shrink-0 mt-1" strokeWidth={2.5} aria-hidden="true" />
+                          <span>{feat}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    {ADDON_TURBO_CHECK.optionalNote && (
+                      <div className="inline-flex items-start gap-2 rounded-xl bg-[#F7C429]/18 px-4 py-2.5 font-[var(--font-inter)] text-sm text-[#1C1C1C] leading-snug">
+                        <ShieldCheck className="w-4 h-4 text-[#1C1C1C] shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>
+                          <strong>100 % Anrechnungs-Garantie:</strong>{' '}
+                          {ADDON_TURBO_CHECK.optionalNote.replace(/^100 % Anrechnungs-Garantie:\s*/, '')}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                  <div className="flex flex-col items-start lg:items-end gap-4 shrink-0 lg:min-w-[260px]">
+                    <div className="lg:text-right">
+                      <span className="font-[var(--font-vollkorn)] text-5xl font-bold text-[#1C1C1C] tabular-nums leading-none block">
+                        {ADDON_TURBO_CHECK.price}
+                      </span>
+                      <span className="font-[var(--font-inter)] text-xs sm:text-sm font-semibold uppercase tracking-wide text-[#1C1C1C]/65 mt-1 block">
+                        {ADDON_TURBO_CHECK.priceNote} · ca. 2–3 Tage
+                      </span>
+                    </div>
+                    <Link
+                      href="/kontakt?paket=turbo#kontakt"
+                      className="w-full lg:w-auto py-3.5 px-6 rounded-xl bg-[#F7C429] text-[#11100E] border-2 border-[#F7C429] hover:bg-[#11100E] hover:text-[#F7C429] hover:border-[#11100E] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors whitespace-nowrap"
+                    >
+                      <span>{ADDON_TURBO_CHECK.ctaText}</span>
+                      <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+
             {/* Top 2 Cards: Onlineshop Kompakt & Wartung & Hosting */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 xl:gap-8 mb-8">
               {/* Onlineshop Kompakt */}
@@ -627,7 +706,7 @@ export default function PreisePage() {
                   </div>
 
                   <Link
-                    href="/kontakt?paket=onlineshop"
+                    href="/kontakt?paket=onlineshop#kontakt"
                     className="w-full py-3.5 px-4 rounded-xl bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors"
                   >
                     <span>{ADDON_SHOP.ctaText}</span>
@@ -679,7 +758,7 @@ export default function PreisePage() {
                   </div>
 
                   <Link
-                    href="/kontakt?paket=wartung"
+                    href="/kontakt?paket=wartung#kontakt"
                     className="w-full py-3.5 px-4 rounded-xl bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors"
                   >
                     <span>{ADDON_MAINTENANCE.ctaText}</span>
@@ -776,7 +855,7 @@ export default function PreisePage() {
                   <p className="font-[var(--font-inter)] text-sm sm:text-[15px] text-white/75">
                     Alle Preise sind netto zzgl. 20 % USt. und auch unabhängig von einem Website-Neubau buchbar.
                   </p>
-                  <Link href="/kontakt?paket=seo-geo" className="btn-primary py-3 px-6 text-[15px] justify-center shrink-0">
+                  <Link href="/kontakt?paket=seo-geo#kontakt" className="btn-primary py-3 px-6 text-[15px] justify-center shrink-0">
                     <span>{ADDON_SEO_GEO.ctaText}</span>
                     <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
                   </Link>
@@ -871,7 +950,7 @@ export default function PreisePage() {
                     {ADDON_VIDEO.transparencyNote}
                   </p>
                   <Link
-                    href="/kontakt?paket=video"
+                    href="/kontakt?paket=video#kontakt"
                     className="w-full sm:w-auto py-3 px-6 rounded-xl bg-[#1C1C1C] text-white border-2 border-[#1C1C1C] hover:bg-[#F7C429] hover:text-[#1C1C1C] hover:border-[#F7C429] font-[var(--font-inter)] font-bold text-[15px] flex items-center justify-center gap-2 transition-colors shrink-0"
                   >
                     <span>{ADDON_VIDEO.ctaText}</span>

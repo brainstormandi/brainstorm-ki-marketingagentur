@@ -54,10 +54,10 @@ export default function DatenschutzPage() {
                     <div className="prose prose-slate max-w-none space-y-12 text-[#1C1C1C]/80 leading-relaxed prose-headings:font-[var(--font-vollkorn)] prose-headings:text-[#1C1C1C] prose-p:text-[#1C1C1C]/80 prose-a:text-[#1C1C1C] prose-a:underline hover:prose-a:text-[#1C1C1C]/80 prose-strong:text-[#1C1C1C] prose-headings:font-semibold">
                         <section>
                             <p>
-                                Wir freuen uns sehr über Ihr Interesse an unserer Webseite. Datenschutz hat einen besonders hohen Stellenwert für BrainStorm Werbeagentur. Eine Nutzung der Internetseiten ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Sofern eine betroffene Person besondere Services unseres Vereins über unsere Internetseite in Anspruch nehmen möchte, könnte jedoch eine Verarbeitung personenbezogener Daten erforderlich werden. Ist die Verarbeitung personenbezogener Daten erforderlich und besteht für eine solche Verarbeitung keine gesetzliche Grundlage, holen wir generell eine Einwilligung der betroffenen Person ein.
+                                Wir freuen uns sehr über Ihr Interesse an unserer Webseite. Datenschutz hat einen besonders hohen Stellenwert für die BrainStorm KI Werbeagentur (Einzelunternehmen Andreas Sturm). Eine Nutzung der Internetseiten ist grundsätzlich ohne jede Angabe personenbezogener Daten möglich. Sofern eine betroffene Person besondere Services unseres Unternehmens über unsere Internetseite in Anspruch nehmen möchte, könnte jedoch eine Verarbeitung personenbezogener Daten erforderlich werden. Ist die Verarbeitung personenbezogener Daten erforderlich und besteht für eine solche Verarbeitung keine gesetzliche Grundlage, holen wir generell eine Einwilligung der betroffenen Person ein.
                             </p>
                             <p className="mt-4">
-                                Die Verarbeitung personenbezogener Daten, beispielsweise des Namens, der Anschrift, E-Mail-Adresse oder Telefonnummer einer betroffenen Person, erfolgt stets im Einklang mit der Datenschutz-Grundverordnung und in Übereinstimmung mit den für BrainStorm Werbeagentur geltenden landesspezifischen Datenschutzbestimmungen. Mittels dieser Datenschutzerklärung möchte unser Verein die Öffentlichkeit über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Ferner werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
+                                Die Verarbeitung personenbezogener Daten, beispielsweise des Namens, der Anschrift, E-Mail-Adresse oder Telefonnummer einer betroffenen Person, erfolgt stets im Einklang mit der Datenschutz-Grundverordnung (DSGVO) und in Übereinstimmung mit den für Österreich geltenden Datenschutzbestimmungen. Mittels dieser Datenschutzerklärung möchte unser Unternehmen die Öffentlichkeit über Art, Umfang und Zweck der von uns erhobenen, genutzten und verarbeiteten personenbezogenen Daten informieren. Ferner werden betroffene Personen mittels dieser Datenschutzerklärung über die ihnen zustehenden Rechte aufgeklärt.
                             </p>
                             <p className="mt-4">
                                 BrainStorm Werbeagentur hat als für die Verarbeitung Verantwortlicher zahlreiche technische und organisatorische Maßnahmen umgesetzt, um einen möglichst lückenlosen Schutz der über diese Internetseite verarbeiteten personenbezogenen Daten sicherzustellen. Dennoch können Internetbasierte Datenübertragungen grundsätzlich Sicherheitslücken aufweisen, sodass ein absoluter Schutz nicht gewährleistet werden kann. Aus diesem Grund steht es jeder betroffenen Person frei, personenbezogene Daten auch auf alternativen Wegen, beispielsweise telefonisch, an uns zu übermitteln.
@@ -70,9 +70,10 @@ export default function DatenschutzPage() {
                                 <div>
                                     <h3 className="text-[11px] font-bold text-[#1C1C1C]/70 uppercase tracking-widest mb-4">Anschrift</h3>
                                     <p className="text-lg text-[#1C1C1C]/85 leading-relaxed font-medium">
-                                        BrainStorm Werbeagentur<br />
+                                        BrainStorm KI Werbeagentur<br />
+                                        Andreas Sturm (Einzelunternehmen)<br />
                                         Am Ziegelfeld 8<br />
-                                        3353 Seitenstetten
+                                        3353 Seitenstetten, Österreich
                                     </p>
                                 </div>
                                 <div>
@@ -110,12 +111,12 @@ export default function DatenschutzPage() {
                         </section>
 
                         <section>
-                            <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">2. Cookies</h2>
+                            <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">2. Cookies &amp; lokales Tracking</h2>
                             <p>
-                                Die Internetseiten der „BrainStorm Werbeagentur“ verwenden Cookies. Cookies sind Textdateien, welche über einen Internetbrowser auf einem Computersystem abgelegt und gespeichert werden. Durch den Einsatz von Cookies kann BrainStorm Werbeagentur den Nutzern dieser Internetseite nutzerfreundlichere Services bereitstellen.
+                                Diese Website verzichtet derzeit auf Tracking- oder Werbe-Cookies von Drittanbietern. Es werden ausschließlich technisch notwendige Funktionen bereitgestellt, um die Website sicher und stabil auszuliefern.
                             </p>
                             <p className="mt-4">
-                                Die betroffene Person kann die Setzung von Cookies durch unsere Internetseite jederzeit mittels einer entsprechenden Einstellung des genutzten Internetbrowsers verhindern und damit der Setzung von Cookies dauerhaft widersprechen.
+                                Sie können das Speichern von Cookies in Ihrem Browser jederzeit generell deaktivieren oder einschränken.
                             </p>
                         </section>
 
@@ -156,27 +157,23 @@ export default function DatenschutzPage() {
                         </section>
 
                         <section>
-                            <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">6. Analyse-Tools & Drittanbieter</h2>
+                            <h2 className="text-2xl font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-6">6. Hosting, Schriften, Formulare &amp; Drittanbieter</h2>
                             <div className="space-y-8">
                                 <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Google Analytics</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Wir nutzen Google Analytics (mit Anonymisierungsfunktion) zur Analyse der Besucherströme. Betreibergesellschaft ist Google Inc., USA. Sie können die Erfassung durch Installation eines Browser-Add-Ons verhindern.</p>
+                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Hosting &amp; Server-Logfiles (Vercel)</h3>
+                                    <p className="text-sm text-[#1C1C1C]/75 leading-relaxed">Unsere Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA, gehostet. Beim Aufruf der Seiten werden technisch notwendige Server-Logdaten (u. a. IP-Adresse, Zeitpunkt des Zugriffs, Browsertyp, abgerufene URL) verarbeitet, um Sicherheit und Stabilität zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Die Datenübermittlung in die USA erfolgt auf Grundlage geeigneter Garantien gemäß DSGVO (EU-US Data Privacy Framework / Standardvertragsklauseln).</p>
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Google AdWords</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Wir setzen Google AdWords zur Bewerbung unserer Seite ein. Dabei werden Conversion-Cookies verwendet, die nach 30 Tagen verfallen.</p>
+                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Lokale Schriften (Self-Hosted)</h3>
+                                    <p className="text-sm text-[#1C1C1C]/75 leading-relaxed">Alle auf dieser Website verwendeten Schriftarten werden lokal von unserem eigenen Server ausgeliefert. Beim Laden der Seite findet keine Verbindung zu externen Schrift-Servern (wie Google Fonts) und keine Übertragung Ihrer IP-Adresse an Dritte statt.</p>
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Facebook</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Auf dieser Seite sind Komponenten von Facebook integriert. Durch den Aufruf von Seiten mit Facebook-Plugins kann Facebook Informationen über Ihren Besuch erhalten.</p>
+                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Kontakt- &amp; Webseiten-Check-Formulare</h3>
+                                    <p className="text-sm text-[#1C1C1C]/75 leading-relaxed">Wenn Sie uns über das Kontaktformular oder das Formular zum kostenlosen Webseiten-Check kontaktieren, verarbeiten wir Ihre angegebenen Daten (z. B. Name, E-Mail-Adresse, optionale Telefonnummer, Website-URL, Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage sowie zum Versand einer automatischen Bestätigungs-E-Mail (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO). Eine Weitergabe zu Werbezwecken an Dritte erfolgt nicht.</p>
                                 </div>
                                 <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">KI-Assistentin „Susi KI“ (Google Gemini API)</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Wir nutzen auf unserer Website den interaktiven KI-Assistenten „Susi KI“ (Text- und Voice-Chat) zur Beantwortung von Anfragen und zur automatisierten Terminbuchung. Bei Nutzung dieses Dienstes werden Ihre eingegebenen Texte, Audiodaten (bei Nutzung des Voice-Assistentens) sowie eventuell angegebene Termindaten (Name, E-Mail-Adresse, Terminwunsch) an die Google Gemini API übertragen, um die Anfrage zu verarbeiten. Betreibergesellschaft ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) und unseres berechtigten Interesses an einem effizienten Kundenservice (Art. 6 Abs. 1 lit. f DSGVO). Die übermittelten Daten werden laut Google nicht zur Verbesserung oder zum Training der Modelle verwendet, wenn der Zugriff über die geschäftliche Programmierschnittstelle (API) erfolgt.</p>
-                                </div>
-                                <div>
-                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Weitere Dienste</h3>
-                                    <p className="text-sm text-[#1C1C1C]/70">Wir setzen zur Optimierung unserer Services Dienste wie Agendize (Terminvereinbarung), Wipe Analytics (Web-Analyse) sowie golocal/Meinungsmeister (Reputations-Widget) ein.</p>
+                                    <h3 className="text-lg font-[var(--font-vollkorn)] font-semibold text-[#1C1C1C] mb-2">Terminbuchung über Calendly</h3>
+                                    <p className="text-sm text-[#1C1C1C]/75 leading-relaxed">Zur unkomplizierten Vereinbarung eines 15-Minuten-Erstgesprächs bieten wir die Terminbuchung über Calendly LLC, Atlanta, USA, an. Der eingebettete Kalender wird aus Datenschutzgründen erst nach Ihrem aktiven Klick auf „Kalender hier direkt laden“ (oder beim Öffnen des externen Links) geladen. Es gelten die Datenschutzbestimmungen von Calendly (Art. 6 Abs. 1 lit. a bzw. lit. b DSGVO).</p>
                                 </div>
                             </div>
                         </section>

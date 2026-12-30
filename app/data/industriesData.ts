@@ -41,7 +41,7 @@ export const INDUSTRIES_OVERVIEW: IndustryOverviewItem[] = [
   {
     slug: 'arztpraxen',
     name: 'Arztpraxen & Ordinationen',
-    shortDesc: 'Vertrauensvoller Auftritt, barrierefrei nach BFSG 2025, mit klaren Ordinationszeiten und Online-Terminbuchung.',
+    shortDesc: 'Vertrauensvoller Auftritt, barrierefrei nach BaFG 2025, mit klaren Ordinationszeiten und Online-Terminbuchung.',
     linkLabel: 'Webdesign für Arztpraxen',
     href: '/webdesign-arztpraxen',
     isLive: true,

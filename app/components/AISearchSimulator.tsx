@@ -78,7 +78,7 @@ const SCENARIOS: Scenario[] = [
     businessName: 'Therapiepraxis Bewegung',
     businessLocation: 'Amstetten · Niederösterreich',
     businessMeta: '5,0 ★ Google · Wahl- & Kasseninfo klar ersichtlich',
-    citations: ['Medical-Schema', 'BFSG-konform', 'FAQ-Struktur'],
+    citations: ['Medical-Schema', 'BaFG-konform', 'FAQ-Struktur'],
     signals: [
       {
         number: '01',
@@ -87,7 +87,7 @@ const SCENARIOS: Scenario[] = [
       },
       {
         number: '02',
-        title: 'Barrierefrei & mobil blitzschnell (BFSG)',
+        title: 'Barrierefrei & mobil blitzschnell (BaFG)',
         detail: 'Starke Ladezeiten und klare Lesbarkeit am Smartphone erhöhen Vertrauen und Ranking.',
       },
       {

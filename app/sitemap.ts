@@ -8,9 +8,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Differenzierte Daten für statische Seiten – nur echte Änderungsdaten verwenden
   const LAST_SEO_UPDATE = new Date('2026-12-30');
-  const LAST_HOME_UPDATE = new Date('2026-12-28');
-  const LAST_CONTENT_UPDATE = new Date('2026-12-22');
-  const LEGAL_LAST_UPDATED = new Date('2025-06-01');
+  const LAST_HOME_UPDATE = new Date('2026-12-30');
+  const LAST_CONTENT_UPDATE = new Date('2026-12-30');
+  const LEGAL_LAST_UPDATED = new Date('2026-12-30');
 
   // Core pages (llms.txt & llms-full.txt bewusst nicht in der XML-Sitemap, da Google reine Prompt-Textdateien nicht indexiert)
   const coreRoutes: MetadataRoute.Sitemap = [

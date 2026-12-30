@@ -14,7 +14,7 @@ export const AMSTETTEN_FAQS: FAQItem[] = [
   },
   {
     question: "Wie schnell ist eine neue Firmen-Webseite in Amstetten online?",
-    answer: "Dank modernster Next.js-Technologie und hocheffizienten KI-Workflows geht deine neue Firmen-Webseite in der Regel innerhalb von 5 bis 7 Tagen schlüsselfertig online – inklusive aller Texte, responsivem Design, DSGVO-Konformität und Barrierefreiheit nach BFSG 2025."
+    answer: "Dank modernster Next.js-Technologie und hocheffizienten KI-Workflows geht deine neue Firmen-Webseite in der Regel innerhalb von 5 bis 7 Tagen schlüsselfertig online – inklusive aller Texte, responsivem Design, DSGVO-Konformität und Barrierefreiheit nach BaFG 2025."
   },
   {
     question: "Warum sollte ein Unternehmen aus Amstetten BrainStorm als Werbeagentur wählen?",
@@ -33,7 +33,7 @@ export const AMSTETTEN_FAQS: FAQItem[] = [
     answer: "Wir realisieren das gesamte Spektrum: von zielgerichteten Verkaufs-Landingpages über barrierefreie Firmen-Homepages bis hin zu komplexen Unternehmensportalen mit automatisierten 60-Sekunden-Bewerberfunnels (Social Recruiting) und CRM-/Terminkalender-Integration."
   },
   {
-    question: "Ist die neue Webseite barrierefrei nach dem Barrierefreiheitsstärkungsgesetz (BFSG 2025)?",
-    answer: "Ja. Alle unsere Webseiten erfüllen die ab Juni 2025 gesetzlich verpflichtenden Richtlinien für Barrierefreiheit (WCAG 2.1 / BFSG Österreich). Dazu gehören auditsichere Kontraste, Screenreader-Kompatibilität, semantische Code-Strukturen und Skip-Navigation – 100 % zukunftssicher und abmahnsicher."
+    question: "Ist die neue Webseite barrierefrei nach dem Barrierefreiheitsgesetz (BaFG 2025)?",
+    answer: "Ja. Alle unsere Webseiten erfüllen die ab Juni 2025 gesetzlich verpflichtenden Richtlinien für Barrierefreiheit (WCAG 2.1 / BaFG Österreich). Dazu gehören auditsichere Kontraste, Screenreader-Kompatibilität, semantische Code-Strukturen und Skip-Navigation – 100 % zukunftssicher und abmahnsicher."
   }
 ];

@@ -336,7 +336,7 @@ export default function WerbeagenturPerg() {
             {
               badge: "Google & KI-Suche",
               title: "Wie werden wir im Machland bei Google & KI gefunden?",
-              answer: "Durch starkes Local SEO, Google-Maps-Optimierung für Perg bis Grein, BFSG-2025-Basis sowie GEO (Schema.org & Antwortblöcke) für ChatGPT, Perplexity und Gemini.",
+              answer: "Durch starkes Local SEO, Google-Maps-Optimierung für Perg bis Grein, BaFG-2025-Basis sowie GEO (Schema.org & Antwortblöcke) für ChatGPT, Perplexity und Gemini.",
               highlight: "Local SEO & GEO fürs Mühlviertel"
             }
           ]}

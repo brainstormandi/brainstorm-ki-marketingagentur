@@ -22,6 +22,7 @@ export default function AgencyHomeLeadMagnet() {
 
   const [url, setUrl] = useState('');
   const [email, setEmail] = useState('');
+  const [phone, setPhone] = useState('');
   // Anti-spam honeypot fields (invisible to humans)
   const [honeypotFax, setHoneypotFax] = useState('');
   const [honeypotCheck, setHoneypotCheck] = useState('');
@@ -48,10 +49,12 @@ export default function AgencyHomeLeadMagnet() {
     setIsSubmitting(true);
     setErrorMessage('');
 
-    const normalizedUrl =
-      url.trim().startsWith('http://') || url.trim().startsWith('https://')
-        ? url.trim()
-        : `https://${url.trim()}`;
+    const trimmedUrl = url.trim();
+    const normalizedUrl = trimmedUrl
+      ? trimmedUrl.startsWith('http://') || trimmedUrl.startsWith('https://')
+        ? trimmedUrl
+        : `https://${trimmedUrl}`
+      : '';
 
     try {
       const res = await fetch('/api/lead-magnet', {
@@ -59,7 +62,8 @@ export default function AgencyHomeLeadMagnet() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           targetUrl: normalizedUrl,
-          clientEmail: email,
+          clientEmail: email.trim(),
+          clientPhone: phone.trim(),
           company_fax: honeypotFax,
           hp_check: honeypotCheck,
           loadedAt,
@@ -70,6 +74,7 @@ export default function AgencyHomeLeadMagnet() {
         setSuccess(true);
         setUrl('');
         setEmail('');
+        setPhone('');
       } else {
         setErrorMessage(data.error || 'Ein Fehler ist aufgetreten. Bitte prüfe deine Angaben.');
       }
@@ -202,9 +207,16 @@ export default function AgencyHomeLeadMagnet() {
                     <h3 className="font-[var(--font-geist)] text-xl font-bold text-[#F5EFE6] mb-2">
                       Anfrage erfolgreich!
                     </h3>
-                    <p className="font-[var(--font-geist)] text-[#F5EFE6]/80 text-[15px] leading-relaxed">
-                      Wir haben deine Daten erhalten – Andi Sturm meldet sich persönlich innerhalb von 24 Stunden mit deiner Ersteinschätzung.
+                    <p className="font-[var(--font-geist)] text-[#F5EFE6]/80 text-[15px] leading-relaxed mb-5">
+                      Wir haben dir soeben eine automatische Bestätigung per E-Mail gesendet – Andi Sturm meldet sich persönlich innerhalb von 24 Stunden mit deiner Ersteinschätzung.
                     </p>
+                    <Link
+                      href="/kontakt"
+                      className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#F7C429] text-[#11100E] hover:bg-[#FFF3C9] font-[var(--font-geist)] font-bold text-sm px-5 py-3 transition-colors no-underline"
+                    >
+                      <span>Lieber direkt 15 Minuten sprechen? Termin wählen</span>
+                      <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    </Link>
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-4">
@@ -248,7 +260,7 @@ export default function AgencyHomeLeadMagnet() {
                         htmlFor="lm-url"
                         className="block font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.14em] text-[#F5EFE6]/70 mb-1.5"
                       >
-                        Deine Webseite
+                        Deine Webseite (optional)
                       </label>
                       <input
                         id="lm-url"
@@ -260,9 +272,8 @@ export default function AgencyHomeLeadMagnet() {
                         spellCheck={false}
                         value={url}
                         onChange={(e) => setUrl(e.target.value)}
-                        placeholder="z. B. meine-seite.at"
-                        required
-                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/68 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
+                        placeholder="z. B. meine-seite.at (leer lassen, falls noch keine vorhanden)"
+                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/55 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
                       />
                     </div>
 
@@ -271,19 +282,38 @@ export default function AgencyHomeLeadMagnet() {
                         htmlFor="lm-email"
                         className="block font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.14em] text-[#F5EFE6]/70 mb-1.5"
                       >
-                        E-Mail für die Analyse
+                        E-Mail für die Analyse *
                       </label>
                       <input
                         id="lm-email"
                         type="email"
                         inputMode="email"
                         autoComplete="email"
-                        enterKeyHint="send"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="deine@email.at"
                         required
-                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/68 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
+                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/55 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
+                      />
+                    </div>
+
+                    <div>
+                      <label
+                        htmlFor="lm-phone"
+                        className="block font-[var(--font-geist)] text-[12px] font-bold uppercase tracking-[0.14em] text-[#F5EFE6]/70 mb-1.5"
+                      >
+                        Telefon / WhatsApp (optional)
+                      </label>
+                      <input
+                        id="lm-phone"
+                        type="tel"
+                        inputMode="tel"
+                        autoComplete="tel"
+                        enterKeyHint="send"
+                        value={phone}
+                        onChange={(e) => setPhone(e.target.value)}
+                        placeholder="z. B. +43 660 ... (für schnelle Rückfragen)"
+                        className="w-full rounded-xl bg-[#1B1916] border border-transparent text-[#F5EFE6] caret-[#F7C429] px-4 py-3.5 placeholder:text-[#F5EFE6]/55 font-[var(--font-geist)] text-[15px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7C429] focus-visible:border-[#F7C429] transition-colors"
                       />
                     </div>
 

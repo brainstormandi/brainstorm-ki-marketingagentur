@@ -163,7 +163,7 @@ export function GlobalSchema() {
             "Social Media Marketing",
             "KI-Videoproduktion",
             "KI-Prozessautomatisierung",
-            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
+            "Barrierefreies Webdesign (BaFG / WCAG 2.1)"
         ]
     };
 
@@ -191,7 +191,7 @@ export function GlobalSchema() {
             "KI-Automatisierung",
             "Digitales Marketing",
             "Verkaufspsychologie",
-            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
+            "Barrierefreies Webdesign (BaFG / WCAG 2.1)"
         ]
     };
 
@@ -252,7 +252,7 @@ export function HomeSchema() {
                         "@type": "Service",
                         "name": "Webseite & Landingpage (Sprint-Webseite in 5-7 Tagen)",
                         "url": "https://brainstorm-werbeagentur.at/webdesign-landingpages",
-                        "description": "Erstellung von modernen, verkaufspsychologisch optimierten Webseiten und Landingpages mit Next.js. Barrierefrei nach BFSG und mobil optimiert."
+                        "description": "Erstellung von modernen, verkaufspsychologisch optimierten Webseiten und Landingpages mit Next.js. Barrierefrei nach BaFG und mobil optimiert."
                     }
                 },
                 {

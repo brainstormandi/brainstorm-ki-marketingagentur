@@ -127,7 +127,7 @@ export const PACKAGES: PricingPackage[] = [
       'KI-unterstützte Texte & Struktur nach Verkaufspsychologie',
       'Responsives Design, schnelle Ladezeiten & SSL',
       'Anfrageformular, Telefon-, WhatsApp-, Mail-Buttons & Google Maps',
-      'SEO & KI-Suche, DSGVO/BFSG-2025, 2 Korrekturschleifen & volle Zugänge',
+      'SEO & KI-Suche, DSGVO/BaFG-2025, 2 Korrekturschleifen & volle Zugänge',
     ],
     detailedFeatures: [
       {
@@ -148,7 +148,7 @@ export const PACKAGES: PricingPackage[] = [
       },
       {
         label: 'Rechtliches & Barrierefreiheit',
-        text: 'DSGVO- & BFSG-2025-Basis von Grund auf sauber umgesetzt',
+        text: 'DSGVO- & BaFG-2025-Basis von Grund auf sauber umgesetzt',
       },
       {
         label: 'Service & Eigentum',
@@ -160,7 +160,7 @@ export const PACKAGES: PricingPackage[] = [
       'KI-unterstützte Texte & Struktur nach Verkaufspsychologie',
       'Responsives Design, schnelle Ladezeiten & SSL',
       'Anfrageformular, Telefon-, WhatsApp-, Mail-Buttons & Google Maps',
-      'SEO & KI-Suche, DSGVO/BFSG-2025, 2 Korrekturschleifen & volle Zugänge',
+      'SEO & KI-Suche, DSGVO/BaFG-2025, 2 Korrekturschleifen & volle Zugänge',
     ],
     finePrint: 'Live in ca. 5–7 Tagen · Keine versteckten Folgekosten.',
     ctaText: 'Sprint-Webseite anfragen',
@@ -188,7 +188,7 @@ export const PACKAGES: PricingPackage[] = [
       '3 Monate aktive Social-Media-Betreuung inkl. Redaktionsplan & Beiträge',
       'SEO & KI-Suche (Google-Profil, Verlinkung & Schema.org)',
       'Wiederkehrende Markennennungen & einheitliches Design über 3 Monate',
-      'DSGVO/BFSG-2025, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
+      'DSGVO/BaFG-2025, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
     ],
     detailedFeatures: [
       {
@@ -213,7 +213,7 @@ export const PACKAGES: PricingPackage[] = [
       },
       {
         label: 'Rechtliches & Service',
-        text: 'DSGVO- & BFSG-2025-Basis, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
+        text: 'DSGVO- & BaFG-2025-Basis, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
       },
     ],
     features: [
@@ -221,7 +221,7 @@ export const PACKAGES: PricingPackage[] = [
       '3 Monate aktive Social-Media-Betreuung inkl. Redaktionsplan & Beiträge',
       'SEO & KI-Suche (Google-Profil, Verlinkung & Schema.org)',
       'Wiederkehrende Markennennungen & einheitliches Design über 3 Monate',
-      'DSGVO/BFSG-2025, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
+      'DSGVO/BaFG-2025, Erstgespräch, 2 Korrekturschleifen, Einschulung & volle Zugänge',
     ],
     finePrint: 'Werbebudget (Ads) und Sonder-Shootings vor Ort werden separat vereinbart.',
     ctaText: 'Kombi-System anfragen',
@@ -269,7 +269,7 @@ export const PACKAGES: PricingPackage[] = [
       },
       {
         label: 'Rechtliches & Performance',
-        text: 'DSGVO- & BFSG-2025-Basis, blitzschnelle Ladezeiten & saubere Tracking-Grundlage',
+        text: 'DSGVO- & BaFG-2025-Basis, blitzschnelle Ladezeiten & saubere Tracking-Grundlage',
       },
       {
         label: 'Service & Eigentum',
@@ -291,6 +291,26 @@ export const PACKAGES: PricingPackage[] = [
     },
   },
 ];
+
+export const ADDON_TURBO_CHECK: AddonOffer = {
+  id: 'sichtbarkeits-turbo',
+  title: 'Google-Maps & Sichtbarkeits-Turbo',
+  badge: 'Einstiegs-Paket · 100 % anrechenbar',
+  subtitle:
+    'Der risikofreie Einstieg für mehr lokale Sichtbarkeit – ohne sofort die ganze Website neu zu bauen.',
+  price: '390 €',
+  priceNumeric: 390,
+  priceNote: 'einmalig, netto',
+  features: [
+    'Komplettes Tuning deines Google-Unternehmensprofils (Kategorien, Leistungen, Texte & Q&A)',
+    'Einheitliche NAP-Eintragung & Prüfung in 5 wichtigen Österreich- & KI-Verzeichnissen (u. a. Bing Places für ChatGPT, Apple Maps, WKO/Herold)',
+    'Optimierung von Meta-Title, Description & H1 auf deinen 3 wichtigsten Seiten',
+    'Persönliches Kurz-Audit zu Ladezeit, BaFG-Barrierefreiheit & den 3 schnellsten Anfrage-Hebeln',
+  ],
+  optionalNote:
+    '100 % Anrechnungs-Garantie: Buchst du innerhalb von 60 Tagen ein Webseiten-Paket, rechnen wir dir die 390 € voll auf den Projektpreis an.',
+  ctaText: 'Sichtbarkeits-Turbo anfragen',
+};
 
 export const ADDON_SHOP: AddonOffer = {
   id: 'onlineshop-kompakt',
@@ -432,18 +452,18 @@ export const ADDON_VIDEO: VideoAddon = {
 export const TRANSPARENCY_POINTS: TransparencyPoint[] = [
   {
     icon: 'shield',
-    title: 'Klare Grenzen statt versteckter Kosten',
-    text: 'Sonder-APIs, ERP-/Warenwirtschafts-Anbindungen, Werbebudgets (Ads) und aufwendige Vor-Ort-Shootings sind nicht stillschweigend eingepreist, sondern werden vorab transparent angeboten.',
-  },
-  {
-    icon: 'key',
-    title: 'Keine Knebelverträge',
-    text: 'Domains, Inhalte und Zugänge gehören dir.',
+    title: 'Faire 50/50-Zahlungssicherheit',
+    text: '50 % bei Projektstart, die zweiten 50 % zahlst du erst nach deiner Freigabe beim Go-Live. Auf Wunsch auch unkompliziert in 3 Raten möglich.',
   },
   {
     icon: 'refresh',
-    title: '2 Korrekturschleifen inklusive',
-    text: 'Du siehst einen echten Entwurf und kannst gezielt nachschärfen, bevor wir live gehen.',
+    title: 'Entwurfs-Zufriedenheitsgarantie',
+    text: 'Du siehst vor dem Go-Live einen echten, klickbaren Entwurf inkl. 2 Korrekturschleifen – wir gehen erst online, wenn du 100 % zufrieden bist.',
+  },
+  {
+    icon: 'key',
+    title: 'Keine Knebelverträge & volles Eigentum',
+    text: 'Domains, Inhalte, Code und alle Zugänge gehören ab Tag 1 dir – Sonderwünsche bieten wir vorab fix an.',
   },
 ];
 
@@ -497,7 +517,7 @@ export const COMPARISON_ROWS: ComparisonRow[] = [
     wachstum: true,
   },
   {
-    label: 'DSGVO- & BFSG-2025-Basis',
+    label: 'DSGVO- & BaFG-2025-Basis',
     sprint: true,
     kombi: true,
     wachstum: true,
@@ -558,7 +578,7 @@ export const PRICING_FAQS: PricingFAQItem[] = [
   {
     question: 'Wie sind die Zahlungskonditionen geregelt?',
     answer:
-      'Fair, planbar und transparent. Alle Details zur Aufteilung zwischen Projektstart und Fertigstellung besprechen wir direkt im unverbindlichen Erstgespräch.',
+      'Fair und mit minimalem Risiko für dich: 50 % bei Projektstart, die zweiten 50 % erst nach deiner Freigabe beim Go-Live. Auf Wunsch ist auch eine unkomplizierte Zahlung in 3 Monatsraten möglich. Außerdem: Wenn du mit dem Google-Maps & Sichtbarkeits-Turbo (390 € netto) startest und innerhalb von 60 Tagen ein Webseiten-Paket buchst, rechnen wir dir die 390 € zu 100 % voll an.',
   },
   {
     question: 'Lohnen sich geförderte Website-Projekte oder ein direkter Fixpreis?',
@@ -578,6 +598,7 @@ export const PRICING_FAQS: PricingFAQItem[] = [
 ];
 
 export const INQUIRY_PACKAGES: Record<string, string> = {
+  turbo: 'Google-Maps & Sichtbarkeits-Turbo (390 € einmalig, netto – 100 % anrechenbar)',
   sprint: 'Sprint-Webseite (1.790 € einmalig, netto)',
   kombi: 'Kombi-System (2.890 € einmalig, netto)',
   wachstum: 'Wachstumssystem (4.490 € einmalig, netto)',

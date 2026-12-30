@@ -13,6 +13,207 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'website-erstellen-lassen-kosten-oesterreich',
+    title: 'Website erstellen lassen: Kosten in Österreich 2026 (Ehrlicher Preisvergleich)',
+    excerpt: 'Was kostet eine professionelle Firmen-Website in Österreich 2026 wirklich? Baukasten, Freelancer, klassische Agentur und Fixpreis-System im ehrlichen Vergleich – inkl. laufender Kosten und ROI-Rechnung.',
+    date: '30. Dezember 2026',
+    updatedDate: '30. Dezember 2026',
+    category: 'Webdesign & Kosten',
+    relatedSlugs: [
+      'wordpress-vs-nextjs-kmu-vergleich',
+      'mythos-billig-website-foerderung-kostenfalle-kmu',
+      'wie-viel-kostet-seo-oesterreich',
+      'google-ads-vs-seo-geo-lokale-betriebe',
+    ],
+    author: 'Andi Sturm',
+    imageUrl: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=1200',
+    content: `
+      <div class="not-prose bg-white border-l-4 border-[#F7C429] rounded-r-2xl p-6 sm:p-7 mb-10 shadow-xs">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 mb-2">Kurzantwort (Stand 2026)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg leading-relaxed">Eine professionelle Firmen-Website kostet in Österreich 2026 zwischen <strong>1.500 € und 4.500 € netto</strong> bei schlanken Fixpreis-Anbietern, <strong>2.000 € bis 6.000 €</strong> bei Freelancern und <strong>5.000 € bis 15.000 €+</strong> bei klassischen Agenturen. DIY-Baukästen liegen zwar nur bei ca. 15 € bis 45 € pro Monat, verursachen aber hohe Eigenzeit und bringen ohne <a href="/seo-geo-ki-suche" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">SEO &amp; KI-Suche (GEO)</a> meist kaum neue Anfragen.</p>
+      </div>
+
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">„Was kostet eine Website eigentlich?“ ist eine der ersten Fragen, die Unternehmer in Österreich stellen – und kaum eine Branche beantwortet sie so schwammig wie die Werbebranche. Zwischen 490-Euro-Lockangeboten und 18.000-Euro-Konzepten ist alles dabei. In diesem ehrlichen Vergleich zeigen wir dir die realen Marktpreise 2026, die versteckten Folgekosten und welches Modell sich für kleine und mittlere Betriebe in <a href="/werbeagentur-niederoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Niederösterreich</a>, <a href="/werbeagentur-oberoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Oberösterreich</a> und ganz Österreich wirklich rechnet.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Website-Kosten Österreich 2026 im direkten Vergleich</h2>
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto shadow-xs">
+        <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base min-w-[680px]">
+          <thead>
+            <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
+              <th class="py-3 pr-4 font-bold">Option</th>
+              <th class="py-3 px-4 font-bold">Einmalige Kosten (netto)</th>
+              <th class="py-3 px-4 font-bold">Laufend / Jahr</th>
+              <th class="py-3 px-4 font-bold">Umsetzungsdauer</th>
+              <th class="py-3 pl-4 font-bold">Für wen sinnvoll?</th>
+            </tr>
+          </thead>
+          <tbody class="text-[#1C1C1C]/85">
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Baukasten (Wix, Jimdo &amp; Co.)</td><td class="py-3 px-4">0 € (aber 40–80 Std. Eigenzeit)</td><td class="py-3 px-4">180 € – 600 €</td><td class="py-3 px-4">2–6 Wochen</td><td class="py-3 pl-4">Hobbys &amp; reine Visitenkarten</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Freelancer</td><td class="py-3 px-4">2.000 € – 6.000 €</td><td class="py-3 px-4">300 € – 1.200 €</td><td class="py-3 px-4">4–10 Wochen</td><td class="py-3 pl-4">Einzelprojekte mit klarem Briefing</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Klassische Full-Service-Agentur</td><td class="py-3 px-4">5.000 € – 15.000 €+</td><td class="py-3 px-4">1.200 € – 3.600 €</td><td class="py-3 px-4">8–16 Wochen</td><td class="py-3 pl-4">Konzerne &amp; Großprojekte</td></tr>
+            <tr class="bg-[#F7C429]/15"><td class="py-3 pr-4 font-bold text-[#1C1C1C]">BrainStorm Fixpreis-System</td><td class="py-3 px-4 font-bold text-[#1C1C1C]">1.790 € / 2.890 € / 4.490 €</td><td class="py-3 px-4 font-semibold">ab 540 € (45 €/Mon. optional)</td><td class="py-3 px-4 font-semibold">ca. 5–7 Tage</td><td class="py-3 pl-4 font-semibold">KMU, Handwerk &amp; Dienstleister</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Woraus sich der Preis einer Firmen-Website wirklich zusammensetzt</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Zwei Angebote für „eine Website mit 5 Seiten“ können sich im Ergebnis komplett unterscheiden. Achte bei jedem Angebot auf diese 5 Kostentreiber:</p>
+      <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-3 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
+        <li><strong>Verkaufspsychologie &amp; Texte:</strong> Musst du alle Texte mühsam selbst schreiben oder erstellt die Agentur fertige, kaufstarke Texte mit klarer Anfrage-Führung?</li>
+        <li><strong>Technik &amp; Ladezeit:</strong> Überladene WordPress-Themes brauchen später teure Updates – moderne <a href="/blog/wordpress-vs-nextjs-kmu-vergleich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Next.js-Architektur im Vergleich zu WordPress</a> lädt unter 1 Sekunde und bleibt wartungsarm.</li>
+        <li><strong>Suchmaschinen- &amp; KI-Sichtbarkeit:</strong> Sind Meta-Daten, Überschriften-Logik, Schema.org und lokale Landingpages (z. B. für <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Amstetten</a>, <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Steyr</a> oder <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Linz</a>) schon eingebaut?</li>
+        <li><strong>Recht &amp; Barrierefreiheit (BaFG):</strong> DSGVO-konforme lokale Schriften, korrektes Impressum nach § 5 ECG und Barrierefreiheit nach der <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">BaFG Österreich Checkliste</a> gehören heute zum Standard.</li>
+        <li><strong>Zahlungs- &amp; Risiko-Regelung:</strong> Vermeide 100 % Vorkasse. Bei uns gilt zum Beispiel fair: <strong>50 % bei Projektstart, 50 % erst nach deiner Freigabe beim Go-Live</strong> – inkl. 2 Korrekturschleifen.</li>
+      </ul>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Versteckte laufende Kosten, die viele erst nach dem Launch merken</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Oft wirkt ein Angebot günstig – bis im ersten Jahr Zusatzrechnungen kommen: 15 € Domain, 25 € Hosting, 150 € Plugin-Lizenzen, 120 €/Stunde für kleine Textänderungen oder 300 € für ein „DSGVO-Notfall-Update“. Rechne deshalb immer die <strong>3-Jahres-Gesamtkosten (Total Cost of Ownership)</strong>. Und prüfe bei Förderangeboten genau den Eigenanteil – warum geförderte Projekte oft überraschend teuer werden, liest du im Beitrag <a href="/blog/mythos-billig-website-foerderung-kostenfalle-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Mythos der teuren „Billig-Website“</a>.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Die ehrliche ROI-Rechnung für deinen Betrieb</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Beispiel Handwerk, Bau oder Beratung: Eine <a href="/webdesign-landingpages" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Sprint-Webseite zum Fixpreis von 1.790 € netto</a> amortisiert sich bei einem durchschnittlichen Auftragswert von 2.000 € bereits ab <strong>einem einzigen zusätzlichen Neukunden</strong>. Nutze direkt unseren interaktiven <a href="/preise#kalkulator" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Projekt- &amp; ROI-Kalkulator</a>, um deinen persönlichen Break-even in 10 Sekunden zu berechnen.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Häufige Fragen zu Website-Kosten in Österreich</h2>
+      <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-4 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
+        <li><strong>Sind die Preise bei BrainStorm fix oder nach Stunden?</strong> Ausschließlich Fixpreise netto zzgl. 20 % USt. – du kennst den exakten Betrag vor Projektstart. Alle Pakete findest du in unserer <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Preisübersicht</a>.</li>
+        <li><strong>Gibt es einen günstigeren Einstieg, wenn meine Website eigentlich noch okay ist?</strong> Ja: Mit unserem <strong>Google-Maps &amp; Sichtbarkeits-Turbo um 390 € netto</strong> optimieren wir Profil, Verzeichnisse &amp; Meta-Daten – und rechnen die 390 € zu 100 % an, falls du innerhalb von 60 Tagen ein Webseiten-Paket buchst.</li>
+        <li><strong>Was kostet ein kleiner Onlineshop in Österreich?</strong> Ein schlüsselfertiger Einstieg (bis 20 Produkte, Zahlung, Versand &amp; rechtliche Pflichtseiten) startet bei uns bei <strong>3.490 € netto</strong>.</li>
+        <li><strong>Brauche ich zusätzlich SEO oder Google Ads?</strong> Eine neue Website ist das Fundament. Wie du entscheidest, was schneller Anfragen bringt, erklären wir im Vergleich <a href="/blog/google-ads-vs-seo-geo-lokale-betriebe" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Google Ads vs. SEO &amp; GEO für lokale Betriebe</a>.</li>
+        <li><strong>Wie starte ich am einfachsten ohne Risiko?</strong> Fordere einfach unseren <a href="/#gratis-check" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">kostenlosen Webseiten- &amp; KI-Check</a> an oder vereinbare ein unverbindliches 15-Minuten-Erstgespräch auf der <a href="/kontakt" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Kontaktseite</a>.</li>
+      </ul>
+    `,
+  },
+  {
+    slug: 'wordpress-vs-nextjs-kmu-vergleich',
+    title: 'WordPress vs. Next.js für KMU: Ladezeit, Wartung & Sicherheit im Vergleich',
+    excerpt: 'WordPress ist verbreitet – aber ist es 2026 noch die beste Wahl für kleine und mittlere Betriebe? Ein ehrlicher Technik- und 3-Jahres-Kostenvergleich mit Next.js.',
+    date: '30. Dezember 2026',
+    updatedDate: '30. Dezember 2026',
+    category: 'Webdesign & Strategie',
+    relatedSlugs: [
+      'warum-ladezeit-wichtig-ist',
+      'website-erstellen-lassen-kosten-oesterreich',
+      'web-barrierefreiheit-eaa-2025',
+      'schluss-mit-abmahn-angst-datenschutz-kmu',
+    ],
+    author: 'Andi Sturm',
+    imageUrl: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=1200',
+    content: `
+      <div class="not-prose bg-white border-l-4 border-[#F7C429] rounded-r-2xl p-6 sm:p-7 mb-10 shadow-xs">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 mb-2">Kurzantwort (Stand 2026)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg leading-relaxed">Für die meisten österreichischen KMU, Handwerker und Dienstleister ist <strong>Next.js</strong> 2026 schneller, sicherer, wartungsärmer und besser für <a href="/seo-geo-ki-suche" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">SEO &amp; KI-Suche (GEO)</a> geeignet als klassische WordPress-Setups mit 20+ Plugins. <strong>WordPress</strong> bleibt sinnvoll, wenn ein internes Team täglich selbst komplexe Redaktionsartikel oder sehr spezielle Shop-Plugins pflegt.</p>
+      </div>
+
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Rund ein Drittel aller älteren Firmenwebsites in Österreich läuft noch auf WordPress – oft aus Gewohnheit. Gleichzeitig wechseln immer mehr Agenturen und anspruchsvolle Betriebe auf statisch generierte Web-Architekturen wie <strong>Next.js</strong>. Warum das für deine Anfragen, deine Sicherheit und dein Budget entscheidend ist, zeigt dieser nüchterne Vergleich.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. WordPress vs. Next.js: 8 Fakten im direkten Vergleich</h2>
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto shadow-xs">
+        <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base min-w-[680px]">
+          <thead>
+            <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
+              <th class="py-3 pr-4 font-bold">Kriterium</th>
+              <th class="py-3 px-4 font-bold">Klassisches WordPress</th>
+              <th class="py-3 pl-4 font-bold bg-[#F7C429]/15 rounded-tr-lg">Modernes Next.js (Static / SSG)</th>
+            </tr>
+          </thead>
+          <tbody class="text-[#1C1C1C]/85">
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Mobile Ladezeit</td><td class="py-3 px-4">Oft 2,5 – 6 Sek. (Page-Builder + Datenbank)</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Unter 0,5 – 1,0 Sek. (fertiges HTML)</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Sicherheit &amp; Angriffsfläche</td><td class="py-3 px-4">Häufigstes Ziel für Bots, Plugin-Lücken</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Keine offene Datenbank, kein Admin-Login nötig</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Wartung &amp; Updates</td><td class="py-3 px-4">Laufende WP-, Theme- &amp; Plugin-Updates nötig</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Sehr gering – kein kaputtgeupdatetes Design</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">SEO &amp; Core Web Vitals</td><td class="py-3 px-4">Abhängig von Cache-/SEO-Plugins</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Von Haus aus sauber, schnell &amp; semantisch</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">KI-Suche (GEO) &amp; Schema.org</td><td class="py-3 px-4">Oft Flickwerk aus Plugin-Snippets</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Präzises JSON-LD direkt im Quellcode</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Barrierefreiheit (BaFG)</td><td class="py-3 px-4">Builder-Themes erschweren sauberes HTML</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Exakte Kontrolle über Kontraste &amp; Semantik</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Laufende Lizenz-/Pflegekosten</td><td class="py-3 px-4">ca. 60 € – 180 € / Monat realistisch</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">45 € / Monat all-in (optional)</td></tr>
+            <tr><td class="py-3 pr-4 font-semibold">3-Jahres-Gesamtkosten*</td><td class="py-3 px-4">häufig 4.500 € – 9.000 €+</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">ab 3.410 € (1.790 € + 36 × 45 €)</td></tr>
+          </tbody>
+        </table>
+        <p class="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60 mt-3">*Typische Richtwerte für eine KMU-Website mit 5 Seiten netto zzgl. 20 % USt.</p>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Das unterschätzte Plugin-Risiko bei WordPress</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">WordPress selbst ist nicht schlecht – das Problem entsteht im Alltag: Kontaktformular-Plugin, SEO-Plugin, Cookie-Banner, Sicherheits-Plugin, Page-Builder wie Elementor oder Divi. Sobald ein einziges Plugin nicht aktualisiert wird, drohen Sicherheitslücken oder Abmahnrisiken. Und ein einzelnes Update kann das Layout verschieben. Mehr dazu, wie stark Geschwindigkeit deine Umsätze beeinflusst, liest du in <a href="/blog/warum-ladezeit-wichtig-ist" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Warum Ladezeit über deinen Umsatz entscheidet</a>.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Wann WordPress trotzdem die richtige Wahl ist</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Ehrlichkeit gehört für uns dazu: Wir raten nicht pauschal jedem Betrieb von WordPress ab. Wenn du ein großes Redaktionsteam hast, das täglich selbst Seitenlayouts umbaut, oder auf ein sehr spezielles bestehendes WordPress-/WooCommerce-Plugin angewiesen bist, kann WordPress mit professioneller Wartung absolut sinnvoll sein. Für <strong>90 % der regionalen Dienstleister, Handwerker, Praxen und B2B-Betriebe</strong>, die eine schnelle, sichere und verkaufsstarke Website wollen, hat Next.js jedoch die Nase klar vorn.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Was bedeutet das für SEO, GEO und BaFG 2025/2026?</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Suchmaschinen und KI-Assistenten wie ChatGPT, Perplexity und Google AI Overviews bevorzugen <strong>sauberes, sofort lesbares HTML ohne JavaScript-Ballast</strong>. Genau das liefert statisches Rendering mit Next.js. Gleichzeitig erfüllst du die Anforderungen aus der <a href="/blog/web-barrierefreiheit-eaa-2025" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">BaFG Österreich Checkliste</a> direkt im Code – statt über träge Overlay-Widgets.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">5. Häufige Fragen zu WordPress vs. Next.js</h2>
+      <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-4 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
+        <li><strong>Kann ich meine bestehenden Texte und Rankings von WordPress mitnehmen?</strong> Ja. Mit sauberen 301-Weiterleitungen bleiben deine URL-Signale erhalten, während Ladezeit und Struktur sofort deutlich besser werden.</li>
+        <li><strong>Was kostet ein Wechsel auf eine moderne Next.js-Website?</strong> Bei uns startet die schlüsselfertige <a href="/webdesign-landingpages" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Sprint-Webseite</a> bei <strong>1.790 € netto</strong> (live in 5–7 Tagen). Alle Details siehst du in <a href="/blog/website-erstellen-lassen-kosten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Website erstellen lassen: Kosten in Österreich 2026</a> und auf der <a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Preisseite</a>.</li>
+        <li><strong>Bin ich dann an euch gebunden?</strong> Nein. Domains, Inhalte, Code und alle Zugänge gehören ab Tag 1 dir – ohne Knebelverträge.</li>
+        <li><strong>Wie finde ich heraus, ob meine aktuelle WordPress-Seite mir Kunden kostet?</strong> Lass sie dir einfach in unserem <a href="/#gratis-check" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">kostenlosen Webseiten- &amp; KI-Check</a> ehrlich durchleuchten.</li>
+        <li><strong>Wie steht es um DSGVO &amp; Schriften?</strong> Wir hosten alle Schriften lokal – ganz ohne Abmahn-Risiko durch externe Google-Font-Abfragen (siehe auch <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Datenschutz für KMU leicht gemacht</a>).</li>
+      </ul>
+    `,
+  },
+  {
+    slug: 'google-ads-vs-seo-geo-lokale-betriebe',
+    title: 'Google Ads vs. SEO & GEO für lokale Betriebe: Was bringt schneller Kunden?',
+    excerpt: 'Sofortige Klicks über Google Ads oder nachhaltige Top-Rankings mit SEO & KI-Suche (GEO)? So setzt du dein Marketing-Budget in Österreich richtig ein – inkl. 2-Geschwindigkeiten-Strategie.',
+    date: '30. Dezember 2026',
+    updatedDate: '30. Dezember 2026',
+    category: 'SEO & GEO',
+    relatedSlugs: [
+      'wie-viel-kostet-seo-oesterreich',
+      'lokale-dominanz-google-maps',
+      'website-erstellen-lassen-kosten-oesterreich',
+      'verkaufspsychologie-conversion-rate-optimierung',
+    ],
+    author: 'Andi Sturm',
+    imageUrl: 'https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&q=80&w=1200',
+    content: `
+      <div class="not-prose bg-white border-l-4 border-[#F7C429] rounded-r-2xl p-6 sm:p-7 mb-10 shadow-xs">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 mb-2">Kurzantwort (Stand 2026)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg leading-relaxed"><strong>Google Ads</strong> bringt lokalen Betrieben innerhalb weniger Tage Anfragen – stoppt aber sofort, sobald du das Budget abdrehst. <strong>SEO &amp; GEO (KI-Suche)</strong> brauchen realistisch <strong>2 bis 6 Monate</strong>, liefern danach aber dauerhafte, klickkostenfreie Kunden über Google, Maps und ChatGPT. Die beste Strategie für KMU ist fast immer die <strong>2-Geschwindigkeiten-Kombination</strong> auf Basis einer verkaufsstarken Website.</p>
+      </div>
+
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wer im Bezirk <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Amstetten</a>, in <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Steyr</a>, <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Linz</a> oder anderswo in Österreich rasch mehr Aufträge braucht, steht fast immer vor derselben Frage: <em>„Soll ich Geld in Google Ads stecken oder lieber in Suchmaschinenoptimierung (SEO) und KI-Suche (GEO)?“</em> Beides hat seine klare Rolle – und beide machen Fehler extrem teuer, wenn man sie verwechselt.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Google Ads vs. SEO &amp; GEO im direkten Vergleich</h2>
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto shadow-xs">
+        <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base min-w-[660px]">
+          <thead>
+            <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
+              <th class="py-3 pr-4 font-bold">Faktor</th>
+              <th class="py-3 px-4 font-bold">Google Search Ads (SEA)</th>
+              <th class="py-3 pl-4 font-bold bg-[#F7C429]/15 rounded-tr-lg">SEO, Google Maps &amp; GEO</th>
+            </tr>
+          </thead>
+          <tbody class="text-[#1C1C1C]/85">
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Zeit bis erste Anfragen</td><td class="py-3 px-4 font-semibold">2 – 10 Tage</td><td class="py-3 pl-4 bg-[#F7C429]/10">2 – 6 Monate (Maps oft schneller)</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Typisches KMU-Budget (AT)</td><td class="py-3 px-4">450 € – 1.200 € / Mon. Werbebudget</td><td class="py-3 pl-4 bg-[#F7C429]/10">einmalig 390 €–690 € + optional 290 €/Mon.</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Typischer Klickpreis (lokal AT)</td><td class="py-3 px-4">ca. 1,50 € – 8,00 € pro Klick</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">0 € pro Klick</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Nachhaltigkeit</td><td class="py-3 px-4">Sofort aus bei Budget-Stopp</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Dauerhaftes digitales Eigentum</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Sichtbarkeit in ChatGPT &amp; AI Overviews</td><td class="py-3 px-4">Indirekt / kaum</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Ja – genau dafür wird GEO gebaut</td></tr>
+            <tr><td class="py-3 pr-4 font-semibold">Idealer Einsatz</td><td class="py-3 px-4">Sofort-Auslastung, Aktionen, neue Angebote</td><td class="py-3 pl-4 bg-[#F7C429]/10 font-semibold">Marktführerschaft in der Region</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Die 2-Geschwindigkeiten-Strategie für österreichische KMU</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-4 text-lg sm:text-xl">Statt „entweder oder“ funktioniert in der Praxis fast immer diese klare Reihenfolge:</p>
+      <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-3 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
+        <li><strong>Schritt 1 – Fundament abdichten:</strong> Bevor du einen einzigen Euro in Werbung steckst, müssen Ladezeit, Mobil-Ansicht, Kontaktformular und Vertrauen sitzen. Sonst verbrennst du Klickgeld (siehe <a href="/blog/verkaufspsychologie-conversion-rate-optimierung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Verkaufspsychologie &amp; Conversion-Optimierung</a>).</li>
+        <li><strong>Schritt 2 – Sofort-Motor starten (Woche 1–2):</strong> Spitze lokale Google Ads (z. B. 15–25 €/Tag, nur Umkreis 30–40 km, strikte Negativliste) oder gezielte <a href="/social-media-werbung" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Social-Media-Werbung</a> liefern sofort planbare Anfragen.</li>
+        <li><strong>Schritt 3 – Dauer-Motor aufbauen (Monat 1–6):</strong> Parallel stärkst du dein <a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Google-Maps-Profil</a>, Bing Places (für ChatGPT!), regionale Seiten und gezielte <a href="/seo-geo-ki-suche" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">SEO- &amp; GEO-Optimierung</a>. Nach einigen Monaten sinkt deine Abhängigkeit von bezahlten Klicks spürbar.</li>
+      </ul>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Rechenbeispiel: 600 € Monatsbudget sinnvoll aufteilen</h2>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Ein lokaler Fachbetrieb im Raum <a href="/seo-agentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Amstetten</a> startet mit unserem <strong>Google-Maps &amp; Sichtbarkeits-Turbo (390 € netto, einmalig)</strong> oder dem <strong>SEO-/GEO-Fundament (690 € netto)</strong> und schaltet parallel <strong>15 €/Tag (ca. 450 €/Mon.)</strong> spitze Google Search Ads auf kaufbereite Begriffe wie <em>„Installateur Notdienst Amstetten“</em> oder <em>„Wärmepumpe Mostviertel“</em>. Bei nur 5 % Conversion-Rate bringt das monatlich rund 8–12 warme Anfragen – schon ein einzelner Auftrag deckt das gesamte Monatsbudget.</p>
+
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Häufige Fragen zu Google Ads vs. SEO &amp; GEO</h2>
+      <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-4 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
+        <li><strong>Lohnen sich Google Ads für kleine Budgets (z. B. 300–500 €/Mon.)?</strong> Ja – aber nur mit enger Geo-Begrenzung („Personen in der Zielregion“), Phrase/Exact-Match-Keywords und einer sauberen Negativliste gegen Job- oder Gratis-Suchen.</li>
+        <li><strong>Wie viel kostet laufendes SEO in Österreich?</strong> Die ehrlichen Preisspannen findest du in unserem Ratgeber <a href="/blog/wie-viel-kostet-seo-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Wie viel kostet SEO in Österreich wirklich?</a> und in unseren <a href="/preise#bausteine" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Fixpreis-Bausteinen</a>.</li>
+        <li><strong>Macht Google Ads mein organisches Ranking besser?</strong> Nicht direkt – Google trennt bezahlte und organische Plätze. Aber indirekt bringen dir Anzeigen schnelle Erkenntnisse, welche Suchbegriffe wirklich zu zahlenden Kunden führen.</li>
+        <li><strong>Wann reicht mein Google-Unternehmensprofil allein?</strong> In kleineren Orten mit wenig Konkurrenz bringt ein perfekt gepflegtes Profil oft erstaunlich viele Anrufe. In Städten wie Linz, St. Pölten, Salzburg oder Wien brauchst du zusätzlich starke Unterseiten.</li>
+        <li><strong>Wie starte ich am besten?</strong> Hol dir unseren <a href="/#gratis-check" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">kostenlosen Webseiten- &amp; KI-Check</a> – wir sagen dir ehrlich, ob Ads, SEO/GEO oder beides für deine Region jetzt am schnellsten Kunden bringt.</li>
+      </ul>
+    `,
+  },
+  {
     slug: 'social-recruiting-fachkraefte-handwerk-kmu',
     title: 'Keine Bewerber über AMS oder Willhaben? Warum Social Recruiting für regionale Betriebe heute der einzige Weg ist',
     excerpt: 'Volle Auftragsbücher, aber keine Fachkräfte? Warum traditionelle Stellenanzeigen bei AMS und Willhaben verpuffen – und wie regionale Handwerker und KMUs mit Social Recruiting planbar neue Mitarbeiter gewinnen.',
@@ -693,18 +894,23 @@ export const blogPosts: BlogPost[] = [
     title: 'Kostenfalle oder Investment? Wie viel SEO in Österreich wirklich kostet',
     excerpt: 'SEO-Preise schwanken zwischen 300 und 3.000 Euro im Monat. Wir decken auf, worauf KMUs wirklich achten müssen und warum GEO oft der bessere Hebel ist.',
     date: '24. März 2026',
-    updatedDate: '22. Dezember 2026',
+    updatedDate: '30. Dezember 2026',
     category: 'SEO & GEO',
     relatedSlugs: [
+      'google-ads-vs-seo-geo-lokale-betriebe',
       'lokale-dominanz-google-maps',
-      'ki-marketing-grundlagen-chancen-kmu',
-      'mythos-billig-website-foerderung-kostenfalle-kmu',
+      'website-erstellen-lassen-kosten-oesterreich',
       'warum-ladezeit-wichtig-ist',
     ],
     author: 'Andi Sturm',
     imageUrl: 'https://images.unsplash.com/photo-1533750516457-a7f992034fec?auto=format&fit=crop&q=80&w=1200',
     content: `
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wenn KMUs aus Österreich bei einer SEO-Agentur anfragen, klaffen die Preisangebote oft meilenweit auseinander. Während manche Anbieter „Platz 1 bei Google für 200 €“ versprechen, veranschlagen größere Agenturen schnell 2.500 bis 3.500 € pro Monat. Wo liegt die Wahrheit – und welches Budget ergibt für einen regionalen Betrieb wirklich Sinn?</p>
+      <div class="not-prose bg-white border-l-4 border-[#F7C429] rounded-r-2xl p-6 sm:p-7 mb-10 shadow-xs">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 mb-2">Kurzantwort (Stand 2026)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg leading-relaxed">Laufende Suchmaschinenoptimierung (SEO) kostet in Österreich 2026 für regionale KMU realistisch <strong>250 € bis 1.200 € netto pro Monat</strong> – klassische Agenturen verlangen oft <strong>1.200 € bis 3.000 €+</strong>. Einmalige SEO-/GEO-Grundsetups starten bei fairen Anbietern ab <strong>390 € bis 690 € netto</strong> (z. B. Google-Maps- &amp; KI-Suche-Fundament).</p>
+      </div>
+
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Wenn KMUs aus Österreich bei einer <a href="/seo-agentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">SEO-Agentur</a> anfragen, klaffen die Preisangebote oft meilenweit auseinander. Während manche Anbieter „Platz 1 bei Google für 200 €“ versprechen, veranschlagen größere Agenturen schnell 2.500 bis 3.500 € pro Monat. Wo liegt die Wahrheit – und welches Budget ergibt für einen regionalen Betrieb in <a href="/werbeagentur-niederoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Niederösterreich</a> oder <a href="/werbeagentur-oberoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Oberösterreich</a> wirklich Sinn?</p>
       
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Das Märchen vom „einmaligen SEO“</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">SEO ist kein Knopf, den man einmal drückt und dann jahrelang Ruhe hat. Seriöse Suchmaschinenoptimierung besteht aus technischem Fundament (Ladezeiten, Indexierung, strukturierte Daten), laufender Suchbegriff-Analyse, hilfreichen Fachartikeln, interner Verlinkung sowie dem Aufbau echter Autorität (lokale Erwähnungen, Bewertungen, Backlinks). Nur wenn deine Website technisch sauber und schnell ist (<a href="/blog/warum-ladezeit-wichtig-ist" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Core Web Vitals</a>), greifen laufende SEO-Maßnahmen überhaupt.</p>
@@ -735,26 +941,30 @@ export const blogPosts: BlogPost[] = [
         <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/70 mb-2">Transparente Fixpreise bei BrainStorm KI</p>
         <p class="font-[var(--font-vollkorn)] text-xl sm:text-2xl font-bold text-[#1C1C1C] mb-3">Unser SEO- &amp; KI-Optimierungs-Angebot (GEO)</p>
         <p class="font-[var(--font-inter)] text-[#1C1C1C]/80 text-base leading-relaxed mb-5">Für nachhaltige Sichtbarkeit in klassischen Suchmaschinen (Google, Bing &amp; Co.) und modernen KI-Antworten (ChatGPT, Gemini, Perplexity &amp; Co.) bieten wir klare Fixpreise (netto zzgl. 20 % USt.):</p>
-        <div class="grid sm:grid-cols-2 gap-4 mb-5">
+        <div class="grid sm:grid-cols-3 gap-4 mb-5">
+          <div class="bg-[#F7C429]/18 border border-[#F7C429]/60 rounded-xl p-4">
+            <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Sichtbarkeits-Turbo — 390 € netto</p>
+            <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/80 mt-1 leading-relaxed">Google-Maps-Tuning, 5 KI-Verzeichnisse (u. a. Bing Places) &amp; 3-Seiten-Meta-Fix – 100 % anrechenbar bei Website-Buchung!</p>
+          </div>
           <div class="bg-[#F5EFE6] rounded-xl p-4">
             <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Einmaliges Fundament — 690 € netto</p>
             <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Technische Prüfung &amp; Korrektur, Schema.org / JSON-LD, Google-Unternehmensprofil &amp; KI-Lesbarkeit.</p>
           </div>
           <div class="bg-[#F5EFE6] rounded-xl p-4">
-            <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Laufende Betreuung — 290 € / Monat netto</p>
+            <p class="font-[var(--font-inter)] font-bold text-[#1C1C1C] text-base">Laufende Betreuung — 290 € / Monat</p>
             <p class="font-[var(--font-inter)] text-sm text-[#1C1C1C]/75 mt-1 leading-relaxed">Optional: Pflege der Vertrauenssignale, laufende Schema- &amp; Inhaltsanpassungen im Monatsrahmen.</p>
           </div>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a href="/preise#bausteine" class="inline-flex items-center justify-center bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm px-5 py-3 rounded-2xl hover:bg-[#1C1C1C] hover:text-[#F7C429] transition-colors no-underline">Alle Bausteine &amp; Preise ansehen →</a>
+          <a href="/preise#kalkulator" class="inline-flex items-center justify-center bg-[#F7C429] text-[#11100E] font-[var(--font-geist)] font-bold text-sm px-5 py-3 rounded-2xl hover:bg-[#1C1C1C] hover:text-[#F7C429] transition-colors no-underline">Projekt-Kalkulator öffnen →</a>
           <a href="/seo-geo-ki-suche" class="inline-flex items-center justify-center bg-[#EDE7DB] text-[#1C1C1C] font-[var(--font-geist)] font-bold text-sm px-5 py-3 rounded-2xl border border-transparent hover:border-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-[#F5EFE6] transition-colors no-underline">Mehr zu SEO &amp; GEO</a>
         </div>
       </div>
 
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Für einen Betrieb in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Amstetten</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Perg</a> oder <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Steyr</a> ist ein 3.000-Euro-Budget fast immer überdimensioniert. In umkämpften Ballungsräumen wie <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Linz</a>, <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Salzburg</a> oder <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Wien</a> lohnt sich hingegen eine stärkere Kombination aus lokalen Leistungsseiten, <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/70 underline-offset-4 hover:decoration-[#1C1C1C]">Suchmaschinenoptimierung (SEO) &amp; GEO</a> sowie starkem Google-Maps-Profil (<a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Local SEO Guide</a>).</p>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Für einen Betrieb in <a href="/werbeagentur-amstetten" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Amstetten</a>, <a href="/werbeagentur-perg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Perg</a> oder <a href="/werbeagentur-steyr" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Steyr</a> ist ein 3.000-Euro-Budget fast immer überdimensioniert. In umkämpften Ballungsräumen wie <a href="/werbeagentur-linz" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Linz</a>, <a href="/werbeagentur-salzburg" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Salzburg</a> oder <a href="/werbeagentur-wien" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Wien</a> lohnt sich hingegen eine stärkere Kombination aus lokalen Leistungsseiten, <a href="/blog/website-erstellen-lassen-kosten-oesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">solider Website-Architektur</a>, <a href="/" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Suchmaschinenoptimierung (SEO) &amp; GEO</a> sowie starkem Google-Maps-Profil (<a href="/blog/lokale-dominanz-google-maps" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Local SEO Guide</a>).</p>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">3. Die ROI-Rechnung: Wann rechnet sich SEO wirklich?</h2>
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Betrachte SEO nicht als Kostenstelle, sondern als Vertriebskanal. Ein Beispiel: Du investierst 450 € pro Monat in regionales SEO und GEO. Nach 4 bis 6 Monaten gewinnst du dadurch nur <strong>zwei zusätzliche Kundenaufträge pro Monat</strong> mit einem Deckungsbeitrag von je 800 €. Ergebnis: 1.600 € Ertrag stehen 450 € Investition gegenüber – und anders als bei Google Ads bleiben die Rankings und Artikel bestehen, selbst wenn du die Kampagne später pausierst.</p>
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Betrachte SEO nicht als Kostenstelle, sondern als Vertriebskanal. Ein Beispiel: Du investierst 290 € bis 450 € pro Monat in regionales SEO und GEO. Nach 4 bis 6 Monaten gewinnst du dadurch nur <strong>zwei zusätzliche Kundenaufträge pro Monat</strong> mit einem Deckungsbeitrag von je 800 €. Ergebnis: 1.600 € Ertrag stehen maximal 450 € Investition gegenüber – und anders als bei bezahlten Klicks bleiben die Rankings und Artikel bestehen, selbst wenn du später pausierst. Mehr zum Zusammenspiel liest du in <a href="/blog/google-ads-vs-seo-geo-lokale-betriebe" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Google Ads vs. SEO &amp; GEO für lokale Betriebe</a>.</p>
 
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Die Evolution: Von SEO zu GEO (KI-Suche)</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Immer mehr Kunden fragen nicht nur Google, sondern direkt ChatGPT, Perplexity oder Google AI Overviews: <em>„Welche Werbeagentur oder welcher Installateur im Raum Linz ist wirklich zu empfehlen?“</em> Genau hier setzt <strong>Generative Engine Optimization (GEO)</strong> an. Statt nur Keywords zu zählen, brauchen KI-Systeme eindeutige Fakten (Standort, Preise, Spezialisierung), vertrauenswürdige Bewertungen, sauberes Schema.org-Markup und gut gegliederte Antworten. Lies dazu auch <a href="/blog/ki-marketing-grundlagen-chancen-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">KI im Marketing für KMU</a>.</p>
@@ -1096,25 +1306,47 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'web-barrierefreiheit-eaa-2025',
-    title: 'Pflicht oder Chance? Warum Barrierefreiheit (EAA / BaFG) jede Webseite betrifft',
-    excerpt: 'Seit 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG) auf Basis des European Accessibility Act. Was für KMU Pflicht ist – und warum Accessibility zugleich ein starker SEO-Vorteil ist.',
+    title: 'BaFG Österreich Checkliste 2025/2026: Ist meine KMU-Website betroffen?',
+    excerpt: 'Seit 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG) auf Basis des European Accessibility Act. Mit Betroffenheits-Tabelle, 10-Punkte-Checkliste und Praxis-Tipps für KMU.',
     date: '05. März 2026',
-    updatedDate: '22. Dezember 2026',
+    updatedDate: '30. Dezember 2026',
     category: 'KI & Recht',
     relatedSlugs: [
+      'wordpress-vs-nextjs-kmu-vergleich',
       'schluss-mit-abmahn-angst-datenschutz-kmu',
       'ai-act-eu-transparenzregeln-kmu',
       'mobile-first-design-kmu',
-      'ultimativer-guide-kmu-webseiten-oesterreich',
     ],
     author: 'Andi Sturm',
     imageUrl: 'https://images.unsplash.com/photo-1573164574572-cb89e39749b4?auto=format&fit=crop&q=80&w=1200',
     content: `
+      <div class="not-prose bg-white border-l-4 border-[#F7C429] rounded-r-2xl p-6 sm:p-7 mb-10 shadow-xs">
+        <p class="font-[var(--font-inter)] text-xs font-bold uppercase tracking-[0.16em] text-[#1C1C1C]/65 mb-2">Kurzantwort (Österreich · Stand 2026)</p>
+        <p class="font-[var(--font-inter)] text-[#1C1C1C] text-base sm:text-lg leading-relaxed">In Österreich gilt seit 28. Juni 2025 das <strong>Barrierefreiheitsgesetz (BaFG)</strong> – nicht das deutsche BFSG. Verpflichtet sind vor allem <strong>Online-Shops, Online-Buchungen und digitale Verbraucher-Dienstleistungen</strong>. Kleinstunternehmen unter 10 Mitarbeitenden und unter 2 Mio. € Umsatz/Bilanzsumme sind bei Dienstleistungen oft ausgenommen – dennoch profitieren alle KMU durch bessere Rankings, Lesbarkeit und Conversion.</p>
+      </div>
+
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Das Internet ist für alle da – so die Idee. Praktisch scheitern Menschen mit Sehschwächen, eingeschränkter Feinmotorik oder ältere Smartphone-Nutzer täglich an zu kleinen Schriften, schwachen Kontrasten oder unbedienbaren Formularen. Seit dem <strong>28. Juni 2025</strong> gilt deshalb in Österreich das <strong>Barrierefreiheitsgesetz (BaFG)</strong> als nationale Umsetzung des <strong>European Accessibility Act (EAA)</strong>.</p>
 
-      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Wer in Österreich vom BaFG betroffen ist – und wer ausgenommen ist</h2>
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Das BaFG verpflichtet Unternehmen unter anderem bei E-Commerce (<a href="/webdesign-handel" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Online-Shops</a>, Buchungs- und Zahlungssysteme), Dienstleistungen im elektronischen Geschäftsverkehr, Bankdienstleistungen, Personenbeförderung sowie digitalen Produkten, die sich an Verbraucher richten. Viele reine B2B-Websites oder Kleinstunternehmen im Dienstleistungsbereich (unter 10 Mitarbeitende und unter 2 Mio. € Jahresumsatz bzw. Bilanzsumme) sind unter bestimmten Voraussetzungen ausgenommen.</p>
-      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl"><strong>Wichtig aus der Praxis:</strong> Selbst wenn dein Betrieb unter eine Kleinunternehmer-Ausnahme fällt, lohnt sich die Umsetzung fast immer sofort – besonders bei <a href="/webdesign-arztpraxen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Arztpraxen &amp; Ordinationen</a>, wo gut lesbare Inhalte und einfache Online-Termine entscheidend sind. Denn barrierefreie Webseiten sind schneller, auf dem Handy leichter bedienbar (<a href="/blog/mobile-first-design-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">Mobile-First Design</a>) und für eine älter werdende Zielgruppe deutlich angenehmer zu lesen. Zudem ist dies keine Rechtsberatung – bei Unsicherheit zu deinem konkreten Geschäftsmodell empfiehlt sich eine kurze Prüfung mit WKO oder Rechtsberatung.</p>
+      <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">1. Betroffenheits-Tabelle: Gilt das BaFG für meine Website?</h2>
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 overflow-x-auto shadow-xs">
+        <table class="w-full text-left border-collapse font-[var(--font-inter)] text-sm sm:text-base min-w-[640px]">
+          <thead>
+            <tr class="border-b-2 border-[#1C1C1C]/15 text-[#1C1C1C]">
+              <th class="py-3 pr-4 font-bold">Unternehmenstyp / Website</th>
+              <th class="py-3 px-4 font-bold">BaFG-Pflicht?</th>
+              <th class="py-3 pl-4 font-bold">Praxis-Empfehlung</th>
+            </tr>
+          </thead>
+          <tbody class="text-[#1C1C1C]/85">
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Online-Shops, E-Commerce &amp; Buchungssysteme (B2C)</td><td class="py-3 px-4 font-bold text-red-700">Ja (ab 10 MA / 2 Mio. €)</td><td class="py-3 pl-4">Sofort sauber im Code umsetzen + Erklärung veröffentlichen</td></tr>
+            <tr class="border-b border-[#1C1C1C]/10"><td class="py-3 pr-4 font-semibold">Kleinstunternehmen (&lt; 10 MA &amp; &lt; 2 Mio. € Umsatz)</td><td class="py-3 px-4 font-semibold">Oft ausgenommen (DL)</td><td class="py-3 pl-4">Freiwillige Basis spart späteren Relaunch &amp; hilft SEO</td></tr>
+            <tr><td class="py-3 pr-4 font-semibold">Reine B2B-Firmenwebsites ohne Verbraucher-Verkauf</td><td class="py-3 px-4 font-semibold">In der Regel nein</td><td class="py-3 pl-4">WCAG 2.1 AA erhöht Vertrauen, Speed &amp; KI-Lesbarkeit</td></tr>
+          </tbody>
+        </table>
+        <p class="font-[var(--font-inter)] text-xs text-[#1C1C1C]/60 mt-3">Hinweis: Keine Rechtsberatung – bei Grenzfällen empfiehlt sich eine kurze Prüfung mit WKO oder Rechtsberatung.</p>
+      </div>
+
+      <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Besonders im <a href="/webdesign-handel" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Online-Handel</a> und bei <a href="/webdesign-arztpraxen" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Arztpraxen &amp; Ordinationen</a> entscheiden Kontraste und einfache Online-Termine direkt über Anfragen. Und wie du das sauber umsetzt, zeigen wir in unseren <a href="/webdesign-landingpages" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Webdesign-Leistungen</a> sowie im Technik-Check <a href="/blog/wordpress-vs-nextjs-kmu-vergleich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">WordPress vs. Next.js für KMU</a> für Betriebe in <a href="/werbeagentur-niederoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Niederösterreich</a>, <a href="/werbeagentur-oberoesterreich" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Oberösterreich</a> und ganz Österreich. (Tipp: <a href="/blog/mobile-first-design-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Mobile-First Design</a> erfüllt bereits viele BaFG-Grundregeln automatisch.)</p>
       
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">2. Die wichtigsten WCAG 2.1 AA Praxispunkte verständlich übersetzt</h2>
       <ul class="list-disc pl-6 sm:pl-8 mb-8 space-y-4 font-[var(--font-inter)] text-[#1C1C1C] marker:text-[#F7C429] text-lg sm:text-xl">
@@ -1132,14 +1364,19 @@ export const blogPosts: BlogPost[] = [
       <h2 class="text-2xl sm:text-3xl font-semibold text-[#1C1C1C] mb-6 font-[var(--font-vollkorn)] tracking-tight leading-[1.1] py-1 mt-12">4. Warum Barrierefreiheit dein SEO- &amp; GEO-Verbündeter ist</h2>
       <p class="font-[var(--font-inter)] text-[#1C1C1C] leading-relaxed mb-6 text-lg sm:text-xl">Genau dieselben Maßnahmen, die Screenreadern das Vorlesen erleichtern, helfen auch Googlebot und KI-Assistenten (ChatGPT, Perplexity, Gemini) beim Verstehen deiner Seite: eindeutige HTML-Struktur, saubere Überschriften, beschreibende Linktexte statt „hier klicken“, starke Alt-Texte und schnelle Ladezeiten. Kombiniert mit einem sauberen <a href="/blog/schluss-mit-abmahn-angst-datenschutz-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">DSGVO-Setup</a> und den Transparenzpflichten des <a href="/blog/ai-act-eu-transparenzregeln-kmu" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/40 hover:decoration-[#1C1C1C]">EU AI Act</a> bist du rechtlich wie technisch bestens aufgestellt.</p>
 
-      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8">
-        <p class="text-lg font-bold text-[#1C1C1C] mb-4">Schnell-Check für deine Website</p>
+      <div class="not-prose bg-white rounded-2xl p-6 sm:p-8 my-8 shadow-xs">
+        <p class="text-lg font-bold text-[#1C1C1C] mb-4">10-Punkte-BaFG-Checkliste für deine Website</p>
         <ul class="space-y-2.5 font-[var(--font-inter)] text-[#1C1C1C] text-base">
-          <li>✅ Kannst du deine Startseite nur mit der Tab- und Enter-Taste bedienen?</li>
-          <li>✅ Sind Texte auch bei gedimmtem Handy-Bildschirm mühelos lesbar?</li>
-          <li>✅ Haben alle wichtigen Bilder und Buttons verständliche Texte bzw. Labels?</li>
-          <li>✅ Bleibt das Layout bei 200 % Browser-Zoom sauber ohne horizontales Scrollen?</li>
-          <li>✅ Gibt es keine automatisch startenden Videos mit Ton oder blitzende Elemente?</li>
+          <li>✅ <strong>1. Tastaturbedienung:</strong> Alle Menüs, Buttons &amp; Formulare allein mit Tab/Enter erreichbar</li>
+          <li>✅ <strong>2. Kontraste ≥ 4,5:1:</strong> Texte auch bei gedimmtem Handy-Bildschirm mühelos lesbar</li>
+          <li>✅ <strong>3. Sinnvolle Alt-Texte:</strong> Alle wichtigen Bilder &amp; Icons verständlich beschrieben</li>
+          <li>✅ <strong>4. Klare H1–H3-Hierarchie:</strong> Genau eine H1 pro Seite, keine Überschriften-Sprünge</li>
+          <li>✅ <strong>5. Formular-Labels &amp; Fehlermeldungen:</strong> Jedes Feld klar beschriftet, Fehler verständlich erklärt</li>
+          <li>✅ <strong>6. 200 % Browser-Zoom:</strong> Kein abgeschnittener Text, kein horizontales Scrollen</li>
+          <li>✅ <strong>7. Sprechende Linktexte:</strong> Keine leeren „hier klicken“- oder „mehr“-Links</li>
+          <li>✅ <strong>8. Keine Autoplay-Störfaktoren:</strong> Keine ungefragt startenden Videos mit Ton</li>
+          <li>✅ <strong>9. Barrierefreie Infos statt Scan-PDFs:</strong> Preise &amp; Leistungen als echtes HTML (<a href="/preise" class="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors">Fixpreise ansehen</a>)</li>
+          <li>✅ <strong>10. Erklärung &amp; Kontakt:</strong> Bei BaFG-Pflicht einfache Erklärung inkl. Rückmeldeweg vorhanden</li>
         </ul>
       </div>
 

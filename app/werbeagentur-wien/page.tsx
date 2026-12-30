@@ -318,10 +318,10 @@ export default function WerbeagenturWien() {
               highlight: "Direkt & effizient per Video-Call"
             },
             {
-              badge: "Mobile Speed & BFSG 2025",
+              badge: "Mobile Speed & BaFG 2025",
               title: "Warum ist Ladezeit in Wien besonders entscheidend?",
-              answer: "In U-Bahn, Bim und unterwegs vergleichen über 80 % der Wiener mobil. Unsere Next.js-Architektur lädt in unter 1 Sekunde, nutzt lokale Schriften und erfüllt DSGVO & BFSG 2025.",
-              highlight: "Unter 1 Sek. Ladezeit & BFSG 2025"
+              answer: "In U-Bahn, Bim und unterwegs vergleichen über 80 % der Wiener mobil. Unsere Next.js-Architektur lädt in unter 1 Sekunde, nutzt lokale Schriften und erfüllt DSGVO & BaFG 2025.",
+              highlight: "Unter 1 Sek. Ladezeit & BaFG 2025"
             },
             {
               badge: "Bezirks-SEO & KI-Suche",

@@ -104,7 +104,7 @@ export default function WerbeagenturNiederoesterreich() {
           itemOffered: {
             '@type': 'Service',
             name: 'Webdesign & Landingpages Niederösterreich',
-            description: 'Schlüsselfertige Next.js-Webseiten in 5–7 Tagen, barrierefrei nach BaFG/BFSG & DSGVO-konform.',
+            description: 'Schlüsselfertige Next.js-Webseiten in 5–7 Tagen, barrierefrei nach BaFG & DSGVO-konform.',
           },
         },
         {
@@ -389,7 +389,7 @@ export default function WerbeagenturNiederoesterreich() {
             {
               badge: 'Recht & Fachkräfte',
               title: 'Sind DSGVO, BaFG & Recruiting mitgedacht?',
-              answer: 'Ja. Alle Webseiten entstehen mit lokalen Schriften, Barrierefreiheits-Basis nach BFSG/BaFG 2025 und optionalen 60-Sekunden-Bewerberfunnels gegen den Fachkräftemangel.',
+              answer: 'Ja. Alle Webseiten entstehen mit lokalen Schriften, Barrierefreiheits-Basis nach BaFG 2025 und optionalen 60-Sekunden-Bewerberfunnels gegen den Fachkräftemangel.',
               highlight: 'DSGVO, BaFG & 60-Sek.-Recruiting',
             },
           ]}

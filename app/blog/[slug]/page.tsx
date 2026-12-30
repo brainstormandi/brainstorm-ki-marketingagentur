@@ -193,6 +193,7 @@ export default async function BlogPostPage(props: Props) {
           modifiedIsoDate={modifiedIsoDate}
           readingTimeMinutes={readingTimeMinutes}
           relatedPosts={relatedPosts}
+          totalPosts={blogPosts.length}
         />
       </main>
 
