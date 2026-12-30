@@ -4,9 +4,9 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
   gastronomie: {
     slug: 'webdesign-gastronomie',
     industryName: 'Gastronomie & Wirte',
-    seoTitle: 'Webdesign für Gastronomie, Wirte & Restaurants | Reservierung & SEO | BrainStorm',
+    seoTitle: 'Webdesign für Gastronomie & Restaurants | BrainStorm',
     seoDescription:
-      'Schnelle Mobile-First Webseiten für Gasthäuser, Restaurants & Cafés in Österreich. Lesbare Speisekarte ohne PDF-Zoom, Tischreservierung, Google-Maps-Power & 60-Sekunden-Service-Recruiting.',
+      'Mobile-First Webseiten für Gasthäuser, Restaurants & Cafés in Österreich: lesbare Speisekarte, Tischreservierung, Google Maps & Recruiting.',
     keywords: [
       'webdesign gastronomie österreich',
       'website restaurant gasthaus erstellen lassen',
@@ -326,9 +326,9 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
   hotels: {
     slug: 'webdesign-hotels',
     industryName: 'Hotels & Beherbergung',
-    seoTitle: 'Webdesign für Hotels & Beherbergung | Mehr Direktbuchungen | BrainStorm',
+    seoTitle: 'Webdesign für Hotels & Direktbuchungen | BrainStorm',
     seoDescription:
-      'Verkaufsstarke, schnelle Webseiten für Hotels, Pensionen & Ferienwohnungen in Österreich. Mehr provisionsfreie Direktbuchungen, starke Bildwirkung, GEO-Sichtbarkeit & Team-Recruiting.',
+      'Schnelle Webseiten für Hotels, Pensionen & Ferienwohnungen in Österreich: mehr provisionsfreie Direktbuchungen, starke Bilder, GEO & Recruiting.',
     keywords: [
       'webdesign hotel österreich',
       'website pension ferienwohnung erstellen lassen',
@@ -648,9 +648,9 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
   handel: {
     slug: 'webdesign-handel',
     industryName: 'Handel & Gewerbe-Shops',
-    seoTitle: 'Webdesign für Handel & Online-Shops | Barrierefrei & SEO | BrainStorm',
+    seoTitle: 'Webdesign für Handel & Online-Shops | BrainStorm KI',
     seoDescription:
-      'Verkaufsstarke Webseiten & Online-Shops für Handel, Fachgeschäfte & Direktvermarkter in Österreich. Lokales SEO, Social-Media-Verbindung, hohe Conversion & barrierefrei nach BFSG 2025.',
+      'Verkaufsstarke Webseiten & Online-Shops für Handel & Direktvermarkter in Österreich: Local SEO, hohe Conversion & barrierefrei nach BFSG 2025.',
     keywords: [
       'webdesign handel österreich',
       'onlineshop erstellen lassen kmu',
@@ -970,9 +970,9 @@ export const TOURISMUS_HANDEL_IT_PAGES: Record<string, IndustryPageData> = {
   'it-dienstleister': {
     slug: 'webdesign-it-dienstleister',
     industryName: 'IT-Dienstleister & Technik',
-    seoTitle: 'Webdesign für IT-Dienstleister & Systemhäuser | B2B SEO & GEO | BrainStorm',
+    seoTitle: 'Webdesign für IT-Dienstleister & B2B | BrainStorm KI',
     seoDescription:
-      'Klare B2B-Webseiten für IT-Dienstleister, Systemhäuser & Software-Anbieter in Österreich. Technik in Business-Nutzen übersetzt, GEO-Empfehlungen, AI-Act-Readiness & Tech-Recruiting.',
+      'Klare B2B-Webseiten für IT-Dienstleister & Systemhäuser in Österreich: Technik in Kundennutzen übersetzt, GEO, AI-Act-Basis & Tech-Recruiting.',
     keywords: [
       'webdesign it dienstleister österreich',
       'website systemhaus erstellen lassen',

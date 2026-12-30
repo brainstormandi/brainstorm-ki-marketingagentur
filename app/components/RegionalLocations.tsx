@@ -676,6 +676,26 @@ export default function RegionalLocations({ theme = 'agency' }: RegionalLocation
             })}
           </div>
         )}
+        {/* ── HUB-ÜBERSICHT: BUNDESLÄNDER & SEO-SCHWERPUNKT ── */}
+        <div className="mt-8 flex flex-wrap items-center gap-3">
+          <span className="font-[var(--font-geist)] text-xs font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/62 mr-1">
+            Regional-Hubs:
+          </span>
+          {[
+            { href: '/werbeagentur-niederoesterreich', label: 'Werbeagentur Niederösterreich' },
+            { href: '/werbeagentur-oberoesterreich', label: 'Werbeagentur Oberösterreich' },
+            { href: '/seo-agentur-amstetten', label: 'SEO Agentur Amstetten' },
+          ].map((hub) => (
+            <Link
+              key={hub.href}
+              href={hub.href}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-transparent hover:border-[#F7C429] hover:bg-[#F7C429]/15 font-[var(--font-geist)] text-sm font-semibold text-[#1C1C1C] transition-colors shadow-xs no-underline"
+            >
+              <span>{hub.label}</span>
+              <ArrowRight className="w-3.5 h-3.5 text-[#F7C429]" aria-hidden="true" />
+            </Link>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -11,12 +11,12 @@ import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
 import { FAQS, GOOGLE_REVIEW_LINK } from '../constants';
 
-const BASE_URL = 'https://ki-marketingagentur.jetzt';
+const BASE_URL = 'https://brainstorm-werbeagentur.at';
 
 export const metadata: Metadata = {
   title: 'Über uns | Andi Sturm & BrainStorm KI Werbeagentur',
   description:
-    'Lerne Andi Sturm und die BrainStorm KI Werbeagentur kennen: 32 Jahre Marketing-Handwerk, über 492 erfolgreiche Kunden, 5,0 ★ Google-Bewertungen und echte Handschlagqualität aus dem Mostviertel.',
+    'Andi Sturm & BrainStorm KI Werbeagentur: 32 Jahre Marketing-Erfahrung, 492+ Kunden, 5,0 ★ auf Google und Handschlagqualität aus dem Mostviertel.',
   keywords: [
     'andi sturm brainstorm',
     'brainstorm ki werbeagentur über uns',

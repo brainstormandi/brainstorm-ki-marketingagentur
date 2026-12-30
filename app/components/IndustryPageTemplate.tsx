@@ -33,7 +33,10 @@ const CUSTOMER_FACES = [
 ];
 
 const REGIONAL_LINKS = [
+  { href: '/werbeagentur-niederoesterreich', label: 'Niederösterreich' },
+  { href: '/werbeagentur-oberoesterreich', label: 'Oberösterreich' },
   { href: '/werbeagentur-amstetten', label: 'Amstetten & Mostviertel' },
+  { href: '/seo-agentur-amstetten', label: 'SEO Agentur Amstetten' },
   { href: '/werbeagentur-steyr', label: 'Steyr & Ennstal' },
   { href: '/werbeagentur-linz', label: 'Linz & OÖ' },
   { href: '/werbeagentur-perg', label: 'Perg & Machland' },
@@ -47,7 +50,7 @@ interface IndustryPageTemplateProps {
 }
 
 export default function IndustryPageTemplate({ data }: IndustryPageTemplateProps) {
-  const baseUrl = 'https://ki-marketingagentur.jetzt';
+  const baseUrl = 'https://brainstorm-werbeagentur.at';
   const pageUrl = `${baseUrl}/${data.slug}`;
 
   const relatedBlogs = data.relatedBlogSlugs

@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Handshake, Monitor, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,7 +10,6 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import AmstettenFAQ from './AmstettenFAQ';
 import { AMSTETTEN_FAQS } from './amstettenData';
@@ -19,7 +17,7 @@ import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
-  description: "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. BrainStorm KI Werbeagentur: Dein lokaler Partner für Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel. Live in 5-7 Tagen!",
+  description: "Werbeagentur für Amstetten & Mostviertel: Webdesign, Landingpages, SEO, GEO & Social Recruiting aus Seitenstetten. Fixpreis & live in 5–7 Tagen.",
   keywords: [
     "werbeagentur amstetten",
     "webdesign amstetten",
@@ -31,20 +29,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
     description: "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel.",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-amstetten",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
     description: "Webseite & Landingpage in Amstetten erstellen lassen. SEO, GEO & KI-Marketing in 5-7 Tagen.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-amstetten",
   },
   other: {
     "geo.region": "AT-3",
@@ -55,34 +53,15 @@ export const metadata: Metadata = {
 };
 
 export default function WerbeagenturAmstetten() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten#service",
+    "name": "Werbeagentur & Webdesign Amstetten",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -106,14 +85,6 @@ export default function WerbeagenturAmstetten() {
         "name": "Niederösterreich",
         "sameAs": "https://www.wikidata.org/wiki/Q42497"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -144,30 +115,22 @@ export default function WerbeagenturAmstetten() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten",
     "name": "Werbeagentur & Webdesign Amstetten | BrainStorm KI",
-    "description": "Professionelle Webseite & verkaufsstarke Landingpage in Amstetten erstellen lassen. Dein lokaler Partner für Webdesign, Suchmaschinenoptimierung (SEO), GEO & KI-Marketing im Mostviertel.",
+    "description": "Werbeagentur für Amstetten & Mostviertel: Webdesign, Landingpages, SEO, GEO & Social Recruiting aus Seitenstetten.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -196,13 +159,13 @@ export default function WerbeagenturAmstetten() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Amstetten",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten"
       }
     ]
   };
@@ -400,25 +363,20 @@ export default function WerbeagenturAmstetten() {
             'lokale-dominanz-google-maps',
           ]}
           neighbors={[
-            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
-            { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
-            { href: '/werbeagentur-st-poelten', label: 'SEO & Webdesign St. Pölten' },
+            { href: '/seo-agentur-amstetten', label: 'SEO Agentur Amstetten' },
+            { href: '/werbeagentur-niederoesterreich', label: 'Werbeagentur NÖ' },
+            { href: '/werbeagentur-steyr', label: 'Werbeagentur Steyr' },
+            { href: '/werbeagentur-st-poelten', label: 'Werbeagentur St. Pölten' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Amstetten & Mostviertel" />
-
-        {/* SERVICES & LEISTUNGEN */}
-        <Services />
 
         {/* DETAIL-FAQ ACCORDION */}
         <AmstettenFAQ />
 
         {/* KONTAKT */}
         <Contact />
-
-        {/* MARQUEE */}
-        <IndustryMarquee />
       </main>
 
       <Footer />
@@ -426,7 +384,7 @@ export default function WerbeagenturAmstetten() {
 
       <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
       <script
           type="application/ld+json"

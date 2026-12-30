@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Datenschutzerklärung | BrainStorm KI Werbeagentur',
     description: 'Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO auf der Website der BrainStorm Werbeagentur.',
     alternates: {
-        canonical: 'https://ki-marketingagentur.jetzt/datenschutz',
+        canonical: 'https://brainstorm-werbeagentur.at/datenschutz',
     },
 };
 

@@ -35,7 +35,7 @@ function getAbsoluteImageUrl(url: string): string {
   if (url.startsWith('http://') || url.startsWith('https://')) {
     return url;
   }
-  return `https://ki-marketingagentur.jetzt${url.startsWith('/') ? '' : '/'}${url}`;
+  return `https://brainstorm-werbeagentur.at${url.startsWith('/') ? '' : '/'}${url}`;
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
@@ -54,7 +54,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     title: `${post.title} | BrainStorm KI Werbeagentur`,
     description: post.excerpt,
     alternates: {
-      canonical: `https://ki-marketingagentur.jetzt/blog/${post.slug}`,
+      canonical: `https://brainstorm-werbeagentur.at/blog/${post.slug}`,
     },
     openGraph: {
       title: post.title,
@@ -121,19 +121,19 @@ export default async function BlogPostPage(props: Props) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog",
-        "item": "https://ki-marketingagentur.jetzt/blog"
+        "item": "https://brainstorm-werbeagentur.at/blog"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": post.title,
-        "item": `https://ki-marketingagentur.jetzt/blog/${post.slug}`
+        "item": `https://brainstorm-werbeagentur.at/blog/${post.slug}`
       }
     ]
   };
@@ -150,25 +150,25 @@ export default async function BlogPostPage(props: Props) {
     "wordCount": wordCount,
     "author": {
       "@type": "Person",
-      "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
+      "@id": "https://brainstorm-werbeagentur.at/#andi-sturm",
       "name": post.author,
       "jobTitle": "Gründer & Geschäftsführer",
       "url": "https://www.linkedin.com/in/brainstorm-andi/"
     },
     "publisher": {
       "@type": "Organization",
-      "@id": "https://ki-marketingagentur.jetzt/#organization",
+      "@id": "https://brainstorm-werbeagentur.at/#organization",
       "name": "BrainStorm KI Werbeagentur",
-      "url": "https://ki-marketingagentur.jetzt",
+      "url": "https://brainstorm-werbeagentur.at",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://ki-marketingagentur.jetzt/bilder/logo.png"
+        "url": "https://brainstorm-werbeagentur.at/bilder/logo.png"
       }
     },
     "description": post.excerpt,
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://ki-marketingagentur.jetzt/blog/${post.slug}`
+      "@id": `https://brainstorm-werbeagentur.at/blog/${post.slug}`
     }
   };
 

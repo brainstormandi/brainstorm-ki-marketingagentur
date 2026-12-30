@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,13 +10,12 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import PergFAQ from './PergFAQ';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
-  description: "Deine KI-Werbeagentur für Perg, das Machland und das Mühlviertel! Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO). Jetzt anfragen!",
+  description: "KI-Werbeagentur für Perg, Machland & Mühlviertel: Webseiten, Landingpages, SEO & GEO für Handwerk und Mittelstand. Live in 5–7 Tagen zum Fixpreis.",
   keywords: [
     "werbeagentur perg",
     "webdesign perg",
@@ -29,26 +27,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
     description: "Deine KI-Werbeagentur für das Machland und Perg! Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit.",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-perg",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-perg",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Perg | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Perg & das Machland.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-perg",
-  },
-  other: {
-    "geo.region": "AT-3",
-    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Perg)",
-    "geo.position": "48.0353;14.6534",
-    "ICBM": "48.0353, 14.6534",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-perg",
   },
 };
 
@@ -58,7 +50,7 @@ const PERG_SCHEMA_FAQS = [
     answer: "Weil der Markt im Machland und Mühlviertel hart umkämpft ist. Potenzielle Kunden oder neue Mitarbeiter entscheiden online in Millisekunden. Wenn deine Webseite langsam lädt, auf Smartphones schlecht funktioniert oder unprofessionell wirkt, wechseln Besucher im Raum Perg sofort und unwiederbringlich zu deinen Mitbewerbern."
   },
   {
-    question: "Arbeitest du als Online Agentur auch persönlich mit Betrieben im Bezirk?",
+    question: "Arbeitet ihr als Online Agentur auch persönlich mit Betrieben im Bezirk?",
     answer: "Ja! Virtuelle Effizienz ist gut, echte Nähe ist besser. Unser Außendienst ist im Gebiet Machland, Perg und bis nach Grein flexibel unterwegs. Wir lieben es, Webdesign-Ziele bei einem Kaffee direkt mit dir am Tisch zu skizzieren oder effizient via Video-Call abzuklären."
   },
   {
@@ -66,40 +58,21 @@ const PERG_SCHEMA_FAQS = [
     answer: "Nein, ganz im Gegenteil. Als KI-Vorreiter nutzen wir als Werbeagentur modernste Technologien, um verkaufspsychologisch optimierte und branchenspezifische Inhalte für deine Region zu kreieren. Wir nehmen dir also die lästige Textarbeit vollständig ab."
   },
   {
-    question: "Ich haben bereits eine in die Jahre gekommene Webseite. Bietest du Relaunches an?",
+    question: "Ich habe bereits eine in die Jahre gekommene Webseite. Bietet ihr Relaunches an?",
     answer: "Selbstverständlich. Wir analysieren deine alte Homepage, retten was für Google wichtig ist (Rankings), und verpacken den Rest in ein extrem schnelles, völlig neues und vor allem konvertierendes Web-Gewand."
   }
 ];
 
 export default function WerbeagenturPerg() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-perg#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-perg",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-perg#service",
+    "name": "Werbeagentur & Webdesign Perg",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-perg",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -124,14 +97,6 @@ export default function WerbeagenturPerg() {
         "sameAs": "https://www.wikidata.org/wiki/Q41967"
       }
     ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
-    ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": "Leistungen für Unternehmen im Bezirk Perg & Mühlviertel",
@@ -153,30 +118,22 @@ export default function WerbeagenturPerg() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-perg#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-perg",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-perg#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-perg",
     "name": "Werbeagentur Perg | Webseite, Landingpage, SEO & KI für das Mühlviertel",
-    "description": "Deine KI-Werbeagentur für das Machland und Perg! Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit.",
+    "description": "KI-Werbeagentur für Perg, Machland & Mühlviertel: Webseiten, Landingpages, SEO & GEO.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-perg#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-perg#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -205,13 +162,13 @@ export default function WerbeagenturPerg() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Perg",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-perg"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-perg"
       }
     ]
   };
@@ -223,8 +180,8 @@ export default function WerbeagenturPerg() {
         <RegionalHero
           breadcrumbLabel="Perg & Machland"
           eyebrow="Werbeagentur & Webdesign · Perg, Machland & Mühlviertel"
-          h1Lead="High-End Webdesign"
-          h1Highlight="für Perg & Machland."
+          h1Lead="Werbeagentur Perg."
+          h1Highlight="Webdesign & SEO fürs Machland."
           description="Vom Perger Hauptplatz über Schwertberg und Mauthausen bis nach Grein und in den Strudengau: Wir bauen schnelle Webseiten für starke Familienbetriebe zwischen Donau und Mühlviertel."
           chips={[
             'Machland & Strudengau',
@@ -396,22 +353,21 @@ export default function WerbeagenturPerg() {
             'lokale-dominanz-google-maps',
           ]}
           neighbors={[
-            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
-            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
-            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+            { href: '/werbeagentur-oberoesterreich', label: 'Werbeagentur OÖ' },
+            { href: '/werbeagentur-linz', label: 'Werbeagentur Linz' },
+            { href: '/werbeagentur-amstetten', label: 'Werbeagentur Amstetten' },
+            { href: '/werbeagentur-steyr', label: 'Werbeagentur Steyr' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Perg & Machland" />
 
-        <Services />
         <PergFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

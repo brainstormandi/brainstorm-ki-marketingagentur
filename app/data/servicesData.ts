@@ -141,9 +141,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'webdesign-landingpages': {
     slug: 'webdesign-landingpages',
     serviceName: 'Webdesign & Landingpages',
-    seoTitle: 'Webdesign & Landingpages für KMU in Österreich | Live in 5–7 Tagen | BrainStorm',
+    seoTitle: 'Webdesign & Landingpages Österreich | BrainStorm KI',
     seoDescription:
-      'Verkaufsstarke Webseite oder Landingpage erstellen lassen: schlüsselfertig in 5–7 Tagen, Mobile-First, 100 % DSGVO-konform & barrierefrei nach BFSG 2025. Zum transparenten Fixpreis.',
+      'Verkaufsstarke Webseite oder Landingpage erstellen lassen: live in 5–7 Tagen, Mobile-First, DSGVO- & BFSG-konform zum klaren Fixpreis ab 1.790 € netto.',
     keywords: [
       'webdesign österreich kmu',
       'webseite erstellen lassen niederösterreich',
@@ -368,9 +368,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'seo-geo-ki-suche': {
     slug: 'seo-geo-ki-suche',
     serviceName: 'SEO, Maps & KI-Suche (GEO)',
-    seoTitle: 'SEO, Google Maps & GEO (KI-Suche) Agentur Österreich | BrainStorm KI',
+    seoTitle: 'SEO, Maps & GEO Agentur Österreich | BrainStorm KI',
     seoDescription:
-      'Auf Spitzenplätzen bei Google, Google Maps & in KI-Assistenten wie ChatGPT, Perplexity und Gemini gefunden werden. Lokales SEO & GEO für österreichische KMUs.',
+      'Spitzenplätze bei Google, Google Maps & KI-Suche (ChatGPT, Perplexity, Gemini). Lokales SEO & GEO für österreichische KMUs. Jetzt Check sichern!',
     keywords: [
       'seo agentur österreich kmu',
       'geo generative engine optimization österreich',
@@ -382,8 +382,8 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
       'seo geo unterschied',
     ],
     eyebrow: 'SEO, Google Maps & GEO (KI-Suche)',
-    h1Lead: 'Gefunden bei Google.',
-    h1Highlight: 'Empfohlen von der KI.',
+    h1Lead: 'SEO & GEO Agentur Österreich:',
+    h1Highlight: 'Top-Rankings bei Google & KI.',
     heroSubcopy:
       'Die Suche deiner Kunden verändert sich rasant: Neben Google und Google Maps fragen tausende Menschen heute direkt ChatGPT, Perplexity oder Gemini nach den besten Betrieben in ihrer Region. Wir verbinden solides lokales SEO mit moderner Generative Engine Optimization (GEO), damit genau dein Unternehmen als vertrauenswürdige Top-Empfehlung auftaucht.',
     heroBadges: [
@@ -607,9 +607,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'social-recruiting': {
     slug: 'social-recruiting',
     serviceName: 'Social Recruiting & Fachkräfte',
-    seoTitle: 'Social Recruiting & Mitarbeitergewinnung für Handwerk & KMU | BrainStorm KI',
+    seoTitle: 'Social Recruiting für Handwerk & KMU | BrainStorm KI',
     seoDescription:
-      'Qualifizierte Fachkräfte & Lehrlinge ohne AMS oder willhaben gewinnen: Social Recruiting + 60-Sekunden-Smartphone-Bewerbung für regionale Betriebe in Österreich.',
+      'Fachkräfte & Lehrlinge ohne AMS oder willhaben finden: Social Recruiting mit 60-Sekunden-Smartphone-Bewerbung für regionale Betriebe in Österreich.',
     keywords: [
       'social recruiting österreich',
       'mitarbeitergewinnung handwerk kmu',
@@ -838,9 +838,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'ki-automatisierung': {
     slug: 'ki-automatisierung',
     serviceName: 'KI-Automatisierung & Workflows',
-    seoTitle: 'KI-Automatisierung & Workflows für KMU in Österreich | BrainStorm KI',
+    seoTitle: 'KI-Automatisierung für KMU Österreich | BrainStorm KI',
     seoDescription:
-      'Spare 10–15 Stunden pro Woche: KI-Workflows für Terminbuchung, Anfrage-Vorqualifizierung & Kundenkommunikation. DSGVO-konform & bereit für den EU AI Act 2026.',
+      '10–15 Stunden pro Woche sparen: KI-Workflows für Terminbuchung, Anfragen & Kundenkommunikation. DSGVO-konform & bereit für den EU AI Act 2026.',
     keywords: [
       'ki automatisierung kmu österreich',
       'ki workflows unternehmen',
@@ -1061,9 +1061,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'social-media-werbung': {
     slug: 'social-media-werbung',
     serviceName: 'Social Media & Werbekampagnen',
-    seoTitle: 'Social Media Marketing & Werbekampagnen (Google & Meta Ads) | BrainStorm KI',
+    seoTitle: 'Social Media & Ads (Google & Meta) | BrainStorm KI',
     seoDescription:
-      'Professionelle Social-Media-Betreuung (Instagram, Facebook, LinkedIn) & budgetsichere Google/Meta Ads für regionale KMUs in Österreich. Mehr Reichweite & messbarer ROI.',
+      'Social-Media-Betreuung (Instagram, Facebook, LinkedIn) & budgetsichere Google/Meta Ads für KMUs in Österreich. Mehr Reichweite & messbarer ROI.',
     keywords: [
       'social media agentur österreich kmu',
       'social media betreuung mostviertel',
@@ -1295,9 +1295,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
   'ki-videoproduktion': {
     slug: 'ki-videoproduktion',
     serviceName: 'KI-Videoproduktion & Storytelling',
-    seoTitle: 'KI-Videoproduktion für KMU: Produkt-, Image- & Social-Media-Videos | BrainStorm',
+    seoTitle: 'KI-Videoproduktion für KMU Österreich | BrainStorm KI',
     seoDescription:
-      'KI-gestützte Videoerstellung für Unternehmen in Österreich: Social-Media-Videos (10–15 Sek.) ab 290 €, Produkt- & Erklärvideos (30–45 Sek.) ab 690 € und Image- & Storytelling-Videos (45–60 Sek.) ab 990 € netto.',
+      'KI-Videos für KMUs: Social-Media-Clips (10–15 Sek.) ab 290 €, Produktvideos ab 690 € und Imagefilme ab 990 € netto. Schnell & EU-AI-Act-konform.',
     keywords: [
       'ki videoproduktion österreich',
       'ki video erstellen lassen kmu',

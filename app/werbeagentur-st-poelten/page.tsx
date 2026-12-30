@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,13 +10,12 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import StPoeltenFAQ from './StPoeltenFAQ';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
-  description: "Deine KI-Werbeagentur für St. Pölten & Niederösterreich. Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO) für mehr Kunden & Fachkräfte.",
+  description: "KI-Werbeagentur für St. Pölten & NÖ Mitte: Barrierefreies Webdesign, SEO, GEO & Social Recruiting im Traisental. Fixpreis & live in 5–7 Tagen.",
   keywords: [
     "werbeagentur st. pölten",
     "webdesign st. pölten",
@@ -29,20 +27,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
     description: "Deine KI-Werbeagentur für St. Pölten & Umgebung. Moderne Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO).",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign St. Pölten | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für St. Pölten & NÖ.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten",
   },
   other: {
     "geo.region": "AT-3",
@@ -58,11 +56,11 @@ const STPOELTEN_SCHEMA_FAQS = [
     answer: "Künstliche Intelligenz kann teure Arbeitszeit sparen. Ob automatisierte Landingpages, die regionale Suchintentionen in St. Pölten abfangen, oder smarte Chatbots, die auf der Website als digitaler Verkäufer fungieren – wir rüsten dein KMU technisch an der obersten Liga aus."
   },
   {
-    question: "Kennst du den Markt im Zentralraum Niederösterreich?",
+    question: "Kennt ihr den Markt im Zentralraum Niederösterreich?",
     answer: "Ja, als Werbeagentur mit Basis an der Mostviertler Grenze sind wir geografisch optimal positioniert. Wir kennen die Strukturen – vom weiten Traisental bis direkt in das Regierungsviertel der Landeshauptstadt – und gestalten passgenaues Webdesign für deine Zielgruppen."
   },
   {
-    question: "Bietest du neben der Website auch laufende Suchmaschinenoptimierung an?",
+    question: "Bietet ihr neben der Website auch laufende Suchmaschinenoptimierung an?",
     answer: "Unbedingt. Eine schöne Seite bringt nichts, wenn sie auf Google nicht gefunden wird. Wir sichern deine Website technisch und redaktionell so ab, dass Firmen aus St. Pölten und Umgebung ideal für die passenden Dienstleistungssuchen ranken."
   },
   {
@@ -72,34 +70,15 @@ const STPOELTEN_SCHEMA_FAQS = [
 ];
 
 export default function WerbeagenturStPoelten() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten#service",
+    "name": "Werbeagentur & Webdesign St. Pölten",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -118,14 +97,6 @@ export default function WerbeagenturStPoelten() {
         "name": "Niederösterreich",
         "sameAs": "https://www.wikidata.org/wiki/Q42497"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -148,30 +119,22 @@ export default function WerbeagenturStPoelten() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten",
     "name": "Werbeagentur & Webdesign St. Pölten | Webseite, Landingpage, SEO & KI",
-    "description": "Deine KI-Werbeagentur für St. Pölten & Umgebung. Moderne Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO).",
+    "description": "KI-Werbeagentur für St. Pölten & NÖ Mitte: Webdesign, SEO, GEO & Social Recruiting.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -200,13 +163,13 @@ export default function WerbeagenturStPoelten() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur St. Pölten",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten"
       }
     ]
   };
@@ -218,8 +181,8 @@ export default function WerbeagenturStPoelten() {
         <RegionalHero
           breadcrumbLabel="St. Pölten & NÖ Mitte"
           eyebrow="Werbeagentur & Webdesign · Landeshauptstadt St. Pölten & Traisental"
-          h1Lead="High-End Webdesign"
-          h1Highlight="für St. Pölten & NÖ."
+          h1Lead="Werbeagentur St. Pölten."
+          h1Highlight="Webdesign & SEO für NÖ Mitte."
           description="Vom Regierungsviertel und Kulturbezirk über VAZ und Gewerbeparks bis ins Traisental und Pielachtal: Wir bauen schnelle Webseiten, die im niederösterreichischen Zentralraum klar überzeugen."
           chips={[
             'NÖ Landeshauptstadt',
@@ -309,19 +272,19 @@ export default function WerbeagenturStPoelten() {
 
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-20 h-20 rounded-full bg-[#1B1916] overflow-hidden shrink-0 border-2 border-[#F7C429] shadow-[0_0_24px_rgba(247,196,41,0.2)] relative">
-                      <Image src="/bilder/testimonial-stpoelten.jpg" alt="Andreas Hofer Kundenstimme" fill className="object-cover object-top" sizes="80px" />
+                      <Image src="/bilder/testimonial-stpoelten.jpg" alt="Petra Jetzinger Kundenstimme" fill className="object-cover object-top" sizes="80px" />
                     </div>
                     <div>
                       <div className="flex text-[#F7C429] mb-1.5">
                         {[1,2,3,4,5].map(star => <Star key={star} className="w-4 h-4 fill-[#F7C429]" />)}
                       </div>
-                      <h3 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] text-lg leading-tight">Andreas Hofer</h3>
+                      <h3 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] text-lg leading-tight">Petra Jetzinger</h3>
                       <span className="font-[var(--font-geist)] text-xs uppercase tracking-[0.14em] text-[#F7C429]/85">Verifizierte Kundenbewertung</span>
                     </div>
                   </div>
 
                   <blockquote className="font-[var(--font-geist)] text-[#F5EFE6]/84 text-base leading-relaxed relative z-10">
-                    „Andreas Sturm ist sehr kompetent. Er gibt Auskunft so, dass es auch ein Laie versteht, ist sehr unterstützend und hat immer gute Ideen für eine Lösung. Das war ich bisher nicht gewohnt. Deshalb habe ich volles Vertrauen zu ihm und kann bestens weiter empfehlen!“
+                    „Kompetente Beratung und kreative Köpfe. Wer in Niederösterreich eine moderne Agentur sucht, kommt an Brainstorm nicht vorbei.“
                   </blockquote>
                 </div>
 
@@ -391,22 +354,21 @@ export default function WerbeagenturStPoelten() {
             'die-webseite-als-recruiting-maschine',
           ]}
           neighbors={[
-            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
-            { href: '/werbeagentur-wien', label: 'Werbeagentur & SEO Wien' },
-            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-niederoesterreich', label: 'Werbeagentur NÖ' },
+            { href: '/werbeagentur-amstetten', label: 'Werbeagentur Amstetten' },
+            { href: '/werbeagentur-wien', label: 'Werbeagentur Wien' },
+            { href: '/werbeagentur-linz', label: 'Werbeagentur Linz' },
           ]}
         />
 
         <RegionalPricingStrip cityName="St. Pölten & NÖ Mitte" />
 
-        <Services />
         <StPoeltenFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

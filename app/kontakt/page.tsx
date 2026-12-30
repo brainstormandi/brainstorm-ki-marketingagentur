@@ -8,7 +8,7 @@ import IndustryFAQ from '../components/IndustryFAQ';
 import Footer from '../components/Footer';
 import { FAQS } from '../constants';
 
-const BASE_URL = 'https://ki-marketingagentur.jetzt';
+const BASE_URL = 'https://brainstorm-werbeagentur.at';
 
 export const metadata: Metadata = {
   title: 'Kontakt & Erstgespräch | BrainStorm KI Werbeagentur',

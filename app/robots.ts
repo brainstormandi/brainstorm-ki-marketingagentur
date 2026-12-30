@@ -34,7 +34,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/'],
       },
     ],
-    sitemap: 'https://ki-marketingagentur.jetzt/sitemap.xml',
-    host: 'https://ki-marketingagentur.jetzt',
+    sitemap: 'https://brainstorm-werbeagentur.at/sitemap.xml',
+    host: 'https://brainstorm-werbeagentur.at',
   };
 }

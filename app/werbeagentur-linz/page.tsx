@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,13 +10,12 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import LinzFAQ from './LinzFAQ';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
-  description: "Deine KI-Werbeagentur für den Wirtschaftsraum Linz & OÖ. Wir kreieren Business-Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und GEO, die Besucher in Kunden und Fachkräfte verwandeln.",
+  description: "KI-Werbeagentur für Linz & OÖ: Business-Webseiten, Landingpages, SEO, GEO & Recruiting für Industrie und KMUs. Live in 5–7 Tagen zum Fixpreis.",
   keywords: [
     "werbeagentur linz",
     "webdesign linz",
@@ -29,26 +27,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
     description: "Deine KI-Webagentur für den Wirtschaftsraum Linz. Business-Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO).",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-linz",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-linz",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Linz | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Linz & Oberösterreich.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-linz",
-  },
-  other: {
-    "geo.region": "AT-3",
-    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Linz)",
-    "geo.position": "48.0353;14.6534",
-    "ICBM": "48.0353, 14.6534",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-linz",
   },
 };
 
@@ -58,11 +50,11 @@ const LINZ_SCHEMA_FAQS = [
     answer: "In Linz gibt es viele klassische Agenturen. Was uns unterscheidet, ist die konsequente Einbindung von künstlicher Intelligenz in den Webdesign-Prozess. Dadurch sind wir nicht nur schneller, sondern bauen Homepages, die bei Google extrem gut ranken und durch konvertierungsoptimierte Texte mehr Anfragen generieren als klassische Websites."
   },
   {
-    question: "Wo liegt der Schwerpunkt deiner Webprojekte im Raum Linz?",
+    question: "Wo liegt der Schwerpunkt eurer Webprojekte im Raum Linz?",
     answer: "Wir betreuen vom hochspezialisierten KMU in der Linzer Industriezeile bis hin zum modernen Dienstleister in Urfahr. Jeder Betrieb braucht heute eine digitale Infrastruktur, die Leads qualifiziert und Mitarbeiter anzieht. Genau das bauen wir."
   },
   {
-    question: "Bietest du auch regelmäßige Vor-Ort-Meetings im Zentralraum OÖ?",
+    question: "Bietet ihr auch regelmäßige Vor-Ort-Meetings im Zentralraum OÖ?",
     answer: "Ja. Dank unserer Nähe (aus dem Mostviertel via A1) sind wir rasch in Linz. Viele unserer Kunden schätzen die Kombination aus effizienten Video-Calls für das Tagesgeschäft und strategischen, tiefgreifenden Terminen direkt an deren Firmenstandort."
   },
   {
@@ -72,34 +64,15 @@ const LINZ_SCHEMA_FAQS = [
 ];
 
 export default function WerbeagenturLinz() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-linz#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-linz",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-linz#service",
+    "name": "Werbeagentur & Webdesign Linz",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-linz",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -118,14 +91,6 @@ export default function WerbeagenturLinz() {
         "name": "Oberösterreich",
         "sameAs": "https://www.wikidata.org/wiki/Q41967"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -148,30 +113,22 @@ export default function WerbeagenturLinz() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-linz#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-linz",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-linz#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-linz",
     "name": "Werbeagentur Linz | Webseite, Landingpage, SEO & KI-Marketing",
-    "description": "Deine KI-Werbeagentur für den Wirtschaftsraum Linz. Business-Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und GEO.",
+    "description": "KI-Werbeagentur für Linz & OÖ: Business-Webseiten, Landingpages, SEO, GEO & Recruiting.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-linz#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-linz#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -200,13 +157,13 @@ export default function WerbeagenturLinz() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Linz",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-linz"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-linz"
       }
     ]
   };
@@ -218,8 +175,8 @@ export default function WerbeagenturLinz() {
         <RegionalHero
           breadcrumbLabel="Linz & OÖ-Zentralraum"
           eyebrow="Werbeagentur & Webdesign · Linz & Oberösterreich"
-          h1Lead="Premium Webdesign"
-          h1Highlight="für Linz & OÖ."
+          h1Lead="Werbeagentur Linz."
+          h1Highlight="Webdesign, SEO & KI für OÖ."
           description="Von der Industriezeile und dem Hafen über die Tabakfabrik bis nach Urfahr, Leonding, Traun und Pasching: Wir bauen schnelle Webseiten, die im oberösterreichischen Zentralraum klar aus der Masse hervorstechen."
           chips={[
             'B2B & Industriezeile',
@@ -392,22 +349,21 @@ export default function WerbeagenturLinz() {
             'social-recruiting-fachkraefte-handwerk-kmu',
           ]}
           neighbors={[
+            { href: '/werbeagentur-oberoesterreich', label: 'Werbeagentur OÖ' },
             { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
-            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
-            { href: '/werbeagentur-salzburg', label: 'Webdesign Salzburg' },
+            { href: '/werbeagentur-steyr', label: 'Werbeagentur Steyr' },
+            { href: '/werbeagentur-salzburg', label: 'Werbeagentur Salzburg' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Linz & OÖ" />
 
-        <Services />
         <LinzFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

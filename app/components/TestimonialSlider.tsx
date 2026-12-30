@@ -168,6 +168,12 @@ const TestimonialSlider = ({ theme = 'agency', initialAuthor }: TestimonialSlide
             <div className="relative w-full h-[470px] md:h-[460px] flex items-center justify-center overflow-visible md:perspective-[900px]">
                 <div className="relative w-full max-w-[340px] md:max-w-[370px] h-[400px] flex items-center justify-center transform-style-3d overflow-visible">
                     {TESTIMONIALS.map((t, index) => {
+                        let diff = index - activeIndex;
+                        const len = TESTIMONIALS.length;
+                        if (diff > len / 2) diff -= len;
+                        if (diff < -len / 2) diff += len;
+                        if (Math.abs(diff) > 2) return null;
+
                         const style = getCardStyle(index);
                         const isCenter = index === activeIndex;
 

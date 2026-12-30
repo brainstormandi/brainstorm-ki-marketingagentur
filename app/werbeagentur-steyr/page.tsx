@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Handshake, Monitor, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,13 +10,12 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import SteyrFAQ from './SteyrFAQ';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
-  description: "Die Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Marketing in Steyr. Persönliche Vor-Ort-Betreuung & live in 5-7 Tagen. Jetzt Website anfragen!",
+  description: "Werbeagentur für Steyr & Ennstal: Webdesign, SEO, GEO & Recruiting mit persönlicher Betreuung in 25 Min. ab Seitenstetten. Live in 5–7 Tagen.",
   keywords: [
     "werbeagentur steyr",
     "webdesign steyr",
@@ -29,26 +27,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
     description: "Die Experten für Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Steyr. Persönliche Vor-Ort-Betreuung!",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-steyr",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Steyr | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Steyr & Steyr-Land.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
-  },
-  other: {
-    "geo.region": "AT-3",
-    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Steyr)",
-    "geo.position": "48.0353;14.6534",
-    "ICBM": "48.0353, 14.6534",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-steyr",
   },
 };
 
@@ -72,34 +64,15 @@ const STEYR_SCHEMA_FAQS = [
 ];
 
 export default function WerbeagenturSteyr() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-steyr#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-steyr#service",
+    "name": "Werbeagentur & Webdesign Steyr",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-steyr",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -118,14 +91,6 @@ export default function WerbeagenturSteyr() {
         "name": "Oberösterreich",
         "sameAs": "https://www.wikidata.org/wiki/Q41967"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -148,30 +113,22 @@ export default function WerbeagenturSteyr() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-steyr#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-steyr",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-steyr#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-steyr",
     "name": "Werbeagentur & Webdesign Steyr | Webseite, Landingpage, SEO & KI",
-    "description": "Die Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit in Steyr.",
+    "description": "Werbeagentur für Steyr & Ennstal: Webdesign, SEO, GEO & Recruiting mit persönlicher Betreuung.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-steyr#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-steyr#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -200,13 +157,13 @@ export default function WerbeagenturSteyr() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Steyr",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-steyr"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-steyr"
       }
     ]
   };
@@ -218,8 +175,8 @@ export default function WerbeagenturSteyr() {
         <RegionalHero
           breadcrumbLabel="Steyr & Ennstal"
           eyebrow="Werbeagentur & Webdesign · Eisenstadt Steyr & Ennstal"
-          h1Lead="High-End Webdesign"
-          h1Highlight="für Steyr & Region."
+          h1Lead="Werbeagentur Steyr."
+          h1Highlight="Webdesign & SEO mit Heimvorteil."
           description="Vom historischen Stadtplatz und dem Gewerbepark Stadtgut bis nach Garsten, Sierning und ins Ennstal: Wir bauen schnelle Webseiten, die traditionelle Stärke modern im Netz zeigen."
           chips={[
             'Vor-Ort in 25 Min.',
@@ -391,22 +348,21 @@ export default function WerbeagenturSteyr() {
             'lokale-dominanz-google-maps',
           ]}
           neighbors={[
-            { href: '/werbeagentur-amstetten', label: 'Webdesign Amstetten' },
-            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
+            { href: '/werbeagentur-oberoesterreich', label: 'Werbeagentur OÖ' },
+            { href: '/werbeagentur-amstetten', label: 'Werbeagentur Amstetten' },
+            { href: '/werbeagentur-linz', label: 'Werbeagentur Linz' },
             { href: '/werbeagentur-perg', label: 'Werbeagentur Perg' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Steyr & Ennstal" />
 
-        <Services />
         <SteyrFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

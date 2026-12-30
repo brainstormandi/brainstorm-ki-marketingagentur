@@ -4,9 +4,9 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
   bauunternehmen: {
     slug: 'webdesign-bauunternehmen',
     industryName: 'Bauunternehmen & Bauträger',
-    seoTitle: 'Webdesign für Bauunternehmen & Bauträger | SEO, GEO & Recruiting | BrainStorm',
+    seoTitle: 'Webdesign für Bauunternehmen & Bauträger | BrainStorm',
     seoDescription:
-      'Verkaufsstarke Webseite für Bauunternehmen & Bauträger in Österreich: schlüsselfertig in 5–7 Tagen, top platziert bei Google & ChatGPT (SEO/GEO) inkl. 60-Sekunden-Mitarbeitergewinnung.',
+      'Webseite für Bauunternehmen & Bauträger in Österreich: live in 5–7 Tagen, top bei Google & ChatGPT (SEO/GEO) inkl. 60-Sek.-Fachkräftegewinnung.',
     keywords: [
       'webdesign bauunternehmen',
       'website baufirma erstellen lassen',
@@ -333,9 +333,9 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
   handwerk: {
     slug: 'webdesign-handwerk',
     industryName: 'Handwerk & Gewerbe',
-    seoTitle: 'Webdesign für Handwerker & Gewerbebetriebe | SEO & Recruiting | BrainStorm',
+    seoTitle: 'Webdesign für Handwerk & Gewerbe | BrainStorm KI',
     seoDescription:
-      'Moderne Webseite für Tischler, Installateure, Elektriker, Dachdecker & Metallbetriebe in Österreich. Schnell live in 5–7 Tagen, top auf Google Maps & inkl. 60-Sekunden-Fachkräftegewinnung.',
+      'Webseite für Tischler, Installateure, Elektriker & Dachdecker in Österreich: live in 5–7 Tagen, stark bei Google Maps & 60-Sek.-Recruiting.',
     keywords: [
       'webdesign handwerk österreich',
       'website handwerker erstellen lassen',
@@ -656,9 +656,9 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
   architekten: {
     slug: 'webdesign-architekten',
     industryName: 'Architekten & Planungsbüros',
-    seoTitle: 'Webdesign für Architekten & Planungsbüros | SEO & GEO | BrainStorm',
+    seoTitle: 'Webdesign für Architekten & Planer | BrainStorm KI',
     seoDescription:
-      'Ästhetische, blitzschnelle Webseiten für Architekten, Baumeister & Planungsbüros in Österreich. Ruhige Projekt-Inszenierung, klare Vorqualifizierung & Sichtbarkeit bei Google & ChatGPT.',
+      'Ästhetische, schnelle Webseiten für Architekten & Planungsbüros in Österreich. Ruhige Projekt-Inszenierung, SEO & Sichtbarkeit in KI-Suchen.',
     keywords: [
       'webdesign architekten österreich',
       'website architekturbüro erstellen lassen',
@@ -978,9 +978,9 @@ export const BAU_HANDWERK_TECHNIK_PAGES: Record<string, IndustryPageData> = {
   industrie: {
     slug: 'webdesign-industrie',
     industryName: 'Industrie & Produktion',
-    seoTitle: 'Webdesign für Industrie & Produktionsbetriebe | B2B SEO, GEO & Recruiting | BrainStorm',
+    seoTitle: 'Webdesign für Industrie & B2B-Betriebe | BrainStorm',
     seoDescription:
-      'B2B-Webseiten für Industrie, Zulieferer & Produktionsbetriebe in Österreich: klare Fertigungskompetenz, KI-Suche (GEO), Automatisierung & 60-Sekunden-Fachkräftegewinnung.',
+      'B2B-Webseiten für Industrie, Zulieferer & Produktion in Österreich: Fertigungskompetenz, SEO/GEO, Automatisierung & 60-Sek.-Recruiting.',
     keywords: [
       'webdesign industrie österreich',
       'b2b website produktionsbetrieb',

@@ -4,21 +4,31 @@ import { CONTACT_INFO, FAQS } from '../constants';
 export function GlobalSchema() {
     const organizationSchema = {
         "@context": "https://schema.org",
-        "@type": "AdvertisingAgency",
-        "@id": "https://ki-marketingagentur.jetzt/#organization",
+        "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
+        "@id": "https://brainstorm-werbeagentur.at/#organization",
         "name": "BrainStorm KI Werbeagentur",
         "alternateName": [
             "BrainStorm Werbeagentur",
             "BrainStorm Werbeagentur Seitenstetten",
             "BrainStorm KI"
         ],
-        "url": "https://ki-marketingagentur.jetzt",
-        "logo": "https://ki-marketingagentur.jetzt/bilder/logo.png",
+        "url": "https://brainstorm-werbeagentur.at",
+        "logo": "https://brainstorm-werbeagentur.at/bilder/logo.png",
+        "image": [
+            "https://brainstorm-werbeagentur.at/bilder/logo.png",
+            "https://brainstorm-werbeagentur.at/bilder/andreas-sturm-profil.jpg"
+        ],
+        "telephone": CONTACT_INFO.phone,
+        "email": CONTACT_INFO.email,
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "paymentAccepted": "Rechnung, Überweisung",
         "founder": {
             "@type": "Person",
             "name": "Andreas Sturm",
             "jobTitle": "Gründer & Geschäftsführer",
-            "@id": "https://ki-marketingagentur.jetzt/#andi-sturm"
+            "image": "https://brainstorm-werbeagentur.at/bilder/andreas-sturm-profil.jpg",
+            "@id": "https://brainstorm-werbeagentur.at/#andi-sturm"
         },
         "address": {
             "@type": "PostalAddress",
@@ -28,6 +38,108 @@ export function GlobalSchema() {
             "addressRegion": "Niederösterreich",
             "addressCountry": "AT"
         },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 48.0353,
+            "longitude": 14.6534
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "18:00"
+        },
+        "areaServed": [
+            {
+                "@type": "City",
+                "name": "Seitenstetten",
+                "postalCode": "3353",
+                "sameAs": "https://www.wikidata.org/wiki/Q664903"
+            },
+            {
+                "@type": "City",
+                "name": "Amstetten",
+                "postalCode": "3300",
+                "sameAs": "https://www.wikidata.org/wiki/Q251016",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-amstetten"
+            },
+            {
+                "@type": "AdministrativeArea",
+                "name": "Bezirk Amstetten",
+                "sameAs": "https://www.wikidata.org/wiki/Q132997",
+                "url": "https://brainstorm-werbeagentur.at/seo-agentur-amstetten"
+            },
+            {
+                "@type": "AdministrativeArea",
+                "name": "Mostviertel",
+                "sameAs": "https://www.wikidata.org/wiki/Q266193"
+            },
+            {
+                "@type": "City",
+                "name": "Steyr",
+                "postalCode": "4400",
+                "sameAs": "https://www.wikidata.org/wiki/Q131632",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-steyr"
+            },
+            {
+                "@type": "City",
+                "name": "Linz",
+                "postalCode": "4020",
+                "sameAs": "https://www.wikidata.org/wiki/Q41329",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-linz"
+            },
+            {
+                "@type": "City",
+                "name": "Perg",
+                "postalCode": "4320",
+                "sameAs": "https://www.wikidata.org/wiki/Q256901",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-perg"
+            },
+            {
+                "@type": "City",
+                "name": "St. Pölten",
+                "postalCode": "3100",
+                "sameAs": "https://www.wikidata.org/wiki/Q82500",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-st-poelten"
+            },
+            {
+                "@type": "City",
+                "name": "Salzburg",
+                "postalCode": "5020",
+                "sameAs": "https://www.wikidata.org/wiki/Q34713",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg"
+            },
+            {
+                "@type": "City",
+                "name": "Wien",
+                "postalCode": "1010",
+                "sameAs": "https://www.wikidata.org/wiki/Q1741",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-wien"
+            },
+            {
+                "@type": "AdministrativeArea",
+                "name": "Niederösterreich",
+                "sameAs": "https://www.wikidata.org/wiki/Q42497",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-niederoesterreich"
+            },
+            {
+                "@type": "AdministrativeArea",
+                "name": "Oberösterreich",
+                "sameAs": "https://www.wikidata.org/wiki/Q41967",
+                "url": "https://brainstorm-werbeagentur.at/werbeagentur-oberoesterreich"
+            },
+            {
+                "@type": "Country",
+                "name": "Österreich",
+                "sameAs": "https://www.wikidata.org/wiki/Q40"
+            }
+        ],
         "sameAs": [
             "https://www.facebook.com/BrainStorm.Werbeagentur",
             "https://www.linkedin.com/company/brainstorm-werbeagentur/",
@@ -39,7 +151,7 @@ export function GlobalSchema() {
             "telephone": CONTACT_INFO.phone,
             "contactType": "customer service",
             "email": CONTACT_INFO.email,
-            "url": "https://ki-marketingagentur.jetzt/kontakt",
+            "url": "https://brainstorm-werbeagentur.at/kontakt",
             "areaServed": ["AT", "DE", "CH"],
             "availableLanguage": ["German", "de-AT"]
         },
@@ -58,18 +170,18 @@ export function GlobalSchema() {
     const personSchema = {
         "@context": "https://schema.org",
         "@type": "Person",
-        "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
+        "@id": "https://brainstorm-werbeagentur.at/#andi-sturm",
         "name": "Andreas Sturm",
         "alternateName": "Andi Sturm",
         "jobTitle": "Gründer & Inhaber",
         "worksFor": {
-            "@id": "https://ki-marketingagentur.jetzt/#organization"
+            "@id": "https://brainstorm-werbeagentur.at/#organization"
         },
         "url": "https://www.linkedin.com/in/brainstorm-andi/",
         "sameAs": [
             "https://www.linkedin.com/in/brainstorm-andi/"
         ],
-        "image": "https://ki-marketingagentur.jetzt/bilder/andi-sturm.png",
+        "image": "https://brainstorm-werbeagentur.at/bilder/andi-sturm.png",
         "description": "Andreas Sturm ist erfahrener Marketing-Stratege und Gründer der BrainStorm KI Werbeagentur mit über 32 Jahren Erfahrung für KMUs und Handwerksbetriebe in Österreich.",
         "knowsAbout": [
             "Webdesign & Landingpages",
@@ -86,13 +198,13 @@ export function GlobalSchema() {
     const webSiteSchema = {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "@id": "https://ki-marketingagentur.jetzt/#website",
-        "url": "https://ki-marketingagentur.jetzt",
+        "@id": "https://brainstorm-werbeagentur.at/#website",
+        "url": "https://brainstorm-werbeagentur.at",
         "name": "BrainStorm KI Werbeagentur",
         "alternateName": "BrainStorm Werbeagentur Seitenstetten",
         "inLanguage": "de-AT",
         "publisher": {
-            "@id": "https://ki-marketingagentur.jetzt/#organization"
+            "@id": "https://brainstorm-werbeagentur.at/#organization"
         }
     };
 
@@ -121,158 +233,11 @@ export function GlobalSchema() {
 }
 
 export function HomeSchema() {
-    const localBusinessSchema = {
-        "@context": "https://schema.org",
-        "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-        "@id": "https://ki-marketingagentur.jetzt/#localbusiness",
-        "name": "BrainStorm KI Werbeagentur",
-        "alternateName": [
-            "BrainStorm Werbeagentur",
-            "BrainStorm Werbeagentur Seitenstetten"
-        ],
-        "image": [
-            "https://ki-marketingagentur.jetzt/bilder/logo.png",
-            "https://ki-marketingagentur.jetzt/bilder/andreas-sturm-profil.jpg"
-        ],
-        "url": "https://ki-marketingagentur.jetzt",
-        "telephone": CONTACT_INFO.phone,
-        "email": CONTACT_INFO.email,
-        "priceRange": "€€",
-        "currenciesAccepted": "EUR",
-        "paymentAccepted": "Rechnung, Überweisung",
-        "founder": {
-            "@type": "Person",
-            "@id": "https://ki-marketingagentur.jetzt/#andi-sturm",
-            "name": "Andreas Sturm",
-            "image": "https://ki-marketingagentur.jetzt/bilder/andreas-sturm-profil.jpg",
-            "jobTitle": "CEO & KI-Experte"
-        },
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Am Ziegelfeld 8",
-            "addressLocality": "Seitenstetten",
-            "postalCode": "3353",
-            "addressRegion": "Niederösterreich",
-            "addressCountry": "AT"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 48.0353,
-            "longitude": 14.6534
-        },
-        "areaServed": [
-            {
-                "@type": "City",
-                "name": "Seitenstetten",
-                "postalCode": "3353",
-                "sameAs": "https://www.wikidata.org/wiki/Q664903"
-            },
-            {
-                "@type": "City",
-                "name": "Amstetten",
-                "postalCode": "3300",
-                "sameAs": "https://www.wikidata.org/wiki/Q251016",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-amstetten"
-            },
-            {
-                "@type": "AdministrativeArea",
-                "name": "Bezirk Amstetten",
-                "sameAs": "https://www.wikidata.org/wiki/Q132997"
-            },
-            {
-                "@type": "AdministrativeArea",
-                "name": "Mostviertel",
-                "sameAs": "https://www.wikidata.org/wiki/Q266193"
-            },
-            {
-                "@type": "City",
-                "name": "Steyr",
-                "postalCode": "4400",
-                "sameAs": "https://www.wikidata.org/wiki/Q131632",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-steyr"
-            },
-            {
-                "@type": "City",
-                "name": "Linz",
-                "postalCode": "4020",
-                "sameAs": "https://www.wikidata.org/wiki/Q41329",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-linz"
-            },
-            {
-                "@type": "City",
-                "name": "Perg",
-                "postalCode": "4320",
-                "sameAs": "https://www.wikidata.org/wiki/Q256901",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-perg"
-            },
-            {
-                "@type": "City",
-                "name": "St. Pölten",
-                "postalCode": "3100",
-                "sameAs": "https://www.wikidata.org/wiki/Q82500",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-st-poelten"
-            },
-            {
-                "@type": "City",
-                "name": "Salzburg",
-                "postalCode": "5020",
-                "sameAs": "https://www.wikidata.org/wiki/Q34713",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg"
-            },
-            {
-                "@type": "City",
-                "name": "Wien",
-                "postalCode": "1010",
-                "sameAs": "https://www.wikidata.org/wiki/Q1741",
-                "url": "https://ki-marketingagentur.jetzt/werbeagentur-wien"
-            },
-            { "@type": "AdministrativeArea", "name": "Niederösterreich", "sameAs": "https://www.wikidata.org/wiki/Q42497" },
-            { "@type": "AdministrativeArea", "name": "Oberösterreich", "sameAs": "https://www.wikidata.org/wiki/Q41967" },
-            { "@type": "Country", "name": "Österreich", "sameAs": "https://www.wikidata.org/wiki/Q40" }
-        ],
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday"
-            ],
-            "opens": "08:00",
-            "closes": "18:00"
-        },
-        "sameAs": [
-            "https://www.facebook.com/BrainStorm.Werbeagentur",
-            "https://www.linkedin.com/in/brainstorm-andi/",
-            "https://www.linkedin.com/company/brainstorm-werbeagentur/",
-            "https://seitenstetten.gv.at/wirtschaft/company/brainstorm-werbeagentur"
-        ],
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "5.0",
-            "reviewCount": "50",
-            "bestRating": "5",
-            "worstRating": "1",
-            "url": "https://share.google/8UoKWrgoWbfFIPX"
-        },
-        "knowsAbout": [
-            "Webdesign & Landingpages",
-            "Suchmaschinenoptimierung (SEO)",
-            "Generative Engine Optimization (GEO)",
-            "Social Recruiting",
-            "Social Media Marketing",
-            "KI-Videoproduktion",
-            "KI-Prozessautomatisierung",
-            "Barrierefreies Webdesign (BFSG / WCAG 2.1)"
-        ]
-    };
-
     const serviceSchema = {
         "@context": "https://schema.org",
         "@type": "Service",
         "provider": {
-            "@id": "https://ki-marketingagentur.jetzt/#organization"
+            "@id": "https://brainstorm-werbeagentur.at/#organization"
         },
         "serviceType": "Webdesign, Webseite, Landingpage, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO, Social Media Marketing, KI-Automatisierung & KI-Videoproduktion",
         "areaServed": "AT",
@@ -286,7 +251,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Webseite & Landingpage (Sprint-Webseite in 5-7 Tagen)",
-                        "url": "https://ki-marketingagentur.jetzt/webdesign-landingpages",
+                        "url": "https://brainstorm-werbeagentur.at/webdesign-landingpages",
                         "description": "Erstellung von modernen, verkaufspsychologisch optimierten Webseiten und Landingpages mit Next.js. Barrierefrei nach BFSG und mobil optimiert."
                     }
                 },
@@ -296,7 +261,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Mitarbeitergewinnung & Social Recruiting für KMU & Handwerk",
-                        "url": "https://ki-marketingagentur.jetzt/social-recruiting",
+                        "url": "https://brainstorm-werbeagentur.at/social-recruiting",
                         "description": "Gewinnung qualifizierter Fachkräfte aus der Region über zielgerichtete Social-Media-Kampagnen und barrierefreie 60-Sekunden-Smartphone-Bewerbungen."
                     }
                 },
@@ -306,7 +271,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "GEO - Generative Engine Optimization & KI-Suche",
-                        "url": "https://ki-marketingagentur.jetzt/seo-geo-ki-suche",
+                        "url": "https://brainstorm-werbeagentur.at/seo-geo-ki-suche",
                         "description": "Sichtbarkeit und Zitierung auf Position 1 in modernen KI-Assistenten und KI-Suchmaschinen wie ChatGPT, Perplexity, Claude und Google Gemini."
                     }
                 },
@@ -316,7 +281,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "SEO & Lokale Suchmaschinenoptimierung",
-                        "url": "https://ki-marketingagentur.jetzt/seo-geo-ki-suche",
+                        "url": "https://brainstorm-werbeagentur.at/seo-geo-ki-suche",
                         "description": "Top-Platzierungen bei Google und Google Maps in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg, Wien und im gesamten Mostviertel."
                     }
                 },
@@ -326,7 +291,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "Digitale Werbekampagnen & Social Media Marketing",
-                        "url": "https://ki-marketingagentur.jetzt/social-media-werbung",
+                        "url": "https://brainstorm-werbeagentur.at/social-media-werbung",
                         "description": "Zielgerichtete Werbekampagnen auf Instagram, Facebook und Google Ads zur planbaren Gewinnung von Neukunden mit bis zu 5-fachem ROI."
                     }
                 },
@@ -336,7 +301,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "KI- & Prozessautomatisierung",
-                        "url": "https://ki-marketingagentur.jetzt/ki-automatisierung",
+                        "url": "https://brainstorm-werbeagentur.at/ki-automatisierung",
                         "description": "Automatisierung von Terminbuchungen, Anfragenqualifizierung und CRM-Schnittstellen für eine Zeitersparnis von bis zu 15 Stunden pro Woche."
                     }
                 },
@@ -346,7 +311,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Sprint-Webseite (One-Pager oder bis zu 5 Standard-Unterseiten)",
-                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "url": "https://brainstorm-werbeagentur.at/preise",
                         "price": 1790,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -364,7 +329,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Kombi-System (Website + 3 Monate Social Media)",
-                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "url": "https://brainstorm-werbeagentur.at/preise",
                         "price": 2890,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -382,7 +347,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Wachstumssystem (8–10+ Seiten, Recruiting- & Workflow-Basis)",
-                        "url": "https://ki-marketingagentur.jetzt/preise",
+                        "url": "https://brainstorm-werbeagentur.at/preise",
                         "price": 4490,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -400,7 +365,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Onlineshop Kompakt (bis zu 20 Produkte)",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 3490,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -418,7 +383,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Suchmaschinen- (SEO) & KI-Optimierung (GEO) – Einmaliges Fundament",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 690,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -436,7 +401,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "Wartung & Hosting",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 45,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -455,7 +420,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Service",
                         "name": "KI-Videoproduktion & Storytelling",
-                        "url": "https://ki-marketingagentur.jetzt/ki-videoproduktion",
+                        "url": "https://brainstorm-werbeagentur.at/ki-videoproduktion",
                         "description": "Produktvideos (30–45 Sek.) ab 690 €, Image- & Storytelling-Videos (45–60 Sek.) ab 990 € und Social-Media-Clips (10–15 Sek.) ab 290 € netto (3er-Paket ab 750 € netto) – ohne tagelangen Vor-Ort-Dreh."
                     }
                 },
@@ -465,7 +430,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "KI-Videoproduktion – Social-Media-Video / Reel (10–15 Sek.)",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 290,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -483,7 +448,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "KI-Videoproduktion – Produkt- & Erklärvideo (30–45 Sek.)",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 690,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -501,7 +466,7 @@ export function HomeSchema() {
                     "item": {
                         "@type": "Offer",
                         "name": "KI-Videoproduktion – Image- & Storytelling-Video (45–60 Sek.)",
-                        "url": "https://ki-marketingagentur.jetzt/preise#bausteine",
+                        "url": "https://brainstorm-werbeagentur.at/preise#bausteine",
                         "price": 990,
                         "priceCurrency": "EUR",
                         "priceSpecification": {
@@ -520,18 +485,21 @@ export function HomeSchema() {
     const webPageSchema = {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "@id": "https://ki-marketingagentur.jetzt/#webpage",
-        "url": "https://ki-marketingagentur.jetzt",
+        "@id": "https://brainstorm-werbeagentur.at/#webpage",
+        "url": "https://brainstorm-werbeagentur.at",
         "name": "Werbeagentur & Webagentur | Webseite, Landingpage, SEO, GEO & KI Niederösterreich",
         "description": "BrainStorm KI Werbeagentur: Dein Partner für verkaufsstarke Webseiten, Landingpages, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO und KI-Automatisierung für KMUs in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg & Wien.",
         "isPartOf": {
-            "@id": "https://ki-marketingagentur.jetzt/#website"
+            "@id": "https://brainstorm-werbeagentur.at/#website"
+        },
+        "about": {
+            "@id": "https://brainstorm-werbeagentur.at/#organization"
         },
         "primaryImageOfPage": {
             "@type": "ImageObject",
-            "url": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg"
+            "url": "https://brainstorm-werbeagentur.at/bilder/og-image.jpg"
         },
-        "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
+        "image": "https://brainstorm-werbeagentur.at/bilder/og-image.jpg",
         "inLanguage": "de-AT",
         "speakable": {
             "@type": "SpeakableSpecification",
@@ -561,19 +529,13 @@ export function HomeSchema() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "Startseite",
-                "item": "https://ki-marketingagentur.jetzt/"
+                "item": "https://brainstorm-werbeagentur.at/"
             }
         ]
     };
 
     return (
         <>
-            <script
-                id="biz-schema"
-                key="biz-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-            />
             <script
                 id="service-schema"
                 key="service-schema"

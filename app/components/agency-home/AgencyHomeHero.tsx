@@ -193,7 +193,7 @@ export default function AgencyHomeHero() {
                 className="w-3.5 h-3.5 rounded-full border-2 border-[#F7C429] shadow-[0_0_12px_rgba(247,196,41,0.65)] shrink-0"
               />
               <span className="font-[var(--font-geist)] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#F5EFE6]/86">
-                Deine KI-Werbeagentur für Webseiten, SEO &amp; GEO · Seitenstetten &amp; Österreich
+                BrainStorm KI Werbeagentur · Seitenstetten, Niederösterreich &amp; Österreich
               </span>
             </div>
 
@@ -201,20 +201,39 @@ export default function AgencyHomeHero() {
               className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-6"
               style={{ fontSize: 'clamp(2.2rem, 5vw, 4.25rem)' }}
             >
-              Gefunden bei Google.
+              KI-Werbeagentur für Webdesign,
               <br />
-              Empfohlen von der KI.
-              <br />
-              <span className="text-[#F7C429]">Gewählt von deinen Kunden.</span>
+              <span className="text-[#F7C429]">SEO &amp; GEO in Österreich.</span>
             </h1>
 
             <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] sm:text-[18px] leading-relaxed mb-8 max-w-[62ch]">
-              Wir entwickeln{' '}
+              Für KMUs aus{' '}
+              <Link
+                href="/werbeagentur-amstetten"
+                className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+              >
+                Amstetten
+              </Link>
+              ,{' '}
+              <Link
+                href="/werbeagentur-niederoesterreich"
+                className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+              >
+                Niederösterreich
+              </Link>
+              {' '}und{' '}
+              <Link
+                href="/werbeagentur-oberoesterreich"
+                className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+              >
+                Oberösterreich
+              </Link>{' '}
+              verbinden wir Online Marketing mit{' '}
               <Link
                 href="/blog/ultimativer-guide-kmu-webseiten-oesterreich"
                 className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
               >
-                verkaufsstarke Webseiten
+                verkaufsstarken Webseiten
               </Link>
               , die durch gezielte{' '}
               <Link
@@ -223,7 +242,7 @@ export default function AgencyHomeHero() {
               >
                 SEO- und GEO-Optimierung
               </Link>{' '}
-              sowohl bei Google als auch in der KI-Suche ganz oben stehen.{' '}
+              bei Google und in der KI-Suche ganz oben stehen.{' '}
               <strong className="font-bold text-[#F5EFE6]">Dein bester digitaler Verkäufer</strong>, der rund um die Uhr verlässlich{' '}
               <Link
                 href="/blog/social-recruiting-fachkraefte-handwerk-kmu"

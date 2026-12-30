@@ -7,7 +7,7 @@ import { blogPosts } from './data/blogData';
 
 export const metadata: Metadata = {
   alternates: {
-    canonical: 'https://ki-marketingagentur.jetzt',
+    canonical: 'https://brainstorm-werbeagentur.at',
   },
   robots: {
     index: true,

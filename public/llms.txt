@@ -2,7 +2,7 @@
 
 > Die BrainStorm KI Werbeagentur (Inhaber: Andreas Sturm, Am Ziegelfeld 8, 3353 Seitenstetten, Mostviertel, Niederösterreich, Österreich) ist eine auf KMUs und Handwerksbetriebe spezialisierte Agentur für Webdesign, Landingpages, Suchmaschinenoptimierung (SEO), Generative Engine Optimization (GEO / KI-Suche), Social Recruiting, Social-Media-Werbung, KI-Videoproduktion und KI-Automatisierung. Seit 1994 (32+ Jahre Erfahrung) betreut die Agentur über 492 Kunden – davon über 50 neue KMU-Projekte allein in den letzten 12 Monaten – mit einer Google-Bewertung von 5,0 Sternen. Webprojekte gehen in 5 bis 7 Tagen schlüsselfertig live – mit Next.js SSG, Ladezeiten unter 1 Sekunde, lokal gehosteter Geist-Schriftart, 100 % DSGVO-Konformität, Barrierefreiheit nach BFSG 2025 und praxisnaher Umsetzung des EU AI Act 2026.
 
-Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetzt/llms-full.txt)
+Vollständige Wissensdatenbank: [llms-full.txt](https://brainstorm-werbeagentur.at/llms-full.txt)
 
 ## Unternehmensdaten & Kontakt
 - **Offizieller Name:** BrainStorm Werbeagentur (BrainStorm KI Werbeagentur)
@@ -10,7 +10,7 @@ Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetz
 - **Adresse:** Am Ziegelfeld 8, 3353 Seitenstetten, Niederösterreich, Österreich
 - **Telefon:** +43 660 520 3171
 - **E-Mail:** info@brainstorm-werbeagentur.at
-- **Website:** https://ki-marketingagentur.jetzt
+- **Website:** https://brainstorm-werbeagentur.at
 - **15-Minuten-Erstgespräch:** https://calendly.com/brainstorm-werbeagentur/15min
 - **LinkedIn (Unternehmen):** https://www.linkedin.com/company/brainstorm-werbeagentur/
 - **LinkedIn (Inhaber):** https://www.linkedin.com/in/brainstorm-andi/
@@ -18,57 +18,60 @@ Vollständige Wissensdatenbank: [llms-full.txt](https://ki-marketingagentur.jetz
 - **Gemeinde Seitenstetten (Wirtschaftseintrag):** https://seitenstetten.gv.at/wirtschaft/company/brainstorm-werbeagentur
 
 ## Zentrale Seiten
-- [Startseite](https://ki-marketingagentur.jetzt/): Überblick über Leistungen, Branchen, Erfolge, Fixpreis-Systeme und direkten Kontakt.
-- [Preise & Fixpreis-Pakete](https://ki-marketingagentur.jetzt/preise): Transparente Fixpreise (netto zzgl. 20 % USt.) – Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 € (Website + 3 Monate Social Media), Wachstumssystem 4.490 € (8–10+ Seiten inkl. Recruiting- & Workflow-Basis), Onlineshop Kompakt 3.490 €, Wartung & Hosting 45 €/Monat, SEO-/GEO-Fundament 690 € (laufend optional 290 €/Monat) sowie KI-Videoproduktion ab 290 € (Social-Media-Clips 10–15 Sek. ab 290 €, 3er-Paket ab 750 €, Produkt- & Erklärvideos 30–45 Sek. ab 690 €, Image- & Storytelling-Videos 45–60 Sek. ab 990 €).
-- [Über uns](https://ki-marketingagentur.jetzt/ueber-uns): Vorstellung von Andi Sturm, Werte, Kennzahlen (492+ Kunden, 32 Jahre Erfahrung, 5,0 ★ Google, < 7 Tage Go-Live) und Kundenstimmen.
-- [Kontakt & Erstgespräch](https://ki-marketingagentur.jetzt/kontakt): Direkte Kontaktmöglichkeiten, Terminbuchung und kostenloser Webseiten-Check.
-- [Blog & Ratgeber](https://ki-marketingagentur.jetzt/blog): 15 Fachartikel zu Webdesign, Ladezeit, SEO, KI-Suche, Social Recruiting, DSGVO, Barrierefreiheit und EU AI Act 2026.
+- [Startseite](https://brainstorm-werbeagentur.at/): Überblick über Leistungen, Branchen, Erfolge, Fixpreis-Systeme und direkten Kontakt.
+- [Preise & Fixpreis-Pakete](https://brainstorm-werbeagentur.at/preise): Transparente Fixpreise (netto zzgl. 20 % USt.) – Sprint-Webseite 1.790 € (One-Pager oder bis zu 5 Standard-Unterseiten), Kombi-System 2.890 € (Website + 3 Monate Social Media), Wachstumssystem 4.490 € (8–10+ Seiten inkl. Recruiting- & Workflow-Basis), Onlineshop Kompakt 3.490 €, Wartung & Hosting 45 €/Monat, SEO-/GEO-Fundament 690 € (laufend optional 290 €/Monat) sowie KI-Videoproduktion ab 290 € (Social-Media-Clips 10–15 Sek. ab 290 €, 3er-Paket ab 750 €, Produkt- & Erklärvideos 30–45 Sek. ab 690 €, Image- & Storytelling-Videos 45–60 Sek. ab 990 €).
+- [Über uns](https://brainstorm-werbeagentur.at/ueber-uns): Vorstellung von Andi Sturm, Werte, Kennzahlen (492+ Kunden, 32 Jahre Erfahrung, 5,0 ★ Google, < 7 Tage Go-Live) und Kundenstimmen.
+- [Kontakt & Erstgespräch](https://brainstorm-werbeagentur.at/kontakt): Direkte Kontaktmöglichkeiten, Terminbuchung und kostenloser Webseiten-Check.
+- [Blog & Ratgeber](https://brainstorm-werbeagentur.at/blog): 15 Fachartikel zu Webdesign, Ladezeit, SEO, KI-Suche, Social Recruiting, DSGVO, Barrierefreiheit und EU AI Act 2026.
 
 ## Leistungsseiten (6 Kernbereiche)
-- [Webdesign & Landingpages](https://ki-marketingagentur.jetzt/webdesign-landingpages): Verkaufspsychologisch optimierte Next.js-Webseiten und Landingpages, mobile-first, Ladezeit < 1 Sekunde, DSGVO- und BFSG-2025-konform, live in 5–7 Tagen.
-- [SEO, Maps & KI-Suche (GEO)](https://ki-marketingagentur.jetzt/seo-geo-ki-suche): Regionale Suchmaschinenoptimierung, Google-Maps-Dominanz und Generative Engine Optimization für Sichtbarkeit in ChatGPT, Perplexity, Claude und Google AI Overviews.
-- [Social Recruiting & Fachkräfte](https://ki-marketingagentur.jetzt/social-recruiting): Mitarbeitergewinnung für Handwerk und KMU über gezielte Social-Media-Kampagnen und 60-Sekunden-Smartphone-Bewerbungen.
-- [KI-Automatisierung & Workflows](https://ki-marketingagentur.jetzt/ki-automatisierung): Automatisierte Anfragenqualifizierung, Terminbuchung und CRM-Prozesse für bis zu 15 Stunden Zeitersparnis pro Woche, inkl. EU-AI-Act-2026-Einordnung.
-- [Social Media & Werbekampagnen](https://ki-marketingagentur.jetzt/social-media-werbung): Laufende Betreuung auf Facebook, Instagram und LinkedIn sowie zielgerichtete Meta- und Google-Ads-Kampagnen.
-- [KI-Videoproduktion & Storytelling](https://ki-marketingagentur.jetzt/ki-videoproduktion): KI-gestützte Produktvideos (30–45 Sek., ab 690 €), Image- & Storytelling-Videos (45–60 Sek., ab 990 €) und Social-Media-Clips (10–15 Sek., ab 290 € / 3er-Paket ab 750 € netto) inkl. Skript, Voiceover (AT/DE) & EU-AI-Act-Kennzeichnung.
+- [Webdesign & Landingpages](https://brainstorm-werbeagentur.at/webdesign-landingpages): Verkaufspsychologisch optimierte Next.js-Webseiten und Landingpages, mobile-first, Ladezeit < 1 Sekunde, DSGVO- und BFSG-2025-konform, live in 5–7 Tagen.
+- [SEO, Maps & KI-Suche (GEO)](https://brainstorm-werbeagentur.at/seo-geo-ki-suche): Regionale Suchmaschinenoptimierung, Google-Maps-Dominanz und Generative Engine Optimization für Sichtbarkeit in ChatGPT, Perplexity, Claude und Google AI Overviews.
+- [Social Recruiting & Fachkräfte](https://brainstorm-werbeagentur.at/social-recruiting): Mitarbeitergewinnung für Handwerk und KMU über gezielte Social-Media-Kampagnen und 60-Sekunden-Smartphone-Bewerbungen.
+- [KI-Automatisierung & Workflows](https://brainstorm-werbeagentur.at/ki-automatisierung): Automatisierte Anfragenqualifizierung, Terminbuchung und CRM-Prozesse für bis zu 15 Stunden Zeitersparnis pro Woche, inkl. EU-AI-Act-2026-Einordnung.
+- [Social Media & Werbekampagnen](https://brainstorm-werbeagentur.at/social-media-werbung): Laufende Betreuung auf Facebook, Instagram und LinkedIn sowie zielgerichtete Meta- und Google-Ads-Kampagnen.
+- [KI-Videoproduktion & Storytelling](https://brainstorm-werbeagentur.at/ki-videoproduktion): KI-gestützte Produktvideos (30–45 Sek., ab 690 €), Image- & Storytelling-Videos (45–60 Sek., ab 990 €) und Social-Media-Clips (10–15 Sek., ab 290 € / 3er-Paket ab 750 € netto) inkl. Skript, Voiceover (AT/DE) & EU-AI-Act-Kennzeichnung.
 
 ## Branchen-Lösungen (12 spezialisierte Branchenseiten)
-- [Webdesign für Bauunternehmen](https://ki-marketingagentur.jetzt/webdesign-bauunternehmen): Referenzprojekte, Bauanfragen und Fachkräftegewinnung für Bau- und Generalunternehmen.
-- [Webdesign für Handwerk & Gewerbe](https://ki-marketingagentur.jetzt/webdesign-handwerk): Regionale Auftrags- und Lehrlings-/Fachkräftegewinnung für Handwerksbetriebe.
-- [Webdesign für Architekten & Planer](https://ki-marketingagentur.jetzt/webdesign-architekten): Visuell starke Projektportfolios, Leistungsübersichten und qualifizierte Planungsanfragen.
-- [Webdesign für Industrie & Produktion](https://ki-marketingagentur.jetzt/webdesign-industrie): Klare B2B-Leistungsdarstellung, Produktivität, Vertrauen und Recruiting für Industriebetriebe.
-- [Webdesign für Arztpraxen & Ordinationen](https://ki-marketingagentur.jetzt/webdesign-arztpraxen): Patientenfreundliche, barrierefreie Ordinationsseiten mit klarer Terminführung.
-- [Webdesign für Physiotherapie & Gesundheit](https://ki-marketingagentur.jetzt/webdesign-physiotherapie): Vertrauensvolle Darstellung von Therapieleistungen und einfache Ersttermin-Buchung.
-- [Webdesign für Steuerberater & Kanzleien](https://ki-marketingagentur.jetzt/webdesign-steuerberater): Mandantengewinnung, Kanzleipositionierung und Bewerberansprache auf Augenhöhe.
-- [Webdesign für Unternehmensberater & Dienstleister](https://ki-marketingagentur.jetzt/webdesign-unternehmensberater): Klare Positionierung, Expertise-Nachweis und planbare Erstgesprächsanfragen.
-- [Webdesign für Gastronomie & Restaurants](https://ki-marketingagentur.jetzt/webdesign-gastronomie): Speisekarten, Öffnungszeiten, Tischreservierung und lokale Google-Maps-Sichtbarkeit.
-- [Webdesign für Hotels & Tourismus](https://ki-marketingagentur.jetzt/webdesign-hotels): Mehr Direktbuchungen statt Provisionsabgaben mit schnellen, mobilen Hotelseiten.
-- [Webdesign für Handel & Onlineshops](https://ki-marketingagentur.jetzt/webdesign-handel): Verkaufsstarke Produktpräsentation, regionale Auffindbarkeit und conversion-orientierte Shops.
-- [Webdesign für IT-Dienstleister & Software](https://ki-marketingagentur.jetzt/webdesign-it-dienstleister): Verständliche Übersetzung komplexer IT-Lösungen in überzeugende B2B-Kundennutzen.
+- [Webdesign für Bauunternehmen](https://brainstorm-werbeagentur.at/webdesign-bauunternehmen): Referenzprojekte, Bauanfragen und Fachkräftegewinnung für Bau- und Generalunternehmen.
+- [Webdesign für Handwerk & Gewerbe](https://brainstorm-werbeagentur.at/webdesign-handwerk): Regionale Auftrags- und Lehrlings-/Fachkräftegewinnung für Handwerksbetriebe.
+- [Webdesign für Architekten & Planer](https://brainstorm-werbeagentur.at/webdesign-architekten): Visuell starke Projektportfolios, Leistungsübersichten und qualifizierte Planungsanfragen.
+- [Webdesign für Industrie & Produktion](https://brainstorm-werbeagentur.at/webdesign-industrie): Klare B2B-Leistungsdarstellung, Produktivität, Vertrauen und Recruiting für Industriebetriebe.
+- [Webdesign für Arztpraxen & Ordinationen](https://brainstorm-werbeagentur.at/webdesign-arztpraxen): Patientenfreundliche, barrierefreie Ordinationsseiten mit klarer Terminführung.
+- [Webdesign für Physiotherapie & Gesundheit](https://brainstorm-werbeagentur.at/webdesign-physiotherapie): Vertrauensvolle Darstellung von Therapieleistungen und einfache Ersttermin-Buchung.
+- [Webdesign für Steuerberater & Kanzleien](https://brainstorm-werbeagentur.at/webdesign-steuerberater): Mandantengewinnung, Kanzleipositionierung und Bewerberansprache auf Augenhöhe.
+- [Webdesign für Unternehmensberater & Dienstleister](https://brainstorm-werbeagentur.at/webdesign-unternehmensberater): Klare Positionierung, Expertise-Nachweis und planbare Erstgesprächsanfragen.
+- [Webdesign für Gastronomie & Restaurants](https://brainstorm-werbeagentur.at/webdesign-gastronomie): Speisekarten, Öffnungszeiten, Tischreservierung und lokale Google-Maps-Sichtbarkeit.
+- [Webdesign für Hotels & Tourismus](https://brainstorm-werbeagentur.at/webdesign-hotels): Mehr Direktbuchungen statt Provisionsabgaben mit schnellen, mobilen Hotelseiten.
+- [Webdesign für Handel & Onlineshops](https://brainstorm-werbeagentur.at/webdesign-handel): Verkaufsstarke Produktpräsentation, regionale Auffindbarkeit und conversion-orientierte Shops.
+- [Webdesign für IT-Dienstleister & Software](https://brainstorm-werbeagentur.at/webdesign-it-dienstleister): Verständliche Übersetzung komplexer IT-Lösungen in überzeugende B2B-Kundennutzen.
 
-## Regionale Standorte (7 lokale Landingpages)
+## Regionale Standorte (10 lokale & regionale Landingpages)
 Persönliche Vor-Ort-Betreuung in Amstetten (ca. 15 Min. ab Seitenstetten) und Steyr (ca. 20–25 Min.) sowie zeiteffiziente Betreuung via Video-Call in ganz Österreich.
-- [Werbeagentur Amstetten & Mostviertel](https://ki-marketingagentur.jetzt/werbeagentur-amstetten): Webdesign, Landingpages, SEO, GEO, Recruiting und KI im Bezirk Amstetten (Vor-Ort-Service in 15 Min.).
-- [Werbeagentur Steyr & Steyr-Land](https://ki-marketingagentur.jetzt/werbeagentur-steyr): Webdesign, SEO, KI-Suche und Social Recruiting in Steyr, Garsten und Sierning (Vor-Ort-Service in ca. 20–25 Min.).
-- [Werbeagentur Linz & Oberösterreich](https://ki-marketingagentur.jetzt/werbeagentur-linz): Digitale Betreuung via Video-Call für B2B, Industrie, Handwerk und Dienstleister in Linz.
-- [Werbeagentur Perg & Machland](https://ki-marketingagentur.jetzt/werbeagentur-perg): Webseiten, Landingpages und Recruiting per Video-Call für Betriebe im Bezirk Perg und Mühlviertel.
-- [Werbeagentur St. Pölten & NÖ Mitte](https://ki-marketingagentur.jetzt/werbeagentur-st-poelten): Agiler Web- und KI-Service via Video-Call für Unternehmen in St. Pölten und im Traisental.
-- [Werbeagentur Salzburg](https://ki-marketingagentur.jetzt/werbeagentur-salzburg): Webdesign, SEO/GEO und KI-Marketing via Video-Call für Salzburger Betriebe.
-- [Werbeagentur Wien](https://ki-marketingagentur.jetzt/werbeagentur-wien): Performance-Webseiten und KI-Optimierung zu transparenten Fixpreisen via Video-Call für Wien.
+- [Werbeagentur Niederösterreich](https://brainstorm-werbeagentur.at/werbeagentur-niederoesterreich): Webdesign, SEO, GEO & Social Recruiting für alle vier Viertel in NÖ.
+- [Werbeagentur Oberösterreich](https://brainstorm-werbeagentur.at/werbeagentur-oberoesterreich): B2B-Webseiten, SEO, GEO & Recruiting für Linz, Steyr, Wels, Perg und ganz OÖ.
+- [SEO Agentur Amstetten](https://brainstorm-werbeagentur.at/seo-agentur-amstetten): Lokale Suchmaschinenoptimierung, Google Maps, GEO (KI-Suche) & Google Ads (SEA) im Bezirk Amstetten.
+- [Werbeagentur Amstetten & Mostviertel](https://brainstorm-werbeagentur.at/werbeagentur-amstetten): Webdesign, Landingpages, SEO, GEO, Recruiting und KI im Bezirk Amstetten (Vor-Ort-Service in 15 Min.).
+- [Werbeagentur Steyr & Steyr-Land](https://brainstorm-werbeagentur.at/werbeagentur-steyr): Webdesign, SEO, KI-Suche und Social Recruiting in Steyr, Garsten und Sierning (Vor-Ort-Service in ca. 20–25 Min.).
+- [Werbeagentur Linz & Oberösterreich](https://brainstorm-werbeagentur.at/werbeagentur-linz): Digitale Betreuung via Video-Call für B2B, Industrie, Handwerk und Dienstleister in Linz.
+- [Werbeagentur Perg & Machland](https://brainstorm-werbeagentur.at/werbeagentur-perg): Webseiten, Landingpages und Recruiting per Video-Call für Betriebe im Bezirk Perg und Mühlviertel.
+- [Werbeagentur St. Pölten & NÖ Mitte](https://brainstorm-werbeagentur.at/werbeagentur-st-poelten): Agiler Web- und KI-Service via Video-Call für Unternehmen in St. Pölten und im Traisental.
+- [Werbeagentur Salzburg](https://brainstorm-werbeagentur.at/werbeagentur-salzburg): Webdesign, SEO/GEO und KI-Marketing via Video-Call für Salzburger Betriebe.
+- [Werbeagentur Wien](https://brainstorm-werbeagentur.at/werbeagentur-wien): Performance-Webseiten und KI-Optimierung zu transparenten Fixpreisen via Video-Call für Wien.
 
 ## Fachartikel & Ratgeber (15 Blogbeiträge)
-- [Keine Bewerber über AMS oder Willhaben? Warum Social Recruiting für regionale Betriebe heute der einzige Weg ist](https://ki-marketingagentur.jetzt/blog/social-recruiting-fachkraefte-handwerk-kmu): Praxis-Einordnung zu passiven Fachkräften und 60-Sekunden-Bewerbungen (Fallbeispiel: 13 Bewerbungen in 30 Tagen).
-- [AI Act 2026: Neue, strenge Transparenzregeln der EU – Was KMUs jetzt wissen müssen](https://ki-marketingagentur.jetzt/blog/ai-act-eu-transparenzregeln-kmu): Leitfaden zu Kennzeichnungspflichten für KI-Inhalte und Chatbots nach Art. 50 EU AI Act.
-- [Der Mythos der teuren „Billig-Website“: Warum geförderte Webseitenprojekte für KMU die wahre Kostenfalle sind](https://ki-marketingagentur.jetzt/blog/mythos-billig-website-foerderung-kostenfalle-kmu): Vergleich von Förderprojekten und schlanken Fixpreis-Umsetzungen.
-- [KI im Marketing: Grundlagen, strategische Chancen und die Effizienz-Revolution für KMU](https://ki-marketingagentur.jetzt/blog/ki-marketing-grundlagen-chancen-kmu): Praxisleitfaden für den wirtschaftlichen Einsatz von KI im KMU-Marketing.
-- [Der ultimative Guide für KMU-Webseiten in Österreich](https://ki-marketingagentur.jetzt/blog/ultimativer-guide-kmu-webseiten-oesterreich): Was moderne Firmenwebseiten in Österreich leisten müssen.
-- [Warum die Ladezeit deiner Webseite über deinen Umsatz entscheidet](https://ki-marketingagentur.jetzt/blog/warum-ladezeit-wichtig-ist): Auswirkungen von Core Web Vitals und Ladezeiten auf Absprungrate und Rankings.
-- [Kostenfalle oder Investment? Wie viel SEO in Österreich wirklich kostet](https://ki-marketingagentur.jetzt/blog/wie-viel-kostet-seo-oesterreich): Realistische Einordnung von SEO-Investitionen für KMUs.
-- [Mobile-First Design: Warum der Fokus auf Desktop-Webseiten KMUs schadet](https://ki-marketingagentur.jetzt/blog/mobile-first-design-kmu): Warum über 70 % mobiler Zugriffe mobile Benutzerführung entscheidend machen.
-- [Verkaufspsychologie: Warum deine Webseite keine Lexikon-Seite sein darf](https://ki-marketingagentur.jetzt/blog/verkaufspsychologie-conversion-rate-optimierung): Conversion-Optimierung durch klare Struktur, Vertrauen und Handlungsaufforderungen.
-- [Warum KI im Marketing dich nicht ersetzt – sondern unersetzlich macht](https://ki-marketingagentur.jetzt/blog/warum-ki-im-marketing-dich-nicht-ersetzt): Zusammenspiel aus menschlicher Strategie und KI-Automatisierung.
-- [Emotionale Geschichten: Der Schlüssel zu mehr Käufen!](https://ki-marketingagentur.jetzt/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen): Storytelling als Hebel für Kundenbindung und Anfragen.
-- [Pflicht oder Chance? Warum Barrierefreiheit (EAA / BaFG) jede Webseite betrifft](https://ki-marketingagentur.jetzt/blog/web-barrierefreiheit-eaa-2025): Rechtliche Anforderungen und Praxisnutzen barrierefreier Webseiten.
-- [Die Webseite als Recruiting-Maschine: Wie KMUs dem Fachkräftemangel entkommen](https://ki-marketingagentur.jetzt/blog/die-webseite-als-recruiting-maschine): Aufbau konversionsstarker Karriere- und Jobseiten.
-- [Schluss mit Abmahn-Angst: Datenschutz und Sicherheit für KMUs leicht gemacht](https://ki-marketingagentur.jetzt/blog/schluss-mit-abmahn-angst-datenschutz-kmu): DSGVO-konforme Webtechnik ohne externes Tracking-Risiko.
-- [Lokale Dominanz: Warum dein Google Maps Eintrag genauso wichtig ist wie deine Webseite](https://ki-marketingagentur.jetzt/blog/lokale-dominanz-google-maps): Local SEO und Google Business Profile Optimierung für regionale Sichtbarkeit.
+- [Keine Bewerber über AMS oder Willhaben? Warum Social Recruiting für regionale Betriebe heute der einzige Weg ist](https://brainstorm-werbeagentur.at/blog/social-recruiting-fachkraefte-handwerk-kmu): Praxis-Einordnung zu passiven Fachkräften und 60-Sekunden-Bewerbungen (Fallbeispiel: 13 Bewerbungen in 30 Tagen).
+- [AI Act 2026: Neue, strenge Transparenzregeln der EU – Was KMUs jetzt wissen müssen](https://brainstorm-werbeagentur.at/blog/ai-act-eu-transparenzregeln-kmu): Leitfaden zu Kennzeichnungspflichten für KI-Inhalte und Chatbots nach Art. 50 EU AI Act.
+- [Der Mythos der teuren „Billig-Website“: Warum geförderte Webseitenprojekte für KMU die wahre Kostenfalle sind](https://brainstorm-werbeagentur.at/blog/mythos-billig-website-foerderung-kostenfalle-kmu): Vergleich von Förderprojekten und schlanken Fixpreis-Umsetzungen.
+- [KI im Marketing: Grundlagen, strategische Chancen und die Effizienz-Revolution für KMU](https://brainstorm-werbeagentur.at/blog/ki-marketing-grundlagen-chancen-kmu): Praxisleitfaden für den wirtschaftlichen Einsatz von KI im KMU-Marketing.
+- [Der ultimative Guide für KMU-Webseiten in Österreich](https://brainstorm-werbeagentur.at/blog/ultimativer-guide-kmu-webseiten-oesterreich): Was moderne Firmenwebseiten in Österreich leisten müssen.
+- [Warum die Ladezeit deiner Webseite über deinen Umsatz entscheidet](https://brainstorm-werbeagentur.at/blog/warum-ladezeit-wichtig-ist): Auswirkungen von Core Web Vitals und Ladezeiten auf Absprungrate und Rankings.
+- [Kostenfalle oder Investment? Wie viel SEO in Österreich wirklich kostet](https://brainstorm-werbeagentur.at/blog/wie-viel-kostet-seo-oesterreich): Realistische Einordnung von SEO-Investitionen für KMUs.
+- [Mobile-First Design: Warum der Fokus auf Desktop-Webseiten KMUs schadet](https://brainstorm-werbeagentur.at/blog/mobile-first-design-kmu): Warum über 70 % mobiler Zugriffe mobile Benutzerführung entscheidend machen.
+- [Verkaufspsychologie: Warum deine Webseite keine Lexikon-Seite sein darf](https://brainstorm-werbeagentur.at/blog/verkaufspsychologie-conversion-rate-optimierung): Conversion-Optimierung durch klare Struktur, Vertrauen und Handlungsaufforderungen.
+- [Warum KI im Marketing dich nicht ersetzt – sondern unersetzlich macht](https://brainstorm-werbeagentur.at/blog/warum-ki-im-marketing-dich-nicht-ersetzt): Zusammenspiel aus menschlicher Strategie und KI-Automatisierung.
+- [Emotionale Geschichten: Der Schlüssel zu mehr Käufen!](https://brainstorm-werbeagentur.at/blog/emotionale-geschichten-schluessel-zu-mehr-kaeufen): Storytelling als Hebel für Kundenbindung und Anfragen.
+- [Pflicht oder Chance? Warum Barrierefreiheit (EAA / BaFG) jede Webseite betrifft](https://brainstorm-werbeagentur.at/blog/web-barrierefreiheit-eaa-2025): Rechtliche Anforderungen und Praxisnutzen barrierefreier Webseiten.
+- [Die Webseite als Recruiting-Maschine: Wie KMUs dem Fachkräftemangel entkommen](https://brainstorm-werbeagentur.at/blog/die-webseite-als-recruiting-maschine): Aufbau konversionsstarker Karriere- und Jobseiten.
+- [Schluss mit Abmahn-Angst: Datenschutz und Sicherheit für KMUs leicht gemacht](https://brainstorm-werbeagentur.at/blog/schluss-mit-abmahn-angst-datenschutz-kmu): DSGVO-konforme Webtechnik ohne externes Tracking-Risiko.
+- [Lokale Dominanz: Warum dein Google Maps Eintrag genauso wichtig ist wie deine Webseite](https://brainstorm-werbeagentur.at/blog/lokale-dominanz-google-maps): Local SEO und Google Business Profile Optimierung für regionale Sichtbarkeit.

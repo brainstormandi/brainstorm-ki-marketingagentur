@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Globe, Star, Quote, ExternalLink, Brain } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,14 +10,13 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import SalzburgFAQ from './SalzburgFAQ';
 import { GOOGLE_REVIEW_LINK } from '../constants';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
-  description: "Deine Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Salzburg. Live in 5-7 Tagen. Jetzt anfragen!",
+  description: "Webdesign, SEO & KI-Suche (GEO) für Salzburg & Flachgau: Verkaufsstarke Webseiten zum fairen Fixpreis – schlüsselfertig live in 5–7 Tagen.",
   keywords: [
     "werbeagentur salzburg",
     "webdesign salzburg",
@@ -30,33 +28,27 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
     description: "Deine Experten für Webseiten, Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Salzburg.",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-salzburg",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Salzburg | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Salzburg & Region.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
-  },
-  other: {
-    "geo.region": "AT-3",
-    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Salzburg)",
-    "geo.position": "48.0353;14.6534",
-    "ICBM": "48.0353, 14.6534",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-salzburg",
   },
 };
 
 const SALZBURG_SCHEMA_FAQS = [
   {
     question: "Warum eine Webagentur für Salzburg aus der Ferne wählen?",
-    answer: "In der digitalen Welt von heute zählt Kompetenz vor Postleitzahl. Wir kombinieren die Agilität und Innovationskraft einer KI-fokussierten Agentur mit der Zuverlässigkeit, die Salzburger Traditionsunternehmen schätzen. Durch effiziente Video-Calls sparst du Zeit und erhalten Ergebnisse auf Weltklasse-Niveau."
+    answer: "In der digitalen Welt von heute zählt Kompetenz vor Postleitzahl. Wir kombinieren die Agilität und Innovationskraft einer KI-fokussierten Agentur mit der Zuverlässigkeit, die Salzburger Traditionsunternehmen schätzen. Durch effiziente Video-Calls sparst du Zeit und erhältst Ergebnisse auf Weltklasse-Niveau."
   },
   {
     question: "Ist Vor-Ort-Betreuung in Salzburg möglich?",
@@ -67,40 +59,21 @@ const SALZBURG_SCHEMA_FAQS = [
     answer: "Ob automatisierte Kundenanfragen, KI-generierte Fachartikel für dein SEO oder smarte Chatbots – wir implementieren Technologien, die deine Betriebskosten senken und gleichzeitig die Kundenerfahrung verbessern. Salzburg ist ein Innovations-Hub, und wir liefern die passenden Werkzeuge dazu."
   },
   {
-    question: "Bietest du spezielles SEO für die Region Salzburg an?",
+    question: "Bietet ihr spezielles SEO für die Region Salzburg an?",
     answer: "Absolut. Wir optimieren deine Webseite gezielt auf lokale Suchanfragen (Local SEO), damit du in Salzburg und Umgebung von deiner Zielgruppe gefunden wirst, wenn diese nach deinen Dienstleistungen sucht. Dazu nutzen wir modernste Schema-Daten und KI-gestützte Content-Strategien."
   }
 ];
 
 export default function WerbeagenturSalzburg() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg#service",
+    "name": "Werbeagentur & Webdesign Salzburg",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -119,14 +92,6 @@ export default function WerbeagenturSalzburg() {
         "name": "Land Salzburg",
         "sameAs": "https://www.wikidata.org/wiki/Q43325"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -149,30 +114,22 @@ export default function WerbeagenturSalzburg() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg",
     "name": "Werbeagentur Salzburg | Webseite, Landingpage, SEO & KI-Marketing",
-    "description": "Deine Experten für Webseiten, verkaufsstarke Landingpages, Suchmaschinenoptimierung (SEO) und KI-Sichtbarkeit (GEO) in Salzburg.",
+    "description": "Webdesign, SEO & KI-Suche (GEO) für Salzburg & Flachgau zum fairen Fixpreis.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -201,13 +158,13 @@ export default function WerbeagenturSalzburg() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Salzburg",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-salzburg"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-salzburg"
       }
     ]
   };
@@ -219,8 +176,8 @@ export default function WerbeagenturSalzburg() {
         <RegionalHero
           breadcrumbLabel="Salzburg & Umgebung"
           eyebrow="Werbeagentur & Webdesign · Mozartstadt & Salzburger Land"
-          h1Lead="High-End Webdesign"
-          h1Highlight="für Salzburg & Region."
+          h1Lead="Werbeagentur Salzburg."
+          h1Highlight="Webdesign, SEO & KI-Marketing."
           description="Von Altstadt, Nonntal und Europark bis zur Science City Itzling, Flachgau, Hallein und dem bayerischen Grenzraum: Wir bauen elegante, schnelle Webseiten mit klarem Anfrage-Fokus."
           chips={[
             'Altstadt, Nonntal & Flachgau',
@@ -392,22 +349,21 @@ export default function WerbeagenturSalzburg() {
             'emotionale-geschichten-schluessel-zu-mehr-kaeufen',
           ]}
           neighbors={[
-            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
-            { href: '/werbeagentur-wien', label: 'Werbeagentur & SEO Wien' },
-            { href: '/werbeagentur-steyr', label: 'Webdesign Steyr' },
+            { href: '/werbeagentur-oberoesterreich', label: 'Werbeagentur OÖ' },
+            { href: '/werbeagentur-linz', label: 'Werbeagentur Linz' },
+            { href: '/werbeagentur-wien', label: 'Werbeagentur Wien' },
+            { href: '/werbeagentur-steyr', label: 'Werbeagentur Steyr' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Salzburg" />
 
-        <Services />
         <SalzburgFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

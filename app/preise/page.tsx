@@ -30,12 +30,12 @@ import {
   TRANSPARENCY_POINTS,
 } from '../data/pricingData';
 
-const BASE_URL = 'https://ki-marketingagentur.jetzt';
+const BASE_URL = 'https://brainstorm-werbeagentur.at';
 
 export const metadata: Metadata = {
-  title: 'Preise & Fixpreis-Pakete | Webdesign, Onlineshop, SEO/GEO & KI-Videos | BrainStorm KI',
+  title: 'Preise & Fixpreis-Pakete: Webdesign & SEO | BrainStorm KI',
   description:
-    'Transparente Fixpreise netto: Sprint-Webseite 1.790 €, Kombi-System 2.890 €, Wachstumssystem 4.490 €, Onlineshop Kompakt 3.490 €, Wartung 45 €/Monat, SEO/GEO ab 690 € & KI-Videoproduktion ab 290 € (3er-Paket ab 750 €, Produktvideo ab 690 €, Imagevideo ab 990 €).',
+    'Transparente Fixpreise netto: Sprint-Webseite 1.790 €, Kombi-System 2.890 €, Wachstumssystem 4.490 €, Onlineshop 3.490 € & SEO/GEO ab 690 €.',
   keywords: [
     'webdesign preise österreich',
     'webseite kosten kmu fixpreis',

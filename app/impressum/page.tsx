@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Impressum | BrainStorm KI Werbeagentur',
     description: 'Rechtliche Informationen, Firmendaten und Direktkontakt der BrainStorm Werbeagentur in 3353 Seitenstetten, Niederösterreich.',
     alternates: {
-        canonical: 'https://ki-marketingagentur.jetzt/impressum',
+        canonical: 'https://brainstorm-werbeagentur.at/impressum',
     },
 };
 

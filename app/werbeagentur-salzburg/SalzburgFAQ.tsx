@@ -6,7 +6,7 @@ import ScrollReveal from '../components/ScrollReveal';
 const SALZBURG_FAQS = [
   {
     question: "Warum eine Webagentur für Salzburg aus der Ferne wählen?",
-    answer: "In der digitalen Welt von heute zählt Kompetenz vor Postleitzahl. Wir kombinieren die Agilität und Innovationskraft einer KI-fokussierten Agentur mit der Zuverlässigkeit, die Salzburger Traditionsunternehmen schätzen. Durch effiziente Video-Calls sparst du Zeit und erhalten Ergebnisse auf Weltklasse-Niveau."
+    answer: "In der digitalen Welt von heute zählt Kompetenz vor Postleitzahl. Wir kombinieren die Agilität und Innovationskraft einer KI-fokussierten Agentur mit der Zuverlässigkeit, die Salzburger Traditionsunternehmen schätzen. Durch effiziente Video-Calls sparst du Zeit und erhältst Ergebnisse auf Weltklasse-Niveau."
   },
   {
     question: "Ist Vor-Ort-Betreuung in Salzburg möglich?",
@@ -17,7 +17,7 @@ const SALZBURG_FAQS = [
     answer: "Ob automatisierte Kundenanfragen, KI-generierte Fachartikel für dein SEO oder smarte Chatbots – wir implementieren Technologien, die deine Betriebskosten senken und gleichzeitig die Kundenerfahrung verbessern. Salzburg ist ein Innovations-Hub, und wir liefern die passenden Werkzeuge dazu."
   },
   {
-    question: "Bietest du spezielles SEO für die Region Salzburg an?",
+    question: "Bietet ihr spezielles SEO für die Region Salzburg an?",
     answer: "Absolut. Wir optimieren deine Webseite gezielt auf lokale Suchanfragen (Local SEO), damit du in Salzburg und Umgebung von deiner Zielgruppe gefunden wirst, wenn diese nach deinen Dienstleistungen sucht. Dazu nutzen wir modernste Schema-Daten und KI-gestützte Content-Strategien."
   }
 ];

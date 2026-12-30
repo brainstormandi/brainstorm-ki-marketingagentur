@@ -2,7 +2,6 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { blogPosts } from '../data/blogData';
-import { INDUSTRIES_OVERVIEW } from '../data/industriesData';
 
 interface NeighborLink {
   href: string;
@@ -77,100 +76,49 @@ export default function RegionalInternalLinks({
           ))}
         </div>
 
-        {/* Zurück zur Startseite & zentrale Leistungen + Nachbarregionen */}
-        <div className="mt-12 pt-8 border-t border-[#1C1C1C]/12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-7">
-            <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/62 block mb-3">
-              Überblick &amp; Angebote
-            </span>
-            <p className="font-[var(--font-geist)] text-sm sm:text-base text-[#1C1C1C]/78 leading-relaxed">
-              Entdecke das gesamte Leistungsportfolio unserer{' '}
-              <Link
-                href="/"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                {homeAnchor}
-              </Link>
-              {' '}– von{' '}
-              <Link
-                href="/webdesign-landingpages"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                Webdesign &amp; Landingpages
-              </Link>{' '}
-              über{' '}
-              <Link
-                href="/ki-videoproduktion"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                KI-Videoproduktion
-              </Link>{' '}
-              bis zu unseren{' '}
-              <Link
-                href="/preise"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                transparenten Webdesign-Fixpreisen
-              </Link>
-              . Lerne{' '}
-              <Link
-                href="/ueber-uns"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                unser Team &amp; 32 Jahre Erfahrung
-              </Link>{' '}
-              kennen, sichere dir einen{' '}
-              <Link
-                href="/#gratis-check"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                kostenlosen Webseiten-Check
-              </Link>{' '}
-              oder nimm{' '}
-              <Link
-                href="/kontakt"
-                className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
-              >
-                direkt Kontakt
-              </Link>{' '}
-              auf.
-            </p>
-          </div>
+        {/* Zurück zur Startseite & Nachbarregionen */}
+        <div className="mt-10 pt-8 border-t border-[#1C1C1C]/12 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <p className="font-[var(--font-geist)] text-sm sm:text-base text-[#1C1C1C]/78 leading-relaxed max-w-2xl">
+            Mehr zur{' '}
+            <Link
+              href="/"
+              className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
+            >
+              {homeAnchor}
+            </Link>
+            , unseren{' '}
+            <Link
+              href="/preise"
+              className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
+            >
+              Fixpreisen
+            </Link>{' '}
+            oder direkt zum{' '}
+            <Link
+              href="/#gratis-check"
+              className="font-semibold text-[#1C1C1C] underline decoration-[#F7C429]/80 underline-offset-4 hover:text-[#B58412] transition-colors"
+            >
+              kostenlosen Webseiten-Check
+            </Link>
+            .
+          </p>
 
-          <div className="lg:col-span-5">
-            <div className="flex items-center gap-2 font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/62 mb-3">
-              <MapPin className="w-4 h-4 text-[#B58412]" aria-hidden="true" />
-              Weitere Standorte in deiner Nähe
+          <div className="shrink-0">
+            <div className="flex items-center gap-2 font-[var(--font-geist)] text-xs font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/62 mb-2.5">
+              <MapPin className="w-3.5 h-3.5 text-[#B58412]" aria-hidden="true" />
+              Weitere Regionen
             </div>
-            <div className="flex flex-wrap gap-2.5">
+            <div className="flex flex-wrap gap-2">
               {neighbors.map((neighbor) => (
                 <Link
                   key={neighbor.href}
                   href={neighbor.href}
-                  className="px-4 py-2 rounded-xl bg-white border border-transparent font-[var(--font-geist)] text-[14.5px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
+                  className="px-3.5 py-2 rounded-xl bg-white border border-transparent font-[var(--font-geist)] text-[14px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
                 >
                   {neighbor.label}
                 </Link>
               ))}
             </div>
-          </div>
-        </div>
-
-        {/* Branchenlösungen für die Region */}
-        <div className="mt-8 pt-8 border-t border-[#1C1C1C]/12">
-          <span className="font-[var(--font-geist)] text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#1C1C1C]/62 block mb-3">
-            Branchenlösungen für {cityName}
-          </span>
-          <div className="flex flex-wrap gap-2.5">
-            {INDUSTRIES_OVERVIEW.map((item) => (
-              <Link
-                key={item.slug}
-                href={item.href}
-                className="px-3.5 py-1.5 rounded-xl bg-white border border-transparent font-[var(--font-geist)] text-[14px] font-medium text-[#1C1C1C] hover:border-[#F7C429] hover:bg-[#F7C429]/15 transition-colors shadow-xs"
-              >
-                {item.name}
-              </Link>
-            ))}
           </div>
         </div>
       </div>

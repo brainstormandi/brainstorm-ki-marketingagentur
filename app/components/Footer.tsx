@@ -16,7 +16,10 @@ const AGENCY_LINKS = [
 ];
 
 const REGION_LINKS = [
+    { name: 'Niederösterreich', href: '/werbeagentur-niederoesterreich' },
+    { name: 'Oberösterreich', href: '/werbeagentur-oberoesterreich' },
     { name: 'Amstetten', href: '/werbeagentur-amstetten' },
+    { name: 'SEO Amstetten', href: '/seo-agentur-amstetten' },
     { name: 'Steyr', href: '/werbeagentur-steyr' },
     { name: 'Linz', href: '/werbeagentur-linz' },
     { name: 'Salzburg', href: '/werbeagentur-salzburg' },

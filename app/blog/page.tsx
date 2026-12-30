@@ -8,23 +8,23 @@ import { blogPosts } from '../data/blogData';
 import { ArrowRight, Calendar, MapPin } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Blog | BrainStorm KI Werbeagentur – Insights zu KI, Social Recruiting & Webdesign',
+  title: 'Blog: Webdesign, SEO, GEO & KI für KMU | BrainStorm KI',
   description: 'Praxis-Leitfäden & Strategien zu Social Recruiting für Handwerker & KMU, KI-Marketing, AI Act Transparenzregeln und GEO (Generative Engine Optimization).',
   alternates: {
-    canonical: 'https://ki-marketingagentur.jetzt/blog',
+    canonical: 'https://brainstorm-werbeagentur.at/blog',
   },
   openGraph: {
     title: 'Blog | BrainStorm KI Werbeagentur',
     description: 'Praxis-Leitfäden & Strategien zu Social Recruiting für Handwerker & KMU, KI-Marketing und GEO.',
-    url: 'https://ki-marketingagentur.jetzt/blog',
+    url: 'https://brainstorm-werbeagentur.at/blog',
     type: 'website',
-    images: ['https://ki-marketingagentur.jetzt/bilder/og-image.jpg'],
+    images: ['https://brainstorm-werbeagentur.at/bilder/og-image.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Blog | BrainStorm KI Werbeagentur',
     description: 'Praxis-Leitfäden zu Social Recruiting, KI-Marketing, AI Act und Webdesign.',
-    images: ['https://ki-marketingagentur.jetzt/bilder/og-image.jpg'],
+    images: ['https://brainstorm-werbeagentur.at/bilder/og-image.jpg'],
   }
 };
 
@@ -37,13 +37,13 @@ export default function BlogIndex() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog",
-        "item": "https://ki-marketingagentur.jetzt/blog"
+        "item": "https://brainstorm-werbeagentur.at/blog"
       }
     ]
   };
@@ -53,11 +53,11 @@ export default function BlogIndex() {
     "@type": "CollectionPage",
     "name": "BrainStorm KI Blog & Insights",
     "description": "Praxis-Leitfäden & Strategien zu Social Recruiting für Handwerker & KMU, KI-Marketing, AI Act Transparenzregeln und GEO.",
-    "url": "https://ki-marketingagentur.jetzt/blog",
+    "url": "https://brainstorm-werbeagentur.at/blog",
     "hasPart": blogPosts.map(p => ({
       "@type": "BlogPosting",
       "headline": p.title,
-      "url": `https://ki-marketingagentur.jetzt/blog/${p.slug}`
+      "url": `https://brainstorm-werbeagentur.at/blog/${p.slug}`
     }))
   };
 

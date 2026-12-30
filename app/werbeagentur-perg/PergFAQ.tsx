@@ -9,7 +9,7 @@ const PERG_FAQS = [
     answer: "Weil der Markt im Machland und Mühlviertel hart umkämpft ist. Potenzielle Kunden oder neue Mitarbeiter entscheiden online in Millisekunden. Wenn deine Webseite langsam lädt, auf Smartphones schlecht funktioniert oder unprofessionell wirkt, wechseln Besucher im Raum Perg sofort und unwiederbringlich zu deinen Mitbewerbern."
   },
   {
-    question: "Arbeitest du als Online Agentur auch persönlich mit Betrieben im Bezirk?",
+    question: "Arbeitet ihr als Online Agentur auch persönlich mit Betrieben im Bezirk?",
     answer: "Ja! Virtuelle Effizienz ist gut, echte Nähe ist besser. Unser Außendienst ist im Gebiet Machland, Perg und bis nach Grein flexibel unterwegs. Wir lieben es, Webdesign-Ziele bei einem Kaffee direkt mit dir am Tisch zu skizzieren oder effizient via Video-Call abzuklären."
   },
   {
@@ -17,7 +17,7 @@ const PERG_FAQS = [
     answer: "Nein, ganz im Gegenteil. Als KI-Vorreiter nutzen wir als Werbeagentur modernste Technologien, um verkaufspsychologisch optimierte und branchenspezifische Inhalte für deine Region zu kreieren. Wir nehmen dir also die lästige Textarbeit vollständig ab."
   },
   {
-    question: "Ich haben bereits eine in die Jahre gekommene Webseite. Bietest du Relaunches an?",
+    question: "Ich habe bereits eine in die Jahre gekommene Webseite. Bietet ihr Relaunches an?",
     answer: "Selbstverständlich. Wir analysieren deine alte Homepage, retten was für Google wichtig ist (Rankings), und verpacken den Rest in ein extrem schnelles, völlig neues und vor allem konvertierendes Web-Gewand."
   }
 ];

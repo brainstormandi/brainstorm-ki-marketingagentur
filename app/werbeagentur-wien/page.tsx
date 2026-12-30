@@ -3,7 +3,6 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { TrendingUp, Globe, Star, Quote, ExternalLink } from 'lucide-react';
 import Navbar from '../components/Navbar';
-import Services from '../components/Services';
 import RegionalHero from '../components/RegionalHero';
 import RegionalExpertiseSection from '../components/RegionalExpertiseSection';
 import RegionalInternalLinks from '../components/RegionalInternalLinks';
@@ -11,13 +10,12 @@ import RegionalPricingStrip from '../components/RegionalPricingStrip';
 import RegionalFactsGrid from '../components/RegionalFactsGrid';
 import Footer from '../components/Footer';
 import ScrollReveal from '../components/ScrollReveal';
-import IndustryMarquee from '../components/IndustryMarquee';
 import { AIAssistant, Contact } from './DynamicComponents';
 import WienFAQ from './WienFAQ';
 
 export const metadata: Metadata = {
   title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
-  description: "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Innovative KI-Strategien, Suchmaschinenoptimierung (SEO) und KI-Suche (GEO) in 5-7 Tagen!",
+  description: "Webdesign, SEO & KI-Suche (GEO) für Wien & Umgebung: Schnelle Firmen-Webseiten auf Großstadtniveau zu Mostviertler Fixpreisen. Live in 5–7 Tagen.",
   keywords: [
     "werbeagentur wien",
     "webdesign wien",
@@ -29,26 +27,20 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
     description: "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Suchmaschinenoptimierung (SEO) & KI-Sichtbarkeit (GEO).",
-    url: "https://ki-marketingagentur.jetzt/werbeagentur-wien",
+    url: "https://brainstorm-werbeagentur.at/werbeagentur-wien",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Werbeagentur & Webdesign Wien | BrainStorm KI",
     description: "Webseiten, Landingpages, SEO, GEO & KI-Marketing für Wien & Umgebung.",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://ki-marketingagentur.jetzt/werbeagentur-wien",
-  },
-  other: {
-    "geo.region": "AT-3",
-    "geo.placename": "Seitenstetten, Niederösterreich (Einzugsgebiet Wien)",
-    "geo.position": "48.0353;14.6534",
-    "ICBM": "48.0353, 14.6534",
+    canonical: "https://brainstorm-werbeagentur.at/werbeagentur-wien",
   },
 };
 
@@ -62,44 +54,25 @@ const WIEN_SCHEMA_FAQS = [
     answer: "Absolut. Unsere Video-Calls und digitalen Abstimmungstools laufen derart reibungslos, dass viele unserer Kunden – sei es in der Inneren Stadt, in Floridsdorf oder im Speckgürtel Mödling – unsere Performance schätzen, ohne zeitraubende Jour-Fixe Termine vor Ort in Wien wahrnehmen zu müssen. Dennoch stehen wir auf Wunsch für Kick-Offs physisch bereit."
   },
   {
-    question: "Wie optimierst du für den umkämpften Wiener Suchmaschinen-Markt?",
-    answer: "In Wien reicht 'ein bisschen SEO' nicht. Wir konzipieren Webseiten mit perfekter technischer Performance, Schema.org Local Business Implementierungen und semantisch extrem starken Inhalten. deine Seite kommuniziert direkt mit KIs wie ChatGPT und den Google Algorithmen, um dich lokal sichtbar zu machen."
+    question: "Wie optimiert ihr für den umkämpften Wiener Suchmaschinen-Markt?",
+    answer: "In Wien reicht 'ein bisschen SEO' nicht. Wir konzipieren Webseiten mit perfekter technischer Performance, Schema.org Local Business Implementierungen und semantisch extrem starken Inhalten. Deine Seite kommuniziert direkt mit KIs wie ChatGPT und den Google Algorithmen, um dich lokal sichtbar zu machen."
   },
   {
-    question: "Bietest du auch die Erstellung von KI-Chatbots für Wiener KMUs an?",
-    answer: "Ja, smarte Automatisierungen wie KI-Chatbots gehören zu unserer Kernkompetenz. Damit qualifizierst du Besucher deiner Homepage vor, beantworten Standardfragen automatisch und holen qualifizierte Leads für dein Unternehmen rein."
+    question: "Bietet ihr auch die Erstellung von KI-Chatbots für Wiener KMUs an?",
+    answer: "Ja, smarte Automatisierungen wie KI-Chatbots gehören zu unserer Kernkompetenz. Damit qualifizierst du Besucher deiner Homepage vor, beantwortest Standardfragen automatisch und holst qualifizierte Leads für dein Unternehmen rein."
   }
 ];
 
 export default function WerbeagenturWien() {
-  const localBusinessSchema = {
+  const serviceSchema = {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AdvertisingAgency", "ProfessionalService"],
-    "name": "BrainStorm KI Werbeagentur",
-    "alternateName": [
-      "BrainStorm Werbeagentur"
-    ],
-    "image": "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#localbusiness",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-wien",
-    "telephone": "+43 660 520 3171",
-    "email": "info@brainstorm-werbeagentur.at",
-    "priceRange": "€€",
-    "parentOrganization": {
-      "@id": "https://ki-marketingagentur.jetzt/#organization"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Am Ziegelfeld 8",
-      "addressLocality": "Seitenstetten",
-      "postalCode": "3353",
-      "addressRegion": "Niederösterreich",
-      "addressCountry": "AT"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 48.0353,
-      "longitude": 14.6534
+    "@type": "Service",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-wien#service",
+    "name": "Werbeagentur & Webdesign Wien",
+    "serviceType": "Webdesign, Landingpages, SEO, GEO, Social Recruiting & KI-Marketing",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-wien",
+    "provider": {
+      "@id": "https://brainstorm-werbeagentur.at/#organization"
     },
     "areaServed": [
       {
@@ -113,14 +86,6 @@ export default function WerbeagenturWien() {
         "name": "Metropolregion Wien",
         "sameAs": "https://www.wikidata.org/wiki/Q1741"
       }
-    ],
-    "knowsAbout": [
-      "Webdesign & Landingpages",
-      "Suchmaschinenoptimierung (SEO)",
-      "Generative Engine Optimization (GEO)",
-      "Social Recruiting",
-      "KI-Videoproduktion",
-      "KI-Prozessautomatisierung"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -143,30 +108,22 @@ export default function WerbeagenturWien() {
           }
         }
       ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5.0",
-      "reviewCount": "50",
-      "bestRating": "5",
-      "worstRating": "1",
-      "url": "https://share.google/8UoKWrgoWbfFIPX"
     }
   };
 
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#webpage",
-    "url": "https://ki-marketingagentur.jetzt/werbeagentur-wien",
+    "@id": "https://brainstorm-werbeagentur.at/werbeagentur-wien#webpage",
+    "url": "https://brainstorm-werbeagentur.at/werbeagentur-wien",
     "name": "Werbeagentur & Webdesign Wien | BrainStorm KI",
-    "description": "Webseiten und verkaufsstarke Landingpages auf Großstadtniveau für Wien & Umgebung. Innovative KI-Strategien, Suchmaschinenoptimierung (SEO) und GEO.",
+    "description": "Webdesign, SEO & KI-Suche (GEO) für Wien & Umgebung zu Mostviertler Fixpreisen.",
     "inLanguage": "de-AT",
     "isPartOf": {
-      "@id": "https://ki-marketingagentur.jetzt/#website"
+      "@id": "https://brainstorm-werbeagentur.at/#website"
     },
     "about": {
-      "@id": "https://ki-marketingagentur.jetzt/werbeagentur-wien#localbusiness"
+      "@id": "https://brainstorm-werbeagentur.at/werbeagentur-wien#service"
     },
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -195,13 +152,13 @@ export default function WerbeagenturWien() {
         "@type": "ListItem",
         "position": 1,
         "name": "Startseite",
-        "item": "https://ki-marketingagentur.jetzt/"
+        "item": "https://brainstorm-werbeagentur.at/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Werbeagentur Wien",
-        "item": "https://ki-marketingagentur.jetzt/werbeagentur-wien"
+        "item": "https://brainstorm-werbeagentur.at/werbeagentur-wien"
       }
     ]
   };
@@ -213,8 +170,8 @@ export default function WerbeagenturWien() {
         <RegionalHero
           breadcrumbLabel="Wien & Umgebung"
           eyebrow="Werbeagentur & Webdesign · Wien (23 Bezirke) & Wiener Becken"
-          h1Lead="High-End Webdesign"
-          h1Highlight="für Wien & Umgebung."
+          h1Lead="Werbeagentur Wien."
+          h1Highlight="Webdesign, SEO & KI zum Fixpreis."
           description="Von Innerer Stadt, Neubau und Döbling bis Donaustadt, Liesing und ins IZ NÖ-Süd: In der Bundeshauptstadt entscheidet der erste Eindruck in Sekunden. Wir bauen Webseiten auf Metropol-Niveau – zu fairen Mostviertler Fixpreisen."
           chips={[
             '23 Bezirke & Speckgürtel',
@@ -386,22 +343,21 @@ export default function WerbeagenturWien() {
             'warum-ladezeit-wichtig-ist',
           ]}
           neighbors={[
-            { href: '/werbeagentur-st-poelten', label: 'SEO & Webdesign St. Pölten' },
-            { href: '/werbeagentur-linz', label: 'SEO & Werbeagentur Linz' },
-            { href: '/werbeagentur-salzburg', label: 'Webdesign Salzburg' },
+            { href: '/werbeagentur-niederoesterreich', label: 'Werbeagentur NÖ' },
+            { href: '/werbeagentur-st-poelten', label: 'Werbeagentur St. Pölten' },
+            { href: '/werbeagentur-linz', label: 'Werbeagentur Linz' },
+            { href: '/werbeagentur-salzburg', label: 'Werbeagentur Salzburg' },
           ]}
         />
 
         <RegionalPricingStrip cityName="Wien & Umgebung" />
 
-        <Services />
         <WienFAQ />
         <Contact />
-        <IndustryMarquee />
       </main>
       <Footer />
       <AIAssistant />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbsSchema) }} />

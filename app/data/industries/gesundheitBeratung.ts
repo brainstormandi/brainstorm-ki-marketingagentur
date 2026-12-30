@@ -4,9 +4,9 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
   arztpraxen: {
     slug: 'webdesign-arztpraxen',
     industryName: 'Arztpraxen & Ordinationen',
-    seoTitle: 'Webdesign für Arztpraxen & Ordinationen | Barrierefrei & DSGVO | BrainStorm',
+    seoTitle: 'Webdesign für Arztpraxen & Ordinationen | BrainStorm',
     seoDescription:
-      'Vertrauensvolle, barrierefreie Webseiten (BFSG/BaFG 2025) für Arztpraxen, Fachärzte & Wahlärzte in Österreich. Klare Ordinationszeiten, Online-Terminbuchung & 100 % DSGVO.',
+      'Barrierefreie Webseiten (BFSG/BaFG) für Arztpraxen & Wahlärzte in Österreich: klare Ordinationszeiten, Online-Terminbuchung & 100 % DSGVO.',
     keywords: [
       'webdesign arztpraxis österreich',
       'website ordination erstellen lassen',
@@ -327,9 +327,9 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
   physiotherapie: {
     slug: 'webdesign-physiotherapie',
     industryName: 'Physiotherapie & Gesundheit',
-    seoTitle: 'Webdesign für Physiotherapie & Praxen | Local SEO & Buchung | BrainStorm',
+    seoTitle: 'Webdesign für Physiotherapie & Praxen | BrainStorm KI',
     seoDescription:
-      'Einfühlsame, schnelle Webseiten für Physiotherapeuten, Osteopathen & Gesundheitsbetriebe in Österreich. Top bei Google Maps, klare Tarif-/Rückerstattungs-Infos & Online-Terminbuchung.',
+      'Schnelle Webseiten für Physiotherapeuten & Osteopathen in Österreich: top bei Google Maps, klare Tarif-Infos & einfache Online-Terminbuchung.',
     keywords: [
       'webdesign physiotherapie österreich',
       'website physiotherapeut erstellen lassen',
@@ -649,9 +649,9 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
   steuerberater: {
     slug: 'webdesign-steuerberater',
     industryName: 'Steuerberater & Kanzleien',
-    seoTitle: 'Webdesign für Steuerberater & Kanzleien | Mandanten & Recruiting | BrainStorm',
+    seoTitle: 'Webdesign für Steuerberater & Kanzleien | BrainStorm',
     seoDescription:
-      'Seriöse, DSGVO-konforme Webseiten für Steuerberater & Kanzleien in Österreich. Klare Mandanten-Positionierung, moderne Karrierewelt für Buchhaltung & Kanzlei-Nachwuchs sowie GEO-Sichtbarkeit.',
+      'Seriöse, DSGVO-konforme Webseiten für Steuerberater & Kanzleien in Österreich: Mandanten-Positionierung, GEO-Sichtbarkeit & Recruiting.',
     keywords: [
       'webdesign steuerberater österreich',
       'website steuerberatungskanzlei',
@@ -971,9 +971,9 @@ export const GESUNDHEIT_BERATUNG_PAGES: Record<string, IndustryPageData> = {
   unternehmensberater: {
     slug: 'webdesign-unternehmensberater',
     industryName: 'Berater & Dienstleister',
-    seoTitle: 'Webdesign für Unternehmensberater & Dienstleister | BrainStorm KI',
+    seoTitle: 'Webdesign für Unternehmensberater | BrainStorm KI',
     seoDescription:
-      'Verkaufspsychologische Webseiten für Unternehmensberater, Coaches, Trainer & B2B-Dienstleister in Österreich. Klare Positionierung, GEO-Expertenstatus & gefüllter Erstgesprächs-Kalender.',
+      'Verkaufsstarke Webseiten für Unternehmensberater, Coaches & B2B-Dienstleister in Österreich: klare Positionierung, GEO-Status & mehr Anfragen.',
     keywords: [
       'webdesign unternehmensberater österreich',
       'website berater dienstleister erstellen lassen',

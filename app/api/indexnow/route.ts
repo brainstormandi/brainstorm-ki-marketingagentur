@@ -5,7 +5,7 @@ import { SERVICES_OVERVIEW } from '../../data/servicesData';
 import { getClientIp, rateLimit } from '../../lib/securityUtils';
 
 const INDEXNOW_KEY = process.env.INDEXNOW_KEY || 'b79f1d4a721ee4b2b7b53fa718a819a0';
-const HOST = 'ki-marketingagentur.jetzt';
+const HOST = 'brainstorm-werbeagentur.at';
 const BASE_URL = `https://${HOST}`;
 
 async function handleIndexNow(req: NextRequest) {
@@ -24,14 +24,17 @@ async function handleIndexNow(req: NextRequest) {
         }
     }
 
-    const regionalCities = [
-        'amstetten',
-        'steyr',
-        'linz',
-        'perg',
-        'st-poelten',
-        'salzburg',
-        'wien',
+    const regionalPaths = [
+        '/werbeagentur-niederoesterreich',
+        '/werbeagentur-oberoesterreich',
+        '/seo-agentur-amstetten',
+        '/werbeagentur-amstetten',
+        '/werbeagentur-steyr',
+        '/werbeagentur-linz',
+        '/werbeagentur-perg',
+        '/werbeagentur-st-poelten',
+        '/werbeagentur-salzburg',
+        '/werbeagentur-wien',
     ];
 
     const urlList = [
@@ -41,7 +44,7 @@ async function handleIndexNow(req: NextRequest) {
         `${BASE_URL}/kontakt`,
         ...SERVICES_OVERVIEW.map((srv) => `${BASE_URL}${srv.href}`),
         ...INDUSTRIES_OVERVIEW.filter((item) => item.isLive).map((item) => `${BASE_URL}${item.href}`),
-        ...regionalCities.map((city) => `${BASE_URL}/werbeagentur-${city}`),
+        ...regionalPaths.map((path) => `${BASE_URL}${path}`),
         `${BASE_URL}/blog`,
         ...blogPosts.map((post) => `${BASE_URL}/blog/${post.slug}`),
     ];

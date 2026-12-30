@@ -49,7 +49,10 @@ const CUSTOMER_AVATARS = [
 ];
 
 const REGIONS = [
+  { label: 'Niederösterreich', href: '/werbeagentur-niederoesterreich' },
+  { label: 'Oberösterreich', href: '/werbeagentur-oberoesterreich' },
   { label: 'Amstetten & Mostviertel', href: '/werbeagentur-amstetten' },
+  { label: 'SEO Agentur Amstetten', href: '/seo-agentur-amstetten' },
   { label: 'Steyr & Ennstal', href: '/werbeagentur-steyr' },
   { label: 'Linz & OÖ', href: '/werbeagentur-linz' },
   { label: 'Perg & Machland', href: '/werbeagentur-perg' },

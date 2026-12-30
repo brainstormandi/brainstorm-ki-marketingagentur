@@ -12,9 +12,9 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ki-marketingagentur.jetzt"),
-  title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
-  description: "Moderne Webseiten, verkaufsstarke Landingpages, Social Recruiting, Suchmaschinenoptimierung (SEO), GEO & KI-Automatisierung für KMUs in Amstetten, Steyr, Linz, Perg, St. Pölten, Salzburg & Wien. Live in 5-7 Tagen!",
+  metadataBase: new URL("https://brainstorm-werbeagentur.at"),
+  title: "Werbeagentur, Webdesign & SEO Österreich | BrainStorm KI",
+  description: "BrainStorm KI Werbeagentur aus NÖ: Verkaufsstarke Webseiten, SEO, GEO (KI-Suche) & Social Recruiting für KMUs in Österreich. Fixpreis & live in 5–7 Tagen.",
   keywords: [
     "BrainStorm KI Werbeagentur",
     "Webdesign Österreich",
@@ -25,21 +25,23 @@ export const metadata: Metadata = {
     "KI-Videoproduktion",
     "KI-Prozessautomatisierung",
     "Werbeagentur Mostviertel",
+    "Werbeagentur Niederösterreich",
+    "Werbeagentur Oberösterreich",
     "Werbeagentur Amstetten",
   ],
   authors: [{ name: "Andreas Sturm" }],
   creator: "Andreas Sturm",
   publisher: "BrainStorm KI Werbeagentur",
   openGraph: {
-    title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
-    description: "Moderne Webseiten, verkaufsstarke Landingpages, Social Recruiting, SEO/GEO & KI-Automatisierung für KMUs im Mostviertel, NÖ, OÖ, Salzburg & Wien. Live in 5-7 Tagen.",
-    url: "https://ki-marketingagentur.jetzt",
+    title: "Werbeagentur, Webdesign & SEO Österreich | BrainStorm KI",
+    description: "BrainStorm KI Werbeagentur aus NÖ: Verkaufsstarke Webseiten, SEO, GEO (KI-Suche) & Social Recruiting für KMUs in Österreich. Fixpreis & live in 5–7 Tagen.",
+    url: "https://brainstorm-werbeagentur.at",
     siteName: "BrainStorm KI Werbeagentur",
     locale: "de_AT",
     type: "website",
     images: [
       {
-        url: "https://ki-marketingagentur.jetzt/bilder/og-image.jpg",
+        url: "https://brainstorm-werbeagentur.at/bilder/og-image.jpg",
         width: 1200,
         height: 630,
         alt: "BrainStorm KI Werbeagentur – Webdesign, SEO & KI-Suche (GEO)",
@@ -48,10 +50,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "BrainStorm KI Werbeagentur | Webdesign, SEO & GEO",
-    description: "Moderne Webseiten, Landingpages, Social Recruiting, SEO/GEO & KI-Automatisierung für KMUs. Live in 5-7 Tagen.",
+    title: "Werbeagentur, Webdesign & SEO Österreich | BrainStorm KI",
+    description: "Webseiten, SEO, GEO (KI-Suche) & Social Recruiting für KMUs in Österreich. Fixpreis & live in 5–7 Tagen.",
     creator: "@andi_sturm",
-    images: ["https://ki-marketingagentur.jetzt/bilder/og-image.jpg"],
+    images: ["https://brainstorm-werbeagentur.at/bilder/og-image.jpg"],
   },
   icons: {
     icon: "/bilder/logo.png",
