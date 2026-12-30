@@ -24,7 +24,7 @@ export default function ImpressumPage() {
                         aria-hidden="true"
                         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_35%,rgba(247,196,41,0.14),transparent_48%)]"
                     />
-                    <div className="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 lg:px-12">
+                    <div className="relative z-10 max-w-[1440px] mx-auto px-6 md:px-12">
                         <div className="mb-8">
                             <Link
                                 href="/"
@@ -50,7 +50,7 @@ export default function ImpressumPage() {
                 </section>
 
                 <div className="bg-[#F5EFE6]">
-                    <div className="max-w-4xl mx-auto px-6 sm:px-10 lg:px-12 py-16 sm:py-20">
+                    <div className="max-w-[1440px] mx-auto px-6 md:px-12 py-16 sm:py-20">
                         <div className="space-y-12">
                             {/* Kontakt & Unternehmensdaten */}
                             <section className="bg-white p-8 sm:p-12 rounded-2xl shadow-xs">
