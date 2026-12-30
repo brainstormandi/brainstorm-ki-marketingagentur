@@ -45,9 +45,10 @@ const FOOTER_INDUSTRY_LABELS: Record<string, string> = {
 
 interface FooterProps {
     variant?: 'agency' | 'classic';
+    hideContactCta?: boolean;
 }
 
-const Footer = ({ variant = 'agency' }: FooterProps) => {
+const Footer = ({ variant = 'agency', hideContactCta = false }: FooterProps) => {
     const year = new Date().getFullYear();
     const isAgency = variant === 'agency';
 
@@ -147,17 +148,19 @@ const Footer = ({ variant = 'agency' }: FooterProps) => {
                                     {s.icon}
                                 </a>
                             ))}
-                            <Link
-                                href="/kontakt"
-                                className={`inline-flex items-center gap-2 rounded-2xl px-6 py-2.5 font-[var(--font-geist)] text-[15px] font-bold transition-all whitespace-nowrap no-underline ${
-                                    isAgency
-                                        ? 'bg-[#F7C429] text-[#11100E] border-2 border-[#F7C429] hover:bg-[#FFF3C9] hover:border-[#FFF3C9]'
-                                        : 'bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C]'
-                                }`}
-                            >
-                                <span>Erstgespräch sichern</span>
-                                <ArrowRight className="w-4 h-4 shrink-0" />
-                            </Link>
+                            {!hideContactCta && (
+                                <Link
+                                    href="/kontakt"
+                                    className={`inline-flex items-center gap-2 rounded-2xl px-6 py-2.5 font-[var(--font-geist)] text-[15px] font-bold transition-all whitespace-nowrap no-underline ${
+                                        isAgency
+                                            ? 'bg-[#F7C429] text-[#11100E] border-2 border-[#F7C429] hover:bg-[#FFF3C9] hover:border-[#FFF3C9]'
+                                            : 'bg-[#F7C429] text-[#1C1C1C] border-2 border-[#F7C429] hover:bg-[#1C1C1C] hover:text-[#F7C429] hover:border-[#1C1C1C]'
+                                    }`}
+                                >
+                                    <span>Erstgespräch sichern</span>
+                                    <ArrowRight className="w-4 h-4 shrink-0" />
+                                </Link>
+                            )}
                         </div>
                     </div>
                 </div>

@@ -10,7 +10,10 @@ import { CONTACT_INFO } from '../constants';
 const StickyCTA = () => {
   const pathname = usePathname();
   const isHiddenPage =
-    (pathname?.startsWith('/archiv-startseite') || pathname?.startsWith('/preview-agency')) ?? false;
+    (pathname?.startsWith('/archiv-startseite') ||
+      pathname?.startsWith('/preview-agency') ||
+      pathname?.startsWith('/kontakt')) ??
+    false;
   const [pastHero, setPastHero] = useState(false);
   const [overBlockedSection, setOverBlockedSection] = useState(false);
 

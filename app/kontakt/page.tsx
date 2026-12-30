@@ -42,7 +42,10 @@ export const metadata: Metadata = {
 };
 
 const REGIONAL_LINKS = [
+  { href: '/werbeagentur-niederoesterreich', label: 'Niederösterreich' },
+  { href: '/werbeagentur-oberoesterreich', label: 'Oberösterreich' },
   { href: '/werbeagentur-amstetten', label: 'Amstetten & Mostviertel' },
+  { href: '/seo-agentur-amstetten', label: 'SEO Agentur Amstetten' },
   { href: '/werbeagentur-steyr', label: 'Steyr & Ennstal' },
   { href: '/werbeagentur-linz', label: 'Linz & OÖ' },
   { href: '/werbeagentur-perg', label: 'Perg & Machland' },
@@ -145,11 +148,74 @@ export default function KontaktPage() {
                 className="font-[var(--font-geist)] font-semibold text-[#F5EFE6] leading-[1.06] tracking-[-0.03em] mb-5"
                 style={{ fontSize: 'clamp(2.1rem, 4.4vw, 3.6rem)' }}
               >
-                Lass uns kurz sprechen –{' '}
-                <span className="text-[#F7C429]">auf Augenhöhe.</span>
+                Lass uns kurz reden –{' '}
+                <span className="text-[#F7C429]">persönlich &amp; unverbindlich.</span>
               </h1>
               <p className="font-[var(--font-geist)] text-[#F5EFE6]/82 text-[16px] md:text-[18px] leading-relaxed max-w-[60ch]">
-                Kein Verkaufsdruck, kein Callcenter. Wähle direkt deinen Termin im Online-Kalender, ruf kurz durch oder nutze unseren kostenlosen Webseiten-Check.
+                Kein Verkaufsdruck, kein Callcenter – du sprichst direkt mit{' '}
+                <Link
+                  href="/ueber-uns"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Andi Sturm
+                </Link>{' '}
+                aus Seitenstetten (Bezirk Amstetten). Ob{' '}
+                <Link
+                  href="/webdesign-landingpages"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  neue Firmen-Webseite
+                </Link>
+                ,{' '}
+                <Link
+                  href="/preise"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Webdesign zum Fixpreis
+                </Link>
+                ,{' '}
+                <Link
+                  href="/seo-geo-ki-suche"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Suchmaschinenoptimierung (SEO &amp; GEO für Google und KI-Suche)
+                </Link>
+                ,{' '}
+                <Link
+                  href="/social-recruiting"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Social Recruiting
+                </Link>{' '}
+                oder{' '}
+                <Link
+                  href="/ki-automatisierung"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  KI-Automatisierung
+                </Link>{' '}
+                für Betriebe in{' '}
+                <Link
+                  href="/werbeagentur-niederoesterreich"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Niederösterreich
+                </Link>
+                ,{' '}
+                <Link
+                  href="/werbeagentur-oberoesterreich"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  Oberösterreich
+                </Link>{' '}
+                und ganz Österreich: Wähle deinen 15-Minuten-Termin im Kalender, ruf kurz durch oder sichere dir den{' '}
+                <a
+                  href="#gratis-check"
+                  className="text-[#F5EFE6] font-medium underline decoration-[#F7C429]/75 underline-offset-4 hover:text-[#F7C429] transition-colors"
+                >
+                  kostenlosen Webseiten-Check
+                </a>
+                .
               </p>
             </div>
           </div>
@@ -206,7 +272,7 @@ export default function KontaktPage() {
         </section>
       </main>
 
-      <Footer />
+      <Footer hideContactCta />
     </div>
   );
 }
